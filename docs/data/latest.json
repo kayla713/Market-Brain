@@ -1,100 +1,101 @@
 {
- "as_of": "2026-11-30 16:58 KST",
+ "as_of": "2026-12-01 06:16 KST",
  "regime": "risk_off",
- "score": -2,
+ "score": -3,
  "reasons": [
   "S&P500 하락추세(20/60일선 아래)",
-  "NASDAQ 하락추세(20/60일선 아래)"
+  "NASDAQ 하락추세(20/60일선 아래)",
+  "KOSPI 하락추세(20/60일선 아래)"
  ],
  "weights": {
   "KODEX 200": 15,
-  "KODEX 코스닥150": 5,
+  "KODEX 코스닥150": 0,
   "S&P 500": 10,
   "NASDAQ": 5,
   "채권": 30,
   "금": 15,
-  "현금": 20
+  "현금": 25
  },
  "headline_ind": {
   "KOSPI": {
-   "last": 5221.17,
-   "d1": 6.21,
-   "d5": 10.89,
-   "d20": -10.89,
-   "vs_ma20": 1.93,
-   "vs_ma60": -13.06
+   "last": 4915.68,
+   "d1": 0.0,
+   "d5": 4.4,
+   "d20": -16.1,
+   "vs_ma20": -3.75,
+   "vs_ma60": -18.07
   },
   "KOSDAQ": {
-   "last": 736.55,
-   "d1": 3.89,
-   "d5": 15.91,
-   "d20": 0.3,
-   "vs_ma20": 9.02,
-   "vs_ma60": -4.67
+   "last": 708.99,
+   "d1": 0.0,
+   "d5": 11.57,
+   "d20": -3.45,
+   "vs_ma20": 5.16,
+   "vs_ma60": -8.18
   },
   "USD/KRW": {
-   "last": 1327.27,
-   "d1": -1.21,
-   "d5": -1.27,
-   "d20": 0.13,
-   "vs_ma20": -0.99,
-   "vs_ma60": -1.24
+   "last": 1325.44,
+   "d1": -1.35,
+   "d5": -1.4,
+   "d20": -0.01,
+   "vs_ma20": -1.12,
+   "vs_ma60": -1.37
   },
   "S&P 500": {
-   "last": 7297.49,
-   "d1": 0.0,
-   "d5": 0.83,
-   "d20": -3.23,
-   "vs_ma20": -0.98,
-   "vs_ma60": -3.82
+   "last": 7344.73,
+   "d1": 0.65,
+   "d5": 1.49,
+   "d20": -2.61,
+   "vs_ma20": -0.37,
+   "vs_ma60": -3.2
   },
   "NASDAQ": {
-   "last": 24129.5,
-   "d1": 0.0,
-   "d5": 0.17,
-   "d20": -4.11,
-   "vs_ma20": -1.37,
-   "vs_ma60": -6.84
+   "last": 24479.21,
+   "d1": 1.45,
+   "d5": 1.62,
+   "d20": -2.72,
+   "vs_ma20": -0.02,
+   "vs_ma60": -5.51
   },
   "VIX": {
-   "last": 23.81,
-   "d1": 0.0,
-   "d5": -10.56,
-   "d20": 12.58,
-   "vs_ma20": -0.6,
-   "vs_ma60": 24.95
+   "last": 22.12,
+   "d1": -7.1,
+   "d5": -16.9,
+   "d20": 4.59,
+   "vs_ma20": -7.33,
+   "vs_ma60": 16.26
   },
   "US 10Y": {
-   "last": 4.94,
-   "d1": 0.0,
-   "d5": 0.37,
-   "d20": 0.86,
-   "vs_ma20": -0.57,
-   "vs_ma60": -2.19
+   "last": 4.92,
+   "d1": -0.26,
+   "d5": 0.1,
+   "d20": 0.59,
+   "vs_ma20": -0.82,
+   "vs_ma60": -2.44
   },
   "WTI 유가": {
-   "last": 83.88,
-   "d1": 0.96,
-   "d5": 4.63,
-   "d20": -13.04,
-   "vs_ma20": -2.52,
-   "vs_ma60": -10.06
+   "last": 82.67,
+   "d1": -0.49,
+   "d5": 3.12,
+   "d20": -14.3,
+   "vs_ma20": -3.86,
+   "vs_ma60": -11.34
   },
   "금": {
-   "last": 334.4,
-   "d1": 0.0,
-   "d5": 0.41,
-   "d20": -7.53,
-   "vs_ma20": -4.33,
-   "vs_ma60": -10.13
+   "last": 332.15,
+   "d1": -0.67,
+   "d5": -0.26,
+   "d20": -8.16,
+   "vs_ma20": -4.95,
+   "vs_ma60": -10.72
   },
   "미국 장기채": {
-   "last": 81.27,
-   "d1": 0.0,
-   "d5": -0.51,
-   "d20": -0.56,
-   "vs_ma20": 0.29,
-   "vs_ma60": 1.57
+   "last": 81.51,
+   "d1": 0.3,
+   "d5": -0.22,
+   "d20": -0.27,
+   "vs_ma20": 0.57,
+   "vs_ma60": 1.86
   },
   "KODEX 200": {
    "last": 81665.0,
@@ -129,120 +130,110 @@
    "vs_ma60": -8.89
   },
   "美 Tech": {
-   "last": 160.15,
-   "d1": 0.0,
-   "d5": -1.37,
-   "d20": -8.08,
-   "vs_ma20": -2.68,
-   "vs_ma60": -12.0
+   "last": 161.85,
+   "d1": 1.06,
+   "d5": -0.33,
+   "d20": -7.1,
+   "vs_ma20": -1.7,
+   "vs_ma60": -11.07
   },
   "美 금융": {
-   "last": 57.16,
-   "d1": 0.0,
-   "d5": 2.71,
-   "d20": -0.69,
-   "vs_ma20": -0.05,
-   "vs_ma60": 2.09
+   "last": 56.82,
+   "d1": -0.59,
+   "d5": 2.1,
+   "d20": -1.29,
+   "vs_ma20": -0.61,
+   "vs_ma60": 1.49
   },
   "美 에너지": {
-   "last": 61.67,
-   "d1": 0.0,
-   "d5": 3.01,
-   "d20": -8.3,
-   "vs_ma20": -0.97,
-   "vs_ma60": -4.06
+   "last": 62.22,
+   "d1": 0.89,
+   "d5": 3.93,
+   "d20": -7.48,
+   "vs_ma20": -0.13,
+   "vs_ma60": -3.22
   }
  },
  "news": [
   {
    "src": "연합뉴스 경제",
-   "title": "국고채 금리 대체로 하락…3년물 연 3.674%",
-   "link": "https://www.yna.co.kr/view/AKR20261130144700008"
+   "title": "경제심리, 미국 관세충격 이후 최저…\"주가 하락·금리 인상 영향\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130160900002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "아이티엠반도체 \"종속회사에 335억원 출자\"",
-   "link": "https://www.yna.co.kr/view/AKR20261130143700008"
+   "title": "기업 82% \"내년 수출 증가할 것\"…반도체·조선 '쌍끌이' 기대",
+   "link": "https://www.yna.co.kr/view/AKR20261130121400003"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261130137800008"
+   "title": "뉴욕유가, 중동 원유 수출 지속에 하락…WTI 0.82%↓",
+   "link": "https://www.yna.co.kr/view/AKR20261201007200072"
   },
   {
    "src": "한국경제 증권",
-   "title": "반도체 투자 확대에 웃는 삼성E&A…“내년에도 실적 개선”",
-   "link": "https://www.hankyung.com/article/202611309015i"
+   "title": "MSCI 변경에 코스피200 급등…파생상품 투자자 '501배 잭팟'",
+   "link": "https://www.hankyung.com/article/2026113002411"
   },
   {
    "src": "한국경제 증권",
-   "title": "증안펀드 규모 확대한다…코스피 6%대 급등에 5천피 회복",
-   "link": "https://www.hankyung.com/article/202611309420i"
+   "title": "테슬라 목표주가 400→520달러…나스닥 상승세 [월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202611300248i"
   },
   {
    "src": "한국경제 증권",
-   "title": "[마감시황] \"땡큐, 증안펀드\"...'6.21% 급등' 5200선 마감한 코스피",
-   "link": "https://www.hankyung.com/article/202611309453i"
+   "title": "\"코스피 내년엔 7000\" 충격 전망…국내 증시 목표치 '뚝'",
+   "link": "https://www.hankyung.com/article/2026113001637"
   },
   {
    "src": "한국경제 증권",
-   "title": "코스피 5200선 탈환…SK하이닉스 8% 뛰어 120만원",
-   "link": "https://www.hankyung.com/article/2026113093946"
+   "title": "정부 '증시 살리기' 나서자…외국인 하루 새 3조 쓸어담았다",
+   "link": "https://www.hankyung.com/article/2026113099161"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "증안펀드 투입 초읽기…코스피 5200선 탈환",
+   "link": "https://www.hankyung.com/article/2026113099481"
   },
   {
    "src": "매일경제 증권",
-   "title": "코스피, 6.21% 급등해 5200선 회복…코스닥도 3.89% 상승",
-   "link": "https://www.mk.co.kr/news/stock/12221773"
+   "title": "반도체 전력기기株 살았다…증안펀드에 증시 수급 회복 기대감",
+   "link": "https://www.mk.co.kr/news/stock/12222212"
   },
   {
    "src": "매일경제 증권",
-   "title": "S&P500이냐 나스닥이냐 고민될 때…1만원에 배당주까지 담는 ETF ‘눈길’",
-   "link": "https://www.mk.co.kr/news/stock/12221588"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
-   "link": "https://www.mk.co.kr/news/stock/12221563"
+   "title": "코스피 9000 간다더니, 7000까지 낮춰잡았다…그래도 비중 늘리라는 모건스탠리",
+   "link": "https://www.mk.co.kr/news/stock/12222020"
   },
   {
    "src": "매일경제 경제",
-   "title": "/반도체만 웃는 AI 호황…수출 4배 늘 때 일자리는 20% 증가에 그쳐",
-   "link": "https://www.mk.co.kr/news/economy/12221689"
+   "title": "'주가누르기 방지법' 통과 … 低PBR기업 상속세 크게 늘듯",
+   "link": "https://www.mk.co.kr/news/economy/12222029"
   },
   {
    "src": "매일경제 경제",
-   "title": "반도체 호황은 남일…“韓 부실기업 13.7% 달해”",
-   "link": "https://www.mk.co.kr/news/business/12221656"
+   "title": "中 공세에 전기차 세액공제 결단 …'주가누르기 방지법'도 통과",
+   "link": "https://www.mk.co.kr/news/economy/12221981"
+  },
+  {
+   "src": "매일경제 경제",
+   "title": "[표] 외국환율고시표",
+   "link": "https://www.mk.co.kr/news/economy/12221947"
+  },
+  {
+   "src": "매일경제 경제",
+   "title": "10월 반도체·자동차 부진에 생산·소비·투자 '트리플 감소'",
+   "link": "https://www.mk.co.kr/news/economy/12221944"
   },
   {
    "src": "Investing.com",
-   "title": "Asian stocks rally as South Korea jumps 6%, China shares extend gains",
-   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-extend-rebound-as-ai-recovery-korean-fund-plans-lift-sentiment-5054885"
+   "title": "BTC Digital gets Nasdaq minimum bid price deficiency notice",
+   "link": "https://www.investing.com/news/company-news/btc-digital-gets-nasdaq-minimum-bid-price-deficiency-notice-93CH-5056787"
   },
   {
-   "src": "Investing.com",
-   "title": "JPMorgan stock gets Buy rating, $390 target from Rothschild Redburn",
-   "link": "https://www.investing.com/news/analyst-ratings/jpmorgan-stock-gets-buy-rating-390-target-from-rothschild-redburn-93CH-5055088"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Akzo Nobel stock rating upgraded by Deutsche Bank on merger optimism",
-   "link": "https://www.investing.com/news/analyst-ratings/akzo-nobel-stock-rating-upgraded-by-deutsche-bank-on-merger-optimism-93CH-5055087"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Sea Ltd. stock gets Buy rating, $99 price target from Goldman Sachs",
-   "link": "https://www.investing.com/news/analyst-ratings/sea-ltd-stock-gets-buy-rating-99-price-target-from-goldman-sachs-93CH-5055082"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Grab stock rating resumed with Buy by Goldman Sachs, price target $4.35",
-   "link": "https://www.investing.com/news/analyst-ratings/grab-stock-rating-resumed-with-buy-by-goldman-sachs-price-target-435-93CH-5055081"
-  },
-  {
-   "src": "Investing.com",
-   "title": "ASML stock rating reiterated by JPMorgan on MATCH Act impact, AI demand",
-   "link": "https://www.investing.com/news/analyst-ratings/asml-stock-rating-reiterated-by-jpmorgan-on-match-act-impact-ai-demand-93CH-5055076"
+   "src": "CNBC Markets",
+   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
   },
   {
    "src": "CNBC Markets",
@@ -266,118 +257,128 @@
   },
   {
    "src": "MarketWatch",
-   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal",
-   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+   "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+   "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories"
+   "title": "Bond traders are betting on more Fed rate hikes beyond December",
+   "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-   "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories"
+   "title": "Bloom Energy’s stock could more than double from here, this analyst says",
+   "link": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-   "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories"
+   "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
+   "link": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "진주시, 상평산단 재생사업 준공…노후 산단 체질 개선 기대",
-   "link": "https://www.yna.co.kr/view/AKR20261130143900052"
+   "title": "부검 사진 판독·미소독 차량 차단…가축방역에 AI 기법 총동원",
+   "link": "https://www.yna.co.kr/view/AKR20261130135900030"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "20여년 방치된 부천 상동 옛 길병원 부지…2천800억원 본PF 조달",
-   "link": "https://www.yna.co.kr/view/AKR20261130140900008"
+   "title": "지역창업, 나주 현장서 맛보다…서울시 '찾아가는 넥스트로컬'",
+   "link": "https://www.yna.co.kr/view/AKR20261130153000004"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "증안펀드, 유동성 가뭄에 단비될까…시장은 벌써 '들썩'(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261130063351008"
+   "title": "대기업 K자형 양극화 심화…고성장 24개사가 영업익 72% 차지",
+   "link": "https://www.yna.co.kr/view/AKR20261130148600003"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "중부노동청, 실업급여 부정수급 79명 적발…11억여원 반환명령",
-   "link": "https://www.yna.co.kr/view/AKR20261130140000065"
+   "title": "민관 합동 창업지원 '팁스' 유니콘 10곳으로 늘어…비수도권 63%",
+   "link": "https://www.yna.co.kr/view/AKR20261130143300030"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "HLB바이오스텝, HLB바이오코드 합병…\"글로벌 비임상CRO로 도약\"",
-   "link": "https://www.yna.co.kr/view/AKR20261130137500017"
+   "title": "금융사 IT 예산 중 정보보호 비중 10% 넘어…평균 75억원",
+   "link": "https://www.yna.co.kr/view/AKR20261130152800002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[인사] 효성그룹",
-   "link": "https://www.yna.co.kr/view/AKR20261130139900003"
+   "title": "에코프로비엠 유증에 10월 주식발행 4배 이상↑…올 들어 최대",
+   "link": "https://www.yna.co.kr/view/AKR20261130161100002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "태영건설, 유상증자…신한투자증권 등에 3자 배정",
-   "link": "https://www.yna.co.kr/view/AKR20261130138900008"
+   "title": "BIS \"물가 반영한 전국 집값 2018년 수준…16분기째 하락\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130143400002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "창립 60주년 효성, 역대 최대 승진인사…\"성과보상·세대교체\"",
-   "link": "https://www.yna.co.kr/view/AKR20261130138500003"
+   "title": "부득이한 비거주 인정 3→4년 확대…병원도 가업상속공제 대상",
+   "link": "https://www.yna.co.kr/view/AKR20261130170600002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[동정] 노동진 수협중앙회장, '사람 살리는 금융' 캠페인 동참",
-   "link": "https://www.yna.co.kr/view/AKR20261130131800030"
+   "title": "재경위, 종부세 거주 차등·전기차 세액 공제 등 與 주도 의결(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261130090352001"
   },
   {
    "src": "한국경제 증권",
-   "title": "NH투자증권, 예천 중·고등학생에 장학금 1500만원 전달",
-   "link": "https://www.hankyung.com/article/2026113096206"
+   "title": "모건스탠리, 브로드컴 최선호주 선정…메모리보다 방어력 커[월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202611300260i"
   },
   {
    "src": "한국경제 증권",
-   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(11월 30일)",
-   "link": "https://www.hankyung.com/article/202611309365i"
+   "title": "\"결국 외국인만 좋은 일\"…증안펀드 확대에도 싸늘한 개미들 [분석+]",
+   "link": "https://www.hankyung.com/article/2026113091606"
   },
   {
    "src": "한국경제 증권",
-   "title": "한국IR협의회 \"누보, 내년 영업익 88% 급증 전망…코팅비료 수출 확대\"",
-   "link": "https://www.hankyung.com/article/2026113095446"
+   "title": "거래소·에프앤가이드도 뚫렸다",
+   "link": "https://www.hankyung.com/article/2026113001031"
   },
   {
    "src": "한국경제 증권",
-   "title": "\"부품부터 완제품까지\"...스페이스X 수주 기대에 통신장비주 '들썩'",
-   "link": "https://www.hankyung.com/article/202611308944i"
+   "title": "[단독] 앤트로픽은 왜 강원도를 택했나…\"전기 남아돌고 주민 반발 적어\"",
+   "link": "https://www.hankyung.com/article/2026113098371"
   },
   {
    "src": "한국경제 증권",
-   "title": "[단독] 증권업 새 유동성 규제, 5년간 단계 적용…중소형사 자금조달 숨통 튼다",
-   "link": "https://www.hankyung.com/article/202611261780i"
+   "title": "스페이스X GPU 연계 금융상품 등장",
+   "link": "https://www.hankyung.com/article/2026113098351"
   },
   {
    "src": "한국경제 증권",
-   "title": "국경 넘는 M&A 늘자…몸집 키우는 K로펌",
-   "link": "https://www.hankyung.com/article/2026113081741"
+   "title": "엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망",
+   "link": "https://www.hankyung.com/article/2026113099121"
   },
   {
    "src": "한국경제 증권",
-   "title": "매출 300억 가공장비 제조사 매물로",
-   "link": "https://www.hankyung.com/article/2026113081801"
-  },
-  {
-   "src": "한국경제 증권",
-   "title": "[단독] GS그룹 강원 동해시에 조성 중인 AI데이터센터에 임차인으로 클로드 개발사 앤트로픽 협상중",
-   "link": "https://www.hankyung.com/article/202611309282i"
+   "title": "[단독] GS '15조 AI센터' 꽂힌 앤트로픽…강원도에 무슨 일?",
+   "link": "https://www.hankyung.com/article/2026113099451"
   },
   {
    "src": "매일경제 증권",
-   "title": "미래에셋운용, ‘TIGER 미국3개지수액티브 ETF’ 1일 출시…“장기 적립식 투자 특화”",
-   "link": "https://www.mk.co.kr/news/stock/12221820"
+   "title": "“증안펀드, 외국인 주머니로 들어갈라”…매물받이 우려도",
+   "link": "https://www.mk.co.kr/news/stock/12222066"
   },
   {
    "src": "매일경제 증권",
-   "title": "“증안펀드 가동으로 바닥 지지 … FOMC 이후 본격 반등 가능성”",
-   "link": "https://www.mk.co.kr/news/stock/12221739"
+   "title": "2년 뒤 대선 놓고 줄 선 4조원…미래 정치에 돈 거는 월스트리트 [언팩 아메리카]",
+   "link": "https://www.mk.co.kr/news/stock/12222051"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "뮤즈엠, 격투기 대회로 스포츠 엔터 진출…바이포엠과 콘텐츠 동맹",
+   "link": "https://www.mk.co.kr/news/stock/12222015"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "“반토막 났지만 이틀은 웃었네요”…20조 증안펀드 기대감에 증권주 부활",
+   "link": "https://www.mk.co.kr/news/stock/12222010"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "증안펀드 실탄 장전…18년만에 가동 채비",
+   "link": "https://www.mk.co.kr/news/stock/12221978"
   }
  ],
  "news_status": {
@@ -390,43 +391,43 @@
   "CNBC Markets": 12,
   "MarketWatch": 10
  },
- "headline_title": "증안펀드 기대감에 5천피 탈환한 코스피, 글로벌 긴축 우려와 충돌",
- "summary": "코스피가 증권시장안정펀드 가동 기대감에 힘입어 6%대 급등하며 5,200선을 회복했으나, 시장의 본질은 여전히 복합적입니다. 미국은 10월 개인소비지출(PCE) 물가 상승률이 3.8%로 가속화되며 연준의 긴축 장기화 우려를 키우고 있습니다. 반면, 한국은 정책적 지원이 수급 공백을 메우며 단기 반등을 주도하는 모습입니다. 하지만 미국발 고금리 기조와 무역 관세 압박은 여전히 글로벌 위험자산의 상단을 제한하고 있습니다. 정책 효과에 따른 단기 낙폭 과대주 반등과 거시경제 불확실성 사이의 줄타기가 이어질 전망입니다.",
+ "headline_title": "증안펀드 기대감과 미 금리 인상 공포의 줄다리기",
+ "summary": "미국은 10월 물가 지표가 3.8%로 가속화되며 추가 금리 인상 압박이 커졌고, 이는 글로벌 시장의 위험 회피 심리를 자극하고 있습니다. 반면 한국은 증안펀드 가동과 외국인의 대규모 순매수 유입으로 단기 수급이 개선되는 모습입니다. 다만, 기업 실적의 K자형 양극화와 반도체·자동차의 생산 부진은 여전히 시장의 상단을 제한하는 요소입니다. 정부의 증시 부양책과 '주가누르기 방지법'은 하방 지지력을 제공하지만, 근본적인 매크로 환경은 여전히 긴축 기조에 머물러 있습니다. 따라서 수급 개선에 따른 기술적 반등을 활용하되, 매크로 불확실성에 대비한 방어적 포트폴리오를 유지하는 것이 핵심입니다.",
  "issues": [
   {
-   "title": "증안펀드 가동 기대",
-   "detail": "정부의 시장 안정화 의지가 수급 개선을 이끌며 코스피 급등의 직접적 원인이 됨.",
+   "title": "미국 물가 가속화 및 금리 인상 우려",
+   "detail": "미국 10월 물가 지표가 3.8%로 상승하며 연준의 긴축 장기화 가능성이 커졌습니다.",
+   "impact": "부정"
+  },
+  {
+   "title": "국내 증안펀드 및 외국인 수급 유입",
+   "detail": "정부의 증안펀드 가동과 외국인의 대규모 매수세가 코스피 하단을 견고하게 지지하고 있습니다.",
    "impact": "긍정"
   },
   {
-   "title": "미국 PCE 물가 가속",
-   "detail": "10월 물가가 3.8%로 상승하며 연준의 금리 인하 경로에 대한 불확실성을 증폭시킴.",
-   "impact": "부정"
-  },
-  {
-   "title": "글로벌 관세 및 무역 압박",
-   "detail": "미국의 관세 인상 위협이 수출 중심의 한국 경제에 잠재적 하방 압력으로 작용.",
-   "impact": "부정"
+   "title": "기업 실적 양극화 및 산업 생산 부진",
+   "detail": "반도체·자동차 등 주력 산업의 생산 부진과 대기업 간 실적 격차가 시장의 상승 탄력을 둔화시키고 있습니다.",
+   "impact": "혼재"
   }
  ],
  "rationale": {
-  "KODEX 200": "증안펀드 기대감에 따른 수급 개선과 5,200선 회복을 반영해 기본 비중에서 5%p 상향했습니다.",
-  "KODEX 코스닥150": "낙폭 과대에 따른 기술적 반등이 강하게 나타나고 있어 일부 비중을 신규 할당했습니다.",
-  "S&P 500": "미국 물가 가속화에 따른 긴축 우려를 반영해 기본 비중에서 5%p 하향 조정했습니다.",
-  "NASDAQ": "기술주 중심의 변동성이 여전히 높고 금리 부담이 커 기본 비중을 유지합니다.",
-  "채권": "미국 금리 상승 압력이 존재하나, 경기 침체 대비 안전자산으로서의 가치를 고려해 30%를 유지합니다.",
-  "금": "글로벌 지정학적 리스크와 인플레이션 헤지 수단으로 15% 비중을 유지합니다.",
-  "현금": "시장 방향성이 정책 기대와 거시경제 악재 사이에서 갈리고 있어 유동성 확보 차원에서 20%를 유지합니다."
+  "KODEX 200": "증안펀드 기대감과 외국인 수급 개선을 반영하여 기본 비중 대비 소폭 상향 조정했습니다.",
+  "KODEX 코스닥150": "변동성이 크고 실적 양극화 우려가 있어 보수적으로 0%를 유지합니다.",
+  "S&P 500": "미국 물가 상승에 따른 긴축 우려로 하락 추세가 지속되어 비중을 축소했습니다.",
+  "NASDAQ": "기술주 중심의 조정 압력이 여전하여 최소한의 비중만 유지합니다.",
+  "채권": "금리 인상 공포가 시장을 지배하고 있어 안전자산으로서의 방어력을 위해 기존 비중을 유지합니다.",
+  "금": "매크로 불확실성에 대비한 헤지 수단으로 적절한 비중을 유지합니다.",
+  "현금": "시장 방향성이 뚜렷하지 않은 상황에서 변동성 대응을 위해 높은 현금 비중을 유지합니다."
  },
  "watch": [
-  "증안펀드의 실제 집행 규모 및 속도",
-  "미국 연준 위원들의 금리 정책 관련 발언",
-  "환율 변동성 및 외국인 수급 연속성"
+  "미국 연준의 추가 금리 인상 관련 발언",
+  "증안펀드 실제 집행 규모 및 시장 영향력",
+  "국내 주요 수출 기업의 분기 실적 가이던스"
  ],
  "usage": {
-  "in": 2715,
-  "out": 853,
+  "in": 2732,
+  "out": 857,
   "model": "gemini-3.1-flash-lite"
  },
- "llm_reason": "호출 (새 뉴스 37건, Gemini gemini-3.1-flash-lite)"
+ "llm_reason": "호출 (새 뉴스 41건, Gemini gemini-3.1-flash-lite)"
 }

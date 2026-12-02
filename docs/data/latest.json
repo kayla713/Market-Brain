@@ -1,220 +1,230 @@
 {
- "as_of": "2026-12-02 00:55 KST",
+ "as_of": "2026-12-03 03:10 KST",
  "regime": "neutral",
  "score": 0,
  "reasons": [],
  "weights": {
-  "KODEX 200": 20,
-  "KODEX 코스닥150": 5,
+  "KODEX 200": 25,
+  "KODEX 코스닥150": 3,
   "S&P 500": 25,
-  "NASDAQ": 15,
-  "채권": 15,
-  "금": 10,
-  "현금": 10
+  "NASDAQ": 7,
+  "채권": 20,
+  "금": 12,
+  "현금": 8
  },
  "headline_ind": {
   "KOSPI": {
-   "last": 5221.17,
+   "last": 5284.58,
    "d1": 0.0,
-   "d5": 4.3,
-   "d20": -7.57,
-   "vs_ma20": 2.36,
-   "vs_ma60": -12.64
+   "d5": 12.5,
+   "d20": -7.02,
+   "vs_ma20": 3.94,
+   "vs_ma60": -11.15
   },
   "KOSDAQ": {
-   "last": 736.55,
+   "last": 731.72,
    "d1": 0.0,
-   "d5": 10.61,
-   "d20": 4.57,
-   "vs_ma20": 8.76,
-   "vs_ma60": -4.51
+   "d5": 12.46,
+   "d20": 2.35,
+   "vs_ma20": 7.95,
+   "vs_ma60": -4.92
   },
   "USD/KRW": {
-   "last": 1326.87,
-   "d1": -0.35,
-   "d5": -1.06,
-   "d20": -1.33,
-   "vs_ma20": -0.97,
-   "vs_ma60": -1.25
+   "last": 1325.33,
+   "d1": 0.1,
+   "d5": -1.29,
+   "d20": -1.31,
+   "vs_ma20": -1.01,
+   "vs_ma60": -1.34
   },
   "S&P 500": {
-   "last": 7396.52,
-   "d1": 0.71,
-   "d5": 2.71,
-   "d20": -2.28,
-   "vs_ma20": 0.45,
-   "vs_ma60": -2.46
+   "last": 7418.92,
+   "d1": 0.2,
+   "d5": 3.29,
+   "d20": -3.51,
+   "vs_ma20": 0.93,
+   "vs_ma60": -2.12
   },
   "NASDAQ": {
-   "last": 24707.03,
-   "d1": 0.93,
-   "d5": 4.1,
-   "d20": -2.62,
-   "vs_ma20": 1.05,
-   "vs_ma60": -4.52
+   "last": 24733.33,
+   "d1": -0.27,
+   "d5": 4.87,
+   "d20": -3.9,
+   "vs_ma20": 1.35,
+   "vs_ma60": -4.33
   },
   "VIX": {
-   "last": 19.9,
-   "d1": -9.38,
-   "d5": -24.51,
-   "d20": -4.46,
-   "vs_ma20": -16.44,
-   "vs_ma60": 4.22
+   "last": 18.35,
+   "d1": -4.72,
+   "d5": -35.14,
+   "d20": 10.48,
+   "vs_ma20": -23.13,
+   "vs_ma60": -4.0
   },
   "US 10Y": {
-   "last": 5.04,
-   "d1": 2.38,
-   "d5": 2.77,
-   "d20": 1.78,
-   "vs_ma20": 1.45,
-   "vs_ma60": -0.2
+   "last": 5.07,
+   "d1": 0.28,
+   "d5": 4.54,
+   "d20": 3.56,
+   "vs_ma20": 1.82,
+   "vs_ma60": 0.27
   },
   "WTI 유가": {
-   "last": 86.39,
-   "d1": 4.84,
-   "d5": 5.29,
-   "d20": -10.09,
-   "vs_ma20": 1.05,
-   "vs_ma60": -7.23
+   "last": 86.87,
+   "d1": 0.53,
+   "d5": 3.81,
+   "d20": -1.42,
+   "vs_ma20": 1.69,
+   "vs_ma60": -6.56
   },
   "금": {
-   "last": 330.32,
-   "d1": -0.55,
-   "d5": 1.5,
-   "d20": -8.06,
-   "vs_ma20": -5.08,
-   "vs_ma60": -10.94
+   "last": 334.8,
+   "d1": 1.26,
+   "d5": 2.24,
+   "d20": -10.12,
+   "vs_ma20": -3.27,
+   "vs_ma60": -9.45
   },
   "미국 장기채": {
-   "last": 80.06,
-   "d1": -1.79,
-   "d5": -1.76,
-   "d20": -1.3,
-   "vs_ma20": -1.16,
-   "vs_ma60": 0.08
+   "last": 79.85,
+   "d1": -0.04,
+   "d5": -2.91,
+   "d20": -2.34,
+   "vs_ma20": -1.29,
+   "vs_ma60": -0.16
   },
   "KODEX 200": {
-   "last": 83095.0,
-   "d1": 1.75,
-   "d5": 5.64,
-   "d20": -6.97,
-   "vs_ma20": 3.86,
-   "vs_ma60": -11.97
+   "last": 84135.0,
+   "d1": 1.25,
+   "d5": 15.03,
+   "d20": -6.22,
+   "vs_ma20": 5.53,
+   "vs_ma60": -10.43
   },
   "KODEX 코스닥150": {
    "last": 12120.0,
-   "d1": -2.02,
-   "d5": 10.63,
-   "d20": 4.75,
-   "vs_ma20": 9.05,
-   "vs_ma60": -5.91
+   "d1": 0.0,
+   "d5": 12.9,
+   "d20": 2.76,
+   "vs_ma20": 8.89,
+   "vs_ma60": -5.67
   },
   "KODEX 반도체": {
-   "last": 94240.0,
-   "d1": 1.32,
-   "d5": 6.31,
-   "d20": -8.42,
-   "vs_ma20": 3.87,
-   "vs_ma60": -18.57
+   "last": 95645.0,
+   "d1": 1.49,
+   "d5": 18.91,
+   "d20": -8.85,
+   "vs_ma20": 5.96,
+   "vs_ma60": -16.88
   },
   "KODEX 2차전지": {
-   "last": 12635.0,
-   "d1": -0.24,
-   "d5": 5.07,
-   "d20": -1.29,
-   "vs_ma20": 2.93,
-   "vs_ma60": -8.91
+   "last": 12455.0,
+   "d1": -1.42,
+   "d5": 7.42,
+   "d20": -9.75,
+   "vs_ma20": 2.02,
+   "vs_ma60": -9.88
   },
   "美 Tech": {
-   "last": 164.48,
-   "d1": 1.62,
-   "d5": 4.7,
-   "d20": -6.82,
-   "vs_ma20": 0.27,
-   "vs_ma60": -9.44
+   "last": 164.6,
+   "d1": -0.57,
+   "d5": 5.66,
+   "d20": -6.74,
+   "vs_ma20": 0.67,
+   "vs_ma60": -9.19
   },
   "美 금융": {
-   "last": 57.15,
-   "d1": 0.5,
-   "d5": 1.86,
-   "d20": -0.06,
-   "vs_ma20": -0.03,
-   "vs_ma60": 2.09
+   "last": 57.4,
+   "d1": 0.98,
+   "d5": 1.57,
+   "d20": -3.05,
+   "vs_ma20": 0.58,
+   "vs_ma60": 2.51
   },
   "美 에너지": {
-   "last": 63.45,
-   "d1": 1.98,
-   "d5": 4.96,
-   "d20": -4.84,
-   "vs_ma20": 2.11,
-   "vs_ma60": -1.29
+   "last": 63.87,
+   "d1": 1.23,
+   "d5": 4.87,
+   "d20": 0.54,
+   "vs_ma20": 2.78,
+   "vs_ma60": -0.6
   }
  },
  "news": [
   {
-   "src": "한국경제 증권",
-   "title": "1320원대 안착한 환율…연말 '24조 역외송금' 변수될까 [분석+]",
-   "link": "https://www.hankyung.com/article/2026120121136"
+   "src": "연합뉴스 경제",
+   "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261202100451002"
   },
   {
    "src": "한국경제 증권",
-   "title": "블랙록 “美 국채금리 충분히 높아…추가 손실 크지 않을 것”[월가 업&다운]",
-   "link": "https://www.hankyung.com/article/202612012982i"
+   "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
+   "link": "https://www.hankyung.com/article/2026120257737"
   },
   {
    "src": "한국경제 증권",
-   "title": "'외국인 들어오는데 왜 이래'…코스피 '불변의 공식' 깨졌다",
-   "link": "https://www.hankyung.com/article/2026120126691"
+   "title": "반도체발 AI 네트워크주 충격…아스테라랩스 10% 급락 [월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202612025763i"
   },
   {
    "src": "한국경제 증권",
-   "title": "[단독] 거래소, 코스닥 저PBR 종목 승강제 부실기업 포함 검토",
-   "link": "https://www.hankyung.com/article/2026120126631"
+   "title": "넷플릭스 반토막 날 때 주가 40% 뛴 월트디즈니",
+   "link": "https://www.hankyung.com/article/2026120254331"
   },
   {
    "src": "한국경제 증권",
-   "title": "반도체·AI·우주…'한경 프리미엄9 투자스쿨' 오픈",
-   "link": "https://www.hankyung.com/article/2026120127301"
+   "title": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망'",
+   "link": "https://www.hankyung.com/article/2026120254281"
   },
   {
    "src": "매일경제 증권",
-   "title": "내년 최대위협 금리…기업 허리띠 조인다",
-   "link": "https://www.mk.co.kr/news/stock/12223091"
+   "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+   "link": "https://www.mk.co.kr/news/stock/12224233"
   },
   {
    "src": "매일경제 증권",
-   "title": "주가의 역습 … 상반기 발행 CB 75%, 손실 위기",
-   "link": "https://www.mk.co.kr/news/stock/12223085"
+   "title": "주가누르기 방지법의 역설…\"지주 자회사 저평가 우려\"",
+   "link": "https://www.mk.co.kr/news/stock/12224221"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "개미 “팔자” 외국인 “사자”…코스피 장중 5400 돌파, 5거래일 연속 상승",
+   "link": "https://www.mk.co.kr/news/stock/12224084"
   },
   {
    "src": "매일경제 경제",
-   "title": "유가 하락에 출구 고심하는 정부 … 휘발유부터 단계적 정상화 가능성",
-   "link": "https://www.mk.co.kr/news/economy/12223080"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "11월 수출 1216억弗 최대 … 반도체 비중 첫 50% 돌파",
-   "link": "https://www.mk.co.kr/news/economy/12223034"
+   "title": "“20년 뒤 원금의 두 배 반 확정”…내 연금계좌에 국채 담아볼까 [신환종의 채권&자산배분]",
+   "link": "https://www.mk.co.kr/news/economy/12224450"
   },
   {
    "src": "Investing.com",
-   "title": "Nasdaq climbs nearly 1% as Nvidia CEO Huang says company complied with U.S. rules",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133"
+   "title": "MeiraGTx stock rises after EU marketing application for eye disease therapy",
+   "link": "https://www.investing.com/news/stock-market-news/meiragtx-stock-rises-after-eu-marketing-application-for-eye-disease-therapy-5062243"
   },
   {
    "src": "Investing.com",
-   "title": "Mexico analysts raise inflation and growth forecasts for 2026-27",
-   "link": "https://www.investing.com/news/economy-news/mexico-analysts-raise-inflation-and-growth-forecasts-for-202627-93CH-5059145"
+   "title": "Glass House Brands stock drops 9% amid leadership changes",
+   "link": "https://www.investing.com/news/stock-market-news/glass-house-brands-stock-drops-9-amid-leadership-changes-5062242"
   },
   {
    "src": "Investing.com",
-   "title": "Greece stocks higher at close of trade; Athens General Composite up 1.61%",
-   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-161-5059144"
+   "title": "Vir Biotechnology officer sells $5,221 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/vir-biotechnology-officer-sells-5221-in-common-stock-93CH-5062241"
   },
   {
    "src": "Investing.com",
-   "title": "Why is Progress Software stock tumbling today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-progress-software-stock-tumbling-today-93CH-5059142"
+   "title": "Vir Biotechnology general counsel sells $6,713 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/vir-biotechnology-general-counsel-sells-6713-in-common-stock-93CH-5062240"
+  },
+  {
+   "src": "Investing.com",
+   "title": "SanDisk at UBS tech conference: AI demand reshapes NAND market",
+   "link": "https://www.investing.com/news/transcripts/sandisk-at-ubs-tech-conference-ai-demand-reshapes-nand-market-93CH-5062239"
+  },
+  {
+   "src": "CNBC Markets",
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
   },
   {
    "src": "CNBC Markets",
@@ -232,149 +242,139 @@
    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
   },
   {
-   "src": "CNBC Markets",
-   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-   "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
-  },
-  {
-   "src": "CNBC Markets",
-   "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-   "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
+   "src": "MarketWatch",
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top la",
+   "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
-   "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
-   "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories"
+   "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+   "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+   "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "'보이스피싱 의심 통화에 AI를 부른다'…최고의 아이디어 선정",
-   "link": "https://www.yna.co.kr/view/AKR20261201191600063"
+   "title": "국회심의서 '4.1조원' 역대 최대 순증…국가채무비율 0.3%p 개선",
+   "link": "https://www.yna.co.kr/view/AKR20261202191100002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "'도현이법' 정무 소위 통과에도…유족 \"핵심 입증 부담 못 덜어\"",
-   "link": "https://www.yna.co.kr/view/AKR20261201188000062"
+   "title": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\"",
+   "link": "https://www.yna.co.kr/view/AKR20261202186200001"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "박현주 회장 장남, 미래에셋증권 입사 1년만에 팀장 승진",
-   "link": "https://www.yna.co.kr/view/AKR20261201187100008"
+   "title": "[1보] '사상 최대' 825조 규모 내년도 예산안, 국회 본회의 통과",
+   "link": "https://www.yna.co.kr/view/AKR20261202182600001"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "올해 국민연금 지급 예산 1조2천500억원 증액…55조7천600억원",
-   "link": "https://www.yna.co.kr/view/AKR20261201177900530"
+   "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202184651001"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "민간재해예방기관 '안전혁신 어워즈'…우수기관 6곳 시상",
-   "link": "https://www.yna.co.kr/view/AKR20261201176500530"
+   "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+   "link": "https://www.yna.co.kr/view/AKR20261202184600001"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "전주시, 내년 노인일자리 1만3천800여명 모집…8일부터 신청",
-   "link": "https://www.yna.co.kr/view/AKR20261201172400055"
+   "title": "[인사] 농협중앙회·농협경제지주",
+   "link": "https://www.yna.co.kr/view/AKR20261202185900030"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-   "link": "https://www.yna.co.kr/view/AKR20261201167000011"
+   "title": "추경호 현장 행정으로 국내생산세액공제 대상에 '전기차' 포함(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202154551053"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "씨메스로보틱스, 100억원 제3자배정 유상증자",
-   "link": "https://www.yna.co.kr/view/AKR20261201175600008"
+   "title": "차기 하나은행장에 강성묵…카드 대표에 오정택(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202181152002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
-   "link": "https://www.yna.co.kr/view/AKR20261201171800053"
+   "title": "차기 하나은행장에 강성묵 하나금융 부회장",
+   "link": "https://www.yna.co.kr/view/AKR20261202181151002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "\"강원 주력산업 성장, 청년 유입·일자리 창출로 이어져야\"",
-   "link": "https://www.yna.co.kr/view/AKR20261201172500062"
+   "title": "[속보] 차기 하나은행장에 강성묵 하나금융 부회장",
+   "link": "https://www.yna.co.kr/view/AKR20261202181100002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "'벤처천억기업' 1천31곳 역대 최다…총매출 280조·고용 37만명(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261201141051030"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "국회, 3일 디지털자산기본법 공청회…진술인 4명 선정",
-   "link": "https://www.yna.co.kr/view/AKR20261201170800002"
+   "title": "경제계·재외공관장 한자리에…수출 1조달러시대 새 시장 모색(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202116151003"
   },
   {
    "src": "한국경제 증권",
-   "title": "마이크론 PER 4배·샌디스크 3배…월가의 메모리주 저가 매수론 [월가 업&다운]",
-   "link": "https://www.hankyung.com/article/202612012989i"
+   "title": "기술주 대안으로 떠오른 암젠…웰스파고, 추가 상승 전망[월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202612025786i"
   },
   {
    "src": "한국경제 증권",
-   "title": "엔비디아 새 AI 모델 공개에 시간외 4%↑…美 정부 지분투자설도[월가 업&다운]",
-   "link": "https://www.hankyung.com/article/202612012994i"
+   "title": "이번엔 절대 안 팔겠다는 개미들…\"태원이형 말이 맞았다\" [분석+]",
+   "link": "https://www.hankyung.com/article/2026120251666"
   },
   {
    "src": "한국경제 증권",
-   "title": "중국 정부의 원정도박 규제…한국 카지노주만 급락? [종목+]",
-   "link": "https://www.hankyung.com/article/2026120122566"
+   "title": "'서울 아파트 1채' 버크셔 주식…B주·소수점 활용하면 1000원에 산다",
+   "link": "https://www.hankyung.com/article/2026120256507"
   },
   {
    "src": "한국경제 증권",
-   "title": "양자컴 해킹 공포에 보안 칩 ICTK 급등",
-   "link": "https://www.hankyung.com/article/2026120126671"
+   "title": "\"투자업의 기업화 이끈 거인…AI 시대에도 그의 철학은 유효\"",
+   "link": "https://www.hankyung.com/article/2026120254611"
   },
   {
    "src": "한국경제 증권",
-   "title": "무섭게 주식 팔더니…\"지금 사라\" 큰손들 돌변한 이유",
-   "link": "https://www.hankyung.com/article/2026120126681"
+   "title": "기부 약속한 207조 주식, 벅셔 지배구조 변수로",
+   "link": "https://www.hankyung.com/article/2026120254621"
   },
   {
    "src": "한국경제 증권",
-   "title": "\"나도 받을 돈 있는 거 아냐?\"…주인 못 찾은 돈만 1710억",
-   "link": "https://www.hankyung.com/article/2026120126661"
+   "title": "\"좋은 기업을 싸게 사서 오래 보유\"…11살 때 얻은 교훈, 평생 지켰다",
+   "link": "https://www.hankyung.com/article/2026120254571"
   },
   {
    "src": "한국경제 증권",
-   "title": "스페이스X 깜짝 소식에 급등…하루 만에 24% 뛴 한국 기업",
-   "link": "https://www.hankyung.com/article/2026120126621"
+   "title": "다올證 품는 유진證…시너지 놓고 계산 분주",
+   "link": "https://www.hankyung.com/article/2026120255071"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "인텔 이어 엔비디아도 美 정부가 주주 될까",
+   "link": "https://www.hankyung.com/article/2026120254301"
   },
   {
    "src": "매일경제 증권",
-   "title": "하루만에 18%·14% 와르르…중국 정부 “원정도박 말라” 소식에 카지노주 ‘찬바람’",
-   "link": "https://www.mk.co.kr/news/stock/12223328"
+   "title": "여러분은 ‘아는’ 종목에 투자하고 있습니까?…버핏이 남긴 투자 바이블",
+   "link": "https://www.mk.co.kr/news/world/12224434"
   },
   {
    "src": "매일경제 증권",
-   "title": "벤처 심사역 출신 박현주 장남, 미래에셋증권 합류 1년 만에 팀장",
-   "link": "https://www.mk.co.kr/news/stock/12223302"
+   "title": "첫 투자 금액은 114달러…1600억달러로 불린 버핏",
+   "link": "https://www.mk.co.kr/news/stock/12224254"
   },
   {
    "src": "매일경제 증권",
-   "title": "“증안펀드 가동으로 바닥 지지…FOMC 이후 본격 반등 가능성” [머니닥터 시장진단]",
-   "link": "https://www.mk.co.kr/news/stock/12223201"
+   "title": "\"그는 위대한 투자자이자 겸손한 철학자였다\"",
+   "link": "https://www.mk.co.kr/news/stock/12224252"
   },
   {
    "src": "매일경제 증권",
-   "title": "“머스크가 전기가 ‘많이’ 급하다네요”…한 마디에 韓 전력주도 급등",
-   "link": "https://www.mk.co.kr/news/stock/12223148"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA",
-   "link": "https://www.mk.co.kr/news/stock/12223139"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "‘숏베팅’ 일시정지 외치던 버리... 닷새만에 우량주 대거 하락 베팅",
-   "link": "https://www.mk.co.kr/news/business/12223097"
+   "title": "\"지정학 리스크 반복 … 시나리오부터 짜라\"",
+   "link": "https://www.mk.co.kr/news/stock/12224232"
   }
  ],
  "news_status": {
@@ -387,43 +387,43 @@
   "CNBC Markets": 12,
   "MarketWatch": 10
  },
- "headline_title": "AI 모멘텀과 고금리 압박의 줄타기: 수출 호조 속 옥석 가리기",
- "summary": "11월 수출에서 반도체 비중이 50%를 돌파하며 한국 경제의 AI 의존도가 심화되는 가운데, 미국 연준의 선호 물가 지표가 3.8%로 가속화되며 고금리 장기화 우려가 시장을 짓누르고 있습니다. 엔비디아의 규제 준수 발표와 AI 모델 공개는 기술주 투자 심리를 견인하고 있으나, 5%를 넘어선 미국 10년물 국채 금리는 밸류에이션 부담을 가중시키고 있습니다. 국내 시장은 외국인 수급에도 불구하고 코스피가 박스권에 갇히는 '불변의 공식'이 깨지는 양상을 보이며, 기업들은 고금리 환경 속에서 허리띠를 졸라매는 실적 방어 국면에 진입했습니다. 한편, 스페이스X 관련주와 전력 설비주 등 AI 인프라와 연결된 테마주로 자금이 쏠리는 차별화 장세가 뚜렷합니다. 결론적으로 거시경제의 금리 리스크와 미시경제의 AI 성장성이 충돌하는 구간으로, 방어적 포트폴리오를 유지하며 실적이 뒷받침되는 AI 밸류체인에 집중할 필요가 있습니다.",
+ "headline_title": "워런 버핏의 시대가 저물고, 한국 증시는 '밸류업'과 외국인 매수세로 5400선 돌파",
+ "summary": "투자 거인 워런 버핏의 별세로 시장은 그의 철학을 재조명하며 지배구조 변화 가능성에 주목하고 있습니다. 국내 증시는 외국인의 강력한 매수세와 '주가 누르기 방지법' 통과 등 밸류업 모멘텀이 맞물리며 코스피 5400선을 돌파했습니다. 반면, 미국은 엔비디아 등 AI 기술주에 대한 규제 당국의 압박과 고금리 장기화 우려가 기술주 변동성을 키우고 있습니다. 글로벌 경제는 인도와 유로존의 인플레이션 압력으로 금리 인상 기조가 유지될 전망입니다. 한국은 예산안 통과와 세제 혜택으로 내수 방어력을 확보했으나, 코스닥의 불공정 거래 이슈는 투자 심리에 부담입니다. 전반적으로 성장주보다는 실적과 밸류에이션이 검증된 가치주 중심의 대응이 유효한 시점입니다.",
  "issues": [
   {
-   "title": "미국 물가 가속화와 고금리 장기화",
-   "detail": "연준 선호 물가 지표가 3.8%로 상승하며 2027년 금리 인하 기대감을 약화시키고 국채 금리 상승을 유발함.",
+   "title": "워런 버핏 별세와 시장 철학",
+   "detail": "가치 투자의 상징인 버핏의 부재는 버크셔 해서웨이의 지배구조 변화와 시장 전반의 투자 철학 재정립을 요구합니다.",
+   "impact": "혼재"
+  },
+  {
+   "title": "국내 밸류업 및 예산안 효과",
+   "detail": "주가 누르기 방지법 통과와 사상 최대 예산안 확정은 한국 증시의 하방 경직성을 강화하고 있습니다.",
+   "impact": "긍정"
+  },
+  {
+   "title": "AI 기술주 규제 리스크",
+   "detail": "엔비디아 등 AI 핵심 기업에 대한 미 정부의 압박이 기술주 전반의 밸류에이션 조정 압력으로 작용합니다.",
    "impact": "부정"
-  },
-  {
-   "title": "반도체 수출 50% 돌파와 AI 모멘텀",
-   "detail": "한국 수출의 반도체 의존도가 역대 최고치를 기록하며 AI 관련주가 시장의 핵심 주도주로 자리매김함.",
-   "impact": "긍정"
-  },
-  {
-   "title": "AI 인프라(전력·데이터센터) 투자 확대",
-   "detail": "데이터센터 구축 및 전력 수요 급증으로 관련 기업들의 실적 기대감이 주가에 반영되고 있음.",
-   "impact": "긍정"
   }
  ],
  "rationale": {
-  "KODEX 200": "수출 호조와 반도체 비중 확대를 고려해 기존 비중을 유지하며 시장의 하방 경직성을 확보함.",
-  "KODEX 코스닥150": "저PBR 승강제 검토 등 정책적 변수가 있으나 고금리 환경에서의 변동성을 고려해 보수적 비중 유지.",
-  "S&P 500": "미국 시장의 AI 주도 성장세를 반영하여 안정적인 지수 추종 비중을 유지함.",
-  "NASDAQ": "엔비디아 등 AI 핵심 기업의 모멘텀이 강해 기술주 중심의 비중을 5%p 상향 조정함.",
-  "채권": "미국 10년물 금리가 5%를 상회하는 고금리 상황임을 감안해 리스크 관리 차원에서 5%p 하향 조정함.",
-  "금": "지정학적 리스크와 인플레이션 헤지 수단으로서의 가치를 고려해 기존 비중 유지.",
-  "현금": "시장 변동성 확대에 대비한 대응 자금으로 10%를 유지함."
+  "KODEX 200": "외국인 매수세와 밸류업 정책 효과로 코스피 상승세가 뚜렷하여 비중을 상향했습니다.",
+  "KODEX 코스닥150": "불공정 거래 이슈와 코스닥 시장의 변동성 확대를 고려해 비중을 축소했습니다.",
+  "S&P 500": "기술주 외 가치주 중심의 안정적 성장이 기대되어 기존 비중을 유지합니다.",
+  "NASDAQ": "AI 규제 리스크와 고금리 장기화 부담으로 인해 비중을 하향 조정했습니다.",
+  "채권": "글로벌 금리 인상 기조가 유지되고 있어 방어적 자산으로서 비중을 유지합니다.",
+  "금": "지정학적 리스크와 버핏 이후의 시장 불확실성에 대비해 안전자산 비중을 소폭 늘렸습니다.",
+  "현금": "시장 변동성 확대에 대응하기 위해 유동성을 확보합니다."
  },
  "watch": [
-  "미국 10년물 국채 금리의 5% 안착 여부",
-  "국내 반도체 기업의 4분기 실적 가이던스",
-  "환율 1320원대 안착에 따른 외국인 수급 변화"
+  "버크셔 해서웨이의 지배구조 및 자산 배분 변화",
+  "엔비디아 등 AI 기업에 대한 미 정부 규제 강도",
+  "국내 밸류업 관련 법안 시행에 따른 실제 기업 주주환원율 변화"
  ],
  "usage": {
-  "in": 2683,
-  "out": 993,
+  "in": 2643,
+  "out": 905,
   "model": "gemini-3.1-flash-lite"
  },
- "llm_reason": "호출 (새 뉴스 16건, Gemini gemini-3.1-flash-lite)"
+ "llm_reason": "호출 (새 뉴스 42건, Gemini gemini-3.1-flash-lite)"
 }

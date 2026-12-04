@@ -1,93 +1,92 @@
 # 🧠 시황두뇌
 
-**2026-12-04 07:04 KST** · 레짐 🟡 중립 · 작성: gemini-3.1-flash-lite
+**2026-12-04 09:58 KST** · 레짐 🟡 중립 · 작성: gemini-3.1-flash-lite
 
-## 반도체 주도 반등과 AI 보안 리스크의 공존
+## 코스피 5,600선 안착과 반도체 주도의 강세장
 
-최근 한국 증시는 외국인의 반도체 매수세에 힘입어 코스피 5,300선을 회복하며 강한 반등을 보이고 있습니다. 미국 시장 역시 마이크론 등 반도체주가 골드만삭스의 매수 추천으로 상승하며 기술주 중심의 회복세를 나타냈습니다. 다만, 빅테크의 암호화 보안 경고가 비트코인 급락과 일부 기술주 변동성을 자극하며 시장의 경계심을 높이고 있습니다. 원/달러 환율이 1,310원대로 안정화되면서 외국인 수급 환경은 개선되었으나, 증권사 실적 부진과 같은 내부적 부담도 상존합니다. 시장 전반의 '저점 매수' 심리가 강하지만, 과도한 낙관론에 대한 경고도 나오고 있어 신중한 대응이 필요한 시점입니다. 반도체 중심의 포트폴리오를 유지하되, 보안 이슈에 따른 기술주 변동성에 대비한 자산 배분을 구성했습니다.
+코스피가 7거래일 연속 상승하며 5,600선을 돌파한 것은 메모리 반도체 업황 둔화 우려가 과도했다는 인식이 확산된 결과입니다. 골드만삭스가 마이크론을 매수 추천하며 삼성전자와 SK하이닉스 등 국내 반도체 대형주가 강세를 견인하고 있습니다. 원화 강세 기조가 외국인 수급에 긍정적으로 작용하고 있으나, 시장 일각에서는 단기 급등에 따른 하락 베팅도 공존하는 모습입니다. 미국 시장은 AI 변동성 확대와 금리 인상 가능성 등 거시적 불확실성이 상존하며 기술주 중심의 신중한 흐름을 보입니다. 전반적으로 반도체 중심의 실적 개선 기대감이 지수를 끌어올리고 있으나, 추격 매수보다는 종목별 차별화에 집중해야 할 시점입니다.
 
 ## 핵심 이슈
 
-- 🟢 **반도체 수급 개선** — 외국인의 삼성전자·SK하이닉스 집중 매수와 마이크론의 반등이 한국 증시의 하방 경직성을 확보했습니다.
-- 🔴 **AI 보안 및 암호화 경고** — 빅테크의 암호화 보안 관련 경고가 비트코인 급락 및 일부 기술주에 하방 압력을 가하고 있습니다.
-- 🟢 **환율 안정화** — 원/달러 환율이 1,310원대로 내려오며 외국인 투자자의 환차손 우려가 완화되었습니다.
+- 🟢 **반도체 업황 재평가** — 메모리 반도체 둔화 우려가 해소되며 삼성전자와 SK하이닉스가 지수 상승을 주도하고 있습니다.
+- 🟢 **원화 강세와 외국인 수급** — 환율 하락이 외국인 투자자에게 우호적인 환경을 조성하며 국내 증시의 하단을 지지하고 있습니다.
+- 🟡 **AI 및 기술주 변동성** — 엔비디아 등 AI 관련주에 대한 경계감이 커지며 미국 시장의 변동성이 확대되고 있습니다.
 
 ## 포트폴리오와 그 이유
 
 | 자산 | 비중 | 왜 이 비중인가 |
 |---|---:|---|
-| KODEX 200 | 25% | 반도체 중심의 외국인 수급 유입이 확인되어 기본 비중에서 5%p 상향 조정했습니다. |
-| KODEX 코스닥150 | 5% | 시장 반등세가 대형주 위주로 전개되고 있어 기본 비중을 유지합니다. |
-| S&P 500 | 25% | 미국 시장의 전반적인 회복세를 반영하여 기본 비중을 유지합니다. |
-| NASDAQ | 15% | AI 보안 이슈에 따른 변동성에도 불구하고 반도체주 강세가 지수를 견인할 것으로 보아 5%p 상향했습니다. |
-| 채권 | 15% | 금리 변동성과 시장 경계심을 고려하여 안전자산 비중을 5%p 하향 조정했습니다. |
-| 금 | 5% | 최근 단기 급등에 따른 차익 실현 매물과 변동성을 고려해 5%p 하향했습니다. |
-| 현금 | 10% | 시장 과열 경고가 나오고 있어 변동성 확대 시 대응을 위해 10%를 유지합니다. |
+| KODEX 200 | 25% | 반도체 대형주 중심의 강세가 뚜렷하여 기본 비중 대비 상향 조정했습니다. |
+| KODEX 코스닥150 | 5% | 양자보안 등 테마주가 순환매를 보이나 지수 전체의 모멘텀은 코스피보다 약해 유지합니다. |
+| S&P 500 | 20% | 미국 시장의 변동성 확대와 금리 인상 리스크를 고려해 비중을 소폭 축소했습니다. |
+| NASDAQ | 10% | AI 관련주에 대한 경계감이 높아져 기존 비중을 유지하며 신중하게 대응합니다. |
+| 채권 | 15% | 미국 10년물 금리 상승세가 부담으로 작용하여 비중을 하향 조정했습니다. |
+| 금 | 10% | 지정학적 리스크와 인플레이션 헤지 수단으로서의 가치를 고려해 유지합니다. |
+| 현금 | 15% | 단기 급등에 따른 차익 실현 욕구와 시장 변동성에 대비해 비중을 높였습니다. |
 
 ## 앞으로 지켜볼 것
 
-- 반도체주 추가 상승 여력 및 외국인 수급 지속성
-- 빅테크 보안 이슈가 기술주 전반으로 확산되는지 여부
-- 미국 국채 금리 5%대 안착에 따른 시장 영향
+- 삼성전자 및 SK하이닉스의 추가 상승 탄력
+- 미국 연준의 금리 정책 관련 발언 및 경제 지표
+- 원/달러 환율의 추가 하락 여부와 외국인 순매수 지속성
 
 ## 주요 지표
 
 | 지표 | 현재 | 1일 | 5일 | 20일 |
 |---|---:|---:|---:|---:|
-| KOSPI | 5348.86 | 0.0% | +13.53% | -0.65% |
-| KOSDAQ | 732.2 | 0.0% | +11.67% | +7.93% |
-| USD/KRW | 1319.63 | -0.59% | -1.74% | -1.53% |
-| S&P 500 | 7405.98 | +0.06% | +3.11% | +0.71% |
-| NASDAQ | 24773.02 | +0.34% | +5.03% | +1.88% |
-| VIX | 18.46 | +0.44% | -31.12% | -34.49% |
-| US 10Y | 5.08 | -0.0% | +4.7% | +4.94% |
-| WTI 유가 | 84.36 | -3.02% | +0.81% | -6.81% |
-| 금 | 342.82 | +2.21% | +4.69% | -8.7% |
-| 미국 장기채 | 79.87 | +0.09% | -2.88% | -2.51% |
-| KODEX 200 | 86900.0 | +3.29% | +18.4% | +2.71% |
-| KODEX 코스닥150 | 12525.0 | +3.34% | +15.44% | +12.94% |
-| KODEX 반도체 | 99240.0 | +3.76% | +22.22% | +6.58% |
-| KODEX 2차전지 | 12870.0 | +3.33% | +12.7% | -1.98% |
-| 美 Tech | 167.09 | +1.84% | +7.25% | +2.9% |
-| 美 금융 | 56.6 | -1.07% | +0.16% | -1.57% |
-| 美 에너지 | 62.83 | -1.27% | +3.17% | +1.95% |
+| KOSPI | 5659.09 | +5.8% | +15.12% | +11.85% |
+| KOSDAQ | 755.05 | +3.12% | +6.5% | +17.19% |
+| USD/KRW | 1314.73 | -0.82% | -2.14% | -3.07% |
+| S&P 500 | 7405.98 | 0.0% | +1.49% | +0.39% |
+| NASDAQ | 24773.02 | 0.0% | +2.67% | +0.79% |
+| VIX | 18.46 | 0.0% | -22.47% | -28.0% |
+| US 10Y | 5.08 | 0.0% | +2.84% | +4.47% |
+| WTI 유가 | 84.35 | 0.0% | +1.53% | -7.13% |
+| 금 | 342.82 | 0.0% | +2.52% | -7.97% |
+| 미국 장기채 | 79.87 | 0.0% | -1.72% | -2.5% |
+| KODEX 코스닥150 | 12427.0 | -0.78% | +4.21% | +18.24% |
+| KODEX 반도체 | 102850.0 | +3.64% | +17.43% | +20.43% |
+| KODEX 2차전지 | 12950.0 | +0.62% | +5.11% | +4.65% |
+| 美 Tech | 167.09 | 0.0% | +4.33% | +1.43% |
+| 美 에너지 | 62.83 | 0.0% | +1.88% | +1.96% |
 
 ## 규칙 신호
 
+- 원화 강세
 
 ## 참고한 뉴스 (45건)
 
-- [증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어](https://www.yna.co.kr/view/AKR20261203185300002) · 연합뉴스 경제
-- [추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]](https://www.hankyung.com/article/2026120378416) · 한국경제 증권
-- [반등장에도 팔아치운 개미, 반도체 대거 사들인 외국인](https://www.mk.co.kr/news/stock/12225416) · 매일경제 증권
-- [내년 유망 ETF는…미국·한국, 반도체·채권](https://www.mk.co.kr/news/stock/12225415) · 매일경제 증권
+- [[게시판] 관세청, '환적 석유 블렌딩' 수출특례로 업계 감사패](https://www.yna.co.kr/view/AKR20261204046400002) · 연합뉴스 경제
+- [[게시판] 신협, '저신용·저소득·저금리' 신용대출 3종 출시](https://www.yna.co.kr/view/AKR20261204047300002) · 연합뉴스 경제
+- [코스피, 7거래일째 오르며 장중 5,600선 탈환…코스닥 보합(종합)](https://www.yna.co.kr/view/AKR20261204043100008) · 연합뉴스 경제
+- [[개장시황] 코스피 7거래일째 상승 시도...양자보안 테마 급부상에 엑스게이트 또 '상한가'](https://www.hankyung.com/article/202612049049i) · 한국경제 증권
+- [매출·이익 숫자까지 틀렸다…日 상장사 영문 실적 공시 '구멍'](https://www.hankyung.com/article/202612049032i) · 한국경제 증권
+- [코스피, 美훈풍에 1%대 상승…"메모리업황 둔화 우려 과도"](https://www.hankyung.com/article/2026120490136) · 한국경제 증권
+- [AI 주가 부활할까 ; 지난 200년의 교훈 [김현석의 퀵브리프]](https://www.hankyung.com/article/202612048907i) · 한국경제 증권
+- [[속보] 코스피 1.83% 상승한 5619.51 개장](https://www.hankyung.com/article/2026120489256) · 한국경제 증권
+- [코스피 5500대 회복했지만…초고수들, 하락에 베팅](https://www.hankyung.com/article/202612048860i) · 한국경제 증권
+- [코스피 장중 5600선 돌파…7거래일 연속 상승 이어갈까](https://www.mk.co.kr/news/stock/12225987) · 매일경제 증권
+- [[MK시그널] 한양디지텍, 서버용 DDR5 수혜 등에 주가 상승세... MK시그널 추천 후 상승률 23.90% 기록](https://www.mk.co.kr/news/stock/12225977) · 매일경제 증권
 - [[표] 외국환율고시표](https://www.mk.co.kr/news/economy/12225487) · 매일경제 경제
-- [반도체 호황에 … 원화값 1310원대](https://www.mk.co.kr/news/economy/12225486) · 매일경제 경제
-- [Newmont CEO Natascha Viljoen sells $414,364 in company stock](https://www.investing.com/news/insider-trading-news/newmont-ceo-natascha-viljoen-sells-414364-in-company-stock-93CH-5065625) · Investing.com
-- [UiPath stock sinks as revenue guidance disappoints](https://www.investing.com/news/earnings/uipath-stock-sinks-as-revenue-guidance-disappoints-5065623) · Investing.com
-- [IDT B earnings beat by $0.20, revenue topped estimates](https://www.investing.com/news/earnings/idt-b-earnings-beat-by-020-revenue-topped-estimates-5065616) · Investing.com
-- [Samsara stock rises as results beat estimates, record customers added](https://www.investing.com/news/earnings/samsara-stock-rises-as-results-beat-estimates-record-customers-added-5065614) · Investing.com
-- [Alamo Group board authorizes $100 million stock repurchase program](https://www.investing.com/news/sec-filings/alamo-group-board-authorizes-100-million-stock-repurchase-program-93CH-5065613) · Investing.com
-- [Argan surges after crushing Q3 earnings and revenue estimates](https://www.investing.com/news/earnings/argan-surges-after-crushing-q3-earnings-and-revenue-estimates-5065601) · Investing.com
+- [Vaxcyte president sells $1.64 million in common stock](https://www.investing.com/news/insider-trading-news/vaxcyte-president-sells-164-million-in-common-stock-93CH-5065871) · Investing.com
+- [Agora CEO Bin Zhao buys $400,024 in company stock](https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-400024-in-company-stock-93CH-5065870) · Investing.com
+- [Amplitude CEO Spenser Skates reports $2.9M stock sale by spouse](https://www.investing.com/news/insider-trading-news/amplitude-ceo-spenser-skates-reports-29m-stock-sale-by-spouse-93CH-5065858) · Investing.com
+- [Digi International officer sells $616,593 in company stock](https://www.investing.com/news/insider-trading-news/digi-international-officer-sells-616593-in-company-stock-93CH-5065857) · Investing.com
+- [Sinclair vp Frederick Smith sells $1.58M in stock](https://www.investing.com/news/insider-trading-news/sinclair-vp-frederick-smith-sells-158m-in-stock-93CH-5065856) · Investing.com
+- [Smith & Wesson earnings missed, revenue topped estimates](https://www.investing.com/news/earnings/smith--wesson-earnings-missed-revenue-topped-estimates-5065848) · Investing.com
+- [Why is Senetas stock surging today?](https://www.investing.com/news/stock-market-news/why-is-senetas-stock-surging-today-93CH-5065847) · Investing.com
 - [Trump says he received phone call from Warsh ahead of Fed meeting](https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html) · CNBC Markets
 - [Trump’s immigration crackdown is slowing the economy and shrinking the population, report says](https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html) · CNBC Markets
 - [Euro zone inflation eases from three-year high — but rate hike still looms](https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html) · CNBC Markets
 - [India’s economy expands 7.9%, making room for a central bank rate hike](https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html) · CNBC Markets
+- [Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories) · MarketWatch
 - [Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector](https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories) · MarketWatch
-- [Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.](https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories) · MarketWatch
-- [How Warren Buffett’s stock-selection strategy can live forever](https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories) · MarketWatch
-- [Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,00](https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories) · MarketWatch
-- [Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 re](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories) · MarketWatch
-- [[인터뷰] 황점상 쿠시먼 대표 "부동산 사서 묵혀두면 돈버는 시대 지나"](https://www.yna.co.kr/view/AKR20261203142700008) · 연합뉴스 경제
-- [국토부, 운임총액 안내 제대로 안한 외국항공사 15곳에 과태료](https://www.yna.co.kr/view/AKR20261203143500003) · 연합뉴스 경제
-- [[게시판] 금감원, FSS 어린이 금융스쿨 8기 모집](https://www.yna.co.kr/view/AKR20261203157000002) · 연합뉴스 경제
-- [與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재](https://www.yna.co.kr/view/AKR20261203190900001) · 연합뉴스 경제
-- [신세계그룹, 美투자법인 통해 프로메테우스 등 AI회사 지분 투자](https://www.yna.co.kr/view/AKR20261203188800030) · 연합뉴스 경제
-- [비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'](https://www.yna.co.kr/view/AKR20261203193600002) · 연합뉴스 경제
-- [[인사] 금융위원회](https://www.yna.co.kr/view/AKR20261203189100002) · 연합뉴스 경제
-- [구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소](https://www.yna.co.kr/view/AKR20261203189900053) · 연합뉴스 경제
-- ["실손보험 자기부담률 높이면 의료비 감소…4세대 연 59만원↓"(종합)](https://www.yna.co.kr/view/AKR20261203134251002) · 연합뉴스 경제
+- [[게시판] 정만성 대신운용 대표, '사람 살리는 금융' 캠페인 동참](https://www.yna.co.kr/view/AKR20261204048900008) · 연합뉴스 경제
+- [우리은행, 신보중앙회와 소상공인에 430억원 금융지원](https://www.yna.co.kr/view/AKR20261204047400002) · 연합뉴스 경제
+- [[특징주] 코나아이, 지역화폐 예산 확대에 장초반 8%대 강세](https://www.yna.co.kr/view/AKR20261204043900008) · 연합뉴스 경제
+- [[게시판] 카카오뱅크 "전자서명 확산 공로로 인터넷진흥원장 표창"](https://www.yna.co.kr/view/AKR20261204044400002) · 연합뉴스 경제
+- [김정남 신한은행장 후보 "가장 중요한 출발점은 고객 신뢰"](https://www.yna.co.kr/view/AKR20261204044200002) · 연합뉴스 경제
 
 ---
 _뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10_
-_평일 08~17시(KST) 매시 자동 갱신 · AI 호출 (새 뉴스 42건, Gemini gemini-3.1-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_평일 08~17시(KST) 매시 자동 갱신 · AI 호출 (새 뉴스 39건, Gemini gemini-3.1-flash-lite) · 투자 권유가 아닌 참고 정보입니다._

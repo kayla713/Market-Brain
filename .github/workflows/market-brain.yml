@@ -1,5 +1,5 @@
 # ======================================================
-#  시황두뇌 v13 — 텔레그램 공개 채널 4곳 통합 + 예약 분산 + Gemini 모델 선택 개선
+#  시황두뇌 v14 — 증권사 전략·시황 텔레그램 19개 채널 통합 + 예약 분산 + Gemini 모델 선택 개선
 #  저장 위치: .github/workflows/market-brain.yml
 #  필요: GitHub Secret  GEMINI_API_KEY
 # ======================================================
@@ -33,7 +33,7 @@ jobs:
       - name: 코드 준비
         run: |
           cat > brain.py << 'PYEOF'
-          # 시황두뇌 v13 — 텔레그램 공개 채널 통합
+          # 시황두뇌 v14 — 증권사 텔레그램 19개 채널
           import json, os, re, statistics, html, time
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
@@ -69,10 +69,20 @@ jobs:
           }
           
           # 텔레그램 공개 채널 (t.me/s/<이름> 미리보기 페이지를 읽음. 봇·키 불필요)
-          TG_CHANNELS = {"globalmktinsight": "글로벌마켓인사이트", "qooowooo": "qooowooo", "huhjae": "huhjae", "eqmirae": "eqmirae"}
+          TG_CHANNELS = {
+              # 사용자 지정
+              "globalmktinsight": "글로벌마켓인사이트", "qooowooo": "미래에셋 ETF(윤재홍)", "huhjae": "유진 전략(허재환)", "eqmirae": "미래에셋 투자전략",
+              # 미래에셋
+              "ehdwl": "미래에셋 시황(서상영)", "miraebond": "미래에셋 채권", "semirae": "미래에셋 반도체",
+              # 타 증권사 전략·시황·매크로
+              "hedgecat0301": "키움 전략(한지영)", "daishinstrategy": "대신 전략", "HANA_Macro": "하나 매크로", "HANAStrategy": "하나 주식전략",
+              "Meritz_strategy": "메리츠 투자전략", "kisthemacro": "한투 매크로", "shStrategy": "신한 전략", "Inhwan_Ha": "KB 시황(하인환)",
+              "hanwhastrategy": "한화 투자전략", "yuantais": "유안타 투자전략", "hmsecstrat": "현대차 투자전략",
+          }
           TG_HOURS = 24          # 최근 N시간 메시지만
-          TG_PER_CHANNEL = 8     # 채널당 최대
-          TG_MAX_CHARS = 320     # 메시지당 글자 수 제한
+          TG_PER_CHANNEL = 5     # 채널당 최대
+          TG_MAX_CHARS = 280     # 메시지당 글자 수 제한
+          TG_TOTAL = 40          # AI에 넘길 총 메시지 수
           
           def fetch_telegram():
               """공개 채널 미리보기(HTML)에서 최근 메시지 추출"""
@@ -339,7 +349,7 @@ jobs:
               o += [f"- [{n['title']}]({n['link']}) · {n['src']}" if n.get("link") else f"- {n['title']} · {n['src']}" for n in L["news"][:30]]
               if L.get("telegram"):
                   o += ["", f"## 텔레그램 최근 메시지 ({len(L['telegram'])}건)", ""]
-                  o += [f"- **[{t['src']} {t['time']}]** {t['text'].splitlines()[0][:100]} [↗]({t['link']})" for t in L["telegram"][:15]]
+                  o += [f"- **[{t['src']} {t['time']}]** {t['text'].splitlines()[0][:100]} [↗]({t['link']})" for t in L["telegram"][:25]]
               o += ["", "---", f"_텔레그램 상태: {', '.join(f'{k} {v}' for k, v in L.get('telegram_status', {}).items())}_",
                     f"_뉴스 소스 상태: {', '.join(f'{k} {v}' for k, v in L['news_status'].items())}_",
                     f"_평일 08~17시(KST) 매시 자동 갱신 · AI {L.get('llm_reason','-')} · 투자 권유가 아닌 참고 정보입니다._"]
@@ -410,7 +420,7 @@ jobs:
             ${(d.telegram_takeaways||[]).length?`<section><h2>텔레그램에서 포착된 포인트 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 검증되지 않은 정보</small></h2><ul>${d.telegram_takeaways.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
             <section><h2>주요 지표</h2><table><tr><th>지표</th><th>현재</th><th>1일</th><th>5일</th><th>20일</th></tr>${Object.entries(h).map(([k,x])=>`<tr><td>${esc(k)}</td><td>${x.last??"-"}</td><td class="${c(x.d1)}">${f(x.d1)}</td><td class="${c(x.d5)}">${f(x.d5)}</td><td class="${c(x.d20)}">${f(x.d20)}</td></tr>`).join("")}</table>
               <p style="font-size:13px;color:var(--mute);margin:12px 0 0">규칙 신호: ${(d.reasons||[]).map(esc).join(" · ")}</p></section>
-            ${(d.telegram||[]).length?`<section class="news"><h2>텔레그램 최근 메시지 ${d.telegram.length}건</h2><div class="cards">${d.telegram.slice(0,12).map(t=>`<div class="card"><div class="d" style="font-size:12.5px;margin-bottom:4px">${esc(t.src)} · ${esc(t.time)}</div><div style="font-size:14.5px;white-space:pre-line">${esc(t.text.length>220?t.text.slice(0,220)+"…":t.text)}</div><div style="margin-top:6px;font-size:12.5px"><a href="${esc(t.link)}" target="_blank" rel="noopener">원문 보기 ↗</a></div></div>`).join("")}</div></section>`:""}
+            ${(d.telegram||[]).length?`<section class="news"><h2>텔레그램 최근 메시지 ${d.telegram.length}건</h2><div class="cards">${d.telegram.slice(0,20).map(t=>`<div class="card"><div class="d" style="font-size:12.5px;margin-bottom:4px">${esc(t.src)} · ${esc(t.time)}</div><div style="font-size:14.5px;white-space:pre-line">${esc(t.text.length>220?t.text.slice(0,220)+"…":t.text)}</div><div style="margin-top:6px;font-size:12.5px"><a href="${esc(t.link)}" target="_blank" rel="noopener">원문 보기 ↗</a></div></div>`).join("")}</div></section>`:""}
             <section class="news"><h2>참고한 뉴스 ${(d.news||[]).length}건</h2><ul>${(d.news||[]).slice(0,25).map(n=>`<li>${n.link?`<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)} <small>· ${esc(n.src)}</small></li>`).join("")}</ul></section>
             <footer>작성: ${esc((d.usage||{}).model||"-")} · ${esc(d.llm_reason||"")}<br>평일 08~17시(KST) 매시 자동 갱신 · 투자 권유가 아닌 참고 정보입니다.</footer>`;
           }).catch(()=>{document.getElementById("app").innerHTML='<p>데이터(data/latest.json)가 아직 없어요. Actions를 한 번 실행해 주세요.</p>'});
@@ -441,7 +451,7 @@ jobs:
               payload = {"as_of": sig["as_of"], "regime": regime, "rule_signals": why, "base_weights": BASE_WEIGHTS[regime],
                          "indicators": {k: {kk: v[kk] for kk in ("last", "d1", "d5", "d20")} for k, v in sig["headline_ind"].items()},
                          "news": [f"[{n['src']}] {n['title']}" for n in news],
-                         "telegram": [f"[{t['src']} {t['time']}] {t['text']}" for t in tg[:24]]}
+                         "telegram": [f"[{t['src']} {t['time']}] {t['text']}" for t in tg[:TG_TOTAL]]}
               Path("ai_payload.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
               print("prepare:", regime, reason, "need_ai=", use, status)
           

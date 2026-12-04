@@ -588,7 +588,8 @@ jobs:
                       idx = df.index
                       idx = idx.tz_localize("UTC") if idx.tz is None else idx
                       idx = idx.tz_convert("Asia/Seoul")
-                      keep = idx >= (NOW - timedelta(hours=20))
+                      today = idx.strftime("%Y-%m-%d") == NOW.strftime("%Y-%m-%d")
+                      keep = today if (sym.startswith("^") and today.sum() >= 4) else (idx >= (NOW - timedelta(hours=20)))   # 국내 지수는 당일 개장 기준
                       vals = [float(v) for v in df.values[keep]]; times = [t.strftime("%H:%M") for t in idx[keep]]
                       if len(vals) < 4: continue
                       base = vals[0]; pts = [{"t": t, "p": round((v / base - 1) * 100, 2)} for t, v in zip(times, vals)]

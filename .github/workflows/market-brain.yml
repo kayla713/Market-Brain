@@ -162,7 +162,8 @@ jobs:
           def collect():
               df = yf.download(list(TICKERS), period="6mo", interval="1d", auto_adjust=True, progress=False, group_by="column")["Close"]
               df = df.dropna(how="all").tail(90)
-              return {s: [None if pd.isna(v) else float(v) for v in df[s].ffill()] for s in TICKERS if s in df.columns and not df[s].isna().all()}
+              # 티커별로 결측일(휴장·미개장)은 채우지 않고 제거 → 미국 지수가 한국 장중에 0.0%로 찍히는 문제 방지
+              return {s: [float(v) for v in df[s].dropna()] for s in TICKERS if s in df.columns and not df[s].isna().all()}
           
           def pct(a, b): return None if not a or not b else round((a / b - 1) * 100, 2)
           
@@ -203,7 +204,7 @@ jobs:
           2) overnight_us: 미국·글로벌 쪽 2~3문장(session에 맞춰 '밤사이' 또는 '현재'), 숫자 포함. korea: 국내 장 2~3문장, 숫자·수급 포함.
           3) summary: 전체 흐름을 원인→영향으로 엮은 4~5문장. 텔레그램에서만 나온 내용은 "증권사 채널에 따르면"으로 출처를 밝힌다.
           4) issues: 핵심 이슈 3~5개. detail에는 반드시 구체 수치나 고유명사가 들어간다.
-          5) broker_view: 증권사 채널 톤 집계. 채널별로 stance(강세|중립|약세)와 핵심 point 한 줄을 매기고(by_channel), bullish/neutral/bearish 개수를 세고, consensus(공통된 시각 1~2문장)와 divergence(의견이 갈리는 지점 1~2문장)를 쓴다. 메시지가 시황과 무관한 채널은 by_channel에서 뺀다.
+          5) broker_view: 증권사 채널 톤 집계. 채널별로 stance(강세|중립|약세)와 핵심 point 한 줄을 매기고(by_channel), bullish/neutral/bearish 개수를 세고, consensus(공통된 시각 1~2문장)와 divergence(의견이 갈리는 지점 1~2문장)를 쓴다. 시장 방향에 대한 의견이 조금이라도 담긴 채널은 모두 by_channel에 넣고(가능하면 5개 이상), 종목·상품 소개만 있는 채널만 뺀다.
           6) weights: previous_weights를 출발점으로 삼아 최종 비중을 정한다(합계 100, 각 자산 정수). 레짐이 바뀌지 않았으면 자산당 변화는 ±5%p 이내, 레짐이 바뀌었으면 ±10%p 이내. 근거가 약하면 바꾸지 않는다. weight_changes에는 바뀐 자산만 {asset, from, to, why}로 적고, 바뀐 게 없으면 빈 배열.
           7) rationale: 자산별로 '왜 이 비중인가'를 수치·이슈를 근거로 한 문장씩.
           8) watch: 앞으로 지켜볼 것 3개(일정·레벨·수급 등 구체적으로). telegram_takeaways: 증권사 채널에서만 포착된 포인트 0~3개.

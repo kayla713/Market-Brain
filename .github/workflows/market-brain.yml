@@ -1,5 +1,5 @@
 # ======================================================
-#  시황두뇌 v14 — 증권사 전략·시황 텔레그램 19개 채널 통합 + 예약 분산 + Gemini 모델 선택 개선
+#  시황두뇌 v15 — 행동 결론·시간대 인식·숫자 인용·비중 변화 추적·증권사 뷰 종합 + 예약 분산 + Gemini 모델 선택 개선
 #  저장 위치: .github/workflows/market-brain.yml
 #  필요: GitHub Secret  GEMINI_API_KEY
 # ======================================================
@@ -33,7 +33,7 @@ jobs:
       - name: 코드 준비
         run: |
           cat > brain.py << 'PYEOF'
-          # 시황두뇌 v14 — 증권사 텔레그램 19개 채널
+          # 시황두뇌 v15 — 행동 결론·시간대 인식·숫자 인용·비중 변화 추적·증권사 뷰 종합
           import json, os, re, statistics, html, time
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
@@ -47,6 +47,19 @@ jobs:
           GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-3-flash", "gemini-2.5-flash-lite"] if m]
           MIN_CHANGE = float(os.getenv("MIN_CHANGE_PCT") or 0.3)
           MAX_HEADLINES = 45
+          
+          def session_of(now):
+              """KST 시간대별 관점"""
+              hm = now.hour * 60 + now.minute
+              if now.weekday() >= 5: return "주말", "주말: 한 주 정리와 다음 주 관전 포인트 중심으로 쓴다."
+              if hm < 9 * 60: return "개장 전", "개장 전: 밤사이 미국·글로벌 흐름을 먼저 정리하고, 오늘 국내 개장 시 예상되는 영향과 체크포인트를 쓴다."
+              if hm < 15 * 60 + 30: return "장중", "장중: 지금 국내 장의 흐름(지수·수급·주도 업종)을 중심으로, 오늘 밤 미국 일정과 연결해 쓴다."
+              if hm < 18 * 60: return "마감 후", "마감 후: 오늘 국내 장을 수치로 마감 정리하고, 오늘 밤 미국 일정과 내일 국내 장 관전 포인트를 쓴다."
+              return "야간", "야간: 미국 장 진행 상황과 내일 국내 장에 줄 영향을 중심으로 쓴다."
+          
+          ASSETS = ["KODEX 200", "KODEX 코스닥150", "S&P 500", "NASDAQ", "채권", "금", "현금"]
+          CARRY = ("headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways",
+                   "action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes", "session", "prev_weights", "prev_as_of")
           
           TICKERS = {"^KS11": "KOSPI", "^KQ11": "KOSDAQ", "KRW=X": "USD/KRW", "^GSPC": "S&P 500", "^IXIC": "NASDAQ",
                      "^VIX": "VIX", "^TNX": "US 10Y", "CL=F": "WTI 유가", "GLD": "금", "TLT": "미국 장기채",
@@ -177,21 +190,50 @@ jobs:
               return ("risk_on" if score >= 2 else "risk_off" if score <= -2 else "neutral"), score, why
           
           # ---------- AI ----------
-          SYSTEM = """너는 한국·미국 시장을 함께 보는 시황 애널리스트다. 독자는 숫자 나열이 아니라 '지금 시장에서 무슨 일이 벌어지고 있고, 그래서 왜 이 비중인가'를 알고 싶어한다.
-          입력: 오늘의 뉴스 헤드라인 목록, 텔레그램 시장 채널의 최근 메시지(telegram), 주요 지표, 규칙 기반 기본 비중.
-          텔레그램 메시지는 개인·커뮤니티 의견이라 검증되지 않은 정보다. 뉴스와 교차 확인되면 적극 반영하고, 텔레그램에만 있는 내용은 "텔레그램 언급"임을 밝히며 참고 수준으로만 쓴다. 특정 종목 추천·매수 권유 문구는 그대로 옮기지 않는다.
+          SYSTEM = """너는 한국·미국 시장을 함께 보는 시황 애널리스트이자 자산배분 담당자다. 독자는 바쁜 개인 투자자다. 숫자 나열이 아니라 "지금 무슨 일이 벌어지고 있고, 그래서 오늘 무엇을 할지"를 알고 싶어한다.
+          
+          입력 JSON 설명:
+          - session / session_guide: 지금 시간대와 그에 맞는 서술 지침. 반드시 따른다.
+          - key_figures: 핵심 수치 목록(지수·환율·VIX·금리 등). 글(summary, overnight_us, korea, issues.detail)에는 이 수치를 직접 인용한다. 입력에 없는 수치는 절대 만들지 않는다.
+          - news: 뉴스 헤드라인. telegram_by_channel: 증권사 애널리스트 텔레그램 채널별 최근 메시지(검증되지 않은 의견이지만 전문가 시각으로 가치가 있음).
+          - regime / rule_signals / base_weights: 규칙 기반 레짐과 기본 비중. previous_weights / previous_as_of / previous_action: 직전 실행의 비중과 결론.
+          
           할 일:
-          1) 헤드라인을 읽고 오늘 시장을 움직이는 핵심 이슈 3~5개를 뽑아 서로 연결해 해석한다. 뻔한 지표 설명 대신 뉴스에 담긴 맥락(원인→영향)을 쓴다.
-          2) 기본 비중을 출발점으로 뉴스 맥락을 반영해 최종 비중을 정한다(각 자산 ±10%p 이내 조정, 합계 100).
-          3) 각 자산별로 '왜 이 비중인지'를 뉴스/지표를 근거로 한 문장씩 설명한다.
-          규칙: 헤드라인과 지표에 없는 사실은 지어내지 않는다. 투자 권유가 아닌 참고 정보다. 한국어, 반드시 아래 JSON만 출력(마크다운 금지):
-          {"headline":"오늘 시황 한 줄 제목","summary":"뉴스 기반 시황 해석 5~7문장","issues":[{"title":"이슈","detail":"왜 중요한지 1~2문장","impact":"긍정|부정|혼재"}],"weights":{"KODEX 200":0,"KODEX 코스닥150":0,"S&P 500":0,"NASDAQ":0,"채권":0,"금":0,"현금":0},"rationale":{"KODEX 200":"...","KODEX 코스닥150":"...","S&P 500":"...","NASDAQ":"...","채권":"...","금":"...","현금":"..."},"watch":["앞으로 지켜볼 것 1","2","3"],"telegram_takeaways":["텔레그램 채널에서 포착된 포인트 1~3개 (없으면 빈 배열)"]}"""
+          1) action: 오늘의 행동 결론을 명령형 한 문장(25자 내외)으로. 예 "오늘은 유지, 코스닥은 수급 확인 후", "채권 5%p 늘리고 나스닥 축소". action_type은 유지|조정|주의 중 하나(비중 변화 없으면 유지, 있으면 조정, 급변 경계 상황이면 주의).
+          2) overnight_us: 미국·글로벌 쪽 2~3문장(session에 맞춰 '밤사이' 또는 '현재'), 숫자 포함. korea: 국내 장 2~3문장, 숫자·수급 포함.
+          3) summary: 전체 흐름을 원인→영향으로 엮은 4~5문장. 텔레그램에서만 나온 내용은 "증권사 채널에 따르면"으로 출처를 밝힌다.
+          4) issues: 핵심 이슈 3~5개. detail에는 반드시 구체 수치나 고유명사가 들어간다.
+          5) broker_view: 증권사 채널 톤 집계. 채널별로 stance(강세|중립|약세)와 핵심 point 한 줄을 매기고(by_channel), bullish/neutral/bearish 개수를 세고, consensus(공통된 시각 1~2문장)와 divergence(의견이 갈리는 지점 1~2문장)를 쓴다. 메시지가 시황과 무관한 채널은 by_channel에서 뺀다.
+          6) weights: previous_weights를 출발점으로 삼아 최종 비중을 정한다(합계 100, 각 자산 정수). 레짐이 바뀌지 않았으면 자산당 변화는 ±5%p 이내, 레짐이 바뀌었으면 ±10%p 이내. 근거가 약하면 바꾸지 않는다. weight_changes에는 바뀐 자산만 {asset, from, to, why}로 적고, 바뀐 게 없으면 빈 배열.
+          7) rationale: 자산별로 '왜 이 비중인가'를 수치·이슈를 근거로 한 문장씩.
+          8) watch: 앞으로 지켜볼 것 3개(일정·레벨·수급 등 구체적으로). telegram_takeaways: 증권사 채널에서만 포착된 포인트 0~3개.
+          
+          규칙: 입력에 없는 사실·수치는 지어내지 않는다. 특정 종목 매수 권유 문구는 옮기지 않는다. 투자 권유가 아닌 참고 정보다. 한국어로, 반드시 아래 JSON만 출력(마크다운 금지):
+          {"action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","point":"..."}]},"weights":{"KODEX 200":0,"KODEX 코스닥150":0,"S&P 500":0,"NASDAQ":0,"채권":0,"금":0,"현금":0},"weight_changes":[{"asset":"...","from":0,"to":0,"why":"..."}],"rationale":{"KODEX 200":"...","KODEX 코스닥150":"...","S&P 500":"...","NASDAQ":"...","채권":"...","금":"...","현금":"..."},"watch":["...","...","..."],"telegram_takeaways":["..."]}"""
           
           def parse_out(text, payload):
               text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
               out = json.loads(text)
               w = out.get("weights") or {}
-              if abs(sum(w.values()) - 100) > 3 or set(w) != set(payload["base_weights"]): out["weights"] = payload["base_weights"]
+              try: w = {k: int(round(float(w[k]))) for k in ASSETS}
+              except Exception: w = None
+              base = payload.get("previous_weights") or payload["base_weights"]
+              if not w or abs(sum(w.values()) - 100) > 3:
+                  w = dict(base); out["weight_changes"] = []
+              else:
+                  lim = 10 if payload.get("regime_changed") else 5
+                  w = {k: max(base[k] - lim, min(base[k] + lim, w[k])) for k in ASSETS}   # 직전 대비 변화폭 제한
+                  bw = payload["base_weights"]; w = {k: max(bw[k] - 15, min(bw[k] + 15, w[k])) for k in ASSETS}   # 레짐 기본값 ±15p 밖으로는 못 감
+                  diff = 100 - sum(w.values())
+                  if diff: w["현금"] = max(0, w["현금"] + diff)
+              out["weights"] = w
+              out["weight_changes"] = [{"asset": k, "from": base[k], "to": w[k], "why": next((c.get("why", "") for c in (out.get("weight_changes") or []) if isinstance(c, dict) and c.get("asset") == k), "")}
+                                       for k in ASSETS if w[k] != base[k]]
+              if out.get("action_type") not in ("유지", "조정", "주의"): out["action_type"] = "조정" if out["weight_changes"] else "유지"
+              bv = out.get("broker_view") if isinstance(out.get("broker_view"), dict) else {}
+              bc = [c for c in (bv.get("by_channel") or []) if isinstance(c, dict)]
+              out["broker_view"] = {"bullish": sum(1 for c in bc if c.get("stance") == "강세"), "neutral": sum(1 for c in bc if c.get("stance") == "중립"),
+                                    "bearish": sum(1 for c in bc if c.get("stance") == "약세"), "consensus": bv.get("consensus", ""), "divergence": bv.get("divergence", ""), "by_channel": bc}
               return out
           
           MEMO = DATA / "gemini_memo.json"   # {"good": "최근 성공 모델", "bad": {"모델": "쿼터 소진 날짜"}}
@@ -236,7 +278,7 @@ jobs:
               key = os.environ["GEMINI_API_KEY"]; errors = []; memo = load_memo()
               body = json.dumps({"systemInstruction": {"parts": [{"text": SYSTEM}]},
                                  "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
-                                 "generationConfig": {"temperature": 0.3, "maxOutputTokens": 2000, "responseMimeType": "application/json"}}).encode()
+                                 "generationConfig": {"temperature": 0.3, "maxOutputTokens": 4000, "responseMimeType": "application/json"}}).encode()
               for model in gemini_candidates(key, memo):
                   for attempt in range(3):
                       try:
@@ -262,7 +304,7 @@ jobs:
           
           def call_claude(payload):
               from anthropic import Anthropic
-              msg = Anthropic().messages.create(model=MODEL, max_tokens=1800, system=SYSTEM,
+              msg = Anthropic().messages.create(model=MODEL, max_tokens=4000, system=SYSTEM,
                                                 messages=[{"role": "user", "content": json.dumps(payload, ensure_ascii=False)}])
               out = parse_out("".join(b.text for b in msg.content if getattr(b, "type", "") == "text"), payload)
               out["usage"] = {"in": msg.usage.input_tokens, "out": msg.usage.output_tokens, "model": MODEL}
@@ -273,6 +315,7 @@ jobs:
               if not prev or "summary" not in prev: return True, "첫 실행"
               if (prev.get("usage") or {}).get("model") == "rule-digest" or prev.get("stale_from"): return True, "AI 재시도"
               if sig["regime"] != prev.get("regime"): return True, "레짐 변경"
+              if sig.get("session") != prev.get("session"): return True, f"시간대 전환({sig.get('session')})"
               old = set(n["title"] for n in prev.get("news", [])); new = sum(1 for n in news if n["title"] not in old)
               if new >= 8: return True, f"새 뉴스 {new}건"
               old_tg = set(t["link"] for t in prev.get("telegram", [])); new_tg = sum(1 for t in sig.get("telegram", []) if t["link"] not in old_tg)
@@ -316,43 +359,69 @@ jobs:
                                  "NASDAQ": "성장주 확대", "채권": "최소 방어", "금": "소폭 분산", "현금": "최소 유지"}}[regime]
               watch = [f"가장 많이 언급된 테마 '{issues[0]['title']}'의 후속 뉴스" if issues else "주요 테마 변화",
                        "VIX 25 상회/16 하회 여부", "코스피·S&P500의 20일선 회복 여부"]
-              return {"headline": f"[{rk}] 뉴스 테마: {lead}", "summary": summary, "issues": issues,
-                      "weights": sig["weights"], "rationale": why, "watch": watch, "usage": {"model": "rule-digest"}}
+              base = sig.get("prev_weights") or sig["weights"]
+              return {"headline": f"[{rk}] 뉴스 테마: {lead}", "summary": summary, "issues": issues, "action": "AI 해석 없음 — 직전 비중 유지", "action_type": "유지",
+                      "overnight_us": f"S&P500 {s_.get('last')} ({s_.get('d1')}%), 나스닥 {n_.get('d1')}%, VIX {vix.get('last')}.", "korea": f"코스피 {k.get('last')} ({k.get('d1')}%), 원달러 {fx.get('last')}.",
+                      "broker_view": {"bullish": 0, "neutral": 0, "bearish": 0, "consensus": "", "divergence": "", "by_channel": []}, "weight_changes": [],
+                      "weights": base, "rationale": why, "watch": watch, "telegram_takeaways": [], "usage": {"model": "rule-digest"}}
           
           # ---------- 출력 ----------
+          def ticker_line(h):
+              return " · ".join(key_figures(h)[:6])
+          
           def write_readme(L):
               h = L["headline_ind"]; rk = {"risk_on": "🟢 위험선호", "neutral": "🟡 중립", "risk_off": "🔴 위험회피"}[L["regime"]]
               s = lambda v: "-" if v is None else f"{'+' if v > 0 else ''}{v}%"
-              o = ["# 🧠 시황두뇌", "", f"**{L['as_of']}** · 레짐 {rk} · 작성: {L.get('usage', {}).get('model', '-')}", ""]
+              at = L.get("action_type") or "유지"; am = {"유지": "🟢", "조정": "🟠", "주의": "🔴"}.get(at, "⚪")
+              o = ["# 🧠 시황두뇌", ""]
+              if L.get("action"): o += [f"## {am} {at} — {L['action']}", ""]
+              o += [f"**{L['as_of']}** · {L.get('session','')} · 레짐 {rk}  ", f"{ticker_line(h)}", ""]
               if L.get("stale_from"): o += [f"> ℹ️ 이번 시간 AI 해석 실패 → **{L['stale_from']}** 해석을 유지합니다. `{L.get('ai_error','')[:200]}`", ""]
               elif L.get("ai_error"): o += [f"> ⚠️ AI 해석 실패 (규칙 요약으로 대체): `{L['ai_error']}`", ""]
               if L.get("summary"):
-                  o += [f"## {L.get('headline_title', '오늘의 시황')}", "", L["summary"], ""]
+                  o += [f"### {L.get('headline_title', '오늘의 시황')}", ""]
+                  if L.get("overnight_us"): o += [f"**🇺🇸 미국·글로벌** — {L['overnight_us']}", ""]
+                  if L.get("korea"): o += [f"**🇰🇷 국내** — {L['korea']}", ""]
+                  o += [L["summary"], ""]
+                  bv = L.get("broker_view") or {}
+                  if bv.get("by_channel"):
+                      o += [f"## 증권사 뷰 종합 — 강세 {bv.get('bullish',0)} · 중립 {bv.get('neutral',0)} · 약세 {bv.get('bearish',0)}", ""]
+                      if bv.get("consensus"): o += [f"- **공통 시각:** {bv['consensus']}"]
+                      if bv.get("divergence"): o += [f"- **갈리는 지점:** {bv['divergence']}"]
+                      o += ["", "| 채널 | 톤 | 핵심 포인트 |", "|---|:-:|---|"]
+                      o += [f"| {c.get('channel','')} | {({'강세':'🟢','약세':'🔴'}).get(c.get('stance'),'🟡')} {c.get('stance','')} | {c.get('point','')} |" for c in bv["by_channel"]]
+                      o += [""]
+                  wc = L.get("weight_changes") or []
+                  o += ["## 포트폴리오", ""]
+                  if wc:
+                      o += [f"**이번 변화** (직전 {L.get('prev_as_of') or '-'} 대비)", ""]
+                      o += [f"- {c['asset']}: {c['from']}% → **{c['to']}%** ({'+' if c['to']>c['from'] else ''}{c['to']-c['from']}p) — {c.get('why','')}" for c in wc]
+                      o += [""]
+                  else:
+                      o += [f"_직전({L.get('prev_as_of') or '-'}) 대비 비중 변화 없음_", ""]
+                  o += ["| 자산 | 비중 | 왜 이 비중인가 |", "|---|---:|---|"]
+                  o += [f"| {k} | {v}% | {L.get('rationale', {}).get(k, '')} |" for k, v in L["weights"].items()]
                   if L.get("issues"):
-                      o += ["## 핵심 이슈", ""]
+                      o += ["", "## 핵심 이슈", ""]
                       for i in L["issues"]:
                           mark = {"긍정": "🟢", "부정": "🔴"}.get(i.get("impact"), "🟡")
                           o += [f"- {mark} **{i.get('title','')}** — {i.get('detail','')}"]
-                      o += [""]
-                  o += ["## 포트폴리오와 그 이유", "", "| 자산 | 비중 | 왜 이 비중인가 |", "|---|---:|---|"]
-                  o += [f"| {k} | {v}% | {L.get('rationale', {}).get(k, '')} |" for k, v in L["weights"].items()]
                   o += ["", "## 앞으로 지켜볼 것", ""] + [f"- {w}" for w in L.get("watch", [])] + [""]
                   if L.get("telegram_takeaways"):
-                      o += ["## 텔레그램에서 포착된 포인트 (검증되지 않은 정보)", ""] + [f"- {t}" for t in L["telegram_takeaways"]] + [""]
+                      o += ["## 증권사 채널에서만 포착된 포인트 (검증되지 않은 정보)", ""] + [f"- {t}" for t in L["telegram_takeaways"]] + [""]
               else:
-                  o += ["> ⚠️ AI 해석이 아직 없습니다. (Actions 로그의 'AI' 항목을 확인하세요)", "",
-                        "## 포트폴리오 (규칙 기반)", "", "| 자산 | 비중 |", "|---|---:|"] + [f"| {k} | {v}% |" for k, v in L["weights"].items()] + [""]
+                  o += ["> ⚠️ AI 해석이 아직 없습니다.", "", "## 포트폴리오 (규칙 기반)", "", "| 자산 | 비중 |", "|---|---:|"] + [f"| {k} | {v}% |" for k, v in L["weights"].items()] + [""]
               o += ["## 주요 지표", "", "| 지표 | 현재 | 1일 | 5일 | 20일 |", "|---|---:|---:|---:|---:|"]
               o += [f"| {n} | {x.get('last','-')} | {s(x.get('d1'))} | {s(x.get('d5'))} | {s(x.get('d20'))} |" for n, x in h.items()]
               o += ["", "## 규칙 신호", ""] + [f"- {r}" for r in L["reasons"]]
-              o += ["", f"## 참고한 뉴스 ({len(L['news'])}건)", ""]
-              o += [f"- [{n['title']}]({n['link']}) · {n['src']}" if n.get("link") else f"- {n['title']} · {n['src']}" for n in L["news"][:30]]
               if L.get("telegram"):
                   o += ["", f"## 텔레그램 최근 메시지 ({len(L['telegram'])}건)", ""]
                   o += [f"- **[{t['src']} {t['time']}]** {t['text'].splitlines()[0][:100]} [↗]({t['link']})" for t in L["telegram"][:25]]
+              o += ["", f"## 참고한 뉴스 ({len(L['news'])}건)", ""]
+              o += [f"- [{n['title']}]({n['link']}) · {n['src']}" if n.get("link") else f"- {n['title']} · {n['src']}" for n in L["news"][:30]]
               o += ["", "---", f"_텔레그램 상태: {', '.join(f'{k} {v}' for k, v in L.get('telegram_status', {}).items())}_",
                     f"_뉴스 소스 상태: {', '.join(f'{k} {v}' for k, v in L['news_status'].items())}_",
-                    f"_평일 08~17시(KST) 매시 자동 갱신 · AI {L.get('llm_reason','-')} · 투자 권유가 아닌 참고 정보입니다._"]
+                    f"_평일 08~17시(KST) 매시 자동 갱신 · 작성 {L.get('usage', {}).get('model', '-')} · AI {L.get('llm_reason','-')} · 투자 권유가 아닌 참고 정보입니다._"]
               (ROOT / "README.md").write_text("\n".join(o), encoding="utf-8")
           
           INDEX_HTML = r"""<!doctype html>
@@ -397,6 +466,19 @@ jobs:
           ul{padding-left:18px;margin:0}li{margin:6px 0}
           .news a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}.news small{color:var(--mute)}
           footer{font-size:12px;color:var(--mute);padding-top:18px;line-height:1.7}
+          .action{border-radius:16px;padding:16px 18px;margin:8px 0 14px;color:#fff;background:#2F6F4F}
+          .action.조정{background:#B4621A}.action.주의{background:#B3261E}
+          .action .k{font-size:12px;opacity:.85;letter-spacing:.06em}.action .v{font-size:clamp(19px,5.2vw,24px);font-weight:800;line-height:1.3;margin-top:2px}
+          .ticker{font-size:13px;color:var(--mute);line-height:1.7;margin:6px 0 0}.ticker b{color:var(--ink);font-weight:600}
+          .chip{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mute);margin-right:6px;vertical-align:middle}
+          .blk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:15px}
+          .blk .lb{font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.04em;margin-bottom:4px}
+          .tone{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0 10px;background:var(--line)}
+          .tone i{display:block;height:100%}.tone .b{background:var(--up)}.tone .n{background:#C9A227}.tone .s{background:var(--down)}
+          .tl{font-size:13px;color:var(--mute);display:flex;gap:14px;margin-bottom:10px}
+          .ch{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px;margin:6px 0}.ch .st{font-weight:700;white-space:nowrap}
+          .ch .st.강세{color:var(--up)}.ch .st.약세{color:var(--down)}.ch .st.중립{color:#A48A1E}
+          .delta{font-size:13px;font-weight:700;margin-left:6px}.delta.up{color:var(--up)}.delta.dn{color:var(--down)}
           .warn{background:#fff6d6;color:#6b5300;border-radius:10px;padding:10px 12px;font-size:13px;margin-top:12px}
           @media(prefers-color-scheme:dark){.warn{background:#3a3010;color:#f1d98a}}
           </style>
@@ -411,13 +493,25 @@ jobs:
             const imp={"긍정":"pos","부정":"neg"};
             document.getElementById("app").innerHTML=`
             <div class="top"><b>Kayla · 시황두뇌</b><span>${esc(d.as_of)}</span></div>
-            <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>
-              <h1>${esc(d.headline_title||"오늘의 시황")}</h1><p>${esc(d.summary||"")}</p>
+            ${d.action?`<div class="action ${esc(d.action_type||"유지")}"><div class="k">오늘의 결론 · ${esc(d.action_type||"유지")}</div><div class="v">${esc(d.action)}</div></div>`:""}
+            <div class="ticker">${(d.key_figures||[]).slice(0,7).map(x=>{const m=x.match(/^(\S+)\s(.*)$/);return m?`<b>${esc(m[1])}</b> ${esc(m[2])}`:esc(x)}).join(" · ")}</div>
+            <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>${d.session?`<span class="chip">${esc(d.session)}</span>`:""}
+              <h1>${esc(d.headline_title||"오늘의 시황")}</h1>
+              ${d.overnight_us?`<div class="blk"><div class="lb">🇺🇸 미국·글로벌</div>${esc(d.overnight_us)}</div>`:""}
+              ${d.korea?`<div class="blk"><div class="lb">🇰🇷 국내</div>${esc(d.korea)}</div>`:""}
+              <p>${esc(d.summary||"")}</p>
               ${d.stale_from?`<div class="warn">이번 시간 AI 해석 실패 → ${esc(d.stale_from)} 기준 해석 유지</div>`:d.ai_error?`<div class="warn">AI 해석 실패 → 규칙 요약으로 대체</div>`:""}</div>
+            ${(()=>{const b=d.broker_view||{};const bc=b.by_channel||[];if(!bc.length)return"";const n=b.bullish+b.neutral+b.bearish||1;
+              return `<section><h2>증권사 뷰 종합</h2><div class="tone"><i class="b" style="width:${b.bullish/n*100}%"></i><i class="n" style="width:${b.neutral/n*100}%"></i><i class="s" style="width:${b.bearish/n*100}%"></i></div>
+              <div class="tl"><span>🟥 강세 ${b.bullish}</span><span>🟨 중립 ${b.neutral}</span><span>🟦 약세 ${b.bearish}</span></div>
+              ${b.consensus?`<div class="blk"><div class="lb">공통 시각</div>${esc(b.consensus)}</div>`:""}${b.divergence?`<div class="blk"><div class="lb">갈리는 지점</div>${esc(b.divergence)}</div>`:""}
+              ${bc.map(c=>`<div class="ch"><span class="st ${esc(c.stance)}">${esc(c.stance)}</span><span><b>${esc(c.channel)}</b> — ${esc(c.point)}</span></div>`).join("")}</section>`})()}
+            <section><h2>포트폴리오</h2>
+              ${(d.weight_changes||[]).length?`<div class="blk"><div class="lb">이번 변화 · 직전 ${esc(d.prev_as_of||"-")} 대비</div>${d.weight_changes.map(c=>`<div style="margin:4px 0"><b>${esc(c.asset)}</b> ${c.from}% → <b>${c.to}%</b><span class="delta ${c.to>c.from?"up":"dn"}">${c.to>c.from?"+":""}${c.to-c.from}p</span><div class="d" style="color:var(--mute);font-size:13.5px">${esc(c.why||"")}</div></div>`).join("")}</div>`:`<div class="blk" style="color:var(--mute)">직전(${esc(d.prev_as_of||"-")}) 대비 비중 변화 없음</div>`}
+              <div class="w">${Object.entries(W).map(([k,v])=>`<div class="wrow"><span class="n">${esc(k)}</span><span class="p">${v}%</span><span class="bar"><i style="width:${v/max*100}%"></i></span>${R[k]?`<span class="why">${esc(R[k])}</span>`:""}</div>`).join("")}</div></section>
             ${(d.issues||[]).length?`<section><h2>핵심 이슈</h2><div class="cards">${d.issues.map(i=>`<div class="card ${imp[i.impact]||"mix"}"><div class="t">${esc(i.title)}</div><div class="d">${esc(i.detail)}</div></div>`).join("")}</div></section>`:""}
-            <section><h2>포트폴리오와 그 이유</h2><div class="w">${Object.entries(W).map(([k,v])=>`<div class="wrow"><span class="n">${esc(k)}</span><span class="p">${v}%</span><span class="bar"><i style="width:${v/max*100}%"></i></span>${R[k]?`<span class="why">${esc(R[k])}</span>`:""}</div>`).join("")}</div></section>
             ${(d.watch||[]).length?`<section><h2>앞으로 지켜볼 것</h2><ul>${d.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
-            ${(d.telegram_takeaways||[]).length?`<section><h2>텔레그램에서 포착된 포인트 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 검증되지 않은 정보</small></h2><ul>${d.telegram_takeaways.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
+            ${(d.telegram_takeaways||[]).length?`<section><h2>증권사 채널에서만 포착된 포인트 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 검증되지 않은 정보</small></h2><ul>${d.telegram_takeaways.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
             <section><h2>주요 지표</h2><table><tr><th>지표</th><th>현재</th><th>1일</th><th>5일</th><th>20일</th></tr>${Object.entries(h).map(([k,x])=>`<tr><td>${esc(k)}</td><td>${x.last??"-"}</td><td class="${c(x.d1)}">${f(x.d1)}</td><td class="${c(x.d5)}">${f(x.d5)}</td><td class="${c(x.d20)}">${f(x.d20)}</td></tr>`).join("")}</table>
               <p style="font-size:13px;color:var(--mute);margin:12px 0 0">규칙 신호: ${(d.reasons||[]).map(esc).join(" · ")}</p></section>
             ${(d.telegram||[]).length?`<section class="news"><h2>텔레그램 최근 메시지 ${d.telegram.length}건</h2><div class="cards">${d.telegram.slice(0,20).map(t=>`<div class="card"><div class="d" style="font-size:12.5px;margin-bottom:4px">${esc(t.src)} · ${esc(t.time)}</div><div style="font-size:14.5px;white-space:pre-line">${esc(t.text.length>220?t.text.slice(0,220)+"…":t.text)}</div><div style="margin-top:6px;font-size:12.5px"><a href="${esc(t.link)}" target="_blank" rel="noopener">원문 보기 ↗</a></div></div>`).join("")}</div></section>`:""}
@@ -434,7 +528,20 @@ jobs:
               L["headline_title"] = out.get("headline", ""); L["summary"] = out.get("summary", ""); L["issues"] = out.get("issues", [])
               L["weights"] = out.get("weights", L["weights"]); L["rationale"] = out.get("rationale", {}); L["watch"] = out.get("watch", [])
               L["telegram_takeaways"] = out.get("telegram_takeaways", []) if isinstance(out.get("telegram_takeaways"), list) else []
+              for k in ("action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes"): L[k] = out.get(k)
               L["usage"] = out.get("usage", {}); L["llm_reason"] = reason
+          
+          def key_figures(h):
+              def f(name, label, unit="", pct=True):
+                  x = h.get(name) or {}
+                  if x.get("last") is None: return None
+                  last = x["last"]; d1 = x.get("d1")
+                  v = f"{last:,.0f}" if last >= 1000 else f"{last:,.2f}"
+                  return f"{label} {v}{unit}" + (f" ({'+' if d1 > 0 else ''}{d1}%)" if pct and d1 is not None else "")
+              items = [f("KOSPI", "코스피"), f("KOSDAQ", "코스닥"), f("USD/KRW", "원달러", "원"), f("S&P 500", "S&P500"), f("NASDAQ", "나스닥"),
+                       f("VIX", "VIX", pct=False), f("US 10Y", "미10년물", "%", pct=False), f("WTI 유가", "WTI", "$"), f("금", "금ETF"),
+                       f("KODEX 반도체", "KODEX반도체"), f("KODEX 2차전지", "KODEX2차전지")]
+              return [i for i in items if i]
           
           def prepare():
               """1단계: 수집·지표·뉴스 → pending.json + AI 프롬프트 파일. GITHUB_OUTPUT에 need_ai 기록"""
@@ -442,16 +549,23 @@ jobs:
               regime, score, why = regime_of(ind)
               news, status = fetch_news()
               tg, tg_status = fetch_telegram()
-              sig = {"as_of": NOW.strftime("%Y-%m-%d %H:%M KST"), "regime": regime, "score": score, "reasons": why,
-                     "weights": BASE_WEIGHTS[regime], "headline_ind": {TICKERS[s]: ind[s] for s in TICKERS if ind.get(s)},
-                     "news": news, "news_status": status, "telegram": tg, "telegram_status": tg_status}
+              session, guide = session_of(NOW)
               p = DATA / "latest.json"; prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+              prev_w = (prev or {}).get("weights") if prev and set((prev or {}).get("weights", {})) == set(ASSETS) else None
+              sig = {"as_of": NOW.strftime("%Y-%m-%d %H:%M KST"), "regime": regime, "score": score, "reasons": why, "session": session,
+                     "weights": prev_w or BASE_WEIGHTS[regime], "base_weights": BASE_WEIGHTS[regime], "prev_weights": prev_w, "prev_as_of": (prev or {}).get("as_of"),
+                     "headline_ind": {TICKERS[s]: ind[s] for s in TICKERS if ind.get(s)},
+                     "news": news, "news_status": status, "telegram": tg, "telegram_status": tg_status}
               use, reason = needs_llm(sig, prev, news); sig["ai_reason"] = reason; sig["need_ai"] = use
               PEND.write_text(json.dumps(sig, ensure_ascii=False), encoding="utf-8")
-              payload = {"as_of": sig["as_of"], "regime": regime, "rule_signals": why, "base_weights": BASE_WEIGHTS[regime],
+              by_ch = {}
+              for t in tg[:TG_TOTAL]: by_ch.setdefault(t["src"], []).append(f"({t['time']}) {t['text']}")
+              payload = {"as_of": sig["as_of"], "session": session, "session_guide": guide, "regime": regime, "rule_signals": why,
+                         "regime_changed": bool(prev and prev.get("regime") != regime), "base_weights": BASE_WEIGHTS[regime],
+                         "previous_weights": prev_w or BASE_WEIGHTS[regime], "previous_as_of": (prev or {}).get("as_of"), "previous_action": (prev or {}).get("action"),
+                         "key_figures": key_figures(sig["headline_ind"]),
                          "indicators": {k: {kk: v[kk] for kk in ("last", "d1", "d5", "d20")} for k, v in sig["headline_ind"].items()},
-                         "news": [f"[{n['src']}] {n['title']}" for n in news],
-                         "telegram": [f"[{t['src']} {t['time']}] {t['text']}" for t in tg[:TG_TOTAL]]}
+                         "news": [f"[{n['src']}] {n['title']}" for n in news], "telegram_by_channel": by_ch}
               Path("ai_payload.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
               print("prepare:", regime, reason, "need_ai=", use, status)
           
@@ -472,18 +586,19 @@ jobs:
                           L["ai_error"] = "AI 키가 없습니다. GitHub Secret에 GEMINI_API_KEY를 추가하세요."
                       prev_model = ((prev or {}).get("usage") or {}).get("model", "")
                       if prev and prev.get("summary") and prev_model and prev_model != "rule-digest":
-                          for k in ("headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways"):
+                          for k in CARRY:
                               if k in prev: L[k] = prev[k]
                           L["stale_from"] = prev.get("stale_from") or prev.get("as_of")
                           L["llm_reason"] = f"AI 실패 → {L['stale_from']} 해석 유지"
                       else:
                           apply(L, rule_digest(sig), "AI 실패 → 규칙 다이제스트")
               elif prev and "summary" in prev:
-                  for k in ("headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways"):
-                      if k in prev: L[k] = prev[k]
+                  for k in CARRY:
+                      if k in prev and k not in ("session", "prev_weights", "prev_as_of"): L[k] = prev[k]
                   L["llm_reason"] = f"스킵 ({reason})"
               else:
                   apply(L, rule_digest(sig), f"규칙 다이제스트 ({reason})")
+              L["key_figures"] = key_figures(L["headline_ind"])
               p.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
               write_readme(L); (ROOT / "docs" / "index.html").write_text(INDEX_HTML, encoding="utf-8")
               import base64; (ROOT / "docs" / "icon.png").write_bytes(base64.b64decode(ICON_B64))

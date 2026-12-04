@@ -1,5 +1,5 @@
 # ======================================================
-#  시황두뇌 v15 — 행동 결론·시간대 인식·숫자 인용·비중 변화 추적·증권사 뷰 종합 + 예약 분산 + Gemini 모델 선택 개선
+#  시황두뇌 v16 — 이벤트 심층 분석(급변 감지 → 집중 검색 → 전용 보고서 페이지) + 예약 분산 + Gemini 모델 선택 개선
 #  저장 위치: .github/workflows/market-brain.yml
 #  필요: GitHub Secret  GEMINI_API_KEY
 # ======================================================
@@ -33,7 +33,7 @@ jobs:
       - name: 코드 준비
         run: |
           cat > brain.py << 'PYEOF'
-          # 시황두뇌 v15 — 행동 결론·시간대 인식·숫자 인용·비중 변화 추적·증권사 뷰 종합
+          # 시황두뇌 v16 — 이벤트 심층 분석(급변 감지 → 집중 검색 → 전용 보고서)
           import json, os, re, statistics, html, time
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
@@ -58,7 +58,7 @@ jobs:
               return "야간", "야간: 미국 장 진행 상황과 내일 국내 장에 줄 영향을 중심으로 쓴다."
           
           ASSETS = ["KODEX 200", "KODEX 코스닥150", "S&P 500", "NASDAQ", "채권", "금", "현금"]
-          CARRY = ("headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways",
+          CARRY = ("event", "headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways",
                    "action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes", "session", "prev_weights", "prev_as_of")
           
           TICKERS = {"^KS11": "KOSPI", "^KQ11": "KOSDAQ", "KRW=X": "USD/KRW", "^GSPC": "S&P 500", "^IXIC": "NASDAQ",
@@ -208,9 +208,10 @@ jobs:
           6) weights: previous_weights를 출발점으로 삼아 최종 비중을 정한다(합계 100, 각 자산 정수). 레짐이 바뀌지 않았으면 자산당 변화는 ±5%p 이내, 레짐이 바뀌었으면 ±10%p 이내. 근거가 약하면 바꾸지 않는다. weight_changes에는 바뀐 자산만 {asset, from, to, why}로 적고, 바뀐 게 없으면 빈 배열.
           7) rationale: 자산별로 '왜 이 비중인가'를 수치·이슈를 근거로 한 문장씩.
           8) watch: 앞으로 지켜볼 것 3개(일정·레벨·수급 등 구체적으로). telegram_takeaways: 증권사 채널에서만 포착된 포인트 0~3개.
+          9) event: 지금 시장을 움직이는 '단일 핵심 사건'이 있는지 판단한다. is_major는 그 사건이 지수를 2% 안팎 이상 움직였거나 변동성을 급등시킨 경우에만 true. name은 사건을 한 줄로(예 "OpenAI 매출 성장 둔화 보도"), slug는 영문 소문자-하이픈 식별자(예 "openai-revenue-slowdown"), keywords_ko/keywords_en은 뉴스 검색용 핵심어 2~3개씩.
           
           규칙: 입력에 없는 사실·수치는 지어내지 않는다. 특정 종목 매수 권유 문구는 옮기지 않는다. 투자 권유가 아닌 참고 정보다. 한국어로, 반드시 아래 JSON만 출력(마크다운 금지):
-          {"action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","point":"..."}]},"weights":{"KODEX 200":0,"KODEX 코스닥150":0,"S&P 500":0,"NASDAQ":0,"채권":0,"금":0,"현금":0},"weight_changes":[{"asset":"...","from":0,"to":0,"why":"..."}],"rationale":{"KODEX 200":"...","KODEX 코스닥150":"...","S&P 500":"...","NASDAQ":"...","채권":"...","금":"...","현금":"..."},"watch":["...","...","..."],"telegram_takeaways":["..."]}"""
+          {"action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","point":"..."}]},"weights":{"KODEX 200":0,"KODEX 코스닥150":0,"S&P 500":0,"NASDAQ":0,"채권":0,"금":0,"현금":0},"weight_changes":[{"asset":"...","from":0,"to":0,"why":"..."}],"rationale":{"KODEX 200":"...","KODEX 코스닥150":"...","S&P 500":"...","NASDAQ":"...","채권":"...","금":"...","현금":"..."},"watch":["...","...","..."],"telegram_takeaways":["..."],"event":{"is_major":false,"name":"...","slug":"...","keywords_ko":["..."],"keywords_en":["..."]}}"""
           
           def parse_out(text, payload):
               text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
@@ -275,9 +276,10 @@ jobs:
               if memo.get("good") in names: names.remove(memo["good"]); names.insert(0, memo["good"])
               return names[:10]
           
-          def call_gemini(payload):
+          def call_gemini(payload, system=None, parser=None):
+              system = system or SYSTEM; parser = parser or parse_out
               key = os.environ["GEMINI_API_KEY"]; errors = []; memo = load_memo()
-              body = json.dumps({"systemInstruction": {"parts": [{"text": SYSTEM}]},
+              body = json.dumps({"systemInstruction": {"parts": [{"text": system}]},
                                  "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
                                  "generationConfig": {"temperature": 0.3, "maxOutputTokens": 4000, "responseMimeType": "application/json"}}).encode()
               for model in gemini_candidates(key, memo):
@@ -287,7 +289,7 @@ jobs:
                           req = Request(url, data=body, method="POST", headers={"Content-Type": "application/json"})
                           data = json.loads(urlopen(req, timeout=120).read().decode("utf-8"))
                           text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-                          out = parse_out(text, payload)
+                          out = parser(text, payload)
                           u = data.get("usageMetadata", {}); out["usage"] = {"in": u.get("promptTokenCount"), "out": u.get("candidatesTokenCount"), "model": model}
                           memo["good"] = model; save_memo(memo)
                           return out
@@ -303,14 +305,23 @@ jobs:
                           break                          # 404 등 → 다음 모델
               raise RuntimeError(" | ".join(errors))
           
-          def call_claude(payload):
+          def call_claude(payload, system=None, parser=None):
               from anthropic import Anthropic
-              msg = Anthropic().messages.create(model=MODEL, max_tokens=4000, system=SYSTEM,
+              system = system or SYSTEM; parser = parser or parse_out
+              msg = Anthropic().messages.create(model=MODEL, max_tokens=4000, system=system,
                                                 messages=[{"role": "user", "content": json.dumps(payload, ensure_ascii=False)}])
-              out = parse_out("".join(b.text for b in msg.content if getattr(b, "type", "") == "text"), payload)
+              out = parser("".join(b.text for b in msg.content if getattr(b, "type", "") == "text"), payload)
               out["usage"] = {"in": msg.usage.input_tokens, "out": msg.usage.output_tokens, "model": MODEL}
               return out
           
+          def call_ai(payload, system=None, parser=None):
+              """Gemini → Claude 순으로 시도"""
+              errs = []
+              for name, env, fn in (("Gemini", "GEMINI_API_KEY", call_gemini), ("Claude", "ANTHROPIC_API_KEY", call_claude)):
+                  if not os.getenv(env): continue
+                  try: return fn(payload, system, parser)
+                  except Exception as e: errs.append(f"{name} 실패: {type(e).__name__} {str(e)[:250]}")
+              raise RuntimeError(" | ".join(errs) or "AI 키 없음")
           
           def needs_llm(sig, prev, news):
               if not prev or "summary" not in prev: return True, "첫 실행"
@@ -379,6 +390,8 @@ jobs:
               o += [f"**{L['as_of']}** · {L.get('session','')} · 레짐 {rk}  ", f"{ticker_line(h)}", ""]
               if L.get("stale_from"): o += [f"> ℹ️ 이번 시간 AI 해석 실패 → **{L['stale_from']}** 해석을 유지합니다. `{L.get('ai_error','')[:200]}`", ""]
               elif L.get("ai_error"): o += [f"> ⚠️ AI 해석 실패 (규칙 요약으로 대체): `{L['ai_error']}`", ""]
+              for e in (L.get("recent_events") or [])[:3]:
+                  o += [f"> 🔎 **이벤트 심층 분석 ({e.get('severity','')})** — [{e.get('title') or e.get('name')}](https://kayla713.github.io/Market-Brain/events/?id={e['id']}) · {e.get('one_liner','')} _({str(e.get('updated_at',''))[:16].replace('T',' ')}, {e.get('versions',1)}차)_", ""]
               if L.get("summary"):
                   o += [f"### {L.get('headline_title', '오늘의 시황')}", ""]
                   if L.get("overnight_us"): o += [f"**🇺🇸 미국·글로벌** — {L['overnight_us']}", ""]
@@ -422,6 +435,7 @@ jobs:
               o += [f"- [{n['title']}]({n['link']}) · {n['src']}" if n.get("link") else f"- {n['title']} · {n['src']}" for n in L["news"][:30]]
               o += ["", "---", f"_텔레그램 상태: {', '.join(f'{k} {v}' for k, v in L.get('telegram_status', {}).items())}_",
                     f"_뉴스 소스 상태: {', '.join(f'{k} {v}' for k, v in L['news_status'].items())}_",
+                    f"_이벤트 분석: {L.get('event_status','-')}_",
                     f"_평일 08~17시(KST) 매시 자동 갱신 · 작성 {L.get('usage', {}).get('model', '-')} · AI {L.get('llm_reason','-')} · 투자 권유가 아닌 참고 정보입니다._"]
               (ROOT / "README.md").write_text("\n".join(o), encoding="utf-8")
           
@@ -495,6 +509,7 @@ jobs:
             document.getElementById("app").innerHTML=`
             <div class="top"><b>Kayla · 시황두뇌</b><span>${esc(d.as_of)}</span></div>
             ${d.action?`<div class="action ${esc(d.action_type||"유지")}"><div class="k">오늘의 결론 · ${esc(d.action_type||"유지")}</div><div class="v">${esc(d.action)}</div></div>`:""}
+            ${(d.recent_events||[]).length?`<a href="events/?id=${encodeURIComponent(d.recent_events[0].id)}" class="blk" style="display:block;text-decoration:none;color:inherit;border-left:4px solid var(--up)"><div class="lb">🔎 이벤트 심층 분석 · ${esc(d.recent_events[0].severity||"")} · ${esc((d.recent_events[0].updated_at||"").slice(0,16).replace("T"," "))}</div><div style="font-weight:800;font-size:16px">${esc(d.recent_events[0].title||d.recent_events[0].name)}</div><div class="d" style="color:var(--mute);font-size:14px">${esc(d.recent_events[0].one_liner||"")} <b>자세히 →</b></div>${d.recent_events.length>1?`<div class="d" style="color:var(--mute);font-size:12.5px;margin-top:4px">외 ${d.recent_events.length-1}건 · <u>목록</u></div>`:""}</a>`:""}
             <div class="ticker">${(d.key_figures||[]).slice(0,7).map(x=>{const m=x.match(/^(\S+)\s(.*)$/);return m?`<b>${esc(m[1])}</b> ${esc(m[2])}`:esc(x)}).join(" · ")}</div>
             <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>${d.session?`<span class="chip">${esc(d.session)}</span>`:""}
               <h1>${esc(d.headline_title||"오늘의 시황")}</h1>
@@ -523,13 +538,210 @@ jobs:
           """
           ICON_B64 = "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"
           
+          
+          # ---------- 이벤트 심층 분석 ----------
+          EVENTS_DIR = ROOT / "docs" / "events"; EVENTS_IDX = DATA / "events.json"
+          EVENT_REFRESH_H = 3        # 같은 사건은 3시간마다 갱신
+          EVENT_MAX_PER_DAY = 4      # 하루 최대 심층 분석 횟수(비용 보호)
+          EVENT_SHOW_H = 48          # 메인 페이지에 노출하는 기간
+          
+          def shock_level(h):
+              """시장 충격 지표: 큰 움직임이 있으면 설명 문자열 목록"""
+              hits = []
+              for name, thr in (("KOSPI", 2.0), ("KOSDAQ", 2.5), ("NASDAQ", 2.0), ("S&P 500", 1.5)):
+                  d = (h.get(name) or {}).get("d1")
+                  if d is not None and abs(d) >= thr: hits.append(f"{name} {d:+.2f}%")
+              v = h.get("VIX") or {}
+              if v.get("last") is not None and (v["last"] >= 25 or (v.get("d1") or 0) >= 15): hits.append(f"VIX {v['last']} ({v.get('d1'):+.1f}%)")
+              fx = (h.get("USD/KRW") or {}).get("d1")
+              if fx is not None and abs(fx) >= 1.0: hits.append(f"원달러 {fx:+.2f}%")
+              return hits
+          
+          def google_news(query, lang):
+              """구글 뉴스 RSS 검색 (ko/en)"""
+              from urllib.parse import quote
+              hl, gl, ceid = ("ko", "KR", "KR:ko") if lang == "ko" else ("en-US", "US", "US:en")
+              url = f"https://news.google.com/rss/search?q={quote(query)}+when:2d&hl={hl}&gl={gl}&ceid={ceid}"
+              items = []
+              try:
+                  xml = urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0 (market-brain)"}), timeout=20).read()
+                  root = ET.fromstring(xml)
+                  for it in root.iter("item"):
+                      title = html.unescape(re.sub(r"<[^>]+>", "", it.findtext("title") or "")).strip()
+                      desc = html.unescape(re.sub(r"<[^>]+>", " ", it.findtext("description") or "")); desc = re.sub(r"\s+", " ", desc).strip()
+                      src = it.findtext("source") or ""; link = (it.findtext("link") or "").strip(); pub = it.findtext("pubDate") or ""
+                      if title: items.append({"title": title[:140], "desc": desc[:220], "src": src, "link": link, "pub": pub[:22]})
+                      if len(items) >= 15: break
+              except Exception as e:
+                  items.append({"title": f"(검색 실패 {type(e).__name__})", "desc": "", "src": "", "link": "", "pub": ""})
+              return items
+          
+          def intraday_path():
+              """당일 15분봉으로 시간대별 흐름 요약 (시작 대비 %). 코스피·코스닥·미국 선물"""
+              out = {}
+              for sym, name in (("^KS11", "KOSPI"), ("^KQ11", "KOSDAQ"), ("NQ=F", "나스닥선물"), ("ES=F", "S&P선물")):
+                  try:
+                      df = yf.download(sym, period="2d", interval="15m", progress=False, auto_adjust=True)["Close"]
+                      if isinstance(df, pd.DataFrame): df = df.iloc[:, 0]
+                      df = df.dropna()
+                      if df.empty: continue
+                      idx = df.index
+                      idx = idx.tz_localize("UTC") if idx.tz is None else idx
+                      idx = idx.tz_convert("Asia/Seoul")
+                      keep = idx >= (NOW - timedelta(hours=20))
+                      vals = [float(v) for v in df.values[keep]]; times = [t.strftime("%H:%M") for t in idx[keep]]
+                      if len(vals) < 4: continue
+                      base = vals[0]; pts = [{"t": t, "p": round((v / base - 1) * 100, 2)} for t, v in zip(times, vals)]
+                      step = max(1, len(pts) // 14); sampled = pts[::step]
+                      if sampled[-1] is not pts[-1]: sampled.append(pts[-1])
+                      out[name] = {"path": sampled, "low": min(pts, key=lambda x: x["p"]), "high": max(pts, key=lambda x: x["p"]), "last": pts[-1]}
+                  except Exception:
+                      continue
+              return out
+          
+          EVENT_SYSTEM = """너는 시장 급변 사건을 깊게 파고드는 리서치 애널리스트다. 독자는 개인 투자자로, "무슨 일이 왜 일어났고, 시장이 어떻게 반응했고, 앞으로 어떤 경우의 수가 있으며, 내 포트폴리오에 무엇을 뜻하는가"를 알고 싶어한다.
+          입력: event(사건명·키워드), news_ko/news_en(사건 관련 검색 뉴스: 제목·요약·출처·시각), telegram(증권사 채널의 관련 메시지), intraday(당일 15분봉 흐름: 시작 대비 %), key_figures(현재 수치), portfolio(현재 비중), previous_report(있다면 직전 보고서 — 바뀐 점 위주로 갱신).
+          규칙: 입력에 있는 사실·수치만 쓴다. 출처가 갈리는 내용은 "A는 ~라고 보도, B는 ~"처럼 병기한다. 추측은 '추정'이라고 표시한다. 종목 매수 권유는 하지 않는다. 한국어, 반드시 아래 JSON만 출력(마크다운 금지):
+          {"title":"보고서 제목","one_liner":"한 줄 요약(40자 내외)","severity":"낮음|중간|높음","what_happened":["시간 순 사실 3~6개. 가능하면 시각(HH:MM) 포함"],"why_it_matters":"왜 시장에 중요한지 3~4문장(메커니즘: 사건→기대 변화→자산가격)","market_reaction":"시장 반응을 수치로 3~4문장(지수·업종·환율·금리·변동성, 분봉 흐름에서 꺾인 시점)","broker_takes":["증권사 채널의 해석 2~4개 (채널명 포함)"],"scenarios":[{"name":"시나리오명","likelihood":"높음|중간|낮음","trigger":"이 시나리오로 가는 신호","market":"그때 시장 반응 예상","portfolio":"그때 포트폴리오 대응"}],"historical_analogs":["과거 유사 사례와 당시 전개 1~3개 (확실한 것만)"],"watch_next":["다음 24~48시간 체크포인트 3~5개(일정·레벨)"],"portfolio_note":"현재 비중에 대한 시사점 2~3문장","bottom_line":"결론 1~2문장","key_sources":["근거로 쓴 핵심 기사 제목 3~6개"]}"""
+          
+          def parse_event(text, payload):
+              text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
+              out = json.loads(text)
+              for k in ("what_happened", "broker_takes", "scenarios", "historical_analogs", "watch_next", "key_sources"):
+                  if not isinstance(out.get(k), list): out[k] = []
+              if out.get("severity") not in ("낮음", "중간", "높음"): out["severity"] = "중간"
+              return out
+          
+          def load_events():
+              try: return json.loads(EVENTS_IDX.read_text(encoding="utf-8"))
+              except Exception: return []
+          
+          def event_should_run(L, prev):
+              """심층 분석 실행 여부와 사유"""
+              ev = L.get("event") if isinstance(L.get("event"), dict) else None
+              shocks = shock_level(L["headline_ind"])
+              major = bool(ev and ev.get("is_major") and ev.get("slug"))
+              if not major and not (shocks and ev and ev.get("slug")): return None, None, "사건 없음"
+              if not ev or not ev.get("slug"): return None, None, "사건 식별 실패"
+              slug = re.sub(r"[^a-z0-9-]", "", str(ev["slug"]).lower())[:40] or "event"
+              eid = f"{NOW.strftime('%Y-%m-%d')}-{slug}"
+              idx = load_events(); today = NOW.strftime("%Y-%m-%d")
+              if sum(1 for e in idx if e.get("updated_at", "").startswith(today) or e.get("created_at", "").startswith(today)) >= EVENT_MAX_PER_DAY and not any(e["id"] == eid for e in idx):
+                  return None, None, "일일 한도"
+              for e in idx:
+                  if e["id"] == eid or e.get("slug") == slug:
+                      try: last = datetime.fromisoformat(e["updated_at"])
+                      except Exception: last = NOW - timedelta(days=1)
+                      if NOW - last < timedelta(hours=EVENT_REFRESH_H): return None, None, f"{EVENT_REFRESH_H}시간 내 갱신됨"
+                      return e["id"], e, "갱신"
+              return eid, None, "신규"
+          
+          def run_event(L, prev):
+              eid, existing, why = event_should_run(L, prev)
+              L["event_status"] = why
+              if not eid: return
+              ev = L["event"]; EVENTS_DIR.mkdir(parents=True, exist_ok=True)
+              kw_ko = [k for k in (ev.get("keywords_ko") or []) if isinstance(k, str)][:3]; kw_en = [k for k in (ev.get("keywords_en") or []) if isinstance(k, str)][:3]
+              news_ko = google_news(" OR ".join(f'"{k}"' if " " in k else k for k in kw_ko) if kw_ko else ev["name"], "ko")
+              news_en = google_news(" OR ".join(f'"{k}"' if " " in k else k for k in kw_en) if kw_en else ev["name"], "en")
+              pat = re.compile("|".join(re.escape(k) for k in kw_ko + kw_en if k), re.I) if (kw_ko or kw_en) else None
+              tg_rel = [f"[{t['src']} {t['time']}] {t['text']}" for t in L.get("telegram", []) if not pat or pat.search(t["text"])][:15]
+              prev_report = None
+              if existing:
+                  try: prev_report = json.loads((EVENTS_DIR / f"{eid}.json").read_text(encoding="utf-8")).get("report")
+                  except Exception: prev_report = None
+              payload = {"as_of": L["as_of"], "event": {"name": ev.get("name"), "keywords_ko": kw_ko, "keywords_en": kw_en},
+                         "shock": shock_level(L["headline_ind"]), "key_figures": key_figures(L["headline_ind"]),
+                         "news_ko": [f"[{n['src']} {n['pub']}] {n['title']} — {n['desc']}" for n in news_ko], "news_en": [f"[{n['src']} {n['pub']}] {n['title']} — {n['desc']}" for n in news_en],
+                         "telegram": tg_rel, "intraday": intraday_path(), "portfolio": L["weights"], "previous_report": prev_report}
+              try:
+                  report = call_ai(payload, EVENT_SYSTEM, parse_event)
+              except Exception as e:
+                  L["event_status"] = f"분석 실패: {type(e).__name__} {str(e)[:120]}"; return
+              doc = {"id": eid, "slug": re.sub(r"[^a-z0-9-]", "", str(ev["slug"]).lower())[:40], "name": ev.get("name"), "created_at": existing["created_at"] if existing else NOW.isoformat(timespec="minutes"),
+                     "updated_at": NOW.isoformat(timespec="minutes"), "as_of": L["as_of"], "versions": (existing.get("versions", 1) + 1) if existing else 1,
+                     "shock": payload["shock"], "key_figures": payload["key_figures"], "intraday": payload["intraday"], "portfolio": L["weights"], "report": report,
+                     "sources": {"ko": news_ko, "en": news_en, "telegram": tg_rel}, "usage": report.get("usage", {})}
+              (EVENTS_DIR / f"{eid}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+              idx = [e for e in load_events() if e["id"] != eid]
+              idx.insert(0, {"id": eid, "slug": doc["slug"], "name": doc["name"], "title": report.get("title"), "one_liner": report.get("one_liner"), "severity": report.get("severity"),
+                             "created_at": doc["created_at"], "updated_at": doc["updated_at"], "versions": doc["versions"]})
+              EVENTS_IDX.write_text(json.dumps(idx[:60], ensure_ascii=False, indent=1), encoding="utf-8")
+              (EVENTS_DIR / "index.html").write_text(EVENT_HTML, encoding="utf-8")
+              L["event_status"] = f"{why} ({report.get('usage', {}).get('model', '')})"; L["event_id"] = eid
+          
+          def recent_events():
+              cut = NOW - timedelta(hours=EVENT_SHOW_H); out = []
+              for e in load_events():
+                  try:
+                      if datetime.fromisoformat(e["updated_at"]) >= cut: out.append(e)
+                  except Exception: pass
+              return out
+          
+          EVENT_HTML = r"""<!doctype html>
+          <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+          <title>이벤트 분석 · 시황두뇌</title><link rel="apple-touch-icon" href="../icon.png"><link rel="icon" href="../icon.png">
+          <style>
+          :root{--paper:#F4F5F2;--card:#FFFFFF;--ink:#171D1A;--mute:#6A746F;--line:#E1E5E2;--up:#C8342B;--down:#2A5CC2;--accent:#17201C;color-scheme:light}
+          @media(prefers-color-scheme:dark){:root{--paper:#111513;--card:#1A1F1C;--ink:#ECEFEA;--mute:#93A09A;--line:#2A312D;--accent:#ECEFEA;color-scheme:dark}}
+          *{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;line-height:1.6}
+          main{max-width:680px;margin:0 auto;padding:20px 18px 60px}
+          .top{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--mute);margin-bottom:14px}.top a{color:var(--ink);text-decoration:none;font-weight:700}
+          .sev{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;color:#fff;background:#8a8f8c}.sev.높음{background:var(--up)}.sev.중간{background:#B4621A}.sev.낮음{background:#2F6F4F}
+          h1{font-size:clamp(22px,6vw,30px);line-height:1.3;letter-spacing:-.02em;margin:10px 0 6px;font-weight:800}
+          .one{font-size:16px;margin:0 0 6px}.meta{font-size:13px;color:var(--mute)}
+          section{padding:20px 0;border-bottom:1px solid var(--line)}h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 12px;font-weight:600}
+          .blk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:15px}.blk .lb{font-size:12px;font-weight:700;color:var(--mute);margin-bottom:4px}
+          ol,ul{padding-left:20px;margin:0}li{margin:6px 0}
+          .tl li{list-style:none;position:relative;padding-left:14px}.tl li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+          .sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}.sc .n{font-weight:800;display:flex;justify-content:space-between}.sc .lk{font-size:12px;font-weight:700;color:var(--mute)}
+          .sc dl{margin:8px 0 0;display:grid;grid-template-columns:5em 1fr;gap:4px 8px;font-size:14px}.sc dt{color:var(--mute)}.sc dd{margin:0}
+          svg{width:100%;height:120px;display:block}.chart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0}.chart .lb{font-size:12px;color:var(--mute);display:flex;justify-content:space-between}
+          .src a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}.src li{font-size:14px}.src small{color:var(--mute)}
+          .bottom{background:var(--ink);color:var(--paper);border-radius:14px;padding:14px 16px;font-size:16px;font-weight:600;line-height:1.5}
+          .list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;color:inherit;text-decoration:none}
+          .list .t{font-weight:700}.list .m{font-size:13px;color:var(--mute)}
+          footer{font-size:12px;color:var(--mute);padding-top:18px;line-height:1.7}
+          </style></head><body><main id="app"><p style="color:var(--mute)">불러오는 중…</p></main>
+          <script>
+          const esc=s=>String(s??"").replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+          const id=new URLSearchParams(location.search).get("id");
+          function chart(name,d){const pts=d.path||[];if(pts.length<2)return"";const W=600,H=110,P=6;const ys=pts.map(p=>p.p);const lo=Math.min(...ys,0),hi=Math.max(...ys,0);const sx=i=>P+i*(W-2*P)/(pts.length-1);const sy=v=>P+(hi-v)*(H-2*P)/((hi-lo)||1);
+           const path=pts.map((p,i)=>(i?"L":"M")+sx(i).toFixed(1)+" "+sy(p.p).toFixed(1)).join(" ");const z=sy(0);const last=pts[pts.length-1];
+           return `<div class="chart"><div class="lb"><span>${esc(name)}</span><span>저점 ${d.low.t} ${d.low.p}% · 고점 ${d.high.t} ${d.high.p}% · 현재 <b style="color:${last.p<0?"var(--down)":"var(--up)"}">${last.p>0?"+":""}${last.p}%</b></span></div>
+           <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><line x1="0" x2="${W}" y1="${z}" y2="${z}" stroke="var(--line)" stroke-width="1"/><path d="${path}" fill="none" stroke="${last.p<0?"var(--down)":"var(--up)"}" stroke-width="2.2"/></svg>
+           <div class="lb"><span>${esc(pts[0].t)}</span><span>${esc(last.t)}</span></div></div>`}
+          async function main(){
+           const app=document.getElementById("app");
+           if(!id){const idx=await (await fetch("../data/events.json?t="+Date.now())).json().catch(()=>[]);
+            app.innerHTML=`<div class="top"><a href="../">← 시황두뇌</a><span>이벤트 분석 목록</span></div><h1>이벤트 심층 분석</h1><div class="list">${idx.map(e=>`<a href="?id=${encodeURIComponent(e.id)}"><div class="t"><span class="sev ${esc(e.severity)}">${esc(e.severity)}</span> ${esc(e.title||e.name)}</div><div class="m">${esc(e.one_liner||"")}</div><div class="m">${esc(e.updated_at.slice(0,16).replace("T"," "))} · ${e.versions}차 갱신</div></a>`).join("")||"<p>아직 분석된 이벤트가 없어요.</p>"}</div>`;return}
+           const d=await (await fetch(`${encodeURIComponent(id)}.json?t=`+Date.now())).json();const r=d.report||{};
+           app.innerHTML=`<div class="top"><a href="../">← 시황두뇌</a><a href="./">목록</a></div>
+           <span class="sev ${esc(r.severity)}">심각도 ${esc(r.severity)}</span><h1>${esc(r.title||d.name)}</h1><p class="one">${esc(r.one_liner||"")}</p>
+           <div class="meta">${esc(d.as_of)} · ${d.versions}차 갱신 · 충격: ${(d.shock||[]).map(esc).join(", ")||"-"}</div>
+           ${r.bottom_line?`<section><div class="bottom">${esc(r.bottom_line)}</div></section>`:""}
+           ${(r.what_happened||[]).length?`<section><h2>무슨 일이 있었나</h2><ul class="tl">${r.what_happened.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""}
+           ${Object.keys(d.intraday||{}).length?`<section><h2>당일 흐름 (시작 대비)</h2>${Object.entries(d.intraday).map(([k,v])=>chart(k,v)).join("")}</section>`:""}
+           ${r.why_it_matters?`<section><h2>왜 중요한가</h2><p>${esc(r.why_it_matters)}</p></section>`:""}
+           ${r.market_reaction?`<section><h2>시장 반응</h2><p>${esc(r.market_reaction)}</p></section>`:""}
+           ${(r.broker_takes||[]).length?`<section><h2>증권사 채널 해석</h2><ul>${r.broker_takes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""}
+           ${(r.scenarios||[]).length?`<section><h2>시나리오</h2>${r.scenarios.map(s=>`<div class="sc"><div class="n"><span>${esc(s.name)}</span><span class="lk">가능성 ${esc(s.likelihood)}</span></div><dl><dt>신호</dt><dd>${esc(s.trigger)}</dd><dt>시장</dt><dd>${esc(s.market)}</dd><dt>대응</dt><dd>${esc(s.portfolio)}</dd></dl></div>`).join("")}</section>`:""}
+           ${(r.historical_analogs||[]).length?`<section><h2>과거 유사 사례</h2><ul>${r.historical_analogs.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""}
+           ${r.portfolio_note?`<section><h2>포트폴리오 시사점</h2><div class="blk">${esc(r.portfolio_note)}</div></section>`:""}
+           ${(r.watch_next||[]).length?`<section><h2>다음 24~48시간 체크포인트</h2><ul>${r.watch_next.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""}
+           <section class="src"><h2>참고 자료</h2>${(d.sources.ko||[]).concat(d.sources.en||[]).filter(n=>n.link).length?`<ul>${(d.sources.ko||[]).concat(d.sources.en||[]).filter(n=>n.link).slice(0,20).map(n=>`<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <small>· ${esc(n.src)}</small></li>`).join("")}</ul>`:"<p>-</p>"}
+           ${(d.sources.telegram||[]).length?`<div class="blk"><div class="lb">관련 텔레그램 메시지</div>${d.sources.telegram.slice(0,8).map(t=>`<div style="font-size:13.5px;margin:6px 0;white-space:pre-line">${esc(t.length>240?t.slice(0,240)+"…":t)}</div>`).join("")}</div>`:""}</section>
+           <footer>작성 ${esc((d.usage||{}).model||"-")} · 입력에 있는 보도와 수치만 근거로 작성. 투자 권유가 아닌 참고 정보입니다.</footer>`}
+          main().catch(e=>{document.getElementById("app").innerHTML="<p>불러오지 못했어요. "+esc(e)+"</p>"});
+          </script></body></html>"""
+          
           PEND = DATA / "pending.json"
           
           def apply(L, out, reason):
               L["headline_title"] = out.get("headline", ""); L["summary"] = out.get("summary", ""); L["issues"] = out.get("issues", [])
               L["weights"] = out.get("weights", L["weights"]); L["rationale"] = out.get("rationale", {}); L["watch"] = out.get("watch", [])
               L["telegram_takeaways"] = out.get("telegram_takeaways", []) if isinstance(out.get("telegram_takeaways"), list) else []
-              for k in ("action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes"): L[k] = out.get(k)
+              for k in ("action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes", "event"): L[k] = out.get(k)
               L["usage"] = out.get("usage", {}); L["llm_reason"] = reason
           
           def key_figures(h):
@@ -600,6 +812,9 @@ jobs:
               else:
                   apply(L, rule_digest(sig), f"규칙 다이제스트 ({reason})")
               L["key_figures"] = key_figures(L["headline_ind"])
+              try: run_event(L, prev)
+              except Exception as e: L["event_status"] = f"오류 {type(e).__name__}: {str(e)[:100]}"
+              L["recent_events"] = recent_events()
               p.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
               write_readme(L); (ROOT / "docs" / "index.html").write_text(INDEX_HTML, encoding="utf-8")
               import base64; (ROOT / "docs" / "icon.png").write_bytes(base64.b64decode(ICON_B64))

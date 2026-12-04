@@ -40,6 +40,19 @@ th{font-weight:500;color:var(--mute);font-size:12.5px}.pos{color:var(--up)}.neg{
 ul{padding-left:18px;margin:0}li{margin:6px 0}
 .news a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}.news small{color:var(--mute)}
 footer{font-size:12px;color:var(--mute);padding-top:18px;line-height:1.7}
+.action{border-radius:16px;padding:16px 18px;margin:8px 0 14px;color:#fff;background:#2F6F4F}
+.action.조정{background:#B4621A}.action.주의{background:#B3261E}
+.action .k{font-size:12px;opacity:.85;letter-spacing:.06em}.action .v{font-size:clamp(19px,5.2vw,24px);font-weight:800;line-height:1.3;margin-top:2px}
+.ticker{font-size:13px;color:var(--mute);line-height:1.7;margin:6px 0 0}.ticker b{color:var(--ink);font-weight:600}
+.chip{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mute);margin-right:6px;vertical-align:middle}
+.blk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:15px}
+.blk .lb{font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.04em;margin-bottom:4px}
+.tone{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0 10px;background:var(--line)}
+.tone i{display:block;height:100%}.tone .b{background:var(--up)}.tone .n{background:#C9A227}.tone .s{background:var(--down)}
+.tl{font-size:13px;color:var(--mute);display:flex;gap:14px;margin-bottom:10px}
+.ch{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px;margin:6px 0}.ch .st{font-weight:700;white-space:nowrap}
+.ch .st.강세{color:var(--up)}.ch .st.약세{color:var(--down)}.ch .st.중립{color:#A48A1E}
+.delta{font-size:13px;font-weight:700;margin-left:6px}.delta.up{color:var(--up)}.delta.dn{color:var(--down)}
 .warn{background:#fff6d6;color:#6b5300;border-radius:10px;padding:10px 12px;font-size:13px;margin-top:12px}
 @media(prefers-color-scheme:dark){.warn{background:#3a3010;color:#f1d98a}}
 </style>
@@ -54,13 +67,25 @@ fetch("data/latest.json?t="+Date.now()).then(r=>r.json()).then(d=>{
   const imp={"긍정":"pos","부정":"neg"};
   document.getElementById("app").innerHTML=`
   <div class="top"><b>Kayla · 시황두뇌</b><span>${esc(d.as_of)}</span></div>
-  <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>
-    <h1>${esc(d.headline_title||"오늘의 시황")}</h1><p>${esc(d.summary||"")}</p>
+  ${d.action?`<div class="action ${esc(d.action_type||"유지")}"><div class="k">오늘의 결론 · ${esc(d.action_type||"유지")}</div><div class="v">${esc(d.action)}</div></div>`:""}
+  <div class="ticker">${(d.key_figures||[]).slice(0,7).map(x=>{const m=x.match(/^(\S+)\s(.*)$/);return m?`<b>${esc(m[1])}</b> ${esc(m[2])}`:esc(x)}).join(" · ")}</div>
+  <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>${d.session?`<span class="chip">${esc(d.session)}</span>`:""}
+    <h1>${esc(d.headline_title||"오늘의 시황")}</h1>
+    ${d.overnight_us?`<div class="blk"><div class="lb">🇺🇸 미국·글로벌</div>${esc(d.overnight_us)}</div>`:""}
+    ${d.korea?`<div class="blk"><div class="lb">🇰🇷 국내</div>${esc(d.korea)}</div>`:""}
+    <p>${esc(d.summary||"")}</p>
     ${d.stale_from?`<div class="warn">이번 시간 AI 해석 실패 → ${esc(d.stale_from)} 기준 해석 유지</div>`:d.ai_error?`<div class="warn">AI 해석 실패 → 규칙 요약으로 대체</div>`:""}</div>
+  ${(()=>{const b=d.broker_view||{};const bc=b.by_channel||[];if(!bc.length)return"";const n=b.bullish+b.neutral+b.bearish||1;
+    return `<section><h2>증권사 뷰 종합</h2><div class="tone"><i class="b" style="width:${b.bullish/n*100}%"></i><i class="n" style="width:${b.neutral/n*100}%"></i><i class="s" style="width:${b.bearish/n*100}%"></i></div>
+    <div class="tl"><span>🟥 강세 ${b.bullish}</span><span>🟨 중립 ${b.neutral}</span><span>🟦 약세 ${b.bearish}</span></div>
+    ${b.consensus?`<div class="blk"><div class="lb">공통 시각</div>${esc(b.consensus)}</div>`:""}${b.divergence?`<div class="blk"><div class="lb">갈리는 지점</div>${esc(b.divergence)}</div>`:""}
+    ${bc.map(c=>`<div class="ch"><span class="st ${esc(c.stance)}">${esc(c.stance)}</span><span><b>${esc(c.channel)}</b> — ${esc(c.point)}</span></div>`).join("")}</section>`})()}
+  <section><h2>포트폴리오</h2>
+    ${(d.weight_changes||[]).length?`<div class="blk"><div class="lb">이번 변화 · 직전 ${esc(d.prev_as_of||"-")} 대비</div>${d.weight_changes.map(c=>`<div style="margin:4px 0"><b>${esc(c.asset)}</b> ${c.from}% → <b>${c.to}%</b><span class="delta ${c.to>c.from?"up":"dn"}">${c.to>c.from?"+":""}${c.to-c.from}p</span><div class="d" style="color:var(--mute);font-size:13.5px">${esc(c.why||"")}</div></div>`).join("")}</div>`:`<div class="blk" style="color:var(--mute)">직전(${esc(d.prev_as_of||"-")}) 대비 비중 변화 없음</div>`}
+    <div class="w">${Object.entries(W).map(([k,v])=>`<div class="wrow"><span class="n">${esc(k)}</span><span class="p">${v}%</span><span class="bar"><i style="width:${v/max*100}%"></i></span>${R[k]?`<span class="why">${esc(R[k])}</span>`:""}</div>`).join("")}</div></section>
   ${(d.issues||[]).length?`<section><h2>핵심 이슈</h2><div class="cards">${d.issues.map(i=>`<div class="card ${imp[i.impact]||"mix"}"><div class="t">${esc(i.title)}</div><div class="d">${esc(i.detail)}</div></div>`).join("")}</div></section>`:""}
-  <section><h2>포트폴리오와 그 이유</h2><div class="w">${Object.entries(W).map(([k,v])=>`<div class="wrow"><span class="n">${esc(k)}</span><span class="p">${v}%</span><span class="bar"><i style="width:${v/max*100}%"></i></span>${R[k]?`<span class="why">${esc(R[k])}</span>`:""}</div>`).join("")}</div></section>
   ${(d.watch||[]).length?`<section><h2>앞으로 지켜볼 것</h2><ul>${d.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
-  ${(d.telegram_takeaways||[]).length?`<section><h2>텔레그램에서 포착된 포인트 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 검증되지 않은 정보</small></h2><ul>${d.telegram_takeaways.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
+  ${(d.telegram_takeaways||[]).length?`<section><h2>증권사 채널에서만 포착된 포인트 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 검증되지 않은 정보</small></h2><ul>${d.telegram_takeaways.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
   <section><h2>주요 지표</h2><table><tr><th>지표</th><th>현재</th><th>1일</th><th>5일</th><th>20일</th></tr>${Object.entries(h).map(([k,x])=>`<tr><td>${esc(k)}</td><td>${x.last??"-"}</td><td class="${c(x.d1)}">${f(x.d1)}</td><td class="${c(x.d5)}">${f(x.d5)}</td><td class="${c(x.d20)}">${f(x.d20)}</td></tr>`).join("")}</table>
     <p style="font-size:13px;color:var(--mute);margin:12px 0 0">규칙 신호: ${(d.reasons||[]).map(esc).join(" · ")}</p></section>
   ${(d.telegram||[]).length?`<section class="news"><h2>텔레그램 최근 메시지 ${d.telegram.length}건</h2><div class="cards">${d.telegram.slice(0,20).map(t=>`<div class="card"><div class="d" style="font-size:12.5px;margin-bottom:4px">${esc(t.src)} · ${esc(t.time)}</div><div style="font-size:14.5px;white-space:pre-line">${esc(t.text.length>220?t.text.slice(0,220)+"…":t.text)}</div><div style="margin-top:6px;font-size:12.5px"><a href="${esc(t.link)}" target="_blank" rel="noopener">원문 보기 ↗</a></div></div>`).join("")}</div></section>`:""}

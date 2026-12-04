@@ -1,0 +1,711 @@
+{
+ "id": "2026-12-04-openai-revenue-slowdown",
+ "slug": "openai-revenue-slowdown",
+ "name": "오픈AI 매출 성장 둔화 보도 및 국내 증시 급락",
+ "created_at": "2026-12-04T17:30+09:00",
+ "updated_at": "2026-12-04T17:30+09:00",
+ "as_of": "2026-12-04 17:30 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.01%",
+  "KOSDAQ -5.92%",
+  "VIX 21.49 (+16.4%)"
+ ],
+ "key_figures": [
+  "코스피 5,242 (-5.01%)",
+  "코스닥 711.39 (-5.92%)",
+  "원달러 1,323원 (-0.16%)",
+  "S&P500 7,406 (+0.06%)",
+  "나스닥 24,773 (+0.34%)",
+  "VIX 21.49",
+  "미10년물 5.08%",
+  "WTI 83.34$ (-1.21%)",
+  "금ETF 342.82 (+2.21%)",
+  "KODEX반도체 92,610 (-6.68%)",
+  "KODEX2차전지 12,185 (-5.32%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.43
+    },
+    {
+     "t": "09:30",
+     "p": 1.02
+    },
+    {
+     "t": "09:45",
+     "p": 0.97
+    },
+    {
+     "t": "10:00",
+     "p": 1.03
+    },
+    {
+     "t": "10:15",
+     "p": 1.04
+    },
+    {
+     "t": "10:30",
+     "p": 0.8
+    },
+    {
+     "t": "10:45",
+     "p": 1.09
+    },
+    {
+     "t": "11:00",
+     "p": 0.14
+    },
+    {
+     "t": "11:15",
+     "p": -0.74
+    },
+    {
+     "t": "11:30",
+     "p": -1.91
+    },
+    {
+     "t": "11:45",
+     "p": -3.11
+    },
+    {
+     "t": "12:00",
+     "p": -3.11
+    },
+    {
+     "t": "12:15",
+     "p": -3.62
+    },
+    {
+     "t": "12:30",
+     "p": -3.89
+    },
+    {
+     "t": "12:45",
+     "p": -4.34
+    },
+    {
+     "t": "13:00",
+     "p": -4.73
+    },
+    {
+     "t": "13:15",
+     "p": -4.02
+    },
+    {
+     "t": "13:30",
+     "p": -4.11
+    },
+    {
+     "t": "13:45",
+     "p": -4.82
+    },
+    {
+     "t": "14:00",
+     "p": -5.47
+    },
+    {
+     "t": "14:15",
+     "p": -5.91
+    },
+    {
+     "t": "14:30",
+     "p": -6.13
+    },
+    {
+     "t": "14:45",
+     "p": -6.65
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -6.65
+   },
+   "high": {
+    "t": "10:45",
+    "p": 1.09
+   },
+   "last": {
+    "t": "14:45",
+    "p": -6.65
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.42
+    },
+    {
+     "t": "09:30",
+     "p": 0.39
+    },
+    {
+     "t": "09:45",
+     "p": 0.54
+    },
+    {
+     "t": "10:00",
+     "p": 0.45
+    },
+    {
+     "t": "10:15",
+     "p": 0.43
+    },
+    {
+     "t": "10:30",
+     "p": 0.18
+    },
+    {
+     "t": "10:45",
+     "p": 0.88
+    },
+    {
+     "t": "11:00",
+     "p": 0.14
+    },
+    {
+     "t": "11:15",
+     "p": -0.67
+    },
+    {
+     "t": "11:30",
+     "p": -1.64
+    },
+    {
+     "t": "11:45",
+     "p": -2.45
+    },
+    {
+     "t": "12:00",
+     "p": -2.29
+    },
+    {
+     "t": "12:15",
+     "p": -2.46
+    },
+    {
+     "t": "12:30",
+     "p": -2.63
+    },
+    {
+     "t": "12:45",
+     "p": -3.24
+    },
+    {
+     "t": "13:00",
+     "p": -3.44
+    },
+    {
+     "t": "13:15",
+     "p": -2.85
+    },
+    {
+     "t": "13:30",
+     "p": -3.29
+    },
+    {
+     "t": "13:45",
+     "p": -3.73
+    },
+    {
+     "t": "14:00",
+     "p": -4.11
+    },
+    {
+     "t": "14:15",
+     "p": -4.52
+    },
+    {
+     "t": "14:30",
+     "p": -4.95
+    },
+    {
+     "t": "14:45",
+     "p": -5.5
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -5.5
+   },
+   "high": {
+    "t": "10:45",
+    "p": 0.88
+   },
+   "last": {
+    "t": "14:45",
+    "p": -5.5
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "21:45",
+     "p": 0.0
+    },
+    {
+     "t": "23:00",
+     "p": 0.88
+    },
+    {
+     "t": "00:15",
+     "p": 1.71
+    },
+    {
+     "t": "01:30",
+     "p": 2.43
+    },
+    {
+     "t": "02:45",
+     "p": 2.41
+    },
+    {
+     "t": "04:00",
+     "p": 1.95
+    },
+    {
+     "t": "05:15",
+     "p": 2.1
+    },
+    {
+     "t": "06:30",
+     "p": 2.24
+    },
+    {
+     "t": "08:45",
+     "p": 2.03
+    },
+    {
+     "t": "10:00",
+     "p": 2.35
+    },
+    {
+     "t": "11:15",
+     "p": 1.28
+    },
+    {
+     "t": "12:30",
+     "p": 0.32
+    },
+    {
+     "t": "14:45",
+     "p": -0.46
+    },
+    {
+     "t": "16:00",
+     "p": -0.07
+    },
+    {
+     "t": "17:15",
+     "p": -0.18
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -0.46
+   },
+   "high": {
+    "t": "02:30",
+    "p": 2.5
+   },
+   "last": {
+    "t": "17:15",
+    "p": -0.18
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "21:45",
+     "p": 0.0
+    },
+    {
+     "t": "23:00",
+     "p": 0.52
+    },
+    {
+     "t": "00:15",
+     "p": 0.84
+    },
+    {
+     "t": "01:30",
+     "p": 1.27
+    },
+    {
+     "t": "02:45",
+     "p": 1.3
+    },
+    {
+     "t": "04:00",
+     "p": 1.11
+    },
+    {
+     "t": "05:15",
+     "p": 1.13
+    },
+    {
+     "t": "06:30",
+     "p": 1.23
+    },
+    {
+     "t": "08:45",
+     "p": 1.06
+    },
+    {
+     "t": "10:00",
+     "p": 1.17
+    },
+    {
+     "t": "11:15",
+     "p": 0.78
+    },
+    {
+     "t": "12:30",
+     "p": 0.27
+    },
+    {
+     "t": "14:45",
+     "p": -0.1
+    },
+    {
+     "t": "16:00",
+     "p": 0.18
+    },
+    {
+     "t": "17:15",
+     "p": 0.07
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -0.1
+   },
+   "high": {
+    "t": "02:30",
+    "p": 1.35
+   },
+   "last": {
+    "t": "17:15",
+    "p": 0.07
+   }
+  }
+ },
+ "portfolio": {
+  "KODEX 200": 15,
+  "KODEX 코스닥150": 3,
+  "S&P 500": 25,
+  "NASDAQ": 8,
+  "채권": 15,
+  "금": 12,
+  "현금": 22
+ },
+ "report": {
+  "title": "오픈AI 매출 성장 둔화 쇼크 및 국내 증시 급락 분석",
+  "one_liner": "오픈AI 매출 정체 보도에 따른 AI 투자 심리 위축으로 국내 증시 매도 사이드카 발동",
+  "severity": "높음",
+  "what_happened": [
+   "02:00(현지시간) WSJ, 오픈AI의 4분기 매출이 내부 목표치를 20% 하회하고 2개월간 정체 상태라고 보도",
+   "09:00~10:45 국내 증시 상승 출발했으나, 보도 확산 이후 11:00경부터 급락 전환",
+   "12:00~14:00 외국인 매도세 확대 및 나스닥 선물 하락 연동으로 낙폭 심화",
+   "14:45경 코스피·코스닥 매도 사이드카 발동",
+   "장 마감 기준 코스피 -5.01%, 코스닥 -5.92% 기록"
+  ],
+  "why_it_matters": "AI 산업의 대장주 격인 오픈AI의 매출 정체는 그간 AI 인프라 투자에 대한 정당성을 흔드는 사건입니다. 특히 올해 현금 소진 규모가 기존 250억 달러에서 450억 달러로 확대될 것이라는 전망이 더해지며, AI 수익성 모델에 대한 근본적인 의구심이 확산되었습니다. 이는 AI 관련주 전반의 밸류에이션 재평가(Re-rating) 압력으로 작용하여 글로벌 자산 가격의 변동성을 키우는 메커니즘으로 작동합니다.",
+  "market_reaction": "코스피는 11시 이후 급격히 꺾이며 -5.01% 하락했고, 코스닥은 -5.92% 급락했습니다. 반도체 대형주인 SK하이닉스(-6.28%), 삼성전자(-6.07%)가 지수 하락을 주도했습니다. 반면 위험자산 회피 심리로 국고채 시장은 강세(금리 하락)로 전환되었으며, VIX 지수는 21.49로 16.4% 급등했습니다.",
+  "broker_takes": [
+   "한화투자증권: 오픈AI 매출 둔화가 나스닥 선물 하락을 유발했고, 젠슨 황 청문회 이후 정치적 불확실성과 맞물려 투심이 급격히 악화됨",
+   "미래에셋증권: 앤트로픽과의 경쟁 심화 및 현금 소진 가속화가 AI 산업 수익성 우려를 재점화함",
+   "대신증권: AI 반등의 불씨에 찬물을 끼얹은 격으로, 외국인 수급이 매도로 급격히 전환됨"
+  ],
+  "scenarios": [
+   {
+    "name": "AI 수익성 우려 장기화",
+    "likelihood": "중간",
+    "trigger": "오픈AI 및 빅테크의 추가적인 매출 가이던스 하향",
+    "market": "기술주 중심의 추가 조정 및 변동성 확대",
+    "portfolio": "현금 비중 확대 및 방어주(통신, 음식료) 비중 유지"
+   },
+   {
+    "name": "일시적 과잉 반응",
+    "likelihood": "중간",
+    "trigger": "빅테크 기업들의 견조한 차기 실적 발표",
+    "market": "기술주 저가 매수세 유입 및 지수 반등",
+    "portfolio": "낙폭 과대 반도체 및 AI 관련주 분할 매수 고려"
+   }
+  ],
+  "historical_analogs": [
+   "2024년 초 AI 거품론 제기 당시의 기술주 일시 조정",
+   "과거 빅테크 실적 가이던스 미달 시 발생했던 단기 급락장"
+  ],
+  "watch_next": [
+   "미국 고용보고서 발표 결과",
+   "오픈AI 및 주요 AI 기업들의 추가 공식 입장",
+   "외국인 투자자의 순매도 지속 여부",
+   "코스피 5,200선 지지력 테스트",
+   "나스닥 선물 지수의 방향성"
+  ],
+  "portfolio_note": "현재 포트폴리오 내 반도체 및 AI 관련 비중이 높다면 변동성 확대에 대비한 리스크 관리가 필요합니다. 현금 비중 22%를 활용해 시장 안정화 시점까지 관망하거나, 채권 및 금 비중을 통해 포트폴리오 방어력을 유지하는 전략이 유효합니다.",
+  "bottom_line": "오픈AI발 매출 쇼크는 AI 산업의 수익성 의구심을 자극하며 시장의 단기 급락을 초래했습니다. 당분간 AI 관련주의 변동성이 클 것으로 예상되므로 무리한 추격 매수보다는 시장의 방향성 확인이 우선입니다.",
+  "key_sources": [
+   "WSJ: OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+   "Bloomberg: OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+   "연합인포맥스: 코스피 1% 넘게 급락 전환…나스닥 선물도 음전",
+   "한국경제: '암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다"
+  ],
+  "usage": {
+   "in": 8040,
+   "out": 1274,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합) - 연합뉴스",
+    "desc": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrOU9vVXJkbVBDNWRiRUZQek1zX2Q0dVdYOUE0ZjJWaVQ2QWg1bEprVkxaRm51X0lsWTM0SWp5dlVVUXBzVTl6YVhDd01zWjBfV2V4aC1VWm82NFXSAWBBVV95cUxQU1pCZkR4TEJfT1VMV3NnQ1JodjdKWHpncmpWdkpscTFSSVNsdjJiQjBtNDJZNnpVWk5zSXFrU0xYUlhySURGdE1JMTdDUXRVTXd5U1lZSDh4Q2RTelY2OFk?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:25"
+   },
+   {
+    "title": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보) - 연합인포맥스",
+    "desc": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보) 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
+    "pub": "Fri, 04 Dec 2026 03:00"
+   },
+   {
+    "title": "[마켓뷰] ‘오픈AI 쇼크‘에 사이드카 발동… 코스피, 5200선에 털썩 - Chosunbiz",
+    "desc": "[마켓뷰] ‘오픈AI 쇼크‘에 사이드카 발동… 코스피, 5200선에 털썩 Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3JUbmc5cjF4OUJWSGhnTm9sdzNiZXA2U0tjV05leWxtRzM3OTQ4RFM4alRqQ2dQVTNaMWZiT2Y4clh5bG9DMXNkLTFyS0cxd3BSYjhJUjY1c3dSYkZxc3pwdElwMTRzeWxvMVdFVjR1VlhGUlgwaTR1dmYwakJqdHVsOEVCRDg20gGcAUFVX3lxTE96bUE1X2lOak95M1dXb1NSX01MMGZvZkFucEJtVnJMMVZfbHg1RC1NbGpDLXBKNFRQaEdHcXlVb1NDMEo2UkNXbmh2X2V3dTBoTlZkdWktdXhaTmJIY0toczZTc3JXVU5zdjJwd0lqU2QyVFV3amx4ZWpHSGFVd0hqWlllU1gwN2NLR3R4eVMyOTd1dlNSak9YWGszTQ?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:12"
+   },
+   {
+    "title": "코스피, 오픈AI 쇼크에 5% 급락…7일만에 하락 - 연합뉴스TV",
+    "desc": "코스피, 오픈AI 쇼크에 5% 급락…7일만에 하락 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2OVJ6QXlCbnJ4OXhlNnE4M0lZZVNvS2N0anB0Z1hQenpGTlotODNHajFZRkN5czNCT2NHSXZIc1RUQUVrUTQ0V095NW5HeHV2UlV3Y2RIYjBla1BXZUdQWDZleU5xWFE?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:37"
+   },
+   {
+    "title": "코스피, 7거래일만에 상승세 꺾여...5% 급락 마감 - YTN",
+    "desc": "코스피, 7거래일만에 상승세 꺾여...5% 급락 마감 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DTk0wb3MyamN6TjkxRmN6NHJWZUVONjhoOXFieXdjV0F0TnNOQUxJdmNQMUIwZ1VqcWRmeVdaNnNoNnYyUUFBVGMzV1lEbmQyUkNybjNvX05ONEVfdFE?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:17"
+   },
+   {
+    "title": "오픈AI발 충격에 국내 증시 급락⋯코스피·코스닥 매도 사이드카 발동 - 경북신문",
+    "desc": "오픈AI발 충격에 국내 증시 급락⋯코스피·코스닥 매도 사이드카 발동 경북신문",
+    "src": "경북신문",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlS0kxaGpGNlB0RVpWWGhUZXJQaHVxdC1rZU9OaWNjUnBpUjBqaXlxS2lYVk1RWlhnTTg3UTY5SHF5VEpkNE40TGwtZk1uUzBna2dzQ3BsWVk?oc=5",
+    "pub": "Fri, 04 Dec 2026 06:32"
+   },
+   {
+    "title": "'오픈AI 매출 정체' 소식에 코스피 5% 급락…외국인 '팔자' 전환 - 비즈워치",
+    "desc": "'오픈AI 매출 정체' 소식에 코스피 5% 급락…외국인 '팔자' 전환 비즈워치",
+    "src": "비즈워치",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyVjQwWXlkNDVQdjhYS25qZmJJWU9kSVhUa2JNYUFFNWh4ZHdKZlV0UGo1S2pJUnhuZXVyNk5NWWk4SlNxem0tLUs4RHU3ekgwYzhNdXFpWkhnZzh1UUZWazFlRHk0a2hlMFE?oc=5",
+    "pub": "Fri, 04 Dec 2026 06:54"
+   },
+   {
+    "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카 - 한겨레",
+    "desc": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카 한겨레",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
+    "pub": "Fri, 04 Dec 2026 06:11"
+   },
+   {
+    "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회 - AI타임스",
+    "desc": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회 AI타임스",
+    "src": "AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4ak5Ndmlrd2VqV0Zmc0g2ak95M2JyS0Z0R0o1QXFzWFBybTV1ZGY1TDRkU25Ra1ZtSC1zVWRmQW8xTWtPQVo4N0dJQlV4SnROckdUWXBJdjNjeVFyS3JYUTFXUHZBMTJEcnc?oc=5",
+    "pub": "Fri, 04 Dec 2026 06:41"
+   },
+   {
+    "title": "'암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다 - 한국경제",
+    "desc": "'암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SVFRSG1ZOGZmYlBnZ3E4TjRkX3dKakZyTnU4NVpHcDV2Y1RrYmxBdFdkaW5EN0FDbmRJeU5GczJMZ0tjRDdMOHotUjlIS3B4dk5Ta0pJN1hxZw?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:56"
+   },
+   {
+    "title": "코스닥 이어 코스피도 매도 사이드카…오픈AI발 AI 투자 우려 확산 - 뉴스핌",
+    "desc": "코스닥 이어 코스피도 매도 사이드카…오픈AI발 AI 투자 우려 확산 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEdVh1WmJKUGpZcTJtSEhUMTNkUWdnSGVCaXB4anZZSEhUdG9sWUZYOTdLSE9JdmVxNlFGdV9LWjRIRFRfdEwzcmliM0xvWW1uVmdsaFZTTkdYVEJR?oc=5",
+    "pub": "Fri, 04 Dec 2026 06:11"
+   },
+   {
+    "title": "\"오픈 AI 성장 정체\" 보도‥약세로 돌아서 - MBC 뉴스",
+    "desc": "\"오픈 AI 성장 정체\" 보도‥약세로 돌아서 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5dks3Q2tETHVwRXFrcU9QaGFCLXV3RTJwWWJtRTRGME0zOWVZQVd3aXQzSGFGczVueW1KVXZJNXk3d2YzXzhXRGQ2clhSbmFaWFpVOWFBOFBianZlWFN0TTJpcHdBaEJoanBqVWhackh5eGJqbng4X9IBeEFVX3lxTE9kNVlpNlYzT3hHUG13WEpVVVFUaXpycGxidENFM0dzdFhRcGcyWU1sX1Fra3NyamVZa09tLXVXSHFBUndyZ1pYNmZ5aXJsT0J2a0pIZk9pVWRWa1hJRnhfNUFFTmpaYmpGS2NBX1RRRkQwOFg1TUZ6TQ?oc=5",
+    "pub": "Fri, 04 Dec 2026 08:04"
+   },
+   {
+    "title": "오픈AI 쇼크에 코스피 급락…넉 달 만에 최대 출렁임 [마감시황] - 에너지경제신문",
+    "desc": "오픈AI 쇼크에 코스피 급락…넉 달 만에 최대 출렁임 [마감시황] 에너지경제신문",
+    "src": "에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14MzhmVnBLbTMxYm1rUVN5MGw2WWJ1NXVaVEd4czdnZzZreEtpaUQ4Q0plZC1pSjhBZ1dic0FmR1RoU2tabkpXOEZCdTBZYjJXTTd6cmpwdE1zUnZWU1JydXI1TQ?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:26"
+   },
+   {
+    "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락 - 연합뉴스TV",
+    "desc": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fOW9WS041Rm42TkZVcHdUdC1oQkF3REIyRENRQVpkd21fVXpTQm91eXhTYndmcGcwVDUwbzhQM1VXRVBDNV9odmhFeW1jN1lGOGtBYmJveGJQOTMwa1g0R3Zjb0YydTQ?oc=5",
+    "pub": "Fri, 04 Dec 2026 05:44"
+   },
+   {
+    "title": "코스피, 5천7백선 앞두고 4%대 급락...코스닥, 매도사이드카 - YTN",
+    "desc": "코스피, 5천7백선 앞두고 4%대 급락...코스닥, 매도사이드카 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wVEpjRWx2MXRQUEQtUWUtNnhhWEhFbTdCNnZmX1FIaXUyNjlpdkZITnBoX1pSYjB0d3lrU2xIaW5ybldlR0lPdXlnTW9fMUQ1OGNJVGZKT0FEazBoWEE?oc=5",
+    "pub": "Fri, 04 Dec 2026 05:40"
+   }
+  ],
+  "en": [
+   {
+    "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
+    "desc": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+    "pub": "Fri, 04 Dec 2026 01:58"
+   },
+   {
+    "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters",
+    "desc": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:08"
+   },
+   {
+    "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com",
+    "desc": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+    "pub": "Fri, 04 Dec 2026 08:04"
+   },
+   {
+    "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion - The New York Times",
+    "desc": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN25PZGI1RmpkOURkRDlMc1Q4ejN1bnRIUTFzbHRoOW1aTWt0OER5UHlIUkl6V2FIeUhtcDdQNDM1bHJDc0dWUEFwTk1Fd25qNG80azR5YnpzZ01RalJkVHZNSlZ5ZnpfakFmOUUyZjYyb09UQTVrQ0poYTMyMmQ4Q2tib2ZzZGVUc3d2WA?oc=5",
+    "pub": "Fri, 04 Dec 2026 02:14"
+   },
+   {
+    "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears - Investor's Business Daily",
+    "desc": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears Investor's Business Daily",
+    "src": "Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+    "pub": "Fri, 04 Dec 2026 04:04"
+   },
+   {
+    "title": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors - Axios",
+    "desc": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors Axios",
+    "src": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wNTgzdml6YWZRcW92NzgyVXRyTlpFTXp1UHJSVFBkd1NKX3FfZHVSSF9pVTBVZEExa2YtdTZiSEtEYk1sdmRMZjhBYm1GWFZKMGFfdjlPTkhMdTlGcG1fd21BZ1ozdw?oc=5",
+    "pub": "Fri, 04 Dec 2026 02:52"
+   },
+   {
+    "title": "OpenAI falls short of Q4 revenue targets amid GPT-6.2 slowdown- WSJ - Investing.com",
+    "desc": "OpenAI falls short of Q4 revenue targets amid GPT-6.2 slowdown- WSJ Investing.com",
+    "src": "Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelgySXJMVnBseEFxenU2VGg2Q3dUNmdiN3JNRDdxWTBFeFR1dFBUVFRONFJVeXhDcWF4RlBpc3NwMVI3MHBhc2NMenFzTWY5OU9qRV80UU42NWEtOEJGUmFRVW1RQXlTNXdCS1BDU0JrY0RaZTl5d2l1ZkJKTE93aDV0VzMyRlZvek9DMlpfU1hIbjU0U1Vwb3ZsdWRfWDRyXzA5WGY4Yl8wVTJUckM0WVR0aE5QT3RZZGNfUHB3?oc=5",
+    "pub": "Fri, 04 Dec 2026 02:48"
+   },
+   {
+    "title": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears - Yahoo Finance",
+    "desc": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUhxdE5kaTRCVlJYWi00Tzl4Z2NPaFNvQXJHempydWdRc1dUSmR4bEVxblRwTVpKd2taTi1TVWFUNDNvWVlNWmpEdWE5di1qUVR6ZlRBS0tfbGxteUk5N3FNZWNMZldFT0hHbndfOV9vRzlzWjBibXZOLU8xTDd6UW16YWozaG5uSUxINDZzLXh4dVBFUFNpa1d5WUdxQQ?oc=5",
+    "pub": "Fri, 04 Dec 2026 04:46"
+   },
+   {
+    "title": "OpenAI trails fourth-quarter targets with $50B annualized revenue - Crypto Briefing",
+    "desc": "OpenAI trails fourth-quarter targets with $50B annualized revenue Crypto Briefing",
+    "src": "Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMW8zVEFiTWZiYXYwU1hpVjVtVC1idngtNVY1Qk1jV2hLbDRFQUE0M3JDMG4tbGVtamNpX2l1MDZLeUo0MzlUcXo5X3o1MXpkQjBIR1MtNDQyQUJxT3E2d2pvUjBFQncwY0xkX2YxNWhJUQ?oc=5",
+    "pub": "Fri, 04 Dec 2026 02:04"
+   },
+   {
+    "title": "OpenAI Misses Revenue Target by 20%, A.I. Stocks Slide - www.trendingtopics.eu",
+    "desc": "OpenAI Misses Revenue Target by 20%, A.I. Stocks Slide www.trendingtopics.eu",
+    "src": "www.trendingtopics.eu",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ycV9NSDJvOXE5ZkFnVXBpVndnamxNRW5MR3RqTzVzZVJsTjBHaWN4S1FiRjNfS05BRUxXVW55THQ2aEVSbkxtZ1V4TUl3MlJGQktuMzJkZDlTVkQ2QjQ1MENrVVFLcGs3SVN2ekFWcVVPRm1TZmhDcQ?oc=5",
+    "pub": "Fri, 04 Dec 2026 08:12"
+   },
+   {
+    "title": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upg",
+    "desc": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in response to the accelerating capabil",
+    "src": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHdHdnh6SG5hTG50T1h3ZlhSeW82WmN4NHEwOGdRQk1ybWF1bWhUQnlNS0JBY19aWDVWWVVWenAwT0w3WHNjOGN1Mm5XZjVwQXcwZEd4ZFdydkM0QXB2RjNobXBMZ09nYzROal9CTEw4ejZBMkYtWGlURVI2NWhWYW9BYTlBaU9ZUzNxSEFxR0xucHdic2pfWjgwQXVFY1NhZnFvMVA4bEpyQ0NycUJ5dGQ5bllUeGJ5X2lJWDA5bWZrMlVaYk1RLUVXUnlwZ1Zpc1Z3?oc=5",
+    "pub": "Fri, 04 Dec 2026 06:54"
+   },
+   {
+    "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry - Bloomberg.com",
+    "desc": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5",
+    "pub": "Fri, 04 Dec 2026 03:55"
+   },
+   {
+    "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance",
+    "desc": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
+    "pub": "Fri, 04 Dec 2026 06:10"
+   },
+   {
+    "title": "Tech Futures Tumble On OpenAI News After Anthropic Breakout - Investor's Business Daily",
+    "desc": "Tech Futures Tumble On OpenAI News After Anthropic Breakout Investor's Business Daily",
+    "src": "Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1djc1N2anpXOG1JNWRRbUdWYzBMU2RwVjloRTA2VDZKSldEeFVVblVOVTZyS1hfS2xoelk4QjZsRGg3S3NOVnFRc1lRdS1WcWtkZHFaaGc3QlFYZjczYUV2MHNxbUt0OHZDa2lUQmx5ak9yUEp1TEFEanNhVkRRSk9WSkZXcFJaWV9pX1VQdjQxUWZMX0wtcDRSeGxKcnJGZExJUkVxbE9aOXU5aHJuNFZaaU4xcXM5UWYtV3JyMVpPWU4yeUtRWDhjZ18zQV9WdFg0R3RjSElhbzhi?oc=5",
+    "pub": "Fri, 04 Dec 2026 04:08"
+   },
+   {
+    "title": "Nasdaq futures slide on report OpenAI to miss internal revenue targets - CNBC",
+    "desc": "Nasdaq futures slide on report OpenAI to miss internal revenue targets CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHQ0dHY0NjlrUlVUYUk0RDBuYUE5VmdoNHVVRWd3eGY5YWdYYUZTdXFFeE12YjVjcS16YmtzZUhnM3JsZ3hmWVNSMEk5LUJST21zY1pxTTlVam9oeEkyeFpGWV8xeU5TQm45T0kwdzlCUDBZb0tidGRlcVl4cVVfNFdMZ1h1ZEpsUU5PajNxRVh6OE02NElkYnYzRVB6QlhzWkV1THFQSkh4REV4dXBpdDJOdw?oc=5",
+    "pub": "Fri, 04 Dec 2026 07:44"
+   }
+  ],
+  "telegram": [
+   "[글로벌마켓인사이트 12-04 16:58] 한국 마켓 클로징(12월 4일)\n \n오픈AI발 '검은 금요일'\n \n# 국내 마감\n▶️ Summary\n· 코스피 5,241.55(-5.01%), 코스닥 711.39(-5.92%)\n· 오픈AI 성장 둔화 우려에 외국인 매도 압력 확대, 코스피 매도 사이드카 발동하며 5% 하락 마감\n· 달러-원 환율 1,320원대, 장중 1,310원대까지 연일 연저점 갱신\n· 골드만, 고객 투자자 설문에서 연준 최종 금리 수준 4.5% 이하 응답 비율 86% \n· 트렌드포스, 삼성전자 3분기 글로벌 낸드 매출 점유율 …",
+   "[한화 투자전략 12-04 15:43] ★ 주식 마감 시황 (12/4)\n- KOSPI 5,241.55pt -5.01%\n  KOSDAQ 711.39pt -5.92%\n- 국내 증시는 외국인 순매도 확대되며 급락 마감. 오픈AI의 매출 성장 둔화 보도에 나스닥 선물 하락. 이에 연동되며 코스피, 코스닥 매도 사이드카 발동. 젠슨 황 CEO 청문회 이후 정치적 불확실성이 재차 확대된 점도 시장 약세에 영향. SK하이닉스(-6.28%), 삼성전자(-6.07%) 등 반도체 대형주 큰 폭으로 하락. 엑스게이트(+22.6%) 등 양자보안 테마는 강세…",
+   "[한화 투자전략 12-04 15:43] ★ 채권 마감 시황 (12/4)\n- 국고채 3년물 3.742% -2.3bp\n  국고채 10년물 3.932% -2.5bp\n- 국고채 시장은 증시 급락을 반영하며 강세 마감. 오픈AI의 매출 성장세 둔화로 관련 우려 더해지며 국내 증시는 매도 사이드카 발동. 이에 위험자산 회피 심리 부각되며 약세로 출발했던 국고채 시장은 강세 전환. 한편 인도중앙은행(RBI)은 기준금리를 6.00%로 50bp 인상",
+   "[대신 전략 12-04 14:41] [장 중 시황] AI 반등의 불씨에 찬물을 끼얹은 OpenAI [FICC리서치부 전략/시황: 이경민]\n- 국내 증시 수익률(14시 35분): KOSPI -4.52% 하락 / 5,268.86pt\n (KOSDAQ: -5.52% 하락 / 714.38pt, KOSPI200: -4.74% 하락 / 817.1pt)\n- 원/달러 환율 1318.5원 (-1.1원, 종가대비)\n- 업종 Top3: 통신(+0.55%), 음식료·담배(+0.45%), 섬유·의류(+0.17%)\n- 업종 Bottom3: 기계·장비(-7.3…",
+   "[미래에셋 시황(서상영) 12-04 13:14] 12/04 한국등 아시아 시장 하락 요인\n한국을 비롯해 아시아 시장, 그리고 미국 지수 선물이 상승 출발했지만, WSJ가 OpenAI의 매출 성장 둔화 소식을 보도하자 하락 전환. OpenAI의 11월 말 연환산 매출은 500억 달러로 내부 목표치를 약 20% 하회했으며, 9월 말 이후 2개월간 정체된 것으로 알려짐. 특히 앤트로픽과의 경쟁 심화 등으로 매출 성장이 둔화된 가운데 올해 현금 소진 규모도 기존 250억 달러에서 450억 달러로 확대될 것으로 알려지자 AI 산업의 수익성과 자금조달에 …",
+   "[글로벌마켓인사이트 12-04 12:04] 코스피·코스닥 '음전'\nNXT 시장에서 약 4천억원 넘게 순매도했던 외국인은 정규장(KRX)에서 최대 7천억원 순매수하며 순 3천억원 순매수 우위를 보이며 코스피 상승을 견인.\n그러나 방금 WSJ에서 \"OpenAI가 매출 목표를 달성하지 못했다\"는 보도를 한 이후, S&P500 및 나스닥100 선물 지수가 하락 전환하고 변동성(VIX) 선물 지수가 급등함.\n또한 국채 선물 가격도 상승(금리 하락)하며 안전자산 선호 현상이 두드러짐.\n* WSJ 기사 내용 요약\n📉 OpenAI 매출 성장세 둔화: 2…",
+   "[미래에셋 ETF(윤재홍) 12-04 09:54] [주간 글로벌/한국 ETF 시장 동향] 반도체 중심 반등, 자금은 이탈(2026.11.30~12.3)∥미래에셋증권 윤재홍\n▼[주간 시장 동향] \nhttps://han.gl/Qk7uc\n[수익률&이슈 ETF] \n- 전반: 미국 증시는 전주 급락 이후 반도체 저가 매수로 반등. 10년물 금리 5% 돌파, 대중 반도체 수출 규제 우려에도 AI 데이터센터용 메모리 공급 부족 장기화 전망이 반도체 반등을 견인\n- 수익률: 반도체 강세에 나스닥 100(QQQ US)은 +3.3% 상승하며 미국 대형주(VOO U…",
+   "[유안타 투자전략 12-04 08:54] [주간:知] 베어마켓 랠리일까? 산타 랠리일까? (12월 2주)\n🧿유안타 [시황 이재원 (02-3770-5719)]\n■[Summary]\n-주간(11/27~12/3) KOSPI와 KOSDAQ은 각각 17.1%, 15.3% 급등했습니다. KOSPI는 11월 25일 4,698pt까지 급락한 이후 6거래일 연속 반등하며 5,500선을 회복했습니다. 미국 금리와 AI 투자 관련 불확실성이 남아 있음에도 외국인 매수세가 유입되면서 반도체와 AI 전력 인프라가 상승을 주도했습니다. 증권과 지주사 등 낙폭이 컸…",
+   "[유진 전략(허재환) 12-04 08:33] (2)\n- 미국 국가안보국(NSA)은 수요일 미국 국가안보 시스템 운영자들에게 양자컴퓨터의 공격을 견딜 수 있도록 설계된 암호 체계를 더 빨리 도입하라고 촉구\n- 이 요구에는 애플, 마이크로소프트, 그리고 AI 경쟁의 최전선에 있는 두 기업인 오픈AI와 앤트로픽도 지지를 표명했음.\n- 이에 앞서 이번 주 초 앤트로픽은 자사 AI 모델이 양자컴퓨팅 시대에 대비해 설계된 일부 방어 체계의 기반 수학에서 이론적 취약점을 찾아냈다고 공개\n- 뒤이은 경고들의 긴박함과 함께 비공개 정부 브리핑에서 어떤 논의…",
+   "[한화 투자전략 12-04 08:23] ★ 환율 아침 시황 (12/4)\n- 원/달러 환율 1,317.6원 -8.6원\n 달러인덱스 105.05pt +0.21pt\n- 원/달러 환율은 수급과 심리 영향이 이어지며 하락 마감. 외국인의 코스피 순매수가 이어지는 가운데, 수출업체 네고 물량이 꾸준하게 나오고 외국인의 달러선물 순매도 영향도 더해지며 원화 강세 압력 지속. 비트코인 급락에 따른 안전자산 선호로 달러인덱스가 반등하고 있지만, 원화는 대외 통화보다 수급과 심리에 따른 강세장 유지. 한편 스투르나라스 ECB 정책위원은 이번 달 금리 인…",
+   "[한화 투자전략 12-04 08:22] ★ 주식 아침 시황 (12/4)\n- 다우지수 51,156.87pt -0.20%\n  S&P500지수 7,405.98pt +0.06%\n  나스닥지수 24,773.02pt +0.34%\n- 뉴욕 증시는 반도체 강세에도 비트코인 급락에 따른 안전자산 선호 부각되며 혼조 마감. 젠슨 황 CEO 청문회 경계감과 위험자산 투자심리 위축으로 시장은 약세 출발. 다만 골드만삭스의 투자의견 상향에 마이크론(+5.78%) 등 메모리 중심으로 반도체 업종 반등. NSA의 양자내성암호 전환 촉구에 팔로알토(+14.2%) …",
+   "[한화 투자전략 12-04 08:22] ★ 채권 아침 시황 (12/4)\n- 미 국채 2년물 4.877% +1.9bp\n  미 국채 10년물 5.089% +2.6bp\n- 미 국채 시장은 경제지표를 살피며 약세 마감. 장 초반 비트코인 급락에 따른 안전자산 선호와 국제유가(WTI) 하락으로 시장은 강세 출발. 다만 신규 실업수당 청구건수가 18.1만 건으로 예상을 크게 하회, 11월 ISM 서비스업지수도 55.8로 개선되며 시장 약세 전환. 금일 저녁(한국시간) 고용보고서 발표를 앞두고 관망 심리 지속",
+   "[신한 전략 12-04 07:48] 『Digital Asset Trend; 바이낸스 홍콩 주식 거래, 앤트로픽 양자내성암호』\n디지털 자산 박성제 ☎ 02-3772-2328\n- 주간 핵심 이슈: ① 바이낸스, 디지털자산 거래소에서 종합 금융 플랫폼으로\n- 주간 핵심 이슈: ② 앤트로픽, AI 활용 양자내성암호 연구 결과 공개\n- 주간 Preview: 암호 보안 우려에 급락, 5만달러대 지지 확인\n※ 원문 확인: http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355…",
+   "[미래에셋 채권 12-04 07:47] 2026년 12월 4일 채권시장\n1) 미국 11월 ISM 서비스업지수는 55.8%로 예상치(54.6%) 상회했습니다.\n2) 암호화폐 급락에 미 국채금리 하락 출발 후 견고한 경제지표에 금리 반등해 보합권 마감했습니다.\n3) 위험선호 심리 회복과 미국 고용, FOMC 경계심 등에 국내 금리 올랐습니다.\n- 미국 국채 10Y 5.09% (+2.6bp)\n- 미국 국채 2Y 4.88% (+1.9bp)\n- 미 10Y-2Y 장단기 금리차 +21.2bp (+0.7bp)\n- 국고채 3Y 3.77% (+2.7bp…",
+   "[글로벌마켓인사이트 12-04 07:41] 글로벌 마켓 브리핑(12월 4일)\n▶AI가 뒤흔드는 암호화 체계..비트코인 급락, 보안주 급등\n \n*Key Indices\n1. 미국증시 주요지수\n- 다우존스 산업평균: 51,156.87/ -0.20%\n- S&P500: 7,405.98/ +0.06%\n- 나스닥 종합: 24,773.01/ +0.34%\n- 나스닥 100: 27,610.99/ +0.89%\n- 러셀 2000: 2,778.69/ -0.09%\n- 필라델피아 반도체: 10,002.29/ +3.90%\n- VIX: 18.46/ +0.44% \n2. …"
+  ]
+ },
+ "usage": {
+  "in": 8040,
+  "out": 1274,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

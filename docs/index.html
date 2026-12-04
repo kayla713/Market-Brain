@@ -68,6 +68,7 @@ fetch("data/latest.json?t="+Date.now()).then(r=>r.json()).then(d=>{
   document.getElementById("app").innerHTML=`
   <div class="top"><b>Kayla · 시황두뇌</b><span>${esc(d.as_of)}</span></div>
   ${d.action?`<div class="action ${esc(d.action_type||"유지")}"><div class="k">오늘의 결론 · ${esc(d.action_type||"유지")}</div><div class="v">${esc(d.action)}</div></div>`:""}
+  ${(d.recent_events||[]).length?`<a href="events/?id=${encodeURIComponent(d.recent_events[0].id)}" class="blk" style="display:block;text-decoration:none;color:inherit;border-left:4px solid var(--up)"><div class="lb">🔎 이벤트 심층 분석 · ${esc(d.recent_events[0].severity||"")} · ${esc((d.recent_events[0].updated_at||"").slice(0,16).replace("T"," "))}</div><div style="font-weight:800;font-size:16px">${esc(d.recent_events[0].title||d.recent_events[0].name)}</div><div class="d" style="color:var(--mute);font-size:14px">${esc(d.recent_events[0].one_liner||"")} <b>자세히 →</b></div>${d.recent_events.length>1?`<div class="d" style="color:var(--mute);font-size:12.5px;margin-top:4px">외 ${d.recent_events.length-1}건 · <u>목록</u></div>`:""}</a>`:""}
   <div class="ticker">${(d.key_figures||[]).slice(0,7).map(x=>{const m=x.match(/^(\S+)\s(.*)$/);return m?`<b>${esc(m[1])}</b> ${esc(m[2])}`:esc(x)}).join(" · ")}</div>
   <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>${d.session?`<span class="chip">${esc(d.session)}</span>`:""}
     <h1>${esc(d.headline_title||"오늘의 시황")}</h1>

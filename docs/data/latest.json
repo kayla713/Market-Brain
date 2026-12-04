@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04 20:30 KST",
+ "as_of": "2026-12-04 22:32 KST",
  "regime": "neutral",
  "score": 1,
  "reasons": [
@@ -33,7 +33,7 @@
   "금": 12,
   "현금": 22
  },
- "prev_as_of": "2026-12-04 17:30 KST",
+ "prev_as_of": "2026-12-04 20:30 KST",
  "headline_ind": {
   "KOSPI": {
    "last": 5241.55,
@@ -52,12 +52,12 @@
    "vs_ma60": -6.83
   },
   "USD/KRW": {
-   "last": 1321.56,
-   "d1": -0.3,
-   "d5": -1.64,
-   "d20": -2.56,
-   "vs_ma20": -1.12,
-   "vs_ma60": -1.58
+   "last": 1315.05,
+   "d1": -0.79,
+   "d5": -2.12,
+   "d20": -3.04,
+   "vs_ma20": -1.58,
+   "vs_ma60": -2.05
   },
   "S&P 500": {
    "last": 7405.98,
@@ -76,12 +76,12 @@
    "vs_ma60": -4.25
   },
   "VIX": {
-   "last": 20.21,
-   "d1": 9.48,
-   "d5": -15.12,
-   "d20": -21.18,
-   "vs_ma20": -12.56,
-   "vs_ma60": 5.27
+   "last": 19.93,
+   "d1": 7.96,
+   "d5": -16.3,
+   "d20": -22.27,
+   "vs_ma20": -13.72,
+   "vs_ma60": 3.84
   },
   "US 10Y": {
    "last": 5.08,
@@ -90,14 +90,6 @@
    "d20": 3.72,
    "vs_ma20": 1.74,
    "vs_ma60": 0.35
-  },
-  "WTI 유가": {
-   "last": 82.79,
-   "d1": -1.86,
-   "d5": -0.35,
-   "d20": -8.54,
-   "vs_ma20": -2.7,
-   "vs_ma60": -10.65
   },
   "금": {
    "last": 342.82,
@@ -209,39 +201,24 @@
    "link": "https://www.mk.co.kr/news/stock/12226213"
   },
   {
-   "src": "매일경제 증권",
-   "title": "[속보] 오픈 AI발 충격에…코스닥 이어 코스피도 매도 사이드카 발동",
-   "link": "https://www.mk.co.kr/news/stock/12226166"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "[속보] 코스닥 4.8% 급락…매도 사이드카 발동",
-   "link": "https://www.mk.co.kr/news/stock/12226141"
+   "src": "Investing.com",
+   "title": "US money market funds see biggest inflows since April 2020",
+   "link": "https://www.investing.com/news/stock-market-news/us-money-market-funds-see-biggest-inflows-since-april-2020-93CH-5067377"
   },
   {
    "src": "Investing.com",
-   "title": "ULTA Beauty stock price target raised to $730 by DA Davidson on growth",
-   "link": "https://www.investing.com/news/analyst-ratings/ulta-beauty-stock-price-target-raised-to-730-by-da-davidson-on-growth-93CH-5066929"
+   "title": "Bitcoin pares losses, crypto-exposed stocks edge down amid AI security fears",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163"
   },
   {
    "src": "Investing.com",
-   "title": "Morgan Stanley upgrades Ford stock rating, raises price target to $15",
-   "link": "https://www.investing.com/news/analyst-ratings/morgan-stanley-upgrades-ford-stock-rating-raises-price-target-to-15-93CH-5066928"
+   "title": "Antero Midstream officer Sheri Pearce sells $45,945 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/antero-midstream-officer-sheri-pearce-sells-45945-in-stock-93CH-5067363"
   },
   {
    "src": "Investing.com",
-   "title": "Visteon stock rating upgraded by Morgan Stanley on growth outlook",
-   "link": "https://www.investing.com/news/analyst-ratings/visteon-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5066927"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Needham reiterates Ciena stock Buy rating ahead of F4Q earnings",
-   "link": "https://www.investing.com/news/analyst-ratings/needham-reiterates-ciena-stock-buy-rating-ahead-of-f4q-earnings-93CH-5066926"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Freedom Broker upgrades Globus Medical stock rating to Buy on valuation",
-   "link": "https://www.investing.com/news/analyst-ratings/freedom-broker-upgrades-globus-medical-stock-rating-to-buy-on-valuation-93CH-5066925"
+   "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957"
   },
   {
    "src": "CNBC Markets",
@@ -265,23 +242,28 @@
   },
   {
    "src": "MarketWatch",
-   "title": "Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories"
+   "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+   "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investo",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories"
+   "title": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
+   "link": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-   "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+   "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+   "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-   "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+   "title": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
+   "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+   "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories"
   },
   {
    "src": "연합뉴스 경제",
@@ -345,6 +327,11 @@
   },
   {
    "src": "한국경제 증권",
+   "title": "\"조선주 잔치 끝났나\"…개미들 술렁이는데 나온 '반전 전망' [종목+]",
+   "link": "https://www.hankyung.com/article/2026120403146"
+  },
+  {
+   "src": "한국경제 증권",
    "title": "\"역사상 가장 큰 폭락 시작됐다\"…'부자아빠' 또 섬뜩한 경고",
    "link": "https://www.hankyung.com/article/2026120407687"
   },
@@ -394,9 +381,14 @@
    "link": "https://www.hankyung.com/article/2026120405741"
   },
   {
-   "src": "한국경제 증권",
-   "title": "NH투자증권, 인도 초이스증권에 1250억 투자 마무리",
-   "link": "https://www.hankyung.com/article/2026120405366"
+   "src": "매일경제 증권",
+   "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
+   "link": "https://www.mk.co.kr/news/stock/12226639"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "버핏도 처음엔 ‘싼 주식’만 찾았다…우리가 몰랐던 ‘투자의 전설’ [버핏100]",
+   "link": "https://www.mk.co.kr/news/stock/12226575"
   }
  ],
  "news_status": {
@@ -711,87 +703,86 @@
   "유안타 투자전략": 3,
   "현대차 투자전략": 0
  },
- "headline_title": "오픈AI발 성장 우려에 코스피·코스닥 매도 사이드카 발동",
- "summary": "오픈AI의 매출 성장세가 내부 목표치를 20% 하회하고 2개월간 정체되었다는 보도가 시장의 AI 수익성 논란을 재점화했습니다. 증권사 채널에 따르면 이로 인해 위험자산 회피 심리가 극대화되며 국내 증시에서 외국인 매도세가 집중되었습니다. 반면, 국채 시장은 증시 급락에 따른 안전자산 선호로 강세 전환했습니다. 전문가들은 AI 산업의 자금 조달 우려와 정치적 불확실성이 당분간 시장 변동성을 높일 것으로 보고 있습니다.",
+ "headline_title": "오픈AI발 AI 수익성 우려에 코스피·코스닥 매도 사이드카 발동",
+ "summary": "오픈AI의 매출 성장세가 목표치를 20% 하회하고 2개월간 정체되었다는 보도가 AI 산업 전반의 수익성 의구심을 자극했습니다. 증권사 채널에 따르면, 이 소식 직후 나스닥 선물 지수가 하락 전환하며 국내 증시의 투자 심리가 급격히 냉각되었습니다. 외국인 수급 이탈이 가속화되면서 코스피와 코스닥에서 매도 사이드카가 발동되는 등 패닉 셀링 양상이 나타났습니다. 한편, 젠슨 황 엔비디아 CEO의 청문회와 관련한 정치적 불확실성도 시장의 하방 압력을 높이는 요인으로 작용했습니다.",
  "issues": [
   {
    "title": "오픈AI 매출 성장 둔화",
-   "detail": "연환산 매출 500억 달러로 내부 목표치 대비 20% 하회, 9월 이후 성장 정체",
+   "detail": "오픈AI의 11월 말 연환산 매출이 500억 달러로 내부 목표치를 20% 하회하며 9월 이후 정체 상태임이 보도됨.",
    "impact": "부정"
   },
   {
    "title": "국내 증시 매도 사이드카",
-   "detail": "코스피 5.01%, 코스닥 5.92% 급락하며 동반 사이드카 발동",
+   "detail": "코스피와 코스닥 지수가 급락하며 매도 사이드카가 발동, 외국인 매도세가 지수 하락을 견인함.",
    "impact": "부정"
   },
   {
    "title": "반도체 대형주 급락",
-   "detail": "삼성전자 -6.07%, SK하이닉스 -6.28% 기록하며 지수 하락 견인",
+   "detail": "삼성전자 -6.07%, SK하이닉스 -6.28% 등 반도체 투심이 급반전하며 지수 낙폭을 확대함.",
    "impact": "부정"
   }
  ],
  "rationale": {
-  "KODEX 200": "지수 급락에 따른 저가 매수 기회보다는 변동성 축소 확인이 우선입니다.",
-  "KODEX 코스닥150": "중소형주 변동성이 극심하여 비중을 낮게 유지합니다.",
-  "S&P 500": "글로벌 분산 투자 차원에서 기존 비중을 유지합니다.",
-  "NASDAQ": "AI 관련주 변동성 확대에 따라 보수적인 비중을 유지합니다.",
-  "채권": "안전자산 선호 심리 강화에 따른 방어적 포지션을 유지합니다.",
-  "금": "지정학적 리스크 및 안전자산 수요를 고려하여 비중을 유지합니다.",
-  "현금": "시장 급변동에 대응하기 위해 높은 현금 비중을 유지합니다."
+  "KODEX 200": "지수 급락에 따른 변동성 확대 구간으로 기존 비중 유지.",
+  "KODEX 코스닥150": "중소형주 투심 악화로 최소 비중 유지.",
+  "S&P 500": "미국 시장의 AI 수익성 논란을 관망하며 기존 비중 유지.",
+  "NASDAQ": "기술주 변동성 확대에 따라 보수적 비중 유지.",
+  "채권": "안전자산 선호 심리 강화에 따른 헤지 수단으로 유지.",
+  "금": "안전자산 선호에 따른 가격 상승세 반영하여 유지.",
+  "현금": "시장 패닉 상황에서 추가 대응을 위한 유동성 확보 차원."
  },
  "watch": [
-  "외국인의 현·선물 순매수 전환 여부",
-  "오픈AI 관련 추가 뉴스 및 AI 섹터 수급",
-  "미국 10년물 국채 금리 5%대 안착 여부"
+  "외국인 수급의 매도세 진정 여부",
+  "오픈AI 관련 추가 보도 및 AI 섹터 변동성",
+  "원달러 환율의 1,310원대 지지력 확인"
  ],
  "telegram_takeaways": [
-  "오픈AI 매출 정체 보도 이후 S&P500 및 나스닥 선물 급락",
-  "사이버보안주는 양자내성암호 전환 이슈로 반사이익",
-  "인도중앙은행의 50bp 금리 인상 등 글로벌 긴축 경계"
+  "오픈AI 매출 성장 둔화가 AI 산업 전반의 자금 조달 우려로 확산",
+  "사이버보안주는 양자내성암호 전환 이슈로 반사이익 기대"
  ],
  "action": "오늘은 변동성 확대에 대비해 현금 비중을 유지하며 시장 흐름을 관망합니다.",
  "action_type": "유지",
- "overnight_us": "밤사이 미국 증시는 젠슨 황 청문회 소화와 반도체 강세에도 불구하고, 오픈AI의 매출 성장 둔화 보도 이후 나스닥 선물이 하락하며 변동성이 확대되었습니다. 미 10년물 국채 금리는 5.08% 수준을 유지하며 시장의 경계감을 반영하고 있습니다.",
- "korea": "국내 증시는 오픈AI발 충격으로 외국인 매도 압력이 거세지며 코스피(-5.01%)와 코스닥(-5.92%) 모두 매도 사이드카가 발동되는 급락세를 보였습니다. 반도체 대형주인 삼성전자(-6.07%)와 SK하이닉스(-6.28%)가 동반 급락하며 지수 하락을 주도했습니다.",
+ "overnight_us": "미국 증시는 오픈AI의 매출 성장 둔화 보도로 나스닥 선물이 하락하며 AI 산업의 수익성 논란이 재점화되었습니다. 젠슨 황 엔비디아 CEO의 청문회 이후 정치적 불확실성이 지속되는 가운데, VIX는 19.93으로 상승하며 변동성이 확대되었습니다.",
+ "korea": "국내 증시는 오픈AI발 충격으로 외국인 매도세가 집중되며 코스피 5.01%, 코스닥 5.92% 급락했습니다. 양 시장 모두 매도 사이드카가 발동되었으며, 반도체 대형주인 삼성전자(-6.07%)와 SK하이닉스(-6.28%)가 지수 하락을 주도했습니다.",
  "broker_view": {
   "bullish": 0,
-  "neutral": 2,
-  "bearish": 3,
-  "consensus": "AI 산업의 수익성 논란과 정치적 불확실성이 시장의 단기 반등 동력을 훼손했다는 시각이 지배적입니다.",
-  "divergence": "반도체 업황 자체는 2027년까지 공급 부족이 지속될 것이라는 긍정적 전망과, AI 관련주에 대한 수급 이탈 우려가 엇갈리고 있습니다.",
+  "neutral": 1,
+  "bearish": 4,
+  "consensus": "AI 산업의 수익성 논란과 정치적 불확실성이 겹치며 단기적인 변동성 확대가 불가피하다는 시각이 지배적입니다.",
+  "divergence": "일부 채널은 반도체 업황의 장기적 쇼티지 전망을 근거로 저가 매수 기회를 언급하나, 대다수는 수급 이탈과 심리 위축을 경계합니다.",
   "by_channel": [
    {
     "channel": "미래에셋",
     "stance": "약세",
-    "point": "오픈AI발 성장 둔화 우려로 AI 수익성 논란 재점화"
+    "point": "오픈AI발 성장 둔화 우려로 AI 산업 수익성 논란 재점화"
    },
    {
-    "channel": "유안타",
+    "channel": "대신증권",
     "stance": "약세",
-    "point": "외국인 수급 이탈에 따른 지수 급락 및 추세 전환 시험대"
+    "point": "AI 반등의 불씨에 찬물을 끼얹은 오픈AI 보도"
    },
    {
-    "channel": "신한",
-    "stance": "중립",
-    "point": "하락 추세 돌파 시도 후 매물 소화 과정에서의 변동성 확대"
-   },
-   {
-    "channel": "한화",
+    "channel": "신한투자증권",
     "stance": "약세",
-    "point": "정치적 불확실성과 AI 수익성 우려가 반도체 투심 악화"
+    "point": "추세선 저항에서 하락 장악형 출현하며 매물 소화 과정"
    },
    {
-    "channel": "대신",
+    "channel": "한화투자증권",
+    "stance": "약세",
+    "point": "정치적 불확실성 확대 및 외국인 순매도 집중"
+   },
+   {
+    "channel": "유안타증권",
     "stance": "중립",
-    "point": "AI 반등 불씨에 찬물을 끼얹은 오픈AI 보도"
+    "point": "메모리 반등에도 엔비디아 관련 불확실성 지속"
    }
   ]
  },
  "weight_changes": [],
  "event": {
   "is_major": true,
-  "name": "오픈AI 매출 성장 둔화 보도 및 매도 사이드카",
-  "slug": "openai-revenue-slowdown",
+  "name": "오픈AI 매출 성장 둔화 보도에 따른 증시 급락",
+  "slug": "openai-revenue-slowdown-crash",
   "keywords_ko": [
    "오픈AI",
    "매도사이드카",
@@ -800,31 +791,41 @@
   "keywords_en": [
    "OpenAI",
    "revenue-slowdown",
-   "sidecar"
+   "market-crash"
   ]
  },
  "usage": {
-  "in": 11578,
-  "out": 1545,
+  "in": 11521,
+  "out": 1575,
   "model": "gemini-3.1-flash-lite"
  },
- "llm_reason": "호출 (시간대 전환(야간), Gemini gemini-3.1-flash-lite)",
+ "llm_reason": "호출 (새 뉴스 12건, Gemini gemini-3.1-flash-lite)",
  "key_figures": [
   "코스피 5,242 (-5.01%)",
   "코스닥 711.39 (-5.92%)",
-  "원달러 1,322원 (-0.3%)",
+  "원달러 1,315원 (-0.79%)",
   "S&P500 7,406 (+0.06%)",
   "나스닥 24,773 (+0.34%)",
-  "VIX 20.21",
+  "VIX 19.93",
   "미10년물 5.08%",
-  "WTI 82.79$ (-1.86%)",
   "금ETF 342.82 (+2.21%)",
   "KODEX반도체 92,610 (-6.68%)",
   "KODEX2차전지 12,185 (-5.32%)"
  ],
- "event_status": "갱신 (gemini-3.1-flash-lite)",
- "event_id": "2026-12-04-openai-revenue-slowdown",
+ "event_status": "신규 (gemini-3.1-flash-lite)",
+ "event_id": "2026-12-04-openai-revenue-slowdown-crash",
  "recent_events": [
+  {
+   "id": "2026-12-04-openai-revenue-slowdown-crash",
+   "slug": "openai-revenue-slowdown-crash",
+   "name": "오픈AI 매출 성장 둔화 보도에 따른 증시 급락",
+   "title": "오픈AI 매출 성장 둔화 보도에 따른 글로벌 증시 급락",
+   "one_liner": "오픈AI 매출 목표 미달 소식에 AI 수익성 우려가 재점화되며 국내 증시가 5%대 급락했습니다.",
+   "severity": "높음",
+   "created_at": "2026-12-04T22:32+09:00",
+   "updated_at": "2026-12-04T22:32+09:00",
+   "versions": 1
+  },
   {
    "id": "2026-12-04-openai-revenue-slowdown",
    "slug": "openai-revenue-slowdown",

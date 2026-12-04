@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-04-openai-revenue-slowdown-crash",
+  "slug": "openai-revenue-slowdown-crash",
+  "name": "오픈AI 매출 성장 둔화 보도에 따른 증시 급락",
+  "title": "오픈AI 매출 성장 둔화 보도에 따른 글로벌 증시 급락",
+  "one_liner": "오픈AI 매출 목표 미달 소식에 AI 수익성 우려가 재점화되며 국내 증시가 5%대 급락했습니다.",
+  "severity": "높음",
+  "created_at": "2026-12-04T22:32+09:00",
+  "updated_at": "2026-12-04T22:32+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-04-openai-revenue-slowdown",
   "slug": "openai-revenue-slowdown",
   "name": "오픈AI 매출 성장 둔화 보도 및 매도 사이드카",

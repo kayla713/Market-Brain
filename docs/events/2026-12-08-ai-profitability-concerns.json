@@ -1,0 +1,598 @@
+{
+ "id": "2026-12-08-ai-profitability-concerns",
+ "slug": "ai-profitability-concerns",
+ "name": "AI 수익성 우려 및 반도체 업종 노이즈 확산",
+ "created_at": "2026-12-08T06:47+09:00",
+ "updated_at": "2026-12-08T06:47+09:00",
+ "as_of": "2026-12-08 06:46 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.01%",
+  "KOSDAQ -5.92%"
+ ],
+ "key_figures": [
+  "코스피 5,242 (-5.01%)",
+  "코스닥 711.39 (-5.92%)",
+  "원달러 1,312원 (-0.31%)",
+  "S&P500 7,223 (-1.02%)",
+  "나스닥 23,826 (-1.49%)",
+  "VIX 23.26",
+  "미10년물 5.00%",
+  "WTI 81.30$ (-2.22%)",
+  "금ETF 346.38 (-0.15%)",
+  "KODEX반도체 89,850 (-2.98%)",
+  "KODEX2차전지 12,100 (-0.7%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "11:00",
+     "p": 0.0
+    },
+    {
+     "t": "11:15",
+     "p": -0.1
+    },
+    {
+     "t": "11:30",
+     "p": -0.72
+    },
+    {
+     "t": "11:45",
+     "p": 0.08
+    },
+    {
+     "t": "12:00",
+     "p": 0.04
+    },
+    {
+     "t": "12:15",
+     "p": 0.01
+    },
+    {
+     "t": "12:30",
+     "p": -0.18
+    },
+    {
+     "t": "12:45",
+     "p": -0.18
+    },
+    {
+     "t": "13:00",
+     "p": -0.62
+    },
+    {
+     "t": "13:15",
+     "p": -1.05
+    },
+    {
+     "t": "13:30",
+     "p": -0.97
+    },
+    {
+     "t": "13:45",
+     "p": -0.31
+    },
+    {
+     "t": "14:00",
+     "p": -0.86
+    },
+    {
+     "t": "14:15",
+     "p": -1.19
+    },
+    {
+     "t": "14:30",
+     "p": -1.14
+    },
+    {
+     "t": "14:45",
+     "p": -1.38
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -1.38
+   },
+   "high": {
+    "t": "11:45",
+    "p": 0.08
+   },
+   "last": {
+    "t": "14:45",
+    "p": -1.38
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "11:00",
+     "p": 0.0
+    },
+    {
+     "t": "11:15",
+     "p": -0.29
+    },
+    {
+     "t": "11:30",
+     "p": -0.86
+    },
+    {
+     "t": "11:45",
+     "p": -0.07
+    },
+    {
+     "t": "12:00",
+     "p": -0.35
+    },
+    {
+     "t": "12:15",
+     "p": -0.39
+    },
+    {
+     "t": "12:30",
+     "p": -0.52
+    },
+    {
+     "t": "12:45",
+     "p": -0.65
+    },
+    {
+     "t": "13:00",
+     "p": -0.84
+    },
+    {
+     "t": "13:15",
+     "p": -0.98
+    },
+    {
+     "t": "13:30",
+     "p": -0.89
+    },
+    {
+     "t": "13:45",
+     "p": -0.36
+    },
+    {
+     "t": "14:00",
+     "p": -0.81
+    },
+    {
+     "t": "14:15",
+     "p": -0.96
+    },
+    {
+     "t": "14:30",
+     "p": -1.12
+    },
+    {
+     "t": "14:45",
+     "p": -1.35
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -1.35
+   },
+   "high": {
+    "t": "11:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "14:45",
+    "p": -1.35
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "11:00",
+     "p": 0.0
+    },
+    {
+     "t": "12:15",
+     "p": -0.36
+    },
+    {
+     "t": "13:30",
+     "p": -0.7
+    },
+    {
+     "t": "14:45",
+     "p": -0.89
+    },
+    {
+     "t": "16:00",
+     "p": -0.51
+    },
+    {
+     "t": "17:15",
+     "p": -0.42
+    },
+    {
+     "t": "18:30",
+     "p": -0.21
+    },
+    {
+     "t": "19:45",
+     "p": -0.64
+    },
+    {
+     "t": "21:00",
+     "p": -0.81
+    },
+    {
+     "t": "22:15",
+     "p": -1.1
+    },
+    {
+     "t": "23:30",
+     "p": -1.49
+    },
+    {
+     "t": "00:45",
+     "p": -1.64
+    },
+    {
+     "t": "02:00",
+     "p": -1.53
+    },
+    {
+     "t": "03:15",
+     "p": -1.77
+    },
+    {
+     "t": "04:30",
+     "p": -1.98
+    },
+    {
+     "t": "05:45",
+     "p": -1.67
+    },
+    {
+     "t": "06:30",
+     "p": -1.71
+    }
+   ],
+   "low": {
+    "t": "02:45",
+    "p": -2.06
+   },
+   "high": {
+    "t": "11:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "06:30",
+    "p": -1.71
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "11:00",
+     "p": 0.0
+    },
+    {
+     "t": "12:15",
+     "p": -0.14
+    },
+    {
+     "t": "13:30",
+     "p": -0.34
+    },
+    {
+     "t": "14:45",
+     "p": -0.41
+    },
+    {
+     "t": "16:00",
+     "p": -0.21
+    },
+    {
+     "t": "17:15",
+     "p": -0.09
+    },
+    {
+     "t": "18:30",
+     "p": 0.13
+    },
+    {
+     "t": "19:45",
+     "p": -0.11
+    },
+    {
+     "t": "21:00",
+     "p": -0.2
+    },
+    {
+     "t": "22:15",
+     "p": -0.38
+    },
+    {
+     "t": "23:30",
+     "p": -0.69
+    },
+    {
+     "t": "00:45",
+     "p": -0.91
+    },
+    {
+     "t": "02:00",
+     "p": -0.84
+    },
+    {
+     "t": "03:15",
+     "p": -1.02
+    },
+    {
+     "t": "04:30",
+     "p": -1.18
+    },
+    {
+     "t": "05:45",
+     "p": -0.97
+    },
+    {
+     "t": "06:30",
+     "p": -1.0
+    }
+   ],
+   "low": {
+    "t": "04:45",
+    "p": -1.25
+   },
+   "high": {
+    "t": "18:15",
+    "p": 0.17
+   },
+   "last": {
+    "t": "06:30",
+    "p": -1.0
+   }
+  }
+ },
+ "portfolio": {
+  "KODEX 200": 15,
+  "KODEX 코스닥150": 3,
+  "S&P 500": 25,
+  "NASDAQ": 8,
+  "채권": 15,
+  "금": 12,
+  "현금": 22
+ },
+ "report": {
+  "title": "AI 수익성 의구심과 엔비디아 리스크의 동시다발적 충격",
+  "one_liner": "엔비디아 내부통제 결함 및 AI 수익성 우려로 반도체 중심의 글로벌 증시 급락세",
+  "severity": "높음",
+  "what_happened": [
+   "엔비디아, 내부통제 결함으로 2027회계연도 3분기 보고서 제출 연기 및 젠슨 황 관련 조사 공시",
+   "대만 엔비디아 직원의 AI 서버 74대 중국 밀수출 적발 및 엔비디아의 과거 대중국 비밀 합의 의혹 제기",
+   "오픈AI 매출이 내부 목표치를 20% 하회했다는 보도로 AI 투자 수익성 우려 확산",
+   "번스타인이 마이크론 투자의견을 하향하고 메모리 가격 정점을 경고하며 반도체 업종 전반 투심 악화",
+   "테슬라의 스페이스X 합병 무산 소식과 맞물려 기술주 중심의 매도세 가속화"
+  ],
+  "why_it_matters": "AI 산업의 핵심인 엔비디아의 거버넌스 리스크와 메모리 가격 정점론이 결합하며 'AI 버블' 논란이 재점화되었습니다. 하이퍼스케일러들의 투자 전망 하향과 실제 수익성 지표 부진은 그간 AI 성장을 주도했던 반도체 섹터의 밸류에이션 재평가를 강제하고 있습니다. 이는 단순한 기술주 조정을 넘어 AI 생태계 전반의 자본 지출(CAPEX) 효율성에 대한 의구심으로 번지며 자산 가격 하락을 유도하고 있습니다.",
+  "market_reaction": "국내 증시는 코스피 -5.01%, 코스닥 -5.92%로 폭락하며 마감했습니다. 미국 증시 역시 필라델피아 반도체 지수가 4% 급락하는 등 기술주 중심의 약세가 뚜렷합니다. 나스닥 선물은 장중 -2.06%까지 하락하며 변동성이 확대되었고, 반도체 ETF인 KODEX반도체는 -2.98%를 기록했습니다.",
+  "broker_takes": [
+   "미래에셋(서상영): 엔비디아 내부통제 문제와 메모리 가격 정점론이 겹치며 반도체 업종 전반에 매물 출회",
+   "유안타(이재원): 오픈AI 매출 부진 등 AI 수익성 불확실성이 재부각되며 기술주 중심의 약세 지속",
+   "대신(이경민): 엔비디아의 재무보고 지연 및 경영진 관련 이슈가 시장의 불확실성을 증폭시키는 요인"
+  ],
+  "scenarios": [
+   {
+    "name": "AI 수익성 회복 확인",
+    "likelihood": "낮음",
+    "trigger": "빅테크 기업들의 AI 관련 매출 가시화 및 CAPEX 효율성 입증",
+    "market": "기술주 중심의 완만한 반등 및 반도체 섹터 회복",
+    "portfolio": "기술주 비중 유지 및 낙폭 과대주 저점 매수"
+   },
+   {
+    "name": "AI 버블 붕괴 및 조정 장세",
+    "likelihood": "높음",
+    "trigger": "엔비디아 추가 악재 발생 및 메모리 가격 하락세 가속화",
+    "market": "기술주 추가 하락 및 방어주(헬스케어 등)로의 자금 이동",
+    "portfolio": "현금 비중 확대 및 방어적 자산(금, 채권) 비중 상향"
+   }
+  ],
+  "historical_analogs": [
+   "2000년 닷컴버블 붕괴 당시의 기술주 밸류에이션 조정",
+   "2022년 금리 인상기 당시 성장주 중심의 급격한 멀티플 축소"
+  ],
+  "watch_next": [
+   "엔비디아의 9일 재무보고서 제출 여부 및 내용",
+   "미국 10년물 국채 금리 추이",
+   "주요 반도체 기업들의 2027년 가이던스 수정 여부",
+   "외국인 수급의 이탈 규모 및 환율 변동성"
+  ],
+  "portfolio_note": "현재 기술주 비중(S&P500 25%, 나스닥 8%)이 높아 시장 하락에 따른 평가 손실이 불가피합니다. 현금 22%와 채권 15%, 금 12%의 방어적 자산이 완충 역할을 하고 있으나, AI 업종의 불확실성이 해소될 때까지 추가 매수는 자제하고 리스크 관리에 집중해야 합니다.",
+  "bottom_line": "AI 산업의 성장성에 대한 근본적인 의구심이 제기된 만큼, 기술주 중심의 포트폴리오를 방어적으로 재편하고 엔비디아 관련 리스크 해소 과정을 확인해야 합니다.",
+  "key_sources": [
+   "대만 엔비디아 직원, AI서버 74대 中밀수출…일부 日 경유",
+   "엔비디아 또 뚫렸다…대만 직원, AI서버 74대 中 밀수출 적발",
+   "Even Perennially Optimistic Nomura Cuts Samsung Electronics Target to 590,000 Won",
+   "엔비디아, 회계보고 지연에 주가 5.2% 하락…주주 소송도 부담",
+   "Short Bets Surge as AI Profitability Remains Key Variable"
+  ],
+  "usage": {
+   "in": 5708,
+   "out": 1336,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "대만 엔비디아 직원, AI서버 74대 中밀수출…\"일부 日 경유\" - 연합뉴스",
+    "desc": "대만 엔비디아 직원, AI서버 74대 中밀수출…\"일부 日 경유\" 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3R19xS1JzRXd1X21ua3FwaG1ENFdvRHhhaFVtdzdrU0JtNjFjVTNyRGI0RXBOWUhoTFF0aUdueEE4anVhMmNVaFZBX2VDY056cjlFN012WjgydDjSAWBBVV95cUxPX1BQQ3hjZ3hUTC01S3ZoVE9WbDFWR3BWal9vVkIzWmNYTUNSaWsxNERuVzNHWkZvQVJXMDV0TnBUYlFkdjEwNGZuVmdqTENwRkY2LV9raEJrdG10US1tREI?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:29"
+   },
+   {
+    "title": "엔비디아 또 뚫렸다…대만 직원, AI서버 74대 中 밀수출 적발 - 중앙일보",
+    "desc": "엔비디아 또 뚫렸다…대만 직원, AI서버 74대 中 밀수출 적발 중앙일보",
+    "src": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVnBTR2pVeHRDOWJ4dnEwZDdhdjdIT3pONFk3SVRiNjNuVzc2X0Jwbko2cWpzWFlvdU1WekpuY3dvZm5GOXN1TUQwVWRsMllyYndYZGRB?oc=5",
+    "pub": "Mon, 07 Dec 2026 03:18"
+   },
+   {
+    "title": "“엔비디아·삼전닉스, 나가 있어” … 내년 AI판 뒤집는다는 ‘추론 5대장’ - 매일경제",
+    "desc": "“엔비디아·삼전닉스, 나가 있어” … 내년 AI판 뒤집는다는 ‘추론 5대장’ 매일경제",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBbjlRSHhfWUJzNXNqM1NxM01mUHVVQnVIQU12WHNHU0JVUzdHY2pROFFrVjUzVnpsdXJzT0RKOWgzOWVEc1Q0MHE5QXhEbWVqX0ZhQTN3?oc=5",
+    "pub": "Mon, 07 Dec 2026 19:30"
+   },
+   {
+    "title": "[뉴욕증시] 엔비디아發 불안에 테슬라 쇼크까지…필리 반도체 4% 급락 - 연합인포맥스",
+    "desc": "[뉴욕증시] 엔비디아發 불안에 테슬라 쇼크까지…필리 반도체 4% 급락 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5STkxwZlpGem0yQ2FZQmF4RFd4T1Vsa1ZteGRaY2YtRElFMHdkOE4xNEIyeW1xQnFzbFpuVUdjbkk3T0FFa3NzV2pNZWdjQVJ6em56YnMwTGlxOXB2MEg3RXRkWXlsYzd2ckFVQm5XSEs?oc=5",
+    "pub": "Mon, 07 Dec 2026 21:21"
+   },
+   {
+    "title": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] - 한국경제",
+    "desc": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5keHpHdVQxZFdNRXV0d2dVVUNzZzNreGZNRVN1Vm5yNDN2R3N3clB4V1lsUVRVTWthYU1zV2ZDWFFtWUNvenBxRV9QT3c1cmx0UVJtUXJ4RExEUQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 16:52"
+   },
+   {
+    "title": "엔비디아 출하 재검토에 대만 증시 2077P 급락 - 글로벌이코노믹",
+    "desc": "엔비디아 출하 재검토에 대만 증시 2077P 급락 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzdtY0JpVkpxQVdHaFRwR29CaGh0Qmd0WDVJMWJCZ2xfRU5xOEVveGZEMllrM0oxSkVXTkwxVTBhVm9xVHNFYlFFTHVJYWZzRmpUcktQdVFwOGpQLVVKYkFJbXNwRE1QYkhSTHNla1pNZzVWVlZjMTl4V09iOURxMVNn?oc=5",
+    "pub": "Mon, 07 Dec 2026 18:00"
+   },
+   {
+    "title": "블룸버그 \"엔비디아·MS·오픈AI, AI 에이전트 데이터 호환 컨소시엄 구성\" - 뉴스핌",
+    "desc": "블룸버그 \"엔비디아·MS·오픈AI, AI 에이전트 데이터 호환 컨소시엄 구성\" 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lWTNocTQ3MmVuMUZlY2xhdnNGakVBZWJ1bjlpWFRGdTBKYjdCRVRHOHU2N1dsSDZMbXptdkF0QzU1dDRsTzRhcXFfdHNSNG5SRkJvQ1pQR3JRR1dm?oc=5",
+    "pub": "Mon, 07 Dec 2026 18:32"
+   },
+   {
+    "title": "엔비디아, 중국과 '핵심 기술 미국 이전 금지' 비공개 합의 의혹 - 블루밍비트",
+    "desc": "엔비디아, 중국과 '핵심 기술 미국 이전 금지' 비공개 합의 의혹 블루밍비트",
+    "src": "블루밍비트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TQTJtQk1jcGc4LXdlRTFMT2hHbTBZR2FSRV9aWVdRUDd6OUhieEtLY2VEMHNDMzZnbFFfUU40Y1RPRm95LW1PYUpVWUgzd0Np?oc=5",
+    "pub": "Mon, 07 Dec 2026 20:33"
+   },
+   {
+    "title": "“젠슨 황 혼외관계, 엔비디아에 회계 악몽 돼”…‘특수관계자 거래’ 쟁점으로 - 한겨레",
+    "desc": "“젠슨 황 혼외관계, 엔비디아에 회계 악몽 돼”…‘특수관계자 거래’ 쟁점으로 한겨레",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0QkNkWGhiMVZ0VDdxV01NQ0k5TUw3M0RoRk1TSkdrUGtlX2tyWmZFSUtCRTBmcmd1c0thNGJMWjBYeWJnZTVmMlNGNWtzR21QUmNDemluclhabXgyTFVOdzVjUFhSRzVpWVN0elAtS0NnVEF1b3Z3?oc=5",
+    "pub": "Mon, 07 Dec 2026 10:35"
+   },
+   {
+    "title": "[시세] 테슬라 -10.4%·엔비디아 -5.8%, 동반 하락 - 코인리더스",
+    "desc": "[시세] 테슬라 -10.4%·엔비디아 -5.8%, 동반 하락 코인리더스",
+    "src": "코인리더스",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yZG43NUowWExrbm9HbW94elY4R3M1N2JqV0ZhYmxmX2RQa0JTeVpjaU9pT3lsLUZKeXpkUERYcjdERGtZZEJUNWFB?oc=5",
+    "pub": "Mon, 07 Dec 2026 21:32"
+   },
+   {
+    "title": "로크웰-엔비디아, 외부 연결 없는 산업용 에이전틱 AI 시연 - 디일렉",
+    "desc": "로크웰-엔비디아, 외부 연결 없는 산업용 에이전틱 AI 시연 디일렉",
+    "src": "디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91eWQ2REFCdkZROFd2Rm84OFpRMnhRNE5DQ2JEV2lER3hzbGxyQzZZSjFGZDRfOG0zU0M1QnR5dW1QZi13aXQ1dTFiVW8xUUl0OVJveUpRQzA3NXREYjBxWHVHNGJzZw?oc=5",
+    "pub": "Mon, 07 Dec 2026 08:39"
+   },
+   {
+    "title": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\" - 연합인포맥스",
+    "desc": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\" 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ySThIazVKSVA2TS1qaklFbTJRTEo5Zi1EQ3VkckxJNGdWcGhNOGM3Z3lEbzBjenlKVjdVd1U3Tm1jZ19WRVczRWNnbVBDc09GbDRRVWxLWENud1Y4MkJuY2VyQVppR2FDYXVrbTI1ZWQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 20:15"
+   },
+   {
+    "title": "엔비디아, 회계보고 지연에 주가 5.2% 하락…주주 소송도 부담 - 글로벌이코노믹",
+    "desc": "엔비디아, 회계보고 지연에 주가 5.2% 하락…주주 소송도 부담 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamZOOEFaNG5GT0llSWk2Sno2WXAtN05FQk5CMzRZS2FrX2ZwakNOZWFIdFJCT3NHSHdxdWN6eVpSVDZqTVJJa0xsb0NhR0J4OVFHQ0xEc3NWQnVtNzhwMVNWdjRWRmdzY1BvRmh0ZUc5Rm9nNU1aRWtSZ21lQktlSE5B?oc=5",
+    "pub": "Mon, 07 Dec 2026 18:00"
+   },
+   {
+    "title": "[특징주] 엔비디아 회계 불확실성 확산…두산 8% '급락' - 뉴스핌",
+    "desc": "[특징주] 엔비디아 회계 불확실성 확산…두산 8% '급락' 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55amd1clIwa25aZEJLdGg2dEpveWVROFBscWtZTFo3djdLZXJPVHpVVENJYllqQktsLUFSRTRXSjYwT3o5dFJrNjQ1Z3NkMVJ1blRVeWNXaXFVMXlL?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:12"
+   },
+   {
+    "title": "미 달러화 하락…엔비디아 불확실성 고조에 기술주 약세 | - 연합인포맥스",
+    "desc": "미 달러화 하락…엔비디아 불확실성 고조에 기술주 약세 | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iRUxTS3RDNFBhbk9LVERaVjFUWDhhdmxSZFZvV1o1Z19PWXdaTDlSclRoNlFITThYVmhKalpoMENHTktNMFVLQTNIeDNyOGpORkRMNTEzdDVONjYwT3lSV2xzNDFobW5seU44V291aHBRUXJQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 14:57"
+   }
+  ],
+  "en": [
+   {
+    "title": "Healthcare stocks prove an antidote to tech tremors - Tri-City Herald",
+    "desc": "Healthcare stocks prove an antidote to tech tremors Tri-City Herald",
+    "src": "Tri-City Herald",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWNjVlpSWXVUMUh5RHY2Z0dZRHVyYTJmZDJ5bi1RQ0hZVTdhV2o0bV9BaEtTQThBWVBMdUY5dndJNWR1bklRU1lyRDJVNHNyR1FKQlFZVF9KaEhRRVdVTEdCQ2llTGpSWDAwRUUxdG8wTWZNZzVVbEh2UXRIalZDVTk3NUNBdw?oc=5",
+    "pub": "Mon, 07 Dec 2026 05:06"
+   },
+   {
+    "title": "Even Perennially Optimistic Nomura Cuts Samsung Electronics Target to 590,000 Won - 매일경제",
+    "desc": "Even Perennially Optimistic Nomura Cuts Samsung Electronics Target to 590,000 Won 매일경제",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13TUdsQnoweWhHcHFNMklIOWtOVkdCN3pCUG5yZm8yVlQ5WkR5TDJCckRPR29oTklHaGxJTDV5RUhhV1FxOWtaSnRxYm5Sb1U?oc=5",
+    "pub": "Mon, 07 Dec 2026 20:52"
+   },
+   {
+    "title": "South Korea's KOSPI Rebounds Past 5,300 Early, Then Plunges Below 5,200 on AI Worries - BigGo Finance",
+    "desc": "South Korea's KOSPI Rebounds Past 5,300 Early, Then Plunges Below 5,200 on AI Worries BigGo Finance",
+    "src": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXRUd1RmEyTXE1YnZSQWxZcFM5RkdpX3pvOUQ2ekxlcnMxd2FSbExOUlVkdkc5VERLNEdsU2ZxeC1SallQdV9uNE1rR1lFZXJHTm8wY1JXM0tHVnVqUW9yWW1RWjNOVEtwUEtrWHNfWnp6M09Cb2c?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:25"
+   },
+   {
+    "title": "Market Watch — Dec. 4, 2026 - rdnewsnow.com",
+    "desc": "Market Watch — Dec. 4, 2026 rdnewsnow.com",
+    "src": "rdnewsnow.com",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yNjMwM0M5aHlDeDJkVVFid2ZZMkhfSkZzWHZnTjB5bmZFUU1XcTRwMG1mMUlPbzFycjBWRWktMk9CbUZ3OWlXUWc4ZHdIOGpVVzZFVi10ZTRaTmRqX2h1QWl5R2ZocXZ3?oc=5",
+    "pub": "Mon, 07 Dec 2026 20:39"
+   },
+   {
+    "title": "Short Bets Surge as AI Profitability Remains Key Variable - SBS 뉴스",
+    "desc": "Short Bets Surge as AI Profitability Remains Key Variable SBS 뉴스",
+    "src": "SBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5veWh2UVhILW5TRHF1OW5HTkFFOXNPQUs4S2hpNFJwald4U29Oa1ppamFya19KaUc3Ni1RWEdyUHNNVU5IRGNkMzZ4Z0FISVJycGFwQU4tN2RfazR1MnQwclZISmd2WVF3Q0RtNWJR0gFmQVVfeXFMTTR5MF9iZThUSHpXVGRhRXVYWjBzS0dfbWxvbkZrZHEzelVqT2xFZVEyYURzUWo1N3A2cjI2X2FLZWp4cVpBaklwZThnVjVFN2lrX25lZklrR0Z1OTZwSlI0dFEwSExB?oc=5",
+    "pub": "Sun, 06 Dec 2026 21:19"
+   },
+   {
+    "title": "FOMC, Broadcom Earnings to Shape Semiconductor Stock Prices - 매일경제",
+    "desc": "FOMC, Broadcom Earnings to Shape Semiconductor Stock Prices 매일경제",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CcXJZSGl2M3dELW10WjRocjlYRHNsSTdXSmJxTlZNeEhweXZ0TXhIekRtSmtrS2ItdklkV1QzSGhodzVhZE1tNjE3TzVHeTg?oc=5",
+    "pub": "Mon, 07 Dec 2026 08:41"
+   },
+   {
+    "title": "Health care stocks prove an antidote to retreat in AI-linked shares - The Globe and Mail",
+    "desc": "Health care stocks prove an antidote to retreat in AI-linked shares The Globe and Mail",
+    "src": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmJscGJZNWx1bTczalI5T2w1M29sV0VEY2dObUt0bndsS2d3Ty1KeXNMMjRXNnFDak1BUlFfajh0TkFVbVFNRXUzUTByWFRUTDFoZGhNMjdKUEpjb3ZwQ3J3b19wS0EwWENPb19LWkdKOEVuRTV1TWplcHd1SlBmUUVDcWFib0ZqVmJVZW1qSUFjbUtxX1ZuS3I0UDQ4bFh2cUg1WXVwQUpKQVVtLVhGazdnLTYwenNwRkE?oc=5",
+    "pub": "Mon, 07 Dec 2026 15:56"
+   }
+  ],
+  "telegram": [
+   "[미래에셋 시황(서상영) 12-08 06:19] *한국 증시 관련 수치: 외국인 수급 주목\nMSCI 한국 증시 ETF는 2.65% 하락. MSCI 신흥지수 ETF도 1.86% 하락. 필라델피아 반도체 지수는 3.96% 하락. 러셀2000지수는 1.72% 하락. 다우 운송지수는 2.31% 하락. KOSPI 야간 선물은 1.10% 하락. 전일 서울 환시에서 달러/원 환율은 1,314.40원을 기록. NDF 달러/원 환율 1개월물은 1,311.70원을 기록. \n한국 증시는 엔비디아의 내부통제 문제에 더해 블룸버그 인텔리전스의 AI 설비투자 전망 하향…",
+   "[미래에셋 시황(서상영) 12-08 06:19] *특징 종목: 엔비디아, 테슬라, 마이크론 급락 Vs. 메타, 알파벳, 애플, MS 상승\n메모리, 스토리지 반도체: 번스타인의 메모리 가격 정점 전망에 급락\n마이크론(-6.80%)은 대규모 자사주 매입 발표에 대한 기대에도 번스타인이 투자의견을 시장수익률 상회에서 중립으로, 목표주가를 1,300달러에서 760달러로 하향 조정하자 급락. 특히 NAND와 DRAM 가격이 각각 6개월과 12개월 이내에 정점을 형성할 것으로 전망한 점이 부담. SK하이닉스 ADR(-5.84%)은 번스타인이 시장수익률 상…",
+   "[미래에셋 시황(서상영) 12-08 06:18] 12/07 미 증시, AI 투자 및 메모리 가격 정점 우려에 기술주 중심 하락\n미 증시는 엔비디아(-5.72%)의 내부통제 문제와 테슬라(-10.37%)의 스페이스X(-2.89%)와의 합병 무산 소식에 기술주 중심으로 하락 출발. 특히 네오클라우드 및 하이퍼스케일러의 투자 전망 하향 조정과 마이크론(-6.80%)에 대한 투자의견 하향 조정을 빌미로 AI, 반도체 업종 전반에 걸쳐 매물 확대. 반면 일부 대형 기술주와 방어주가 상대적으로 견조한 모습을 보이며 업종별 차별화가 진행. 그러나 반도체 업…",
+   "[유안타 투자전략 12-07 17:35] [국내주식 마감시황] 대만 -5%, 여전한 불확실성 (12/07)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,224pt(-0.3%), KOSDAQ 707pt(-0.6%)\n① 해외 시황 : AI 불확실성 재부각, 반도체 중심 약세\n-지난 금요일 미국 주식시장은 다우 -0.8%, S&P500 -1.5%, 나스닥 -2.4% 하락(필라델피아 반도체지수 -6.4%, 엔비디아 -7.8%). Open AI의 매출이 내부 목표를 약 20% 하회했다는 보도에 AI 투자에 대한 수익성 우려 …",
+   "[글로벌마켓인사이트 12-07 09:37] 월스파 뉴스(12/7)\nB300·GB300 임대계약 가격 첫 월간 하락(-10%)…GPU 임대시장 내 가격 차별화\n반도체 전문 조사기관 SemiAnalysis에 따르면 엔비디아 B300·GB300의 11월 임대계약 가격은 전월 대비 10% 하락했음. 2027년 단기 연산자원 임대시장에는 엔비디아 AICP 프로그램을 통한 600MW 이상, 스페이스X의 3GW 등 대규모 신규 공급이 예정돼 있음.\n출처: SemiAnalysis (12/5)\nSK하이닉스, 14개 고객사 장기계약 확보…2027~2028년…",
+   "[키움 전략(한지영) 12-07 07:43] [12/07, Kiwoom Weekly, 키움 전략 한지영]\n\"도전적인 환경에서 치르는 슈퍼위크\"\n------\n<Weekly Three Points>\na. 금요일 미국 증시는 11월 신규고용 컨센 하회(-0.6만 vs 컨센 6.5만)에 따른 미 10년물 금리 하락에도, 오픈AI 매출 내부 목표 미달, 엔비디아의 분기보고서 제출 지연 등으로 급락(다우 -0.8%, S&P500 -1.5%, 나스닥 -2.4%, 필라델피아 반도체 지수 -6.4%).\nb. 금요일 미국 증시 불안으로 주 초반부터 변동성이 …",
+   "[대신 전략 12-07 07:10] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 7일 주요국 이슈] 보내드립니다.\n# 미국\n엔비디아, 재무보고 내부통제의 중대한 결함을 이유로 분기 보고서 제출 연기. 엔비디아는 미국 증권거래위원회(SEC)에 지연 신고서를 내고 2027회계연도 3분기 보고서를 9일까지 제출하겠다고 공시. 이사회가 진행 중인 젠슨 황과 앨리스 황 등의 관계 조사, 싱가포르 매출 비공개 논란, 내부고발 제보가 재무·공시 부서에 보고되지 않은 문제를 결함으로 지목. 회사는 고…"
+  ]
+ },
+ "usage": {
+  "in": 5708,
+  "out": 1336,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

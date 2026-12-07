@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-08-ai-profitability-concerns",
+  "slug": "ai-profitability-concerns",
+  "name": "AI 수익성 우려 및 반도체 업종 노이즈 확산",
+  "title": "AI 수익성 의구심과 엔비디아 리스크의 동시다발적 충격",
+  "one_liner": "엔비디아 내부통제 결함 및 AI 수익성 우려로 반도체 중심의 글로벌 증시 급락세",
+  "severity": "높음",
+  "created_at": "2026-12-08T06:47+09:00",
+  "updated_at": "2026-12-08T06:47+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-07-us-jobs-shock-ai-tech-selloff",
   "slug": "us-jobs-shock-ai-tech-selloff",
   "name": "미국 11월 고용 지표 쇼크 및 AI 기술주 급락",

@@ -2,153 +2,155 @@
 
 ## 🟢 유지 — 오늘은 변동성 확대에 대비해 현금 비중을 유지하며 시장 흐름을 관망합니다.
 
-**2026-12-04 22:32 KST** · 야간 · 레짐 🟡 중립  
-코스피 5,242 (-5.01%) · 코스닥 711.39 (-5.92%) · 원달러 1,315원 (-0.79%) · S&P500 7,406 (+0.06%) · 나스닥 24,773 (+0.34%) · VIX 19.93
+**2026-12-07 13:12 KST** · 장중 · 레짐 🟡 중립  
+코스피 5,271 (+0.57%) · 코스닥 710.14 (-0.18%) · 원달러 1,314원 (-0.19%) · S&P500 7,297 (-1.47%) · 나스닥 24,187 (-2.37%) · VIX 21.67
 
-> 🔎 **이벤트 심층 분석 (높음)** — [오픈AI 매출 성장 둔화 보도에 따른 글로벌 증시 급락](https://kayla713.github.io/Market-Brain/events/?id=2026-12-04-openai-revenue-slowdown-crash) · 오픈AI 매출 목표 미달 소식에 AI 수익성 우려가 재점화되며 국내 증시가 5%대 급락했습니다. _(2026-12-04 22:32, 1차)_
+> 🔎 **이벤트 심층 분석 (높음)** — [AI 수익성 의구심과 엔비디아 재무 불확실성 확산](https://kayla713.github.io/Market-Brain/events/?id=2026-12-07-ai-profitability-nvidia-delay) · 오픈AI 매출 정체와 엔비디아 재무보고 지연이 겹치며 AI 섹터 투자심리가 급랭했습니다. _(2026-12-07 13:12, 1차)_
 
-> 🔎 **이벤트 심층 분석 (높음)** — [오픈AI 매출 성장 둔화 쇼크 및 국내 증시 급락 분석](https://kayla713.github.io/Market-Brain/events/?id=2026-12-04-openai-revenue-slowdown) · 오픈AI 매출 정체 보도에 따른 AI 투자 심리 위축으로 국내 증시 매도 사이드카 발동 _(2026-12-04 20:31, 2차)_
+### AI 노이즈와 고용 쇼크 사이, 국내 증시 변동성 확대
 
-### 오픈AI발 AI 수익성 우려에 코스피·코스닥 매도 사이드카 발동
+**🇺🇸 미국·글로벌** — 미국 증시는 오픈AI 매출 목표 미달과 엔비디아의 분기 보고서 제출 지연 등 AI 수익성 우려가 재확산되며 나스닥이 2.37% 급락했습니다. 11월 비농업 고용이 6천 명 감소하며 예상치를 크게 하회했으나, 시장은 경기 둔화 우려를 더 크게 반영하며 변동성을 키웠습니다.
 
-**🇺🇸 미국·글로벌** — 미국 증시는 오픈AI의 매출 성장 둔화 보도로 나스닥 선물이 하락하며 AI 산업의 수익성 논란이 재점화되었습니다. 젠슨 황 엔비디아 CEO의 청문회 이후 정치적 불확실성이 지속되는 가운데, VIX는 19.93으로 상승하며 변동성이 확대되었습니다.
+**🇰🇷 국내** — 국내 증시는 미국 기술주 급락의 여파로 코스피가 장중 1%대 하락을 경험하는 등 불안한 흐름을 보이고 있습니다. 외국인의 수급 이탈과 반도체주 중심의 매도세가 지수 상단을 제한하고 있으며, LG에너지솔루션의 글로벌 생산 중단 소식 등 개별 악재가 투자 심리를 위축시키고 있습니다.
 
-**🇰🇷 국내** — 국내 증시는 오픈AI발 충격으로 외국인 매도세가 집중되며 코스피 5.01%, 코스닥 5.92% 급락했습니다. 양 시장 모두 매도 사이드카가 발동되었으며, 반도체 대형주인 삼성전자(-6.07%)와 SK하이닉스(-6.28%)가 지수 하락을 주도했습니다.
+미국발 AI 수익성 논란과 고용 지표 쇼크가 겹치며 글로벌 증시의 변동성이 커졌습니다. 증권사 채널에 따르면, 엔비디아의 재무보고 지연과 오픈AI의 매출 정체 소식이 반도체주 전반의 투심을 얼어붙게 했습니다. 다만, 고용 지표 부진으로 미 국채 금리가 하락한 점은 채권 시장에 우호적입니다. 국내 시장은 외국인 수급이 얇아진 상태에서 대형주 중심의 매물 소화 과정을 거치고 있으며, 전문가들은 단기 조정 국면에서 무리한 추격 매수보다는 수급 안정을 확인하는 대응을 권고합니다.
 
-오픈AI의 매출 성장세가 목표치를 20% 하회하고 2개월간 정체되었다는 보도가 AI 산업 전반의 수익성 의구심을 자극했습니다. 증권사 채널에 따르면, 이 소식 직후 나스닥 선물 지수가 하락 전환하며 국내 증시의 투자 심리가 급격히 냉각되었습니다. 외국인 수급 이탈이 가속화되면서 코스피와 코스닥에서 매도 사이드카가 발동되는 등 패닉 셀링 양상이 나타났습니다. 한편, 젠슨 황 엔비디아 CEO의 청문회와 관련한 정치적 불확실성도 시장의 하방 압력을 높이는 요인으로 작용했습니다.
+## 증권사 뷰 종합 — 강세 0 · 중립 3 · 약세 2
 
-## 증권사 뷰 종합 — 강세 0 · 중립 1 · 약세 4
-
-- **공통 시각:** AI 산업의 수익성 논란과 정치적 불확실성이 겹치며 단기적인 변동성 확대가 불가피하다는 시각이 지배적입니다.
-- **갈리는 지점:** 일부 채널은 반도체 업황의 장기적 쇼티지 전망을 근거로 저가 매수 기회를 언급하나, 대다수는 수급 이탈과 심리 위축을 경계합니다.
+- **공통 시각:** AI 리더십 균열과 수급 공백으로 인한 단기 변동성 확대가 불가피하며, 보수적 대응이 필요하다는 의견이 지배적입니다.
+- **갈리는 지점:** 조정의 끝이라며 저점 매수를 강조하는 시각과, AI 모멘텀 둔화가 구조적일 수 있다는 신중론이 엇갈립니다.
 
 | 채널 | 톤 | 핵심 포인트 |
 |---|:-:|---|
-| 미래에셋 | 🔴 약세 | 오픈AI발 성장 둔화 우려로 AI 산업 수익성 논란 재점화 |
-| 대신증권 | 🔴 약세 | AI 반등의 불씨에 찬물을 끼얹은 오픈AI 보도 |
-| 신한투자증권 | 🔴 약세 | 추세선 저항에서 하락 장악형 출현하며 매물 소화 과정 |
-| 한화투자증권 | 🔴 약세 | 정치적 불확실성 확대 및 외국인 순매도 집중 |
-| 유안타증권 | 🟡 중립 | 메모리 반등에도 엔비디아 관련 불확실성 지속 |
+| 대신증권 | 🟡 중립 | 조정의 끝자락, 밀려도 버티며 저점 매수 기회 모색 |
+| 키움증권 | 🔴 약세 | AI 관련 악재로 주 초반 변동성 불가피 |
+| 메리츠증권 | 🟡 중립 | 고용 지표 취약점 확인, 연준의 완화적 스탠스 기대 |
+| 미래에셋증권 | 🔴 약세 | AI 대형주에서 산업재로의 자금 로테이션 진행 중 |
+| 유진투자증권 | 🟡 중립 | AI가 암호체계를 깰 수 있다는 우려가 비트코인 등 자산 시장에 영향 |
 
 ## 포트폴리오
 
-_직전(2026-12-04 20:30 KST) 대비 비중 변화 없음_
+_직전(2026-12-04 22:32 KST) 대비 비중 변화 없음_
 
 | 자산 | 비중 | 왜 이 비중인가 |
 |---|---:|---|
-| KODEX 200 | 15% | 지수 급락에 따른 변동성 확대 구간으로 기존 비중 유지. |
-| KODEX 코스닥150 | 3% | 중소형주 투심 악화로 최소 비중 유지. |
-| S&P 500 | 25% | 미국 시장의 AI 수익성 논란을 관망하며 기존 비중 유지. |
-| NASDAQ | 8% | 기술주 변동성 확대에 따라 보수적 비중 유지. |
-| 채권 | 15% | 안전자산 선호 심리 강화에 따른 헤지 수단으로 유지. |
-| 금 | 12% | 안전자산 선호에 따른 가격 상승세 반영하여 유지. |
-| 현금 | 22% | 시장 패닉 상황에서 추가 대응을 위한 유동성 확보 차원. |
+| KODEX 200 | 15% | 외국인 수급 이탈과 대형주 변동성 확대 고려하여 기존 비중 유지. |
+| KODEX 코스닥150 | 3% | 기술주 중심의 조정세가 강해 추가 매수 없이 관망. |
+| S&P 500 | 25% | AI 노이즈로 인한 지수 하락에도 장기적 분산 투자 차원에서 비중 유지. |
+| NASDAQ | 8% | 기술주 급락에 따른 변동성 확대 구간으로 신규 진입 자제. |
+| 채권 | 15% | 미국 고용 쇼크에 따른 금리 하락 수혜를 기대하며 비중 유지. |
+| 금 | 12% | 안전자산 선호 심리 강화에 따른 가격 상승세 반영하여 비중 유지. |
+| 현금 | 22% | 시장 변동성 확대에 대비한 방어적 포지션으로 22% 유지. |
 
 ## 핵심 이슈
 
-- 🔴 **오픈AI 매출 성장 둔화** — 오픈AI의 11월 말 연환산 매출이 500억 달러로 내부 목표치를 20% 하회하며 9월 이후 정체 상태임이 보도됨.
-- 🔴 **국내 증시 매도 사이드카** — 코스피와 코스닥 지수가 급락하며 매도 사이드카가 발동, 외국인 매도세가 지수 하락을 견인함.
-- 🔴 **반도체 대형주 급락** — 삼성전자 -6.07%, SK하이닉스 -6.28% 등 반도체 투심이 급반전하며 지수 낙폭을 확대함.
+- 🔴 **AI 수익성 및 엔비디아 노이즈** — 오픈AI 매출 목표 20% 미달 및 엔비디아의 분기 보고서 제출 지연으로 필라델피아 반도체 지수 6.4% 급락
+- 🔴 **미국 11월 고용 쇼크** — 비농업 고용 6천 명 감소로 예상치 크게 하회, 경기 침체 우려 부각
+- 🔴 **LG에너지솔루션 생산 중단** — 사이버 공격으로 인한 전 세계 생산시설 셧다운, 재개 시점 미정
 
 ## 앞으로 지켜볼 것
 
-- 외국인 수급의 매도세 진정 여부
-- 오픈AI 관련 추가 보도 및 AI 섹터 변동성
-- 원달러 환율의 1,310원대 지지력 확인
+- 12월 10일 선물·옵션 동시만기일 수급 변화
+- 엔비디아 분기 보고서 제출 및 관련 불확실성 해소 여부
+- 외국인의 코스피 순매수 전환 여부
 
 ## 증권사 채널에서만 포착된 포인트 (검증되지 않은 정보)
 
-- 오픈AI 매출 성장 둔화가 AI 산업 전반의 자금 조달 우려로 확산
-- 사이버보안주는 양자내성암호 전환 이슈로 반사이익 기대
+- 엔비디아 B300/GB300 임대 가격 10% 하락 등 GPU 임대 시장 가격 차별화 발생
+- LG에너지솔루션 생산 중단 공시로 인한 2차전지 섹터 불확실성 증대
+- AI 전력망 인프라 관련 데이터센터 증설비 부담 이슈 부각
 
 ## 주요 지표
 
 | 지표 | 현재 | 1일 | 5일 | 20일 |
 |---|---:|---:|---:|---:|
-| KOSPI | 5241.55 | -5.01% | +6.63% | +3.59% |
-| KOSDAQ | 711.39 | -5.92% | +0.34% | +10.42% |
-| USD/KRW | 1315.05 | -0.79% | -2.12% | -3.04% |
-| S&P 500 | 7405.98 | +0.06% | +3.11% | -3.68% |
-| NASDAQ | 24773.02 | +0.34% | +5.03% | -3.74% |
-| VIX | 19.93 | +7.96% | -16.3% | -22.27% |
-| US 10Y | 5.08 | 0.0% | +4.7% | +3.72% |
-| 금 | 342.82 | +2.21% | +4.69% | -7.97% |
-| 미국 장기채 | 79.87 | +0.09% | -2.88% | -2.31% |
-| KODEX 200 | 82330.0 | -5.26% | +7.33% | +4.21% |
-| KODEX 코스닥150 | 11605.0 | -7.35% | -2.68% | +10.42% |
-| KODEX 반도체 | 92610.0 | -6.68% | +5.74% | +8.44% |
-| KODEX 2차전지 | 12185.0 | -5.32% | -1.1% | -1.54% |
-| 美 Tech | 167.09 | +1.84% | +7.25% | -5.33% |
-| 美 금융 | 56.6 | -1.07% | +0.16% | -4.39% |
-| 美 에너지 | 62.83 | -1.27% | +3.17% | -1.09% |
+| KOSPI | 5271.39 | +0.57% | +0.96% | +5.03% |
+| KOSDAQ | 710.14 | -0.18% | -3.59% | +11.14% |
+| USD/KRW | 1313.92 | -0.19% | -1.32% | -3.58% |
+| S&P 500 | 7297.07 | -1.47% | -0.01% | -0.77% |
+| NASDAQ | 24186.78 | -2.37% | +0.24% | -0.53% |
+| VIX | 21.67 | +17.39% | -8.99% | -15.48% |
+| US 10Y | 5.02 | -1.06% | +1.74% | +3.82% |
+| WTI 유가 | 84.34 | +1.43% | +2.35% | -7.15% |
+| 금 | 346.91 | +1.19% | +3.74% | -7.61% |
+| 미국 장기채 | 80.51 | +0.8% | -0.94% | -1.73% |
+| KODEX 200 | 82600.0 | +0.33% | +1.14% | +5.24% |
+| KODEX 코스닥150 | 11515.0 | -0.78% | -6.91% | +12.01% |
+| KODEX 반도체 | 90735.0 | -2.02% | -2.45% | +4.32% |
+| KODEX 2차전지 | 12210.0 | +0.21% | -3.59% | +4.23% |
+| 美 Tech | 160.81 | -3.76% | +0.41% | -0.97% |
+| 美 금융 | 56.45 | -0.27% | -1.24% | -1.83% |
+| 美 에너지 | 62.91 | +0.13% | +2.01% | +2.08% |
 
 ## 규칙 신호
 
+- S&P500 하락추세(20/60일선 아래)
+- NASDAQ 하락추세(20/60일선 아래)
 - 원화 강세
 
-## 텔레그램 최근 메시지 (40건)
+## 텔레그램 최근 메시지 (37건)
 
-- **[미래에셋 ETF(윤재홍) 12-04 17:33]** 한국 마켓 클로징(12월 4일) [↗](https://t.me/qooowooo/6129)
-- **[글로벌마켓인사이트 12-04 16:58]** 한국 마켓 클로징(12월 4일) [↗](https://t.me/globalmktinsight/8059)
-- **[유안타 투자전략 12-04 16:51]** [국내주식 마감시황] 외국인 움직임 = KOSPI 움직임 (12/4) [↗](https://t.me/yuantais/14126)
-- **[신한 전략 12-04 16:04]** 국내 주식 마감 시황 - 12월 4일 [↗](https://t.me/shStrategy/7237)
-- **[한화 투자전략 12-04 15:43]** ★ 주식 마감 시황 (12/4) [↗](https://t.me/hanwhastrategy/29455)
-- **[한화 투자전략 12-04 15:43]** ★ 채권 마감 시황 (12/4) [↗](https://t.me/hanwhastrategy/29454)
-- **[대신 전략 12-04 14:41]** [장 중 시황] AI 반등의 불씨에 찬물을 끼얹은 OpenAI [FICC리서치부 전략/시황: 이경민] [↗](https://t.me/daishinstrategy/6469)
-- **[미래에셋 시황(서상영) 12-04 13:14]** 12/04 한국등 아시아 시장 하락 요인 [↗](https://t.me/ehdwl/11368)
-- **[미래에셋 채권 12-04 13:07]** [미래에셋증권 채권/경제] 민지희, 정형기 pinned «Macro Week Ahead_AI 낙관론에 신중하게 접근할 연준 (12/7~11) 미래에셋증권 민지희/정형기 [Macro [↗](https://t.me/miraebond/3623)
-- **[미래에셋 채권 12-04 13:07]** Macro Week Ahead_AI 낙관론에 신중하게 접근할 연준 (12/7~11) [↗](https://t.me/miraebond/3622)
-- **[글로벌마켓인사이트 12-04 12:04]** 코스피·코스닥 '음전' [↗](https://t.me/globalmktinsight/8057)
-- **[신한 전략 12-04 11:15]** 마켓레이더(12월 4일, 오전)   [↗](https://t.me/shStrategy/7236)
-- **[글로벌마켓인사이트 12-04 10:30]** 마켓 뷰 (12월 4일) [↗](https://t.me/globalmktinsight/8056)
-- **[미래에셋 ETF(윤재홍) 12-04 10:13]** 국내 상장 ETF 내 Anthropic 비중 상위 ETF [↗](https://t.me/qooowooo/6127)
-- **[미래에셋 ETF(윤재홍) 12-04 10:13]** 📊 ETF 편입 비중 조회 입니다: [↗](https://t.me/qooowooo/6128)
-- **[미래에셋 ETF(윤재홍) 12-04 10:07]** 앤트로픽(ANT) 나스닥 100 지수 조기 편입 [↗](https://t.me/qooowooo/6126)
-- **[미래에셋 ETF(윤재홍) 12-04 09:54]** [주간 글로벌/한국 ETF 시장 동향] 반도체 중심 반등, 자금은 이탈(2026.11.30~12.3)∥미래에셋증권 윤재홍 [↗](https://t.me/qooowooo/6125)
-- **[유안타 투자전략 12-04 08:54]** [주간:知] 베어마켓 랠리일까? 산타 랠리일까? (12월 2주) [↗](https://t.me/yuantais/14125)
-- **[유진 전략(허재환) 12-04 08:33]** • Check : 사이버보안(HACK, CIBR) +9%, 비트(IBIT) -12%, 이더 -3%  [↗](https://t.me/huhjae/4746)
-- **[유진 전략(허재환) 12-04 08:33]** (2) [↗](https://t.me/huhjae/4747)
-- **[유안타 투자전략 12-04 08:28]** 🧿 유안타 AI 미국 주식시장 마감시황(12/4) [↗](https://t.me/yuantais/14124)
-- **[한화 투자전략 12-04 08:23]** ★ 환율 아침 시황 (12/4) [↗](https://t.me/hanwhastrategy/29452)
-- **[한화 투자전략 12-04 08:22]** ★ 주식 아침 시황 (12/4) [↗](https://t.me/hanwhastrategy/29451)
-- **[한화 투자전략 12-04 08:22]** ★ 채권 아침 시황 (12/4) [↗](https://t.me/hanwhastrategy/29450)
-- **[대신 전략 12-04 08:07]** Channel photo updated [↗](https://t.me/daishinstrategy/6468)
+- **[글로벌마켓인사이트 12-07 13:08]** 마켓 뷰 (12월 7일) [↗](https://t.me/globalmktinsight/8064)
+- **[신한 전략 12-07 11:10]** 마켓레이더(12월 7일, 오전)   [↗](https://t.me/shStrategy/7240)
+- **[미래에셋 ETF(윤재홍) 12-07 10:12]** 2026.12.07 10:00:18 [↗](https://t.me/qooowooo/6139)
+- **[글로벌마켓인사이트 12-07 09:37]** 월스파 뉴스(12/7) [↗](https://t.me/globalmktinsight/8063)
+- **[하나 매크로 12-07 09:18]** 🍎🍎 데이터센터 전력망의 새로운 규칙, BAAJA 서명 완료 [↗](https://t.me/HANA_Macro/2163)
+- **[미래에셋 ETF(윤재홍) 12-07 08:59]** 장시작 전 보는 코스닥 뉴스(12/7)∥미래에셋증권 윤재홍 [↗](https://t.me/qooowooo/6138)
+- **[미래에셋 ETF(윤재홍) 12-07 08:31]** [이슈&ETF] 한국 주식형 ETF 편출입 Weekly (2026.11.30~12.4)∥미래에셋증권 윤재홍 [↗](https://t.me/qooowooo/6137)
+- **[글로벌마켓인사이트 12-07 08:30]** [Weekly Flow Monitor] 한국 현물·선물/옵션·ETF 매매 동향(11/30~12/4)∥미래에셋증권 김석환, 윤재홍 [↗](https://t.me/globalmktinsight/8062)
+- **[미래에셋 ETF(윤재홍) 12-07 08:16]** [Weekly Flow Monitor] 한국 현물·선물/옵션·ETF 매매 동향(11/30~12/4)∥미래에셋증권 김석환, 윤재홍 [↗](https://t.me/qooowooo/6136)
+- **[한화 투자전략 12-07 08:13]** ★ 환율 아침 시황 (12/7) [↗](https://t.me/hanwhastrategy/29459)
+- **[한화 투자전략 12-07 08:13]** ★ 주식 아침 시황 (12/7) [↗](https://t.me/hanwhastrategy/29458)
+- **[한화 투자전략 12-07 08:13]** ★ 채권 아침 시황 (12/7) [↗](https://t.me/hanwhastrategy/29457)
+- **[유안타 투자전략 12-07 08:06]** 🧿유안타 [Economist 김호정(02-3770-3630)] [↗](https://t.me/yuantais/14128)
+- **[한투 매크로 12-07 08:06]** [한투증권 문다운] 미국 11월 고용: 컨센서스도 노이즈다 [↗](https://t.me/kisthemacro/2639)
+- **[유안타 투자전략 12-07 08:04]** 🧿 유안타 AI 미국 주식시장 주간 시황(12/7) [↗](https://t.me/yuantais/14127)
+- **[신한 전략 12-07 07:54]** ★ Daily Market Digest - 2026년 12월 7일 [↗](https://t.me/shStrategy/7238)
+- **[메리츠 투자전략 12-07 07:53]** 📮[메리츠증권 경제분석 이승훈] [↗](https://t.me/Meritz_strategy/6310)
+- **[미래에셋 채권 12-07 07:49]** 일일 상품시장 동향 및 경제지표 발표(26/12/7, 블룸버그 데이터 기준, 미래에셋 정형기) [↗](https://t.me/miraebond/3627)
+- **[미래에셋 채권 12-07 07:48]** 2026년 12월 7일 채권시장 [↗](https://t.me/miraebond/3626)
+- **[메리츠 투자전략 12-07 07:46]** 📮 [메리츠증권 채권분석 윤여삼] [↗](https://t.me/Meritz_strategy/6309)
+- **[유진 전략(허재환) 12-07 07:46]** [Web발신] [↗](https://t.me/huhjae/4765)
+- **[키움 전략(한지영) 12-07 07:43]** [12/07, Kiwoom Weekly, 키움 전략 한지영] [↗](https://t.me/hedgecat0301/3021)
+- **[미래에셋 투자전략 12-07 07:41]** [12/7 (월), 미래에셋증권 퀀트 Daily] 시장/업종 쏠림 지표 모니터링 [↗](https://t.me/eqmirae/3352)
+- **[글로벌마켓인사이트 12-07 07:22]** 글로벌 마켓 브리핑(12월 7일) [↗](https://t.me/globalmktinsight/8061)
+- **[글로벌마켓인사이트 12-07 07:22]** (12/7) Global Market Snapshot [↗](https://t.me/globalmktinsight/8060)
 
 ## 참고한 뉴스 (45건)
 
-- [오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카](https://www.hankyung.com/article/2026120405841) · 한국경제 증권
-- [반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카](https://www.mk.co.kr/news/stock/12226408) · 매일경제 증권
-- [바닥으로 떨어진 거래 … 코스닥은 '반의 반토막'](https://www.mk.co.kr/news/stock/12226402) · 매일경제 증권
-- [삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'](https://www.mk.co.kr/news/stock/12226400) · 매일경제 증권
-- [3분기 증시 한파에, 증권사 순익 60% 뚝](https://www.mk.co.kr/news/stock/12226399) · 매일경제 증권
-- [“제가 오전에 꿈을 꿨던건가요”…코스피, 오픈AI발 충격에 5.01% 하락](https://www.mk.co.kr/news/stock/12226247) · 매일경제 증권
-- [반도체 급락에 저가매수 베팅…현대모비스는 팔았다 [주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12226213) · 매일경제 증권
-- [US money market funds see biggest inflows since April 2020](https://www.investing.com/news/stock-market-news/us-money-market-funds-see-biggest-inflows-since-april-2020-93CH-5067377) · Investing.com
-- [Bitcoin pares losses, crypto-exposed stocks edge down amid AI security fears](https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163) · Investing.com
-- [Antero Midstream officer Sheri Pearce sells $45,945 in stock](https://www.investing.com/news/insider-trading-news/antero-midstream-officer-sheri-pearce-sells-45945-in-stock-93CH-5067363) · Investing.com
-- [Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns](https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957) · Investing.com
+- [10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담](https://www.yna.co.kr/view/AKR20261207083700008) · 연합뉴스 경제
+- [[오전시황] 낙폭 딛고 '양전' 코스피…'23시간 거래' 엔비디아는 1%대 하락](https://www.hankyung.com/article/202612073739i) · 한국경제 증권
+- [유가·환율 '쌍끌이 하락'…하락장 일제히 급등한 '○○○'](https://www.hankyung.com/article/202612073577i) · 한국경제 증권
+- [[개장 시황] 코스피 상승 출발 후 1%대 하락 전환…"보안주 상한가, 진에어 급등"](https://www.hankyung.com/article/202612073290i) · 한국경제 증권
+- [코스피 5340선 찍고 상승분 반납…외국인 매도에 보합권 후퇴](https://www.hankyung.com/article/2026120733696) · 한국경제 증권
+- [[MK시그널] GS, 정유 호실적과 AI 데이터센터 인프라 경쟁력 등에 주가 상승세... MK시그널 추천 후 상승률 23.85% 기록](https://www.mk.co.kr/news/stock/12227483) · 매일경제 증권
+- [일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목](https://www.mk.co.kr/news/economy/12227509) · 매일경제 경제
+- [ChronoScale Holdings director Wes Cummins buys $994,200 in stock](https://www.investing.com/news/insider-trading-news/chronoscale-holdings-director-wes-cummins-buys-994200-in-stock-93CH-5069900) · Investing.com
+- [Retractable Technologies CEO buys $1,011 in common stock](https://www.investing.com/news/insider-trading-news/retractable-technologies-ceo-buys-1011-in-common-stock-93CH-5069899) · Investing.com
+- [Why is OmniVision Integrated Circuits stock plunging today?](https://www.investing.com/news/stock-market-news/why-is-omnivision-integrated-circuits-stock-plunging-today-93CH-5069894) · Investing.com
+- [AI is changing the labor market — even if it’s not killing jobs](https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html) · CNBC Markets
+- [Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html) · CNBC Markets
 - [India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html) · CNBC Markets
 - [Trump says he received phone call from Warsh ahead of Fed meeting](https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html) · CNBC Markets
 - [Trump’s immigration crackdown is slowing the economy and shrinking the population, report says](https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html) · CNBC Markets
-- [Euro zone inflation eases from three-year high — but rate hike still looms](https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html) · CNBC Markets
-- [What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now](https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories) · MarketWatch
-- [Micron’s stock tends to look cheapest right before a bust. Is this time different?](https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories) · MarketWatch
-- [Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances](https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories) · MarketWatch
-- [Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.](https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories) · MarketWatch
-- [Don’t know how to respond to recent stock market swings? Here’s what most investors do.](https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories) · MarketWatch
-- ['즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성](https://www.yna.co.kr/view/AKR20261204169200002) · 연합뉴스 경제
-- [F&F "센트로이드서 테일러메이드 주식양도 통지…우선매수 검토"](https://www.yna.co.kr/view/AKR20261204168700030) · 연합뉴스 경제
-- [쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용](https://www.yna.co.kr/view/AKR20261204165300030) · 연합뉴스 경제
-- [OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향](https://www.yna.co.kr/view/AKR20261204130700002) · 연합뉴스 경제
-- [코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상](https://www.yna.co.kr/view/AKR20261204159800030) · 연합뉴스 경제
-- [서울전자통신, 151억원 제3자 배정 유상증자](https://www.yna.co.kr/view/AKR20261204161200008) · 연합뉴스 경제
-- [[연합뉴스 이 시각 헤드라인] - 18:00](https://www.yna.co.kr/view/AKR20261204147300011) · 연합뉴스 경제
-- [인천·경기·강원 '평화지대 상생발전' 협약…동서고속도로 박차(종합)](https://www.yna.co.kr/view/AKR20261204035451065) · 연합뉴스 경제
-- [산업은행 "퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사"](https://www.yna.co.kr/view/AKR20261204156900002) · 연합뉴스 경제
-- [[속보] 산업은행 "퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사"](https://www.yna.co.kr/view/AKR20261204155900002) · 연합뉴스 경제
+- [Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip](https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories) · MarketWatch
+- [Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.](https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories) · MarketWatch
+- [Don’t sleep on the stock market today. Trading will go on for 23 hours.](https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories) · MarketWatch
+- [민원·안전·금융사기 대응까지…공공 현장 파고든 AI 창업](https://www.yna.co.kr/view/AKR20261207039500017) · 연합뉴스 경제
+- [자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사](https://www.yna.co.kr/view/AKR20261207068300008) · 연합뉴스 경제
+- ["내구성은 '합격'…모션데스크, 높이조절범위·편의성 따져봐야"](https://www.yna.co.kr/view/AKR20261204079400030) · 연합뉴스 경제
+- [[게시판] 데이터처, 겨울방학 실용·AI 통계교육 교사 연수](https://www.yna.co.kr/view/AKR20261207031700002) · 연합뉴스 경제
+- [주병기 공정위원장, OECD 경쟁위 참석…에이전틱 AI 논의](https://www.yna.co.kr/view/AKR20261207044400002) · 연합뉴스 경제
+- [프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원](https://www.yna.co.kr/view/AKR20261207033500530) · 연합뉴스 경제
+- [부안·울릉 지역사랑상품권, 우체국 체크카드로 쓴다](https://www.yna.co.kr/view/AKR20261207045600017) · 연합뉴스 경제
+- [금융위, 신산업·정책펀드 투융자 면책 확대…대상 442조원](https://www.yna.co.kr/view/AKR20261207068000002) · 연합뉴스 경제
+- [금감원, 발행어음·IMA 정보교류 차단장치 마련 주문](https://www.yna.co.kr/view/AKR20261207068400002) · 연합뉴스 경제
+- [중기부, '1차 모두의 창업' 결선 진출자 100명 확정](https://www.yna.co.kr/view/AKR20261207064200030) · 연합뉴스 경제
+- [농림축산식품 과학기술대상 시상…서건호 교수 등 27명 수상](https://www.yna.co.kr/view/AKR20261207064800030) · 연합뉴스 경제
+- [월평균 176만원씩 '따박따박'…부자들의 남다른 돈버는 비결 [김익환의 부처 핸즈업]](https://www.hankyung.com/article/202612073630i) · 한국경제 증권
 
 ---
-_텔레그램 상태: 글로벌마켓인사이트 5, 미래에셋 ETF(윤재홍) 5, 유진 전략(허재환) 3, 미래에셋 투자전략 1, 미래에셋 시황(서상영) 5, 미래에셋 채권 4, 미래에셋 반도체 0, 키움 전략(한지영) 1, 대신 전략 3, 하나 매크로 0, 하나 주식전략 0, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 5, KB 시황(하인환) 0, 한화 투자전략 5, 유안타 투자전략 3, 현대차 투자전략 0_
+_텔레그램 상태: 글로벌마켓인사이트 5, 미래에셋 ETF(윤재홍) 5, 유진 전략(허재환) 3, 미래에셋 투자전략 2, 미래에셋 시황(서상영) 0, 미래에셋 채권 2, 미래에셋 반도체 0, 키움 전략(한지영) 1, 대신 전략 2, 하나 매크로 5, 하나 주식전략 2, 메리츠 투자전략 2, 한투 매크로 1, 신한 전략 2, KB 시황(하인환) 0, 한화 투자전략 3, 유안타 투자전략 2, 현대차 투자전략 0_
 _뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10_
 _이벤트 분석: 신규 (gemini-3.1-flash-lite)_
-_평일 08~17시(KST) 매시 자동 갱신 · 작성 gemini-3.1-flash-lite · AI 호출 (새 뉴스 12건, Gemini gemini-3.1-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_평일 08~17시(KST) 매시 자동 갱신 · 작성 gemini-3.1-flash-lite · AI 호출 (시간대 전환(장중), Gemini gemini-3.1-flash-lite) · 투자 권유가 아닌 참고 정보입니다._

@@ -1,0 +1,685 @@
+{
+ "id": "2026-12-07-ai-profitability-nvidia-delay",
+ "slug": "ai-profitability-nvidia-delay",
+ "name": "AI 수익성 우려 및 엔비디아 재무보고 지연",
+ "created_at": "2026-12-07T13:12+09:00",
+ "updated_at": "2026-12-07T13:12+09:00",
+ "as_of": "2026-12-07 13:12 KST",
+ "versions": 1,
+ "shock": [
+  "NASDAQ -2.37%",
+  "VIX 21.67 (+17.4%)"
+ ],
+ "key_figures": [
+  "코스피 5,271 (+0.57%)",
+  "코스닥 710.14 (-0.18%)",
+  "원달러 1,314원 (-0.19%)",
+  "S&P500 7,297 (-1.47%)",
+  "나스닥 24,187 (-2.37%)",
+  "VIX 21.67",
+  "미10년물 5.02%",
+  "WTI 84.34$ (+1.43%)",
+  "금ETF 346.91 (+1.19%)",
+  "KODEX반도체 90,735 (-2.02%)",
+  "KODEX2차전지 12,210 (+0.21%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -1.19
+    },
+    {
+     "t": "09:30",
+     "p": -1.96
+    },
+    {
+     "t": "09:45",
+     "p": -2.39
+    },
+    {
+     "t": "10:00",
+     "p": -2.8
+    },
+    {
+     "t": "10:15",
+     "p": -1.88
+    },
+    {
+     "t": "10:30",
+     "p": -1.24
+    },
+    {
+     "t": "10:45",
+     "p": -0.43
+    },
+    {
+     "t": "11:00",
+     "p": -0.31
+    },
+    {
+     "t": "11:15",
+     "p": -0.41
+    },
+    {
+     "t": "11:30",
+     "p": -1.03
+    },
+    {
+     "t": "11:45",
+     "p": -0.23
+    },
+    {
+     "t": "12:00",
+     "p": -0.27
+    },
+    {
+     "t": "12:15",
+     "p": -0.3
+    },
+    {
+     "t": "12:30",
+     "p": -0.49
+    },
+    {
+     "t": "12:45",
+     "p": -0.46
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -2.8
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "12:45",
+    "p": -0.46
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -1.28
+    },
+    {
+     "t": "09:30",
+     "p": -2.09
+    },
+    {
+     "t": "09:45",
+     "p": -2.79
+    },
+    {
+     "t": "10:00",
+     "p": -2.92
+    },
+    {
+     "t": "10:15",
+     "p": -2.15
+    },
+    {
+     "t": "10:30",
+     "p": -1.62
+    },
+    {
+     "t": "10:45",
+     "p": -1.07
+    },
+    {
+     "t": "11:00",
+     "p": -1.18
+    },
+    {
+     "t": "11:15",
+     "p": -1.47
+    },
+    {
+     "t": "11:30",
+     "p": -2.04
+    },
+    {
+     "t": "11:45",
+     "p": -1.25
+    },
+    {
+     "t": "12:00",
+     "p": -1.52
+    },
+    {
+     "t": "12:15",
+     "p": -1.57
+    },
+    {
+     "t": "12:30",
+     "p": -1.69
+    },
+    {
+     "t": "12:45",
+     "p": -1.8
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -2.92
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "12:45",
+    "p": -1.8
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.16
+    },
+    {
+     "t": "08:30",
+     "p": 0.16
+    },
+    {
+     "t": "08:45",
+     "p": 0.17
+    },
+    {
+     "t": "09:00",
+     "p": 0.13
+    },
+    {
+     "t": "09:15",
+     "p": -0.18
+    },
+    {
+     "t": "09:30",
+     "p": -0.43
+    },
+    {
+     "t": "09:45",
+     "p": -0.77
+    },
+    {
+     "t": "10:00",
+     "p": -1.25
+    },
+    {
+     "t": "10:15",
+     "p": -0.9
+    },
+    {
+     "t": "10:30",
+     "p": -0.68
+    },
+    {
+     "t": "10:45",
+     "p": -0.49
+    },
+    {
+     "t": "11:00",
+     "p": -0.3
+    },
+    {
+     "t": "11:15",
+     "p": -0.44
+    },
+    {
+     "t": "11:30",
+     "p": -0.73
+    },
+    {
+     "t": "11:45",
+     "p": -0.52
+    },
+    {
+     "t": "12:00",
+     "p": -0.69
+    },
+    {
+     "t": "12:15",
+     "p": -0.66
+    },
+    {
+     "t": "12:30",
+     "p": -0.8
+    },
+    {
+     "t": "12:45",
+     "p": -0.77
+    },
+    {
+     "t": "13:00",
+     "p": -0.74
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -1.25
+   },
+   "high": {
+    "t": "08:45",
+    "p": 0.17
+   },
+   "last": {
+    "t": "13:00",
+    "p": -0.74
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.11
+    },
+    {
+     "t": "08:30",
+     "p": 0.14
+    },
+    {
+     "t": "08:45",
+     "p": 0.18
+    },
+    {
+     "t": "09:00",
+     "p": 0.17
+    },
+    {
+     "t": "09:15",
+     "p": -0.04
+    },
+    {
+     "t": "09:30",
+     "p": -0.12
+    },
+    {
+     "t": "09:45",
+     "p": -0.32
+    },
+    {
+     "t": "10:00",
+     "p": -0.61
+    },
+    {
+     "t": "10:15",
+     "p": -0.43
+    },
+    {
+     "t": "10:30",
+     "p": -0.35
+    },
+    {
+     "t": "10:45",
+     "p": -0.27
+    },
+    {
+     "t": "11:00",
+     "p": -0.14
+    },
+    {
+     "t": "11:15",
+     "p": -0.21
+    },
+    {
+     "t": "11:30",
+     "p": -0.34
+    },
+    {
+     "t": "11:45",
+     "p": -0.25
+    },
+    {
+     "t": "12:00",
+     "p": -0.3
+    },
+    {
+     "t": "12:15",
+     "p": -0.28
+    },
+    {
+     "t": "12:30",
+     "p": -0.34
+    },
+    {
+     "t": "12:45",
+     "p": -0.34
+    },
+    {
+     "t": "13:00",
+     "p": -0.33
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -0.61
+   },
+   "high": {
+    "t": "08:45",
+    "p": 0.18
+   },
+   "last": {
+    "t": "13:00",
+    "p": -0.33
+   }
+  }
+ },
+ "portfolio": {
+  "KODEX 200": 15,
+  "KODEX 코스닥150": 3,
+  "S&P 500": 25,
+  "NASDAQ": 8,
+  "채권": 15,
+  "금": 12,
+  "현금": 22
+ },
+ "report": {
+  "title": "AI 수익성 의구심과 엔비디아 재무 불확실성 확산",
+  "one_liner": "오픈AI 매출 정체와 엔비디아 재무보고 지연이 겹치며 AI 섹터 투자심리가 급랭했습니다.",
+  "severity": "높음",
+  "what_happened": [
+   "오픈AI의 11월 연환산 매출이 내부 목표 대비 20% 미달하며 성장 둔화 우려 부각",
+   "엔비디아, 내부통제 결함 및 경영진 조사 등을 이유로 2027회계연도 3분기 보고서 제출 연기(9일까지 제출 예정)",
+   "엔비디아 대만법인 직원의 AI 서버 74대 중국 밀수출 적발로 보안 및 규제 리스크 고조",
+   "미국 NSA, AI 암호학 연구 제한 검토 소식에 구글·오픈AI 등 관련 연구 일시 중단",
+   "엔비디아 B300·GB300 임대 가격이 11월 전월 대비 10% 하락하며 GPU 임대 시장 수익성 경고"
+  ],
+  "why_it_matters": "AI 산업의 핵심인 엔비디아의 재무 투명성 논란과 오픈AI의 매출 정체는 'AI 거품론'을 재점화하고 있습니다. 이는 AI 인프라 투자 지속성에 대한 의구심으로 이어져 관련 기술주 전반의 밸류에이션 하향 압력을 가합니다. 특히 보안 및 밀수출 이슈는 지정학적 규제 리스크를 심화시켜 공급망 불확실성을 증폭시키는 요인입니다.",
+  "market_reaction": "나스닥은 2.37% 급락했고, 필라델피아 반도체 지수는 6.4% 하락하며 기술주 투매가 발생했습니다. 공포지수인 VIX는 21.67로 17.4% 급등하며 시장 변동성이 확대되었습니다. 국내 증시는 장 초반 2%대 급락세를 보였으나, 이후 낙폭을 일부 축소하며 코스피는 보합권 등락을 거듭하고 있습니다.",
+  "broker_takes": [
+   "대신증권: 엔비디아의 재무보고 지연은 내부통제 결함과 경영진 조사 등 구조적 노이즈로 해석되어 단기 불확실성 지속 전망",
+   "하나증권: 오픈AI의 성장 둔화는 개별 기업 이슈일 뿐 AI 산업 전반의 위축으로 해석하는 것은 과도하다는 견해",
+   "iM증권: 엔비디아 관련 악재가 AI 섹터 전반의 경계감을 높여 당분간 변동성 장세가 이어질 것"
+  ],
+  "scenarios": [
+   {
+    "name": "엔비디아 재무보고 정상 제출 및 리스크 해소",
+    "likelihood": "중간",
+    "trigger": "9일까지 재무보고서 제출 및 경영진 조사 결과 무혐의 입증",
+    "market": "기술주 중심의 기술적 반등 및 시장 안정화",
+    "portfolio": "AI 관련주 비중 유지 및 낙폭 과대주 저점 매수 고려"
+   },
+   {
+    "name": "AI 수익성 우려 장기화 및 규제 강화",
+    "likelihood": "중간",
+    "trigger": "추가적인 AI 기업 매출 부진 및 미국 정부의 대중국 규제 강화",
+    "market": "기술주 중심의 추가 조정 및 방어주(헬스케어 등)로의 자금 이동",
+    "portfolio": "기술주 비중 축소 및 현금 비중 확대, 금 등 안전자산 강화"
+   }
+  ],
+  "historical_analogs": [
+   "2006년 엔비디아의 10-Q 보고서 제출 지연 당시의 시장 변동성 사례"
+  ],
+  "watch_next": [
+   "12월 9일 엔비디아의 분기 보고서 실제 제출 여부",
+   "젠슨 황 엔비디아 CEO 관련 청문회 진행 상황",
+   "미국 10년물 국채 금리 추이(5%대 유지 여부)",
+   "반도체 업종의 추가적인 수급 이탈 여부"
+  ],
+  "portfolio_note": "현재 기술주(나스닥 8%, S&P500 25%) 비중이 높아 단기 변동성 확대에 취약한 구조입니다. 시장 불확실성이 해소될 때까지 현금 비중(22%)을 유지하며 추가 하락 시 리스크 관리에 집중할 필요가 있습니다.",
+  "bottom_line": "AI 산업의 성장성에 대한 의구심이 커진 만큼, 엔비디아의 재무 리스크가 해소되기 전까지는 기술주 중심의 보수적인 대응이 필요합니다.",
+  "key_sources": [
+   "엔비디아, 재무보고 내부통제의 중대한 결함을 이유로 분기 보고서 제출 연기",
+   "오픈AI 매출 정체와 분기 보고서 제출 지연 소식에 AI 수익성 논란 재확대",
+   "Nvidia Stock Investors Should Be Preparing For More Bad News",
+   "엔비디아 대만법인 직원, 최첨단 AI 서버 74대 中 밀수출 적발"
+  ],
+  "usage": {
+   "in": 6387,
+   "out": 1252,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "엔비디아, 자체 맞춤형 HBM, 퀄 단계 진입…\"2028년 생산할 것\" - 한국경제",
+    "desc": "엔비디아, 자체 맞춤형 HBM, 퀄 단계 진입…\"2028년 생산할 것\" 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mQndfWGpTTVJHamlzZGd0bjhpd1Q4Sk81d29raHZXRElfVVBYZHFCSVBmbE5jLTdFRlRjMHFWWG9yeXRfQ2hoNUYyT2V3OTdvc2Y4M1gwamdnZw?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:00"
+   },
+   {
+    "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어 연다 - 연합뉴스",
+    "desc": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어 연다 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50LW9QZ3RwNFh6ODRnVG9PZ0dJLUpadXJEOEl3SWhQTzhaNG10eFY4YVNycTJlOUNFbEJvYkxRZkF5TUVUVmp6czFHUlZpYVNQblBQb24wUnlfb2F6T0h2Y9IBYEFVX3lxTE50LW9QZ3RwNFh6ODRnVG9PZ0dJLUpadXJEOEl3SWhQTzhaNG10eFY4YVNycTJlOUNFbEJvYkxRZkF5TUVUVmp6czFHUlZpYVNQblBQb24wUnlfb2F6T0h2Yw?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:09"
+   },
+   {
+    "title": "SK하이닉스·TSMC, 엔비디아 의존도 줄이기 나서…매출 20% 집중 부담 - AI타임스",
+    "desc": "SK하이닉스·TSMC, 엔비디아 의존도 줄이기 나서…매출 20% 집중 부담 AI타임스",
+    "src": "AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIUkMxMFRmMTd4bUl0M2k4cm4xUlJWQVJMYThyenFQZDh4U3E3VXVPODFkUjNWUVFyN3ctbF90TmV0M0pPQ2hZNlBsNGMyQnVXc1cyb1VDRmN5Zm90NktZSlgwalM5UzhOR0E?oc=5",
+    "pub": "Mon, 07 Dec 2026 03:48"
+   },
+   {
+    "title": "코스피, 오픈AI 충격 딛고 강세 출발…FOMC 앞 반등 - 서울경제TV",
+    "desc": "코스피, 오픈AI 충격 딛고 강세 출발…FOMC 앞 반등 서울경제TV",
+    "src": "서울경제TV",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3QWhqQ0loV1dqNHdFYmczaEZyVmFQbmF0VWZubDJGUGZ6cWZ5eWwya2NPOGFoX3psd0o0X3dHOG5rWGt4MjlNVVBUZzktS1lOWGd1VFF5b1FlbUJzaFJ5b3Qzemk?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:55"
+   },
+   {
+    "title": "챗GPT로 세상 흔든 오픈AI, 성장세 멈추자 벌어진 일 - 포춘코리아",
+    "desc": "챗GPT로 세상 흔든 오픈AI, 성장세 멈추자 벌어진 일 포춘코리아",
+    "src": "포춘코리아",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RaU45VUtraUl2ZnQwWUs1Y3N1RHhxVFVGd0RUcEY3SlVxQWRjZkJoWF9XZXBVbnktQWpHei1iWXkyLWhaUlMtUHlTeXo3R0tUQjR1MW9mT01IVHRndkNFMWxqcFNOSWRPaVJ6M09QRnV4d9IBdkFVX3lxTE14cDN2M2QxWnZXaUVvRmdnelI3SGVDWmI5SnQ3bGZzLXJRVFBpVjZyUVl6QnA4N3lheTVHejFHUDlON2R2M3hpYy1qMzFkR3dOMUJEU2dNSU5BX3BhalBMRkdBSGxueHduazlub2huT2EwVFc5MFE?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:00"
+   },
+   {
+    "title": "\"대만 엔비디아 직원, AI서버 74대 中 밀수출…일부 日 경유\" - 연합뉴스TV",
+    "desc": "\"대만 엔비디아 직원, AI서버 74대 中 밀수출…일부 日 경유\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BLWtHNjU4Q0x5WWR3T2JjQVZYYURGeWlGWG40d2VHeVpHNlhPdTk3eXQ4SGJOaXR5UHBJazF1cDZNaEJKY24wMzM2YjE4V0QwLUNGanlWNmZ0Z0xUWHZvaGRqREZ0WWM?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:35"
+   },
+   {
+    "title": "[뉴욕 인사이트] 美 고용 쇼크·엔비디아 악재에 기술주 급락…나스닥 2.37%↓, AI 투자심리 급랭 (영상) - Investing.com 한국어",
+    "desc": "[뉴욕 인사이트] 美 고용 쇼크·엔비디아 악재에 기술주 급락…나스닥 2.37%↓, AI 투자심리 급랭 (영상) Investing.com 한국어",
+    "src": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nRW5NaEtiUFJDUUY1WWJITF9lbVlySGlWeXc0dUM0aFFFNHZnbGU3aVNLNG54TVNRT1RRSEJpb1l6WmNQVXk2MkJwblZUWWRwTWNWVDRQSVNWY0x3bzY5Sg?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:47"
+   },
+   {
+    "title": "엔비디아 대만법인 직원, 최첨단 AI 서버 74대 中 밀수출 적발 - 중앙일보",
+    "desc": "엔비디아 대만법인 직원, 최첨단 AI 서버 74대 中 밀수출 적발 중앙일보",
+    "src": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVnBTR2pVeHRDOWJ4dnEwZDdhdjdIT3pONFk3SVRiNjNuVzc2X0Jwbko2cWpzWFlvdU1WekpuY3dvZm5GOXN1TUQwVWRsMllyYndYZGRB?oc=5",
+    "pub": "Mon, 07 Dec 2026 03:18"
+   },
+   {
+    "title": "iM증권 \"엔비디아 악재에 AI 경계감 지속…코스피, 하락 출발 전망\" | - 연합인포맥스",
+    "desc": "iM증권 \"엔비디아 악재에 AI 경계감 지속…코스피, 하락 출발 전망\" | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IRmRYOTRTdDJJVElyRUJjSEtBdWhsN2JFaHdOTmF2U0x3MVJlcW9hV3QyV1RIOTI1QkVTeHBzMkFuc0tlMllVcGFHT3BlVGlKTW1ieWJmS21FY2dDR0hfMnRtV3o2ZVplRVBUQmZIZThNbHhl?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:38"
+   },
+   {
+    "title": "[특징주] 엔비디아 회계 불확실성 확산…두산 8% '급락' - 뉴스핌",
+    "desc": "[특징주] 엔비디아 회계 불확실성 확산…두산 8% '급락' 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55amd1clIwa25aZEJLdGg2dEpveWVROFBscWtZTFo3djdLZXJPVHpVVENJYllqQktsLUFSRTRXSjYwT3o5dFJrNjQ1Z3NkMVJ1blRVeWNXaXFVMXlL?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:12"
+   },
+   {
+    "title": "[뉴스프레소] 뉴욕증시 기술주 투매에 하락… 엔비디아·오픈AI 겹악재 - 머니투데이",
+    "desc": "[뉴스프레소] 뉴욕증시 기술주 투매에 하락… 엔비디아·오픈AI 겹악재 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdktBdWVSTzM4VnZYazVUcUZWVjd4WG5rekxpeGExams3ajc1NjFKVlEwdjM5X3NXbDRxZ0I5SUwxMDQyeGJLYl9zTWVwREpZdDg4Y3BqSDItUzkwRmxXWEQ2eldxS1Uw0gFuQVVfeXFMT0JlbXJ2SGVWSWRiYnlJbkxySTRuQXc5MmxIcG1zNktJaXF1aHNYZl9SYUhMM013MUVsTGcxZEk4ZzlNeFNkLTQxQXZRNTdRcloyT3lzZjVzSU5ObmE5QVBqenZuU2dxOUEwSGxmeHc?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:51"
+   },
+   {
+    "title": "미 NSA, AI 암호학 연구 제한 검토…구글·오픈AI 등 일시 중단 - AI타임스",
+    "desc": "미 NSA, AI 암호학 연구 제한 검토…구글·오픈AI 등 일시 중단 AI타임스",
+    "src": "AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YcUtuV05LTHp3Q29zQmJpVVZUaGprMnVZUlFPTzVad05heGw2MndjSXcwZFZtb25MN2Z1LU9PV0QzSS1LUnBsemV5aVBTZXVIbjRvbG0zWl9ydmxLXzFCUkpPaEtxRmM3Zmc?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:58"
+   },
+   {
+    "title": "오픈AI, '4차원 푸앵카레 추측' 반증 주장…네이처 \"손꼽히는 수학 성과\" - AI타임스",
+    "desc": "오픈AI, '4차원 푸앵카레 추측' 반증 주장…네이처 \"손꼽히는 수학 성과\" AI타임스",
+    "src": "AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtbnV2eXByQVpzZlYxWmZqM1IySFpjaTZ1OEJneDQyN2ZZVjlleDUxZWxLbEtmS0NMeEVKYTVhNi1HbnVCWUJ4cVdBS2pMcTFlc0RaU0ZKejRCRlhjTVU4NHo3elZFWktMUHc?oc=5",
+    "pub": "Mon, 07 Dec 2026 03:29"
+   },
+   {
+    "title": "[마켓뷰] 코스피, '오픈AI 악재' 떨치고 반등 동력 회복할까 - 연합뉴스",
+    "desc": "[마켓뷰] 코스피, '오픈AI 악재' 떨치고 반등 동력 회복할까 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DdzFBTUZpZXFwSWFEcHRaV1N2Sm5ZZVZkUVhZeWpFQ2tjVlNMR1ZGSjVYaGlMdkdCWnpaRGdRVzRoa0FoM3d0aXh6YVZwNGlvUFpucEthOFZOUGPSAWBBVV95cUxPak0yeFI2dElQalk3TUFNVHBYbjR0WElQdWY1MGx0ZDQ2R2NBc2I3U2dqaVZBTFRGTDFza2lYeVdBQmEtWUE1SF8wWXp3NGZheXZIOTJYbWZtTjJUaDVtcS0?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:05"
+   },
+   {
+    "title": "하나증권 \"오픈AI 성장둔화, AI산업 전반 위축 해석은 과도\" - 연합뉴스",
+    "desc": "하나증권 \"오픈AI 성장둔화, AI산업 전반 위축 해석은 과도\" 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaTlMbTZWZEpGYkRPUUVhSjV4YXowTzNGbUx2cVdOd3RpbnV5QzFpQTZKZW85M3UyY0ZhdXVyQV9DREMtWmhXVUhLXzlFejJxOTdKZE5jbEdGOWJ6TUU3MdIBYEFVX3lxTE9DaTlMbTZWZEpGYkRPUUVhSjV4YXowTzNGbUx2cVdOd3RpbnV5QzFpQTZKZW85M3UyY0ZhdXVyQV9DREMtWmhXVUhLXzlFejJxOTdKZE5jbEdGOWJ6TUU3MQ?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:55"
+   }
+  ],
+  "en": [
+   {
+    "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal - Reuters",
+    "desc": "US lawmakers question Lutnick's oversight amid Nvidia scandal Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:05"
+   },
+   {
+    "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing - Fortune",
+    "desc": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing Fortune",
+    "src": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTFXa3JWbWY0cG53cjMzRThucm9PUnl0ZEpnMndncktqMnd1czVsWFpabDlXZTJXVVRsSUwwZ3ZVU2kwcGd2NEZBdnM0a1o4N3UxVS1vZTVGMHF2a1RaOUtaZlMtaWxXN0VvaGZMVlFjOWdHdnJESjRNaEpCREliYm94bWJKaGJVUVlHN0Rvazd6eUdmem00YWpVcHlOdVRBX3BsZGd0bEtsYUNHcjlxQnBCTHZmSlNfSzhzaXhlNHg3U05CTHZhbF9lbw?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:53"
+   },
+   {
+    "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says - CNBC",
+    "desc": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5",
+    "pub": "Sun, 06 Dec 2026 20:12"
+   },
+   {
+    "title": "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law - NBC News",
+    "desc": "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law NBC News",
+    "src": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5",
+    "pub": "Sun, 06 Dec 2026 15:53"
+   },
+   {
+    "title": "Blanche defends Nvidia, breaking with senators over security concerns - Politico",
+    "desc": "Blanche defends Nvidia, breaking with senators over security concerns Politico",
+    "src": "Politico",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHVJZHo5X0xnX3hUWXNEWDUzcDV0YzMtbWg0NkN5V1FMc3JPQ2VCLWNXNWVwNG1GTWdza1dISkJzbmx2eDctU0ZsNUFaVndCMzRWR3k5TlJKaVJrYUowbVBiS3RlVVJneXRaMTBXV3NBNDRNbHhsSmxrQTVHdk9HNl9jWm9OTl80b0NvZmtaTE45bkdaX1RCVlRKTl9zREE?oc=5",
+    "pub": "Sun, 06 Dec 2026 19:40"
+   },
+   {
+    "title": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World - The Hill",
+    "desc": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World The Hill",
+    "src": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHIwR0RDcTdKRTU0RkdTVEVjdkxCMmExbDAwdW02LXZmRjRqMUQ5YkhRS2RMT2VxZlhCSjVSSTlsOFliSTJIci1LSUJROC1XTncyNUVVU2lhZHhmNzVtOTNxMW1kVThJTmc5WWlFcWhybThCZXZ0WTVCbC1TOGlPd3RUNURXQWptWTRLMkZ3UE8wQ3V3YmxyT3lWelYwc3dWM1ZXRG5DMTlRWkV6Q21PdU9CbU1DZXJEWWNvbG9BblFkRE5kNXfSAcsBQVVfeXFMTnVVMG9wWEFPX1FYc2RiSHZoQzFyWHFycWx0U2pjTEdvRU5oSldGN1NHdnZ2aXhKbkRLblhJVTFuWTYzVHhNRXd4aFQwUFczSXdnbVNDV0prVzBKU1FDUXFONmFzbEdzcW91UTBVWEFQcWtCUHFIbkNkc0U1eEF5dm5aNDB6YS1yallNMEtLWU9rQ09YaXY0a0pvYXpBd0FoeXlMRUdNZEszMmhoSy01TXRuY1VvU1Zndzg2V01ocWV2b2JnNF9kLUhJZnM?oc=5",
+    "pub": "Sun, 06 Dec 2026 22:00"
+   },
+   {
+    "title": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says - CBS News",
+    "desc": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says CBS News",
+    "src": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjQ1V3lYYXlGV1cxR0RHM0ZlOVJPSEtQY3hPQkt6cURzY2o1ZG1nalhoQ1lubDNubnFWbEtoTWl5ZWVqWXFOVnRxU3lSQTBDU1hlUHFIT3drY0E2ZUZ3OTRlSjhNMGo5cU9KNXF5RkJzcEQxY1lmRWYzVWg4WGRId2dKNmhhQTU4MjRIajZRVUxGQU1QSjgw?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:37"
+   },
+   {
+    "title": "Nvidia Stock Investors Should Be Preparing For More Bad News - Forbes",
+    "desc": "Nvidia Stock Investors Should Be Preparing For More Bad News Forbes",
+    "src": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDU1TGJXNERpbU5IVUZOR1NiS0NIZHUxY2VZci1QNjdiWWEwNmg2NHNUYVNOUVZTWkVxQVZicGVHVXJJamhSSGV0OUhSMWJUdWtjY0g5QmVod3drdFVCX0l6cDd5WjdRSVdfbHdlUUZ3VkNua2xzeXJWZzhzV2RPT1dLbGFGaDROVmZpODF4eWVyNXh2VnRSVmdXSEgxSkdaVU13NFFGTDZJeDUxc3lF?oc=5",
+    "pub": "Sun, 06 Dec 2026 21:30"
+   },
+   {
+    "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
+    "desc": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:14"
+   },
+   {
+    "title": "Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime - ABC News - Breaking News, Latest News and Videos",
+    "desc": "Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime ABC News - Breaking News, Latest News and Videos",
+    "src": "ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHZVYmtlSFlKM216UlJ0XzFJdGpxcEV5VS0yNnNES2NpR0dTZHZMRm1HTWZ0REhiNjNMSERHRHNaZ0g1RlNBdGRRdERJZVFlbUNsSHdOemlzMGNLbDdzcHg2U281eEZlUU1JSkdqSmFXYnhBeXZmVDAzNEdJQzFTaS1rbUdXZnlzVTZ4TFd4dXNBVHQ2ajFyNFFXb2R1N05TYkNhLXc3czgxc2ZLYVdLb3hEUkxBaGR10gG-AUFVX3lxTFB3amJyU1VhTlg4bGhTX1h4SlQ3N2w4WnR6SmU3SWRDTDdYOW40RjhST0FsZ0V6RU95ZV9ISGtHeW1yTFBndm5WZF9UdldkUXZCdDdqUWU2OENBWUd0bGxCQl9xekNDRFk4OTl4NWloNGpHSnV3a3U2UUtiUnF5em1RRzdwaWdBNEI3OVNLX0MwTzRCRTNLWVY5eEIzRFhvZWFvbk1vd25tUlpHcFlodU1aUDh6RkpvNDl0TnlxeFE?oc=5",
+    "pub": "Sun, 06 Dec 2026 20:15"
+   },
+   {
+    "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. - Yahoo Finance",
+    "desc": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2JwaGRxaGg1VXlHV1pCd2RCN0VqV2lNUFd3QXNzcWtoNmtpaEFvaXItLVI3UGMwZGtTOVNXYmwtWUdEWXVIcmxGOUpjUUJ0c3BrVU9Ub1JMMk9iZHFCdDVHQmg4d2YwaXd6Q2VTdWpacWctYjJ4Z0pSMDN0dE4tbjcxUzhNQmJxN2EzRnlxSlI0T1R3?oc=5",
+    "pub": "Sun, 06 Dec 2026 20:15"
+   },
+   {
+    "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - CNN",
+    "desc": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company CNN",
+    "src": "CNN",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5",
+    "pub": "Sun, 06 Dec 2026 21:33"
+   },
+   {
+    "title": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk - The New York Times",
+    "desc": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2c1WjRmU01hb21SVnppVkIwY0FrekhEQWF0WmMxLTB5Z0F0X3d6UkhwMTZjb3p5aU50OWwwMURvbGVrbWVULWY4ZjFIWDMwcEt1UVlwQUIxb2NDM1B0OXpmZk5KMzFrcnhuei1aVXdsUGpZV2RaSXNRaVk1TUpyTUt5bnZiUHgt?oc=5",
+    "pub": "Sun, 06 Dec 2026 18:07"
+   },
+   {
+    "title": "60 Minutes Transcript: The lawmakers pressing Nvidia's Jensen Huang for answers - CBS News",
+    "desc": "60 Minutes Transcript: The lawmakers pressing Nvidia's Jensen Huang for answers CBS News",
+    "src": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkdmOXBmMFh6dENjb3ZSTzUwSzNtUFEzZElndU5aS3FIUG01bEs3bDl5WkFObmZMNS1YODFVMUZkWkVZUWxveU1GT3BlRjZNT1lwRDJYQXIwcUZZZ0Q5Ujd1QXFBN0pNUElUM2VpdkIzckZfeGFtb1JIWGstZXdhYnV1MGdoLUVDN0xrc1hRWmxnQ0ZoTVNjQk5pQ1RvUlpFYlUwclZoekVJNjQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:37"
+   },
+   {
+    "title": "META_TITLE_QUOTE - Yahoo Finance",
+    "desc": "META_TITLE_QUOTE Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+    "pub": "Sun, 06 Dec 2026 00:10"
+   }
+  ],
+  "telegram": [
+   "[글로벌마켓인사이트 12-07 09:37] 월스파 뉴스(12/7)\nB300·GB300 임대계약 가격 첫 월간 하락(-10%)…GPU 임대시장 내 가격 차별화\n반도체 전문 조사기관 SemiAnalysis에 따르면 엔비디아 B300·GB300의 11월 임대계약 가격은 전월 대비 10% 하락했음. 2027년 단기 연산자원 임대시장에는 엔비디아 AICP 프로그램을 통한 600MW 이상, 스페이스X의 3GW 등 대규모 신규 공급이 예정돼 있음.\n출처: SemiAnalysis (12/5)\nSK하이닉스, 14개 고객사 장기계약 확보…2027~2028년…",
+   "[한화 투자전략 12-07 08:13] ★ 주식 아침 시황 (12/7)\n- 다우지수 50,760.79pt -0.77%\n  S&P500지수 7,297.07pt -1.47%\n  나스닥지수 24,816.78pt -2.37%\n- 뉴욕 증시는 AI 관련 우려 재확산되며 하락 마감. 오픈AI 매출 정체와 분기 보고서 제출 지연 소식까지 더해지며 AI 수익성 논란 재차 확대. 이에 마이크론(-4.47%) 등 반도체주 일제히 급락. 반면, SK하이닉스의 신규 NAND 생산시설 투자 철회 보도에 샌디스크(+1.33%)는 공급 증가 제한 기대감으로 주가…",
+   "[신한 전략 12-07 07:54] ★ Daily Market Digest - 2026년 12월 7일\n시황 강진혁 ☎02-3772-2329\n▶ Daily Review Summary\n- 미국 시장은 OpenAI 발 AI 수익성 우려+Nvidia 노이즈에 반도체 등 기술주↓ vs 헬스케어↑. S&P500 -1.5%, NASDAQ -2.4%, Dow -0.8%, SOX -6.4%\n- 美 11월 비농업고용 예상치 하회(-6천건). 미시간대 소비심리(55.7p)는 호조\n- OpenAI 매출 목표 20% 미달(11월 말 연환산 500억$) 소…",
+   "[키움 전략(한지영) 12-07 07:43] [12/07, Kiwoom Weekly, 키움 전략 한지영]\n\"도전적인 환경에서 치르는 슈퍼위크\"\n------\n<Weekly Three Points>\na. 금요일 미국 증시는 11월 신규고용 컨센 하회(-0.6만 vs 컨센 6.5만)에 따른 미 10년물 금리 하락에도, 오픈AI 매출 내부 목표 미달, 엔비디아의 분기보고서 제출 지연 등으로 급락(다우 -0.8%, S&P500 -1.5%, 나스닥 -2.4%, 필라델피아 반도체 지수 -6.4%).\nb. 금요일 미국 증시 불안으로 주 초반부터 변동성이 …",
+   "[글로벌마켓인사이트 12-07 07:22] 글로벌 마켓 브리핑(12월 7일)\n▶오픈AI에 엔비디아까지..겹악재에 나스닥 2.4%↓\n*Key Indices\n1. 미국증시 주요지수\n-다우존스 산업평균: 50,760.79./ -0.77%\n- S&P500: 7,297.07/ -1.47%\n- 나스닥 종합: 24,186.77/ -2.37%\n- 나스닥100: 26,895.38/ -2.59%\n- 러셀2000: 2,772.90/ -0.21%\n- 필라델피아 반도체: 9,362.48/ -6.40%\n- VIX: 21.67/ +17.39%\n2. S&P500 업종…",
+   "[대신 전략 12-07 07:10] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 7일 주요국 이슈] 보내드립니다.\n# 미국\n엔비디아, 재무보고 내부통제의 중대한 결함을 이유로 분기 보고서 제출 연기. 엔비디아는 미국 증권거래위원회(SEC)에 지연 신고서를 내고 2027회계연도 3분기 보고서를 9일까지 제출하겠다고 공시. 이사회가 진행 중인 젠슨 황과 앨리스 황 등의 관계 조사, 싱가포르 매출 비공개 논란, 내부고발 제보가 재무·공시 부서에 보고되지 않은 문제를 결함으로 지목. 회사는 고…",
+   "[유진 전략(허재환) 12-06 15:10] OpenAI and Anthropic accelerate plans to overhaul encryption systems (12/6)\n- 오픈AI와 앤트로픽은 이례적으로 공동 성명을 내고, 인터넷의 상당 부분을 떠받치는 암호화(encryption) 기술을 겨냥한 새로운 위협에 대비해 보안 시스템 업데이트 계획을 \"공격적으로\" 앞당기고 있다고 밝혔음.\n- 이에 따라 두 회사의 암호화 개편 일정은 수년에서 수개월로 단축됨\n- 두 회사는 이번 주 미국 정부에 아직 공개하지 않은 모델들이 기존 시스템에…",
+   "[유진 전략(허재환) 12-06 15:10] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n- 두 회사 연구진은 최근 몇 달 사이 미공개 모델을 시험하는 과정에서, 인터넷을 보호하는 암호 기술 일부에 약점이 있다는 사실을 각각 독자적으로 발견했음.\n- 이 약점은 암호의 바탕이 되는 수학 자체에 있는 것으로, 처음부터 줄곧 존재해 온 것\n- 이번 발견은 미국 국립표준기술연구소(NIST)의 양자내성암호 표준(post-quantum standards)에는 …"
+  ]
+ },
+ "usage": {
+  "in": 6387,
+  "out": 1252,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

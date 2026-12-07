@@ -1,0 +1,717 @@
+{
+ "id": "2026-12-07-us-jobs-shock-ai-tech-selloff",
+ "slug": "us-jobs-shock-ai-tech-selloff",
+ "name": "미국 11월 고용 지표 쇼크 및 AI 기술주 급락",
+ "created_at": "2026-12-07T16:53+09:00",
+ "updated_at": "2026-12-07T16:53+09:00",
+ "as_of": "2026-12-07 16:52 KST",
+ "versions": 1,
+ "shock": [
+  "NASDAQ -2.37%",
+  "VIX 21.67 (+17.4%)"
+ ],
+ "key_figures": [
+  "코스피 5,224 (-0.34%)",
+  "코스닥 707.27 (-0.58%)",
+  "원달러 1,313원 (-0.22%)",
+  "S&P500 7,297 (-1.47%)",
+  "나스닥 24,187 (-2.37%)",
+  "VIX 21.67",
+  "미10년물 5.02%",
+  "WTI 84.33$ (+1.42%)",
+  "금ETF 346.91 (+1.19%)",
+  "KODEX반도체 89,850 (-2.98%)",
+  "KODEX2차전지 12,100 (-0.7%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -1.19
+    },
+    {
+     "t": "09:30",
+     "p": -1.96
+    },
+    {
+     "t": "09:45",
+     "p": -2.39
+    },
+    {
+     "t": "10:00",
+     "p": -2.8
+    },
+    {
+     "t": "10:15",
+     "p": -1.88
+    },
+    {
+     "t": "10:30",
+     "p": -1.24
+    },
+    {
+     "t": "10:45",
+     "p": -0.43
+    },
+    {
+     "t": "11:00",
+     "p": -0.31
+    },
+    {
+     "t": "11:15",
+     "p": -0.41
+    },
+    {
+     "t": "11:30",
+     "p": -1.03
+    },
+    {
+     "t": "11:45",
+     "p": -0.23
+    },
+    {
+     "t": "12:00",
+     "p": -0.27
+    },
+    {
+     "t": "12:15",
+     "p": -0.3
+    },
+    {
+     "t": "12:30",
+     "p": -0.49
+    },
+    {
+     "t": "12:45",
+     "p": -0.49
+    },
+    {
+     "t": "13:00",
+     "p": -0.93
+    },
+    {
+     "t": "13:15",
+     "p": -1.36
+    },
+    {
+     "t": "13:30",
+     "p": -1.28
+    },
+    {
+     "t": "13:45",
+     "p": -0.62
+    },
+    {
+     "t": "14:00",
+     "p": -1.17
+    },
+    {
+     "t": "14:15",
+     "p": -1.5
+    },
+    {
+     "t": "14:30",
+     "p": -1.46
+    },
+    {
+     "t": "14:45",
+     "p": -1.69
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -2.8
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "14:45",
+    "p": -1.69
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -1.28
+    },
+    {
+     "t": "09:30",
+     "p": -2.09
+    },
+    {
+     "t": "09:45",
+     "p": -2.79
+    },
+    {
+     "t": "10:00",
+     "p": -2.92
+    },
+    {
+     "t": "10:15",
+     "p": -2.15
+    },
+    {
+     "t": "10:30",
+     "p": -1.62
+    },
+    {
+     "t": "10:45",
+     "p": -1.07
+    },
+    {
+     "t": "11:00",
+     "p": -1.18
+    },
+    {
+     "t": "11:15",
+     "p": -1.47
+    },
+    {
+     "t": "11:30",
+     "p": -2.04
+    },
+    {
+     "t": "11:45",
+     "p": -1.25
+    },
+    {
+     "t": "12:00",
+     "p": -1.52
+    },
+    {
+     "t": "12:15",
+     "p": -1.57
+    },
+    {
+     "t": "12:30",
+     "p": -1.69
+    },
+    {
+     "t": "12:45",
+     "p": -1.83
+    },
+    {
+     "t": "13:00",
+     "p": -2.01
+    },
+    {
+     "t": "13:15",
+     "p": -2.15
+    },
+    {
+     "t": "13:30",
+     "p": -2.06
+    },
+    {
+     "t": "13:45",
+     "p": -1.54
+    },
+    {
+     "t": "14:00",
+     "p": -1.98
+    },
+    {
+     "t": "14:15",
+     "p": -2.13
+    },
+    {
+     "t": "14:30",
+     "p": -2.29
+    },
+    {
+     "t": "14:45",
+     "p": -2.52
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -2.92
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "14:45",
+    "p": -2.52
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:30",
+     "p": 0.16
+    },
+    {
+     "t": "09:00",
+     "p": 0.14
+    },
+    {
+     "t": "09:30",
+     "p": -0.43
+    },
+    {
+     "t": "10:00",
+     "p": -1.25
+    },
+    {
+     "t": "10:30",
+     "p": -0.68
+    },
+    {
+     "t": "11:00",
+     "p": -0.3
+    },
+    {
+     "t": "11:30",
+     "p": -0.73
+    },
+    {
+     "t": "12:00",
+     "p": -0.69
+    },
+    {
+     "t": "12:30",
+     "p": -0.8
+    },
+    {
+     "t": "13:00",
+     "p": -0.92
+    },
+    {
+     "t": "13:30",
+     "p": -1.0
+    },
+    {
+     "t": "14:00",
+     "p": -0.94
+    },
+    {
+     "t": "14:30",
+     "p": -1.1
+    },
+    {
+     "t": "15:00",
+     "p": -0.98
+    },
+    {
+     "t": "15:30",
+     "p": -1.02
+    },
+    {
+     "t": "16:00",
+     "p": -0.81
+    },
+    {
+     "t": "16:30",
+     "p": -0.67
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -1.25
+   },
+   "high": {
+    "t": "08:45",
+    "p": 0.17
+   },
+   "last": {
+    "t": "16:30",
+    "p": -0.67
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:30",
+     "p": 0.14
+    },
+    {
+     "t": "09:00",
+     "p": 0.17
+    },
+    {
+     "t": "09:30",
+     "p": -0.12
+    },
+    {
+     "t": "10:00",
+     "p": -0.61
+    },
+    {
+     "t": "10:30",
+     "p": -0.35
+    },
+    {
+     "t": "11:00",
+     "p": -0.14
+    },
+    {
+     "t": "11:30",
+     "p": -0.34
+    },
+    {
+     "t": "12:00",
+     "p": -0.3
+    },
+    {
+     "t": "12:30",
+     "p": -0.34
+    },
+    {
+     "t": "13:00",
+     "p": -0.4
+    },
+    {
+     "t": "13:30",
+     "p": -0.48
+    },
+    {
+     "t": "14:00",
+     "p": -0.51
+    },
+    {
+     "t": "14:30",
+     "p": -0.54
+    },
+    {
+     "t": "15:00",
+     "p": -0.44
+    },
+    {
+     "t": "15:30",
+     "p": -0.49
+    },
+    {
+     "t": "16:00",
+     "p": -0.35
+    },
+    {
+     "t": "16:30",
+     "p": -0.23
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -0.61
+   },
+   "high": {
+    "t": "08:45",
+    "p": 0.18
+   },
+   "last": {
+    "t": "16:30",
+    "p": -0.23
+   }
+  }
+ },
+ "portfolio": {
+  "KODEX 200": 15,
+  "KODEX 코스닥150": 3,
+  "S&P 500": 25,
+  "NASDAQ": 8,
+  "채권": 15,
+  "금": 12,
+  "현금": 22
+ },
+ "report": {
+  "title": "미국 11월 고용 쇼크와 AI 수익성 우려에 따른 글로벌 증시 조정",
+  "one_liner": "미국 고용 쇼크와 AI 수익성 의구심이 겹치며 나스닥 중심의 글로벌 증시가 급락했습니다.",
+  "severity": "높음",
+  "what_happened": [
+   "12월 6일(현지시간) 미국 11월 고용 지표 발표 후 고용 쇼크 및 AI 수익성 우려 부각",
+   "나스닥 지수 2.37% 급락, VIX 지수 21.67로 17.4% 급등하며 시장 변동성 확대",
+   "도이치뱅크 등 주요 기관이 ASML 등 유럽 반도체 기업 목표가를 대폭 하향 조정",
+   "12월 7일 국내 증시 개장 직후 코스피·코스닥 모두 하락 전환하며 장중 변동성 심화",
+   "국제 금값 3,800달러 회복 및 안전자산 선호 심리 강화"
+  ],
+  "why_it_matters": "미국 고용 쇼크는 연준의 금리 결정에 대한 불확실성을 높였고, 동시에 AI 기술주들의 수익성 논란이 재점화되었습니다. 이는 그간 AI 기대감으로 상승했던 기술주들의 밸류에이션을 재평가하게 만들며 자산 가격 하락을 유도했습니다. 투자자들은 긴축 우려와 성장성 둔화라는 이중고에 직면하며 위험자산을 회피하고 금 등 안전자산으로 이동하고 있습니다.",
+  "market_reaction": "나스닥이 2.37% 급락하고 S&P500이 1.47% 하락하며 기술주 중심의 매도세가 강했습니다. 국내 증시는 10:00경 코스피 -2.8%, 코스닥 -2.92%까지 저점을 기록하며 패닉 셀링이 나타났습니다. 원달러 환율은 1,313원 수준으로 하락하며 강달러 기조가 일부 꺾였고, VIX 지수는 21.67로 치솟아 시장의 공포 심리를 반영했습니다.",
+  "broker_takes": [
+   "ING: 고용 쇼크에도 불구하고 시장의 연준 금리 인상 우려는 과도하다는 분석",
+   "뉴스투데이: 엔비디아 리스크 및 AI 수익화 우려로 인해 단기 반등이 쉽지 않은 상황",
+   "시사프리즘: 코스피 5,000선 회복에도 공매도 잔고가 22조 원에 달해 변동성 주의 필요"
+  ],
+  "scenarios": [
+   {
+    "name": "기술주 밸류에이션 조정 지속",
+    "likelihood": "높음",
+    "trigger": "AI 기업들의 분기 실적 가이던스 하향",
+    "market": "나스닥 추가 하락 및 반도체 업종 중심의 약세",
+    "portfolio": "기술주 비중 축소 및 현금 비중 확대"
+   },
+   {
+    "name": "연준의 금리 인상 중단 시사",
+    "likelihood": "중간",
+    "trigger": "FOMC 회의에서 고용 둔화 인정 및 긴축 완화 메시지",
+    "market": "시장 반등 및 기술주 저가 매수세 유입",
+    "portfolio": "기술주 비중 유지 및 채권 비중 확대"
+   }
+  ],
+  "historical_analogs": [
+   "2022년 금리 인상기 당시 기술주 밸류에이션 급락 사례"
+  ],
+  "watch_next": [
+   "연준 FOMC 금리 결정 회의 결과",
+   "엔비디아 및 주요 AI 관련주 주가 추이",
+   "코스피 5,000선 지지 여부",
+   "VIX 지수 20 이하 회복 여부",
+   "미국 10년물 국채 금리 5%대 안착 여부"
+  ],
+  "portfolio_note": "현재 기술주(나스닥 8%, S&P500 25%) 비중이 높아 변동성 확대에 취약한 구조입니다. 현금 비중 22%를 활용해 시장 안정화 시점까지 관망하거나, 금(12%)과 채권(15%) 비중을 통해 포트폴리오 방어력을 유지하는 전략이 필요합니다.",
+  "bottom_line": "AI 수익성 논란과 고용 쇼크가 겹친 만큼 기술주 중심의 변동성 장세가 이어질 것으로 보이며, 보수적인 자산 배분 전략이 요구됩니다.",
+  "key_sources": [
+   "ING \"美 고용 쇼크에도 시장의 연준 우려 여전히 과도\"",
+   "[뉴욕 인사이트] 美 고용 쇼크·엔비디아 악재에 기술주 급락",
+   "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks",
+   "美 긴축에 AI 수익성 불안까지···코스피 산타랠리 '먹구름'"
+  ],
+  "usage": {
+   "in": 5171,
+   "out": 1216,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "ING \"美 고용 쇼크에도 시장의 연준 우려 여전히 과도\" - 연합인포맥스",
+    "desc": "ING \"美 고용 쇼크에도 시장의 연준 우려 여전히 과도\" 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tVDFhT09QSGxyZEFOWWs2UHVlcndKeGFlMFRSWm40RUI0TEZsRjlIdXJfazJPZG11b0l4SGhNa3Fpd0E4Z2w0UkRySHJ3a3JQTnBlRXNhV3pGT2NLUzlkSXk3TXJCMWV5SWFfVFRNVmk?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:07"
+   },
+   {
+    "title": "[개장시황] 美 AI 수익성 우려에도…코스피·코스닥 상승 출발 - 뉴스핌",
+    "desc": "[개장시황] 美 AI 수익성 우려에도…코스피·코스닥 상승 출발 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZGlfaUZuRkRzcUJZQ2V4RWZ4YlRLV1R1eWNDZkJxM0pUQlNER1haZUljanFGQjNUYjcyR2l4eTNoS3R4amNaRXJwd1MxY3dBZ005N1QxTDdtWEQ4?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:23"
+   },
+   {
+    "title": "원/달러 환율 1310원대…美 고용쇼크에 2년3개월 만에 최저 - 머니투데이",
+    "desc": "원/달러 환율 1310원대…美 고용쇼크에 2년3개월 만에 최저 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CU0RmdE4tWUFNUFdhanpXalRPVjBfejhwUllHWExueXVGazl6MjhleVhMRXdBVHRKT3cxRmtlZHBGWnRFb0VETlkyLVBIcmFTOTFZWl91TThBV2pPRzV2SjBybHJPT1ZjWnkw0gFwQVVfeXFMTnZXVGJONU4xdFJrU0xtUW1zUGQzek9pYXZFd2NQWkJnUkpsbEJtSjZxVVNfMl9BY0tGWHBNVDBqeFZuY0o3VW1Oa0MwdmptQ2lJSF9yTWthcE9IZURsdXJYaHFUZlplcmRxOE5IdE1teA?oc=5",
+    "pub": "Mon, 07 Dec 2026 07:39"
+   },
+   {
+    "title": "[뉴욕 인사이트] 美 고용 쇼크·엔비디아 악재에 기술주 급락…나스닥 2.37%↓, AI 투자심리 급랭 (영상) - Investing.com 한국어",
+    "desc": "[뉴욕 인사이트] 美 고용 쇼크·엔비디아 악재에 기술주 급락…나스닥 2.37%↓, AI 투자심리 급랭 (영상) Investing.com 한국어",
+    "src": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nRW5NaEtiUFJDUUY1WWJITF9lbVlySGlWeXc0dUM0aFFFNHZnbGU3aVNLNG54TVNRT1RRSEJpb1l6WmNQVXk2MkJwblZUWWRwTWNWVDRQSVNWY0x3bzY5Sg?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:47"
+   },
+   {
+    "title": "'AI수익성 우려 지속' 코스피 약보합 FOMC 경계감…삼성전자 1.75%↑ - 중소기업신문",
+    "desc": "'AI수익성 우려 지속' 코스피 약보합 FOMC 경계감…삼성전자 1.75%↑ 중소기업신문",
+    "src": "중소기업신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xZGtRamxzWEhxV1JOcGx3bXY2Zm80TWZnS2VRZ3paUzRNRTd1VTFfMTdvamFKRl81QlN5THlVQm1FcTJPRDZPMlVFOV9YMzYtWDBlcTJxU0lUTTJsWFNNNHVweVVEdmI5dXZ4ZQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 07:03"
+   },
+   {
+    "title": "\"코스피 단기 반등 어려워…엔비디아 리스크·AI 수익화 우려\" - 뉴스투데이",
+    "desc": "\"코스피 단기 반등 어려워…엔비디아 리스크·AI 수익화 우려\" 뉴스투데이",
+    "src": "뉴스투데이",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xcDZ2NmhJWUxJOHF3REJ6ZUhQMjNtV0xud0IzM2gxRzczT25tRnYxeXg2TVQ0S1hPbkQ0WjF3QlhfaUhNTkpJdFRQWERIdzVhNUVOZEdycjM2ZTEwVkE?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:02"
+   },
+   {
+    "title": "SK스퀘어 주가 장중 5%대 내려, AI 수익화 우려에 반도체 관련주 투심 위축 - 비즈니스포스트",
+    "desc": "SK스퀘어 주가 장중 5%대 내려, AI 수익화 우려에 반도체 관련주 투심 위축 비즈니스포스트",
+    "src": "비즈니스포스트",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FTUplTGhCUEc4SzJIZVJjOGQwem92OURQaGhFMkMyc3hOZU1GaTNEQktnb1A4dGs2bDB3eEh6Q21qOTg1eHREZGh5N25tRzFFVndfZjdsLXlYZjFvNWFYNHBKUURxbHVGc1BSR2J3dm1SNlE?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:21"
+   },
+   {
+    "title": "SKT는 통합·KT는 감축·LGU+는 재편..AI 수익화 승부수 - 한국정경신문",
+    "desc": "SKT는 통합·KT는 감축·LGU+는 재편..AI 수익화 승부수 한국정경신문",
+    "src": "한국정경신문",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFd3BEQ1JuaG11aGhIYVNXeWlURWxCRUhwUjBZX1psSUV0MnlkNEtRemtsRnFTNVJzR3ItdVBaanMySWFyUlR4M3VGYVlIUWVrcGc?oc=5",
+    "pub": "Mon, 07 Dec 2026 05:40"
+   },
+   {
+    "title": "12월 7일 오전, 국제 금값 3800달러 회복…미 고용 쇼크 속 연준 금리 결정 앞두고 베트남 SJC 금괴 138만 동 - 굿모닝베트남미디어",
+    "desc": "12월 7일 오전, 국제 금값 3800달러 회복…미 고용 쇼크 속 연준 금리 결정 앞두고 베트남 SJC 금괴 138만 동 굿모닝베트남미디어",
+    "src": "굿모닝베트남미디어",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GQVZiTnc2MTN1X2hJU29VaVM1eU5wdzVlcGNzTFdzOHZGYlhUOGlrVHh3Nkl4TDg3TTNNTXhaSDJkaGc5YkVkOUZTQjhpUG1yWlN4TFBtUms4U1B4TXBRNjhPVUdBWlpPeVVRRkNJcGc?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:31"
+   },
+   {
+    "title": "美 긴축에 AI 수익성 불안까지···코스피 산타랠리 '먹구름' - 뉴스웨이",
+    "desc": "美 긴축에 AI 수익성 불안까지···코스피 산타랠리 '먹구름' 뉴스웨이",
+    "src": "뉴스웨이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XUk5CclIwRE1xWnptSTl0Z1djNFJ4Sk5SQTJLbzNHWEtIYXE4RVcwZ0VMRXVGTkRJbWFLaHk0Rnh5ODhlaHZSblMybUNleG8tM2JsSTFDdVZsTWhwRWpMSzNRYTZjOTFjdnc?oc=5",
+    "pub": "Mon, 07 Dec 2026 06:05"
+   },
+   {
+    "title": "코스피 5000선 회복에도 공매도 잔고 22조원…AI 수익성 논란과 증시 변동성 - 시사프리즘",
+    "desc": "코스피 5000선 회복에도 공매도 잔고 22조원…AI 수익성 논란과 증시 변동성 시사프리즘",
+    "src": "시사프리즘",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SRkxScmR1cHJLdVdFQzlockVmUXdLTkdxRm55UGNBcVVCOEhXM1pMdEFjX19sWURTUUhwTVRzTG1na0Q3U2kyLW1xUzJYcnFNOEV2ZFZhbndnT0NXSWFCV1FRVXNYX1Fm?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:38"
+   },
+   {
+    "title": "'떨어지는 쪽 베팅' 늘었다…AI 수익성이 관건 - SBS 뉴스",
+    "desc": "'떨어지는 쪽 베팅' 늘었다…AI 수익성이 관건 SBS 뉴스",
+    "src": "SBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1Z2RlNnZNMzZQS3hWQnJkWEFWcEdTazBsNzRCbGdQcU9JQnJYZ0pMVTQwbERycVpORFFvSVJXdngzT3RQRUg1b3QwOEpzM3Y1XzA3MWw3al9OYjF6YWxHWmxWaUxLaXVEb0HSAWZBVV95cUxQYXZlNWJwaDNTT09Uc2dKanQ2WnhPNXRwMWhsb25mTHF2Z1VreTBpSjFGUlp3NjRYQ0w0anRETlN6anl3ZTkyUGZxLThEWWVxQUJNMnlHSVVtQWJVSy1iLUNyb3FZSlE?oc=5",
+    "pub": "Sun, 06 Dec 2026 21:18"
+   },
+   {
+    "title": "비트코인(BTC) 17% 털렸다…고용 쇼크에도 금리 인상 - 코인리더스",
+    "desc": "비트코인(BTC) 17% 털렸다…고용 쇼크에도 금리 인상 코인리더스",
+    "src": "코인리더스",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5remxaTW9mOFp0S1pMWldXa2pRNmpIMUlhQ3hLMW5kX1NVMTgzTlNFS1VrU0dTOXdVOW1hTmRTcW56U1BVRGNKSlFB?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:33"
+   },
+   {
+    "title": "코스피, 1.9% 상승 출발 후 하락 전환…美 AI 수익성 우려 재부각 - 비욘드포스트",
+    "desc": "코스피, 1.9% 상승 출발 후 하락 전환…美 AI 수익성 우려 재부각 비욘드포스트",
+    "src": "비욘드포스트",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HanJEVk5XSFdHbTBCOFhXN181ODNDMzUyN1A4VXJLR2FRemdDZGV2QktpbGJUOXBjT2Y4eVdXcE9QWEpJVnFENEJjWFZqLW5sYXo4Z2Q4Z190SEo4ZzNOeFpsZTdvb1hhT3BHNnV6ai01TDI1ajgyRndWYzY?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:04"
+   },
+   {
+    "title": "美 고용 쇼크에 꺾인 강달러…반도체 네고에 환율 추가 하락[외환브리핑] - 이데일리",
+    "desc": "美 고용 쇼크에 꺾인 강달러…반도체 네고에 환율 추가 하락[외환브리핑] 이데일리",
+    "src": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQmVGWWNLQXFFVXU5M3hwdm16TUpKQ1RraTRsN3k2dWtxVldJTUlrNUFDYXdhcVBnaFp0bHlGdWktQ0VzMTY5LVVLRXV3Z1pkejI5TUlEZ1RUd28wSkh4OWdVX1V4UG9Od3lKb3JSQ3lMalZQTHhraFZCR0Jnb2VMaQ?oc=5",
+    "pub": "Sun, 06 Dec 2026 23:17"
+   }
+  ],
+  "en": [
+   {
+    "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 - Nasdaq",
+    "desc": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzJHVmNqelJYSmpFV1o0VVExSnJmVW11dXdNaC0yQXpMQnUtNEcwYjRSZEhjbi1QMENUM2lZendsNklMMmIzd0luanFkby1fVkRLaDBZOWk0MjRBWUN3Q1U4WEdtcWVTVE1YYjMzdHVpRVFjT2hvb2JuZWtpbDZwZE42Qkx4b2xDVzIzY1lQWHNBenF5?oc=5",
+    "pub": "Sun, 06 Dec 2026 20:20"
+   },
+   {
+    "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead - BBC",
+    "desc": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead BBC",
+    "src": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRUsxV1doV1R2VldMemtDa0NsaUcwR1VHMVBJVzBPcUl0SURyOGRMLXNIR0doZjZuQWhVdzR2X1kwWmkyYlRfR085X1pobmxZU3N0d3FBdV9UTms?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:28"
+   },
+   {
+    "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Times",
+    "desc": "What Taiwan Can Teach America About Building a Chip Industry The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG1zRVB4SzJkZEJJbVV4cXFiNVdCUTJiZlNDRU5Hbnh6Q2w0N19UU2Y0U1hVT3NWMGxaME5mR1BrN1puYkFpVXdmQlpKQ2ZOUk5YZmhrVVIwbGprRzRTX0FSS0U3aWpPbjNzTVF3UjlnUFFGcWQwYmwtZnpHVEc0aDZsMk55UQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:46"
+   },
+   {
+    "title": "Nasdaq Index: AI Selloff Threatens Rebound Ahead of Fed Decision - FXEmpire",
+    "desc": "Nasdaq Index: AI Selloff Threatens Rebound Ahead of Fed Decision FXEmpire",
+    "src": "FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHFPUFRaWlJGS212bkdMM3pHLUZzM1lsSmVfM2NYZU45ajJyaURualgwQkx6VmFYTEdURzhlN2VpWUlVNEpvdVRoVDZfNTZiYkFEekVFWUJfQ3RYeS1tTVFsTVJCVkctMy02SXFZaTVDYkZOSWxFWEQ5MWcwVnJ3RXVJRzBzVjYtOUlGODQ2ZmtoY3kyY09waXVZMnNaYlpaSWNkaW8zSlVBV0lwS1NQZFdQRjA?oc=5",
+    "pub": "Mon, 07 Dec 2026 03:52"
+   },
+   {
+    "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 - Yahoo Finance",
+    "desc": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPejFrcmlDQzdleEhpNGhyNjV1RU00OFh6UzBPZXJ5Mi1jLTRXd3BCSUJ6dFRCb1BmY3FjN1l4XzQxc0xxZUMzSW0xWDBTdXVTbFkwaFJTVUJMam13YTRLRVVDM1hFTmI2RWhfNTdtc3FwVUJmV29paWk1NnU3bGVvUHRwcm5maVl5QjZETmJZb1VyN2V6T3F5azROdmhLOWRSaWc?oc=5",
+    "pub": "Sun, 06 Dec 2026 20:20"
+   },
+   {
+    "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 - The Motley Fool",
+    "desc": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 The Motley Fool",
+    "src": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFNZRTNoY0RTa3hsQjNxbWFrY2x6WUdfNWt4aTRGYXFTUDJyVG8wdXlKSWloRzFVSGVPS1ZNVk84RkZWemdDRHl4SU41M243bGlsaFZHZE9mcWplSldldkFsUm9McVBob3FoM0FJVjE5aXRzWkItaXFkb0hoQ2hEMUdGalJoQUgzTS11bWpfcmZDR21HdXp4UVJES1MwQk5oblBJdFdXbGN2ZlZ0MVdoYlRXbFJBTkI5TlBGcW5R?oc=5",
+    "pub": "Sun, 06 Dec 2026 20:00"
+   },
+   {
+    "title": "Jobs report shows hiring accelerated in October - ABC News - Breaking News, Latest News and Videos",
+    "desc": "Jobs report shows hiring accelerated in October ABC News - Breaking News, Latest News and Videos",
+    "src": "ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
+    "pub": "Sat, 05 Dec 2026 21:50"
+   },
+   {
+    "title": "Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics - TradingView",
+    "desc": "Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdXdhdEo1bWxqYVgzWW1mTk1VOW5tbG9ORzd1Y3hVeENOMzFjV2tKZHZGaXBkeUhlM1RUaUdnTC13ZlU5QUQ2ZGFMWkF5Ulp3TWZfRGd6YzM3bnN0SHNFaExYbDdJajdLMWlWV1RhUTNHdk51bWtMMUZGOGZkRWRveVJBYzVJYVR1UXkwLVlTUHVtelZ3ZjZzeHFIV1AzZUlyMzgzYWUzaUQ1b2t4WldxVEhPRFJhUVIyeFl5a2Z2MWVTWVJXVnU0bmFIQXgtUmZOUjgzQ0s3NW5hUHhsSGlFWmR2Zk1yY1Bac1gwa2tUOWswdGQ2VWxzMldVaVJJNmt3Y3U1ZVZR?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:00"
+   },
+   {
+    "title": "Six Takeaways from the November Jobs Report - Center for Economic and Policy Research",
+    "desc": "Six Takeaways from the November Jobs Report Center for Economic and Policy Research",
+    "src": "Center for Economic and Policy Research",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZ0NsVW9oY01BdTl6ZVBKMW5iakFsWHVzSThqTGJZOWJ1b3B2VVd3Q3RSSTc3UnZaUzhHNGlIckI0WUFWTHBZTEpNcC0tNk1nc3RJdjZpN3RMcmZZTHFKbDhreTFUdFBoMzB2YS1LNmFIRmMxMmlCejk2Smg0SlU?oc=5",
+    "pub": "Sat, 05 Dec 2026 13:23"
+   },
+   {
+    "title": "Healthcare stocks prove an antidote to tech tremors - The Mighty 790 KFGO",
+    "desc": "Healthcare stocks prove an antidote to tech tremors The Mighty 790 KFGO",
+    "src": "The Mighty 790 KFGO",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWw5M3BNUkt1a0VCbVFjNUNhb1RUanlRODROMVZmbkJwbTJENVJGLTFWX0M2YnF5dmoyX2VjajllQXR4SDBlQ291SzNSeHVGbVZOc3Y4SXdfOTd5X0tWd2ZWeWNYTXMxRl9JSFRiaVZreVJOaGRrQjBwbW4yMEplU20zMFBTUU0?oc=5",
+    "pub": "Mon, 07 Dec 2026 05:23"
+   },
+   {
+    "title": "US semiconductor boom offers ‘great opportunity,’ consultant says - NewsNation",
+    "desc": "US semiconductor boom offers ‘great opportunity,’ consultant says NewsNation",
+    "src": "NewsNation",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzRIcHBLUHJObFlzamptSGJZN2dGRmcxSG9fcnpWakZ2NUJ0MXBlSW5vdnFKQ1JkUE40N1MxU1pKMG9BS2VuQ0dlcWkybnFsSVVTMWo1cGY3OUYzZzFZeGZlOWJrR28zU0x3X183cFl1X25PVUVId1F4R0NaUmM5QlJWSGw3R19EdmNWMDVQRkZoWjlwUlhXczdHeUpfQUp0YXN6NGdjZU5oUlhPR1ZMVVA4LTNULXJqZ2fSAb8BQVVfeXFMUDExMy1VQjV2ejlWZm5Mdmt4cHZiOTFrLU1Pd29ZR1hHalg5T0IzcWdUNG84dFZSOWdNODl2U0ZEQThDNkJWV042OGJLUHM5WUVRcktrV0lFVTZOcFg2Z2JOd3IxWlpya3ozSHdNaGx6SElsSjJKWnZJQzM1V3JvNklxS3ZoXzM2bVo2cFowazJFYk1lc0lrRVVHdjdYS0lINjBWWDB2TFNreUtZbHJZNXkzS2NnRDJfcDRiTXRmZlE?oc=5",
+    "pub": "Mon, 07 Dec 2026 00:19"
+   },
+   {
+    "title": "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks at Once; Lithography Leader ASML Cut by More Than 18% - BigGo Fin",
+    "desc": "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks at Once; Lithography Leader ASML Cut by More Than 18% BigGo Finance",
+    "src": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUXhoZ1dyT2RjQWZleFJwbDM5eU9hQ1I5Si1QMkhKT1p5T0V0cFRLb0xCMDU5cTlINFNHclQwT19SdzBuX0hQVXotZVpVNENwLXBPOWZDb3JxRXJxSDVqaG9tUWRJeFpOMEtEWE5pOHdPRjA4YWc?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:56"
+   },
+   {
+    "title": "[Global Semiconductor Market Continues to Grow] - Shanghai Metals Market",
+    "desc": "[Global Semiconductor Market Continues to Grow] Shanghai Metals Market",
+    "src": "Shanghai Metals Market",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT21rYXZ2VnVqbFdzejNRWmZZLVFteVNjZVpaQnc2Zmc1eFNQM1BoR1ZZZE1VdV8yT3NGUTcwSGhLOTkzbnNpQ0ZHWkZuVnlwelJfZlJJSFNDUEUtaU9FSkxOSFYtTFluR3dpc05uU24zcm9kb3NoZ3h2cXlmZGhVZmFvSzZzSnFXQi0zM3p0cThHbWtlbk9XZzFzcUhyR1dzanVOOFh0S1p0Y3VFbzFWVmhPemVQdHlTSFg4Ng?oc=5",
+    "pub": "Mon, 07 Dec 2026 01:50"
+   },
+   {
+    "title": "Global X Semiconductor ETF (SEMI) Stock Price | Quotes & News - Moomoo",
+    "desc": "Global X Semiconductor ETF (SEMI) Stock Price | Quotes & News Moomoo",
+    "src": "Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMGxoYlFFU014NTlFMVRSWnExUUNKRGFGSlZWYUJlUjRkZHh0U0VKanNMV3U5b1NRWFpYZl9vZS1lMGJZbGNJUm90dm4tdVNEbEpFbFE2aE9jZ19zXzlubWh5VjgzYjh6Z3M1b05nT2k1Wm83RXZSVEZCUzRCSHlHR0JlcXBXbDRBdnVEOVdwSGlPMlFyNXAxVlFnYUFOcTlaZzJmcGh1VVF5c25JZlpCRHpxOFhhODZZS1M1ZDM1UkJQdTJuR2RqSlRtQ0JyakFycV94a0UxYnhEVzczakpoQl9rM29qVU9Ocm5sRjdLSzY2SHBGM1YtT1VyVGlyOE96MVNTa0NyR2dfY0VXbm1MeUxESHdkUEhKMGlmSDBn?oc=5",
+    "pub": "Mon, 07 Dec 2026 02:09"
+   },
+   {
+    "title": "Singapore's UMS buys Vietnam factories for $7M, serving demand for semiconductor, AI - TNGlobal",
+    "desc": "Singapore's UMS buys Vietnam factories for $7M, serving demand for semiconductor, AI TNGlobal",
+    "src": "TNGlobal",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc3BOV0JDZGNNSVhibDU1QXdXR3NXUV9qTnpYaHRMTmItYk1JQWQ2T0FBLTZUd0lpUGdZTjhRc0RpUGt3THI4MU0yUG9iTHdSdkhaWDJZSnpvOGRIdC1IQ0cycTJiemJvd1hPYnBPc0hiNnZDREZpYVBzam12YUxQdmEyMXd6WVNsQWRITW9PQUNTT2NXd2xrcXFybkhVNjhOc2c3X3ZfOW5HRWtzS1c5Nk1obnJrY0U?oc=5",
+    "pub": "Mon, 07 Dec 2026 07:08"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 5171,
+  "out": 1216,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

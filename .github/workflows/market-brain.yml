@@ -1,5 +1,5 @@
 # ======================================================
-#  시황두뇌 v16 — 이벤트 심층 분석(급변 감지 → 집중 검색 → 전용 보고서 페이지) + 예약 분산 + Gemini 모델 선택 개선
+#  시황두뇌 v17 — 포트폴리오 개편(단기채 인컴 축·AI테크 분리·금 제외, 블랙록 2027 뷰 반영) + 예약 분산 + Gemini 모델 선택 개선
 #  저장 위치: .github/workflows/market-brain.yml
 #  필요: GitHub Secret  GEMINI_API_KEY
 # ======================================================
@@ -57,18 +57,32 @@ jobs:
               if hm < 18 * 60: return "마감 후", "마감 후: 오늘 국내 장을 수치로 마감 정리하고, 오늘 밤 미국 일정과 내일 국내 장 관전 포인트를 쓴다."
               return "야간", "야간: 미국 장 진행 상황과 내일 국내 장에 줄 영향을 중심으로 쓴다."
           
-          ASSETS = ["KODEX 200", "KODEX 코스닥150", "S&P 500", "NASDAQ", "채권", "금", "현금"]
+          ASSETS = ["국내 대형", "국내 중소형", "미국 대형", "미국 AI·테크", "단기채·인컴", "장기채", "현금"]
+          ASSET_DESC = {"국내 대형": "KODEX 200 등 코스피200 ETF", "국내 중소형": "KODEX 코스닥150 등", "미국 대형": "S&P 500 ETF",
+                        "미국 AI·테크": "나스닥100 + 반도체(SOXX류)·AI 도입기업·사이버보안 테마 ETF", "단기채·인컴": "미국 단기국채(SGOV류)·국내 단기채/CD금리 ETF — 높은 시작 금리로 이자 받으며 대기",
+                        "장기채": "TLT·국고채10년 — 전술적 소량", "현금": "최소 유동성"}
+          # 구버전(7자산: 채권·금 포함) → 새 바구니 매핑
+          LEGACY_MAP = {"KODEX 200": "국내 대형", "KODEX 코스닥150": "국내 중소형", "S&P 500": "미국 대형", "NASDAQ": "미국 AI·테크", "현금": "현금"}
+          def migrate_weights(w):
+              if not w or set(w) == set(ASSETS): return w
+              if set(w) != set(LEGACY_MAP) | {"채권", "금"}: return None
+              n = {a: 0 for a in ASSETS}
+              for k, v in w.items():
+                  if k in LEGACY_MAP: n[LEGACY_MAP[k]] += v
+              n["단기채·인컴"] += w.get("금", 0) + round(w.get("채권", 0) * 0.75); n["장기채"] += w.get("채권", 0) - round(w.get("채권", 0) * 0.75)
+              n["현금"] += 100 - sum(n.values()); return n
           CARRY = ("event", "headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways",
                    "action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes", "session", "prev_weights", "prev_as_of")
           
           TICKERS = {"^KS11": "KOSPI", "^KQ11": "KOSDAQ", "KRW=X": "USD/KRW", "^GSPC": "S&P 500", "^IXIC": "NASDAQ",
-                     "^VIX": "VIX", "^TNX": "US 10Y", "CL=F": "WTI 유가", "GLD": "금", "TLT": "미국 장기채",
+                     "^VIX": "VIX", "^TNX": "US 10Y", "CL=F": "WTI 유가", "GLD": "금", "TLT": "미국 장기채", "SGOV": "미국 단기국채", "SOXX": "美 반도체",
                      "069500.KS": "KODEX 200", "229200.KS": "KODEX 코스닥150", "091160.KS": "KODEX 반도체",
                      "305720.KS": "KODEX 2차전지", "XLK": "美 Tech", "XLF": "美 금융", "XLE": "美 에너지"}
           BASE_WEIGHTS = {
-              "risk_on":  {"KODEX 200": 25, "KODEX 코스닥150": 15, "S&P 500": 25, "NASDAQ": 15, "채권": 10, "금": 5, "현금": 5},
-              "neutral":  {"KODEX 200": 20, "KODEX 코스닥150": 5,  "S&P 500": 25, "NASDAQ": 10, "채권": 20, "금": 10, "현금": 10},
-              "risk_off": {"KODEX 200": 10, "KODEX 코스닥150": 0,  "S&P 500": 15, "NASDAQ": 5,  "채권": 30, "금": 15, "현금": 25}}
+              # 2026.12 개편: 블랙록 2027 뷰 반영 — 단기채 인컴 축, 장기채는 전술적 소량, 위험회피에도 주식 40% 유지, AI·테크 분리
+              "risk_on":  {"국내 대형": 20, "국내 중소형": 10, "미국 대형": 20, "미국 AI·테크": 20, "단기채·인컴": 20, "장기채": 5,  "현금": 5},
+              "neutral":  {"국내 대형": 20, "국내 중소형": 5,  "미국 대형": 20, "미국 AI·테크": 15, "단기채·인컴": 30, "장기채": 5,  "현금": 5},
+              "risk_off": {"국내 대형": 15, "국내 중소형": 0,  "미국 대형": 15, "미국 AI·테크": 10, "단기채·인컴": 45, "장기채": 10, "현금": 5}}
           # 뉴스 소스 (RSS). 막히는 곳은 자동 건너뜀
           FEEDS = {
               "연합뉴스 경제": "https://www.yna.co.kr/rss/economy.xml",
@@ -198,6 +212,7 @@ jobs:
           - key_figures: 핵심 수치 목록(지수·환율·VIX·금리 등). 글(summary, overnight_us, korea, issues.detail)에는 이 수치를 직접 인용한다. 입력에 없는 수치는 절대 만들지 않는다.
           - news: 뉴스 헤드라인. telegram_by_channel: 증권사 애널리스트 텔레그램 채널별 최근 메시지(검증되지 않은 의견이지만 전문가 시각으로 가치가 있음).
           - regime / rule_signals / base_weights: 규칙 기반 레짐과 기본 비중. previous_weights / previous_as_of / previous_action: 직전 실행의 비중과 결론.
+          - asset_desc: 각 바구니가 무엇인지. 자산배분 원칙(하우스 뷰): ① 방어는 장기채 베팅이 아니라 '단기채·인컴'으로 이자를 받으며 대기한다(금리 급락 베팅 금지). ② 장기채는 금리 하락 기대가 뚜렷할 때만 전술적으로 소량 늘린다. ③ 위험회피 국면에도 주식은 40% 안팎을 지킨다(과도한 방어 금지, 성장 기회 선별). ④ '미국 AI·테크'는 AI 인프라뿐 아니라 AI를 도입해 이익을 내는 기업·반도체·사이버보안을 뜻하며, 미국 대형과 별도로 조절한다. ⑤ 분산은 자산군 수가 아니라 수익동인 기준으로 본다(달러 자산인 단기채가 원화 약세 국면의 완충 역할).
           
           할 일:
           1) action: 오늘의 행동 결론을 명령형 한 문장(25자 내외)으로. 예 "오늘은 유지, 코스닥은 수급 확인 후", "채권 5%p 늘리고 나스닥 축소". action_type은 유지|조정|주의 중 하나(비중 변화 없으면 유지, 있으면 조정, 급변 경계 상황이면 주의).
@@ -211,7 +226,7 @@ jobs:
           9) event: 지금 시장을 움직이는 '단일 핵심 사건'이 있는지 판단한다. is_major는 그 사건이 지수를 2% 안팎 이상 움직였거나 변동성을 급등시킨 경우에만 true. name은 사건을 한 줄로(예 "OpenAI 매출 성장 둔화 보도"), slug는 영문 소문자-하이픈 식별자(예 "openai-revenue-slowdown"), keywords_ko/keywords_en은 뉴스 검색용 핵심어 2~3개씩.
           
           규칙: 입력에 없는 사실·수치는 지어내지 않는다. 특정 종목 매수 권유 문구는 옮기지 않는다. 투자 권유가 아닌 참고 정보다. 한국어로, 반드시 아래 JSON만 출력(마크다운 금지):
-          {"action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","point":"..."}]},"weights":{"KODEX 200":0,"KODEX 코스닥150":0,"S&P 500":0,"NASDAQ":0,"채권":0,"금":0,"현금":0},"weight_changes":[{"asset":"...","from":0,"to":0,"why":"..."}],"rationale":{"KODEX 200":"...","KODEX 코스닥150":"...","S&P 500":"...","NASDAQ":"...","채권":"...","금":"...","현금":"..."},"watch":["...","...","..."],"telegram_takeaways":["..."],"event":{"is_major":false,"name":"...","slug":"...","keywords_ko":["..."],"keywords_en":["..."]}}"""
+          {"action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","point":"..."}]},"weights":{"국내 대형":0,"국내 중소형":0,"미국 대형":0,"미국 AI·테크":0,"단기채·인컴":0,"장기채":0,"현금":0},"weight_changes":[{"asset":"...","from":0,"to":0,"why":"..."}],"rationale":{"국내 대형":"...","국내 중소형":"...","미국 대형":"...","미국 AI·테크":"...","단기채·인컴":"...","장기채":"...","현금":"..."},"watch":["...","...","..."],"telegram_takeaways":["..."],"event":{"is_major":false,"name":"...","slug":"...","keywords_ko":["..."],"keywords_en":["..."]}}"""
           
           def parse_out(text, payload):
               text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
@@ -362,13 +377,13 @@ jobs:
                          f"나스닥은 {n_.get('d1')}% 움직였고 VIX는 {vix.get('last')}, 원달러는 20일간 {fx.get('d20')}% 변했습니다. "
                          f"추세·변동성·환율 신호를 합치면 현재 레짐은 '{rk}'이며, 규칙 신호는 {'; '.join(sig['reasons'])}입니다. "
                          f"(AI 해석이 비활성화되어 규칙 기반으로 작성됨)")
-              why = {"risk_off": {"KODEX 200": "국내 지수가 추세 아래에 있어 비중 축소", "KODEX 코스닥150": "변동성 큰 중소형주는 위험회피 구간에서 제외",
-                                  "S&P 500": "미국 대형주도 추세 이탈, 핵심 비중만 유지", "NASDAQ": "고밸류 성장주는 금리·변동성에 취약해 최소화",
-                                  "채권": "위험회피 국면의 방어 핵심 자산", "금": "달러·지정학 불안 헤지", "현금": "반등 시 재진입 여력 확보"},
-                     "neutral": {"KODEX 200": "신호 혼재, 기본 비중 유지", "KODEX 코스닥150": "소폭만 편입", "S&P 500": "미국 대형주 기본 비중",
-                                 "NASDAQ": "성장주 중립 비중", "채권": "균형용 방어 자산", "금": "분산 목적", "현금": "기회 대기"},
-                     "risk_on": {"KODEX 200": "국내 상승추세 추종", "KODEX 코스닥150": "위험선호 시 중소형주 베타 확보", "S&P 500": "미국 대형주 핵심",
-                                 "NASDAQ": "성장주 확대", "채권": "최소 방어", "금": "소폭 분산", "현금": "최소 유지"}}[regime]
+              why = {"risk_off": {"국내 대형": "국내 지수 추세 이탈, 핵심 비중만 유지", "국내 중소형": "변동성 큰 중소형주는 위험회피 구간에서 제외",
+                                  "미국 대형": "미국 대형주 핵심 비중만 유지", "미국 AI·테크": "고밸류 성장주는 금리·변동성에 취약해 축소",
+                                  "단기채·인컴": "높은 단기금리로 이자 받으며 대기(방어 핵심)", "장기채": "전술적 소량", "현금": "최소 유동성"},
+                     "neutral": {"국내 대형": "신호 혼재, 기본 비중 유지", "국내 중소형": "소폭만 편입", "미국 대형": "미국 대형주 기본 비중",
+                                 "미국 AI·테크": "AI 테마 중립 비중", "단기채·인컴": "인컴 확보용 대기자금", "장기채": "전술적 소량", "현금": "최소 유동성"},
+                     "risk_on": {"국내 대형": "국내 상승추세 추종", "국내 중소형": "위험선호 시 중소형주 베타 확보", "미국 대형": "미국 대형주 핵심",
+                                 "미국 AI·테크": "AI 성장 확대", "단기채·인컴": "인컴 확보", "장기채": "전술적 소량", "현금": "최소 유동성"}}[regime]
               watch = [f"가장 많이 언급된 테마 '{issues[0]['title']}'의 후속 뉴스" if issues else "주요 테마 변화",
                        "VIX 25 상회/16 하회 여부", "코스피·S&P500의 20일선 회복 여부"]
               base = sig.get("prev_weights") or sig["weights"]
@@ -415,6 +430,7 @@ jobs:
                       o += [f"_직전({L.get('prev_as_of') or '-'}) 대비 비중 변화 없음_", ""]
                   o += ["| 자산 | 비중 | 왜 이 비중인가 |", "|---|---:|---|"]
                   o += [f"| {k} | {v}% | {L.get('rationale', {}).get(k, '')} |" for k, v in L["weights"].items()]
+                  o += ["", "<details><summary>바구니 설명</summary>", ""] + [f"- **{k}**: {v}" for k, v in ASSET_DESC.items()] + ["", "</details>"]
                   if L.get("issues"):
                       o += ["", "## 핵심 이슈", ""]
                       for i in L["issues"]:
@@ -524,7 +540,7 @@ jobs:
               ${bc.map(c=>`<div class="ch"><span class="st ${esc(c.stance)}">${esc(c.stance)}</span><span><b>${esc(c.channel)}</b> — ${esc(c.point)}</span></div>`).join("")}</section>`})()}
             <section><h2>포트폴리오</h2>
               ${(d.weight_changes||[]).length?`<div class="blk"><div class="lb">이번 변화 · 직전 ${esc(d.prev_as_of||"-")} 대비</div>${d.weight_changes.map(c=>`<div style="margin:4px 0"><b>${esc(c.asset)}</b> ${c.from}% → <b>${c.to}%</b><span class="delta ${c.to>c.from?"up":"dn"}">${c.to>c.from?"+":""}${c.to-c.from}p</span><div class="d" style="color:var(--mute);font-size:13.5px">${esc(c.why||"")}</div></div>`).join("")}</div>`:`<div class="blk" style="color:var(--mute)">직전(${esc(d.prev_as_of||"-")}) 대비 비중 변화 없음</div>`}
-              <div class="w">${Object.entries(W).map(([k,v])=>`<div class="wrow"><span class="n">${esc(k)}</span><span class="p">${v}%</span><span class="bar"><i style="width:${v/max*100}%"></i></span>${R[k]?`<span class="why">${esc(R[k])}</span>`:""}</div>`).join("")}</div></section>
+              <div class="w">${Object.entries(W).map(([k,v])=>`<div class="wrow"><span class="n">${esc(k)}</span><span class="p">${v}%</span><span class="bar"><i style="width:${v/max*100}%"></i></span>${R[k]?`<span class="why">${esc(R[k])}</span>`:""}${(d.asset_desc||{})[k]?`<span class="why" style="font-size:12px;opacity:.75">↳ ${esc(d.asset_desc[k])}</span>`:""}</div>`).join("")}</div></section>
             ${(d.issues||[]).length?`<section><h2>핵심 이슈</h2><div class="cards">${d.issues.map(i=>`<div class="card ${imp[i.impact]||"mix"}"><div class="t">${esc(i.title)}</div><div class="d">${esc(i.detail)}</div></div>`).join("")}</div></section>`:""}
             ${(d.watch||[]).length?`<section><h2>앞으로 지켜볼 것</h2><ul>${d.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
             ${(d.telegram_takeaways||[]).length?`<section><h2>증권사 채널에서만 포착된 포인트 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 검증되지 않은 정보</small></h2><ul>${d.telegram_takeaways.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>`:""}
@@ -765,7 +781,8 @@ jobs:
               tg, tg_status = fetch_telegram()
               session, guide = session_of(NOW)
               p = DATA / "latest.json"; prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
-              prev_w = (prev or {}).get("weights") if prev and set((prev or {}).get("weights", {})) == set(ASSETS) else None
+              prev_w = migrate_weights((prev or {}).get("weights")) if prev else None
+              if prev_w and set(prev_w) != set(ASSETS): prev_w = None
               sig = {"as_of": NOW.strftime("%Y-%m-%d %H:%M KST"), "regime": regime, "score": score, "reasons": why, "session": session,
                      "weights": prev_w or BASE_WEIGHTS[regime], "base_weights": BASE_WEIGHTS[regime], "prev_weights": prev_w, "prev_as_of": (prev or {}).get("as_of"),
                      "headline_ind": {TICKERS[s]: ind[s] for s in TICKERS if ind.get(s)},
@@ -774,7 +791,7 @@ jobs:
               PEND.write_text(json.dumps(sig, ensure_ascii=False), encoding="utf-8")
               by_ch = {}
               for t in tg[:TG_TOTAL]: by_ch.setdefault(t["src"], []).append(f"({t['time']}) {t['text']}")
-              payload = {"as_of": sig["as_of"], "session": session, "session_guide": guide, "regime": regime, "rule_signals": why,
+              payload = {"as_of": sig["as_of"], "session": session, "session_guide": guide, "regime": regime, "rule_signals": why, "asset_desc": ASSET_DESC,
                          "regime_changed": bool(prev and prev.get("regime") != regime), "base_weights": BASE_WEIGHTS[regime],
                          "previous_weights": prev_w or BASE_WEIGHTS[regime], "previous_as_of": (prev or {}).get("as_of"), "previous_action": (prev or {}).get("action"),
                          "key_figures": key_figures(sig["headline_ind"]),
@@ -812,7 +829,7 @@ jobs:
                   L["llm_reason"] = f"스킵 ({reason})"
               else:
                   apply(L, rule_digest(sig), f"규칙 다이제스트 ({reason})")
-              L["key_figures"] = key_figures(L["headline_ind"])
+              L["key_figures"] = key_figures(L["headline_ind"]); L["asset_desc"] = ASSET_DESC
               try: run_event(L, prev)
               except Exception as e: L["event_status"] = f"오류 {type(e).__name__}: {str(e)[:100]}"
               L["recent_events"] = recent_events()

@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-08-dec-fomc-and-tech-correction",
+  "slug": "dec-fomc-and-tech-correction",
+  "name": "미국 12월 FOMC 회의 및 기술주 조정",
+  "title": "미국 12월 FOMC 경계감과 기술주 조정: 국내 증시의 차별화 반등",
+  "one_liner": "미 FOMC와 기술주 약세에도 국내 코스닥은 저가 매수세에 힘입어 강세 마감",
+  "severity": "중간",
+  "created_at": "2026-12-08T15:47+09:00",
+  "updated_at": "2026-12-08T15:47+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-08-tesla-spacex-merger-failure-nvidia-noise",
   "slug": "tesla-spacex-merger-failure-nvidia-noise",
   "name": "테슬라-스페이스X 합병 협상 결렬 및 엔비디아 노이즈",

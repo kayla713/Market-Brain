@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-08-tesla-spacex-merger-failure-nvidia-noise",
+  "slug": "tesla-spacex-merger-failure-nvidia-noise",
+  "name": "테슬라-스페이스X 합병 협상 결렬 및 엔비디아 노이즈",
+  "title": "테슬라-스페이스X 합병 무산 및 엔비디아 노이즈에 따른 글로벌 기술주 조정",
+  "one_liner": "테슬라·스페이스X 합병 결렬과 엔비디아 노이즈가 겹치며 글로벌 기술주가 급락했습니다.",
+  "severity": "중간",
+  "created_at": "2026-12-08T15:36+09:00",
+  "updated_at": "2026-12-08T15:36+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-08-us-tech-noise-fomc",
   "slug": "us-tech-noise-fomc",
   "name": "미국 기술주 노이즈 및 FOMC 경계감",

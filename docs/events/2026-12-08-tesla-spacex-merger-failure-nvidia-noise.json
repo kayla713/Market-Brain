@@ -1,0 +1,717 @@
+{
+ "id": "2026-12-08-tesla-spacex-merger-failure-nvidia-noise",
+ "slug": "tesla-spacex-merger-failure-nvidia-noise",
+ "name": "테슬라-스페이스X 합병 협상 결렬 및 엔비디아 노이즈",
+ "created_at": "2026-12-08T15:36+09:00",
+ "updated_at": "2026-12-08T15:36+09:00",
+ "as_of": "2026-12-08 15:36 KST",
+ "versions": 1,
+ "shock": [
+  "KOSDAQ +2.87%"
+ ],
+ "key_figures": [
+  "코스피 5,311 (+1.67%)",
+  "코스닥 727.54 (+2.87%)",
+  "원달러 1,320원 (+0.3%)",
+  "S&P500 7,223 (-1.02%)",
+  "나스닥 23,826 (-1.49%)",
+  "VIX 23.26",
+  "미10년물 5.00%",
+  "WTI 81.24$ (-0.43%)",
+  "금ETF 346.38 (-0.15%)",
+  "KODEX반도체 91,730 (+2.09%)",
+  "KODEX2차전지 13,055 (+7.89%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.45
+    },
+    {
+     "t": "09:30",
+     "p": 0.49
+    },
+    {
+     "t": "09:45",
+     "p": -0.22
+    },
+    {
+     "t": "10:00",
+     "p": -0.1
+    },
+    {
+     "t": "10:15",
+     "p": -0.11
+    },
+    {
+     "t": "10:30",
+     "p": 0.15
+    },
+    {
+     "t": "10:45",
+     "p": 0.56
+    },
+    {
+     "t": "11:00",
+     "p": 1.15
+    },
+    {
+     "t": "11:15",
+     "p": 1.21
+    },
+    {
+     "t": "11:30",
+     "p": 1.19
+    },
+    {
+     "t": "11:45",
+     "p": 1.38
+    },
+    {
+     "t": "12:00",
+     "p": 1.22
+    },
+    {
+     "t": "12:15",
+     "p": 0.89
+    },
+    {
+     "t": "12:30",
+     "p": 1.14
+    },
+    {
+     "t": "12:45",
+     "p": 0.83
+    },
+    {
+     "t": "13:00",
+     "p": 0.61
+    },
+    {
+     "t": "13:15",
+     "p": 1.1
+    },
+    {
+     "t": "13:30",
+     "p": 1.31
+    },
+    {
+     "t": "13:45",
+     "p": 1.38
+    },
+    {
+     "t": "14:00",
+     "p": 1.88
+    },
+    {
+     "t": "14:15",
+     "p": 1.79
+    },
+    {
+     "t": "14:30",
+     "p": 1.86
+    },
+    {
+     "t": "14:45",
+     "p": 1.86
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.22
+   },
+   "high": {
+    "t": "14:00",
+    "p": 1.88
+   },
+   "last": {
+    "t": "14:45",
+    "p": 1.86
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.01
+    },
+    {
+     "t": "09:30",
+     "p": 0.16
+    },
+    {
+     "t": "09:45",
+     "p": -0.02
+    },
+    {
+     "t": "10:00",
+     "p": 0.2
+    },
+    {
+     "t": "10:15",
+     "p": -0.03
+    },
+    {
+     "t": "10:30",
+     "p": 0.45
+    },
+    {
+     "t": "10:45",
+     "p": 1.04
+    },
+    {
+     "t": "11:00",
+     "p": 1.62
+    },
+    {
+     "t": "11:15",
+     "p": 1.59
+    },
+    {
+     "t": "11:30",
+     "p": 1.7
+    },
+    {
+     "t": "11:45",
+     "p": 1.91
+    },
+    {
+     "t": "12:00",
+     "p": 2.04
+    },
+    {
+     "t": "12:15",
+     "p": 1.67
+    },
+    {
+     "t": "12:30",
+     "p": 2.05
+    },
+    {
+     "t": "12:45",
+     "p": 1.9
+    },
+    {
+     "t": "13:00",
+     "p": 1.71
+    },
+    {
+     "t": "13:15",
+     "p": 2.34
+    },
+    {
+     "t": "13:30",
+     "p": 2.83
+    },
+    {
+     "t": "13:45",
+     "p": 2.92
+    },
+    {
+     "t": "14:00",
+     "p": 3.58
+    },
+    {
+     "t": "14:15",
+     "p": 3.59
+    },
+    {
+     "t": "14:30",
+     "p": 3.62
+    },
+    {
+     "t": "14:45",
+     "p": 3.73
+    }
+   ],
+   "low": {
+    "t": "10:15",
+    "p": -0.03
+   },
+   "high": {
+    "t": "14:45",
+    "p": 3.73
+   },
+   "last": {
+    "t": "14:45",
+    "p": 3.73
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "19:45",
+     "p": 0.0
+    },
+    {
+     "t": "21:00",
+     "p": -0.17
+    },
+    {
+     "t": "22:15",
+     "p": -0.46
+    },
+    {
+     "t": "23:30",
+     "p": -0.85
+    },
+    {
+     "t": "00:45",
+     "p": -1.0
+    },
+    {
+     "t": "02:00",
+     "p": -0.89
+    },
+    {
+     "t": "03:15",
+     "p": -1.13
+    },
+    {
+     "t": "04:30",
+     "p": -1.34
+    },
+    {
+     "t": "05:45",
+     "p": -1.03
+    },
+    {
+     "t": "08:00",
+     "p": -0.94
+    },
+    {
+     "t": "09:15",
+     "p": -1.02
+    },
+    {
+     "t": "10:30",
+     "p": -1.04
+    },
+    {
+     "t": "11:45",
+     "p": -0.51
+    },
+    {
+     "t": "13:00",
+     "p": -0.6
+    },
+    {
+     "t": "14:30",
+     "p": -0.35
+    },
+    {
+     "t": "15:15",
+     "p": -0.21
+    }
+   ],
+   "low": {
+    "t": "02:45",
+    "p": -1.42
+   },
+   "high": {
+    "t": "20:30",
+    "p": 0.46
+   },
+   "last": {
+    "t": "15:15",
+    "p": -0.21
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "19:45",
+     "p": 0.0
+    },
+    {
+     "t": "21:00",
+     "p": -0.09
+    },
+    {
+     "t": "22:15",
+     "p": -0.27
+    },
+    {
+     "t": "23:30",
+     "p": -0.58
+    },
+    {
+     "t": "00:45",
+     "p": -0.8
+    },
+    {
+     "t": "02:00",
+     "p": -0.73
+    },
+    {
+     "t": "03:15",
+     "p": -0.91
+    },
+    {
+     "t": "04:30",
+     "p": -1.08
+    },
+    {
+     "t": "05:45",
+     "p": -0.86
+    },
+    {
+     "t": "08:00",
+     "p": -0.85
+    },
+    {
+     "t": "09:15",
+     "p": -0.94
+    },
+    {
+     "t": "10:30",
+     "p": -0.94
+    },
+    {
+     "t": "11:45",
+     "p": -0.73
+    },
+    {
+     "t": "13:00",
+     "p": -0.72
+    },
+    {
+     "t": "14:30",
+     "p": -0.54
+    },
+    {
+     "t": "15:15",
+     "p": -0.49
+    }
+   ],
+   "low": {
+    "t": "04:45",
+    "p": -1.14
+   },
+   "high": {
+    "t": "20:30",
+    "p": 0.27
+   },
+   "last": {
+    "t": "15:15",
+    "p": -0.49
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 15,
+  "국내 중소형": 0,
+  "미국 대형": 21,
+  "미국 반도체": 1,
+  "AI 응용·보안": 1,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 13,
+  "장기채": 10,
+  "현금": 12
+ },
+ "report": {
+  "title": "테슬라-스페이스X 합병 무산 및 엔비디아 노이즈에 따른 글로벌 기술주 조정",
+  "one_liner": "테슬라·스페이스X 합병 결렬과 엔비디아 노이즈가 겹치며 글로벌 기술주가 급락했습니다.",
+  "severity": "중간",
+  "what_happened": [
+   "2026-12-07 (22:53): 월스트리트저널(WSJ) 등 주요 외신, 테슬라와 스페이스X의 사상 최대 규모 합병 협상 공식 중단 보도",
+   "2026-12-07: 테슬라, SEC 8-K 공시를 통해 양사 특별위원회가 기업가치 평가(밸류에이션) 및 거래 조건에 합의하지 못해 합병 협상을 종료했다고 발표 및 특별위원회 해산",
+   "2026-12-07: 엔비디아, 과거 중국과의 비밀 합의설 및 재무제표 노이즈(분기 보고서 제출 지연 우려) 불거짐",
+   "2026-12-07 (미국 마감): 테슬라(-10.4%), 엔비디아(-5.7%), 마이크론(-6.8%) 등 기술주 중심 급락으로 나스닥 -1.49%, S&P500 -1.02% 하락",
+   "2026-12-08 (국내 장중): 코스피(+1.67%)와 코스닥(+2.87%)은 상승 출발 후 견조한 흐름을 보이며 KODEX 2차전지(+7.89%) 등이 강세를 보임"
+  ],
+  "why_it_matters": "테슬라와 스페이스X의 합병 무산은 머스크 제국의 확장성에 대한 기대를 꺾고 테슬라 주가에 하방 압력을 가했습니다. 동시에 엔비디아의 지배구조 및 규제 불확실성, 마이크론의 메모리 가격 정점 우려가 겹치면서 AI 및 성장주 전반의 투자 심리가 크게 위축되었습니다. 이러한 대형 기술주의 밸류에이션 프리미엄 축소는 글로벌 자산 시장에서 위험 회피 심리를 자극하고 있습니다.",
+  "market_reaction": "미국 증시는 나스닥(-1.49%), S&P500(-1.02%), 필라델피아 반도체(-3.96%)가 일제히 하락했으며, 변동성 지수(VIX)는 23.26(+7.34%)으로 상승했습니다. 반면 국내 시장은 장 초반 우려에도 불구하고 코스피 5,311(+1.67%), 코스닥 727.54(+2.87%)를 기록하며 2차전지(KODEX 2차전지 +7.89%) 중심의 반발 매수세가 유입되었습니다.",
+  "broker_takes": [
+   "신한 전략: Nvidia 및 Tesla 등 대형 기술주 악재 속 반도체 중심 낙폭 확대, 필라델피아 반도체 -4.0% 기록",
+   "유진 투자전략(허재환/이준영): 뉴욕증시는 AI주 매도세와 FOMC 경계감에 약세를 보였으며 반도체 구성종목이 전 종목 하락",
+   "키움 전략(한지영): 테슬라와 스페이스X의 합병 무산, 엔비디아 약세 등 기술주 겹악재로 미 증시 급락 지속",
+   "미래에셋 시황(서상영): 엔비디아 내부통제 문제 및 메모리 가격 정점 전망(번스타인)을 빌미로 반도체·AI 업종 전반에 매물 출하"
+  ],
+  "scenarios": [
+   {
+    "name": "기술주 추가 조정 및 FOMC 경계감 심화",
+    "likelihood": "중간",
+    "trigger": "연준의 금리 인상 예고 및 추가 규제 리스크 현실화",
+    "market": "미국 기술주 중심의 하방 압력 지속 및 글로벌 증시 동반 변동성 확대",
+    "portfolio": "현금 및 단기채 비중을 활용하여 방어력을 유지하고 리스크 관리"
+   },
+   {
+    "name": "개별 업종별 차별화 및 저가 매수세 유입",
+    "likelihood": "중간",
+    "trigger": "악재의 선반영 인식 및 국내 2차전지·대형주 중심의 수급 유입 지속",
+    "market": "미국 지수 정체 속 국내 시장의 독자적 반등 시도",
+    "portfolio": "국내 대형 및 미국 대형 주식 비중을 유지하며 섹터별 모멘텀 주시"
+   }
+  ],
+  "historical_analogs": [
+   "대형 기술주의 밸류에이션 프리미엄 훼손 시기: 개별 기업의 지배구조 이슈나 규제 노이즈 발생 직후 단기 급락 후 실적에 따라 차별화 장세 전개"
+  ],
+  "watch_next": [
+   "엔비디아 분기 보고서 제출 관련 추가 공시 및 법적 리스크 추이",
+   "이번 주 예정된 연방공개시장위원회(FOMC) 금리 결정 및 연준 발언",
+   "테슬라의 자체 AI 전환 및 개별 계약 모멘텀(삼성전자 등 관련 수주)"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 대형(21%), 국내 대형(15%), 미국 단기국채(27%), 현금(12%) 등으로 분산되어 있습니다. 기술주 노이즈와 FOMC 경계감이 공존하는 구간이므로, 현금과 단기채를 통한 방어적 태세를 유지하면서 시장의 방향성 확인 후 대응하는 것이 적절합니다.",
+  "bottom_line": "테슬라 합병 무산과 엔비디아 노이즈로 기술주 변동성이 커진 만큼, 매크로 일정과 개별 기업의 펀더멘털 변화를 차분히 점검해야 합니다.",
+  "key_sources": [
+   "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History - WSJ",
+   "Inside Nvidia's secret agreement with Beijing, hidden from the U.S. until last week - CBS News",
+   "테슬라·스페이스X 합병 무산…4천조원대 '머스크 제국' 제동 - 연합뉴스 한민족센터",
+   "테슬라·스페이스X, 기업가치 평가에 합의하지 못해 역대 최대 규모 합병 협상 종료 - 대신 전략"
+  ],
+  "usage": {
+   "in": 8085,
+   "out": 1581,
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "테슬라·스페이스X 합병 무산…테슬라 향후 주가는? - 조선일보",
+    "desc": "테슬라·스페이스X 합병 무산…테슬라 향후 주가는? 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMDJDQUg0UkNtSzVwcGw0VG5CUHB3UlpZWnZRQ1N3eUZrek9fekFnaDhROFhERHhkQlpKT3dkV1B1RG5MemJvLXpyVkJBQ1VlZmR3SGsyZ0FFZV9oalRUbC1YTERMVklacG9tc1B2dlRveFhYc2FqNHpLNWpzTDVjODIxNUJhYTFvSnVR?oc=5",
+    "pub": "Mon, 07 Dec 2026 23:15"
+   },
+   {
+    "title": "일론 머스크의 테슬라·스페이스X, 초대형 합병 논의 중단 - BBC",
+    "desc": "일론 머스크의 테슬라·스페이스X, 초대형 합병 논의 중단 BBC",
+    "src": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VazA2V0tsTzlPZHBkNk9VczZXOUFfeGVSbkZ6OURRVzFNMzcxNlJob1N5Sjd4YW1VbkRoNnBBY2V5Tkl1aF9TX2hlZ0NLWlB3aF9wMUJJbl8tWjZ0ZmfSAWNBVV95cUxNX1o0NmVuU3hnZldERm45WGpHWjNCa0RJc0J4aUhwZFJXOEJxQUY2VERINUlodlJvOUpPVlhZQW1BNXVkaVFkeGJmQm5HU05Jano4bXBmMmhTbFB6Sm9vVFZIS0E?oc=5",
+    "pub": "Tue, 08 Dec 2026 03:37"
+   },
+   {
+    "title": "“이것만 믿었는데”…테슬라, 스페이스X 합병 무산에 주가 추락하나 [머니+] - 에너지경제신문",
+    "desc": "“이것만 믿었는데”…테슬라, 스페이스X 합병 무산에 주가 추락하나 [머니+] 에너지경제신문",
+    "src": "에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DZFQtb3lmZERtbTdBV1BwQ2N2aWRydWIzaVNEajBBY0hxejlDVlhSaFQ5a25SNC1MaTdKVnVwalItZkxoVjVRWTRIMkMxNjdQLUtxRnhvNDhnRTRiQmZRR2JTYw?oc=5",
+    "pub": "Tue, 08 Dec 2026 03:46"
+   },
+   {
+    "title": "테슬라·스페이스X 합병 결렬…4천조원대 '머스크 제국' 제동 - 연합뉴스 한민족센터",
+    "desc": "테슬라·스페이스X 합병 결렬…4천조원대 '머스크 제국' 제동 연합뉴스 한민족센터",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jc0xLUmZwMHJ2aXJrVkZ3dkk3eFY4OUlPcWdoWTdQanpScXRQV2dTOGpVTWVJSllrdnRBSUdiS2ZPRkFXX1RpR1BtdDY4M0tySlRSa2haeW82aG1pbGMyTWliSk1aaWptMWg1aGUxQTZJNXla?oc=5",
+    "pub": "Tue, 08 Dec 2026 04:11"
+   },
+   {
+    "title": "재추진 가능할까…테슬라·스페이스X 합병 '산 넘어 산' - 매일경제 마켓",
+    "desc": "재추진 가능할까…테슬라·스페이스X 합병 '산 넘어 산' 매일경제 마켓",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bc1o4ZGZ2NHAyOXJwZHVCRktQTFREVkZ0U1NTdzBmM05IbTJscE5DNFZ2ZmVsQUl4N2t0c1JhRFlBdGE3NGxmMkRDejZKNFU2WkE?oc=5",
+    "pub": "Tue, 08 Dec 2026 05:53"
+   },
+   {
+    "title": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓 - 머니투데이",
+    "desc": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bVRnS1g4UnMxYWdfMGxobnRTMG5wWkJKVl9kUjB6UU5KYnloMTBYMkRMSzBwMWNKY1R3SmFmY0tpaWtCTGluSDRpaHhOS3pndnZwWUFEeHZrQ3dlc0s3eEF0MV90bTRD0gFuQVVfeXFMUE5DVTRJUzZlc0FYcWVSRlZ0OW5XZDU0MXRxWjdBVEM3bVVNN0cySFRxLWxKWGE0bnRTYmphX1c5dUlqUmVVOG45NzEtNllMRktTbk5SSXNyaFJtOXAwWUtRd0hEMGZza3N0d2p0NkE?oc=5",
+    "pub": "Tue, 08 Dec 2026 05:18"
+   },
+   {
+    "title": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\" - 연합인포맥스",
+    "desc": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\" 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ySThIazVKSVA2TS1qaklFbTJRTEo5Zi1EQ3VkckxJNGdWcGhNOGM3Z3lEbzBjenlKVjdVd1U3Tm1jZ19WRVczRWNnbVBDc09GbDRRVWxLWENud1Y4MkJuY2VyQVppR2FDYXVrbTI1ZWQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 20:15"
+   },
+   {
+    "title": "스페이스X 합병 무산…시험대 오른 테슬라의 AI 전환 - 뉴스토마토",
+    "desc": "스페이스X 합병 무산…시험대 오른 테슬라의 AI 전환 뉴스토마토",
+    "src": "뉴스토마토",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pR3V1NXMzSjZyWjJpTFJtY2Q1alVTcHRaM3dDMUZ2YWJzZkpaTGk3NjFsbzI1R3dZaXFOcTk3SHpoQVFveS1aRWl5SFM0dmlQZ0hINHZZdFJ5SnFfVVNWSw?oc=5",
+    "pub": "Tue, 08 Dec 2026 05:34"
+   },
+   {
+    "title": "美테슬라·스페이스X,합병 결렬...주식 교환비율 이견에 3조5000억달러 결합 무산 - 서울이코노미뉴스",
+    "desc": "美테슬라·스페이스X,합병 결렬...주식 교환비율 이견에 3조5000억달러 결합 무산 서울이코노미뉴스",
+    "src": "서울이코노미뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTXdsekJnREtQeEpia3BhRjhpcy15YTNrLWk0dV9KeVgxLXpaODZ5U3kxN3FrSjRmR0NZb28tQnFaVTdwY2RUejNwSXdzYnYzTkxDR2FTTFU1ZlZtdUF2b0NCQzJoYXhkcnhkVGd3?oc=5",
+    "pub": "Tue, 08 Dec 2026 05:36"
+   },
+   {
+    "title": "스페이스X·테슬라, 초대형 합병 추진 논의 중단 - 더구루",
+    "desc": "스페이스X·테슬라, 초대형 합병 추진 논의 중단 더구루",
+    "src": "더구루",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhY3J4em5zakVYZGVMdWExQ0FqYVp4eVZ6TGxheFRaNUFTVkxrZEdPWXgwNEgyamtiWWtnR0ptcXdXSllPZjkzZzFzRWtVNVFlSG9sS1pOVXZaYmlZUWVORWxvOA?oc=5",
+    "pub": "Tue, 08 Dec 2026 00:44"
+   },
+   {
+    "title": "테슬라 31조 쥔 서학개미, 세금 걱정 덜었지만 합병 프리미엄도 '증발' - 인베스트조선",
+    "desc": "테슬라 31조 쥔 서학개미, 세금 걱정 덜었지만 합병 프리미엄도 '증발' 인베스트조선",
+    "src": "인베스트조선",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBENFB1cUc2cEFUQVhnS29GWXU3bXFvRjAwU1FoRVhVVHFtTnVOQ21iNHd5OFZpQk1xOHhfX0w4M21wU25aRFZya2pZVDJ5Qjc4ME5fUG5EUlBMVkJpTnNsZjJnSDd3TEl2S0UyQzBBWEdxdw?oc=5",
+    "pub": "Tue, 08 Dec 2026 02:13"
+   },
+   {
+    "title": "테슬라·스페이스X 합병 무산…삼성전자 22조 계약에 쏠리는 눈 - 딜사이트",
+    "desc": "테슬라·스페이스X 합병 무산…삼성전자 22조 계약에 쏠리는 눈 딜사이트",
+    "src": "딜사이트",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83NUl0ekJXWjlYdG5PcXhIaVlpR2dqbE9OblpmNVkxaGw3R3VCaGEzb1dSNXhEYzRJUGdkUEUwNU9KV3ZvQkNySW5wRUlaZUU?oc=5",
+    "pub": "Tue, 08 Dec 2026 02:27"
+   },
+   {
+    "title": "KT, 엔비디아와 6G 기술 공동 개발…피지컬 AI 시대 대비 - 뉴스핌",
+    "desc": "KT, 엔비디아와 6G 기술 공동 개발…피지컬 AI 시대 대비 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Z3NGczE1SnQ0U3pkaEtoQ0pFeDRoSEZNUU81ajczNUFfX2kzeXZmTzFJNzhpNWtQZ19ONVBuSENyS0UzWjBlcHp5THdzMExxVjYyRWVUWFhxTk1k?oc=5",
+    "pub": "Tue, 08 Dec 2026 04:55"
+   },
+   {
+    "title": "둘 다 머스크 회사인데... 테슬라·스페이스X 합병 무산 이유는 \"주가가 복병?\" - 한국일보",
+    "desc": "둘 다 머스크 회사인데... 테슬라·스페이스X 합병 무산 이유는 \"주가가 복병?\" 한국일보",
+    "src": "한국일보",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10QTc4RmZGUzNjV3Y2WjY0Z0NrSzM1TDg2ZkttXzNPVXJBYUlxUnhuUERXaW5RcEVmY18wdnM4d3QxZmhuRDJkakQ4a0hnNlZvSlNMeHcxSmczQkY3QUhJMEY3aTdXMVIyX1BEX3JR0gFzQVVfeXFMT1R4UzJzMEw5OVFHb0dFNVZkRWRiNWtoTmxLNTlxUnR5M1U2YV9IRE42ckc2NkVRRjFvT004V01MUjVaejNzY3BtUkhpclBsRnhwdUF0bFBxaG1BLVNjSmxuNEhoTXRsQnFFMVAyMEpsR0RWMA?oc=5",
+    "pub": "Tue, 08 Dec 2026 05:00"
+   },
+   {
+    "title": "테슬라·스페이스X 합병 결렬…'머스크 제국' 제동 - 연합뉴스 한민족센터",
+    "desc": "테슬라·스페이스X 합병 결렬…'머스크 제국' 제동 연합뉴스 한민족센터",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oSjMwU0FZM2MyWDg1UldheENQWEVueEFxckF1TDBVc2FxYXNDTklHRUxGU1RQaG1CQ2ppNnRuRVRmcFB6c01kWDhJRy00OEtZN2NvNVQwcWtBU25wYnhmTEJOTXNRMGxkNkJ2UUVKZk5MMm5G?oc=5",
+    "pub": "Tue, 08 Dec 2026 03:49"
+   }
+  ],
+  "en": [
+   {
+    "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History - WSJ",
+    "desc": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWRGViZUcwZGl3b2lySVNRNGtlVVBWdTdIeDM2Y3ZRdlN0dUVpczZKR0F3YlA0S1B1Z2VZaHNXTWpMeTFFRFNlSEE1OTlZcWNsaU9zcWdTQThKZ2pja2ZPV0NCOGVYMGw2cFdkWWVqVm50VDVfcEdz?oc=5",
+    "pub": "Mon, 07 Dec 2026 22:53"
+   },
+   {
+    "title": "Tesla and SpaceX call off a merger — at least for now - NPR",
+    "desc": "Tesla and SpaceX call off a merger — at least for now NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkQzZVJiYXk2MmJhdVFvYS1BQ0xUTEd3SjI3OTVSX0VRZklyeGpMTzJoSDhsV2FvaUdrZmlNVjg2RmJ2VFE5U2ZUSHFidUswbTdNeGs0SGx2cVFOemJfemhqOHR1bk9EWHJWRHJWU012bFU4VEFkeE9iWXUxbTZJcA?oc=5",
+    "pub": "Mon, 07 Dec 2026 15:38"
+   },
+   {
+    "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever - NBC News",
+    "desc": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever NBC News",
+    "src": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
+    "pub": "Mon, 07 Dec 2026 23:33"
+   },
+   {
+    "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro - CNBC",
+    "desc": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTVaaGlCNDJjTEgwTjBIdVQ4RFVEM1RCcXhYYUt3WGFrRDF3VEtDVHVRZU00aFFhencwTFN5TXR3Y2hUTlkwa1h6cjZCQVlvRXhpVWNUbnN4NkVzME1ucDRoTkZ5dW1tc0c0dWhvOGtnSWY3NURvYWFvc3M2TzNnUEZjaHExLWtkcC13UUhtd19VQlVCMTFZQ2xobW1oa3RvTExHQ2V30gGrAUFVX3lxTE1ieVFYRWtJTVNRbkpoajRrRXVGQnVXNkxFNzNVTXFHZlJjOXJySVo3QTdzT2NqbE5wMVRiZmtCSVdzQWdfLUtOOHFvaDk1MWhRSFhvY1JOb2F0S3UwdWp1UXA3a3VQbjQyODBkYzkxQXNia3FWMmlMNlkzTzB0N2ZHLWIwdmxPdVdwSHRhTTdoaUgwUmJwTV9CUlhVNGd2NThVVXR3Qm81d2Riaw?oc=5",
+    "pub": "Tue, 08 Dec 2026 02:17"
+   },
+   {
+    "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review - Reuters",
+    "desc": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+    "pub": "Tue, 08 Dec 2026 03:17"
+   },
+   {
+    "title": "OneWeb Launch 21 Mission - SpaceX",
+    "desc": "OneWeb Launch 21 Mission SpaceX",
+    "src": "SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
+    "pub": "Mon, 07 Dec 2026 15:50"
+   },
+   {
+    "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week - CBS News",
+    "desc": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week CBS News",
+    "src": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5",
+    "pub": "Mon, 07 Dec 2026 16:22"
+   },
+   {
+    "title": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality - Yahoo Finance",
+    "desc": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMjdDQUZsRHFqdk1xZWRJUmdLczdUYmpyelJwdzkxV1lsb1JZZE11YmJCc0tGVXdGT2ppSHRiUmtqVU1LdXVXYVhUV2ZuN2xYc2VGallxMnVFODlKakhOVDQ5a0JRdDRVakFTX29GVkZUMlJqZGtISHR3aVJKem1ZM2wtU1pDc05lbFJRZDV1N0ZqRUdycTJhSHc1N0pJMTljQnlMMjdUT1BJY2RxakRZQWVxSll4TE9rZlM3QTM0Y2xocDVzbUs5OHlndDFzMVpKQ1hvbUt0VGtyd0hIaFh3Q3ZZMm1RUlprUUthNTB2cUpRcjg?oc=5",
+    "pub": "Mon, 07 Dec 2026 20:21"
+   },
+   {
+    "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
+    "desc": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay Semafor",
+    "src": "Semafor",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWNDQ3g1OUpMd3NaQXJyRUE5V0E4X3VOZWN5LWNGOUVYdUJBU1BPZHNLVU1MZjRmeEN3ZExIRUthZVNGQ1Z6Qk5YYm56TGYxRnlxclJFRU9sRVJMaGU2WTFFdFlRenVyUGxKLTVCMk9rN1h3MVlKczRkSTJMNkx4WGUzX1VPYlZCdUNoNURfRDBMTmwtc2tTWF9majAzb2lkbUUzUUs2dUtoN0txaFY3WjNyc3pRLXJYY1VqTg?oc=5",
+    "pub": "Tue, 08 Dec 2026 02:22"
+   },
+   {
+    "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
+    "desc": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It Just Security",
+    "src": "Just Security",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
+    "pub": "Tue, 08 Dec 2026 05:51"
+   },
+   {
+    "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger - Investor's Business Daily",
+    "desc": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger Investor's Business Daily",
+    "src": "Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaGhvY1BKWTFkNVRxMjJWWWNIRDMyTV8zU1diV3Z6SkNCMHFaRFpiSGFkYmFfMlNxc3N4QWFGYWtCeXh3dktqTkp4V3F2Nlh5NmtLeGlUUGRxLXplSm1CbmVqZl9QWWIydjVKZUNCZWs1Z3RFTF9VV3VXTEN1UHNzQ0Nn?oc=5",
+    "pub": "Mon, 07 Dec 2026 21:01"
+   },
+   {
+    "title": "Tesla and SpaceX End Merger Talks After Reaching Impasse - Bloomberg.com",
+    "desc": "Tesla and SpaceX End Merger Talks After Reaching Impasse Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
+    "pub": "Mon, 07 Dec 2026 21:53"
+   },
+   {
+    "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation - The New York Times",
+    "desc": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjJQa2Zoc1lHOU1nRFRHRkxIOXU5dVQ4N3V6aWUxSmZhQ1RnTVJNMTJpbzk1WTJTQU5UVXBmT2VwRzRGcFR1cEtYRmE4TXhFQW1RNHpvMWMtNHJGM29rY2VTSDZaaXVyVmxXcS15bG9VWElrTWhKQ1FSeHhUQWJJMEVyVzFFdw?oc=5",
+    "pub": "Mon, 07 Dec 2026 12:23"
+   },
+   {
+    "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters",
+    "desc": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+    "pub": "Mon, 07 Dec 2026 20:25"
+   },
+   {
+    "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run - Yahoo Finance",
+    "desc": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlhnaEVTU0k0UHBHSTRybHJlazRJMm5IXzRLbEJJMUNsdW9SQXg3aUZlaEFiU3FPbDBIT3Q2bmJZNzE2NzhkVTFLRm9mOU8wZkV1S1NrWk1LSWpEZ0FKbXl2MnNXc3psUGV4eWQyWmNkU3NDcThILWhVLTlSLUFqN1VzTy1ZSDliWERsWW5oLWljRTg4LWp0WnFlMFV0eFdSUjlxcy1jR2Q1RFNuNzUwR3I2d1JTd0JhWFp4ZGhfaDNfQ1k?oc=5",
+    "pub": "Mon, 07 Dec 2026 21:38"
+   }
+  ],
+  "telegram": [
+   "[글로벌마켓인사이트 12-08 09:06] 월스파 뉴스(12/8)\n테슬라·스페이스X 합병 협상 공식 종료…기업가치 산정 이견\n테슬라와 스페이스X는 7일 SEC 8-K 공시를 통해 기업가치 산정 등을 포함한 거래조건에 합의하지 못해 합병 협상을 종료했다고 발표했음. 양사의 합병 검토 특별위원회도 해산됐음.\n출처: Tesla(12/7), SpaceX(12/7), AP(12/7)\n호르무즈 주말 상품운반선 통항 31→5척…원유 공급 회복의 불안정성 재확인\nReuters가 7일 공개한 Kpler 선박 추적자료에 따르면 12월 5~6일 호르무즈 해협…",
+   "[유안타 투자전략 12-08 09:01] 🧿 유안타 AI 미국 주식시장 마감시황(12/8)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n이번 주 연준의 금리 인상이 예고된 가운데, 테슬라-스페이스X 합병 결렬과 엔비디아 보고서 제출 지연이 겹치며 AI·성장주에서 자금이 빠져나간 하루였습니다. 다만 커뮤니케이션 섹터(메타 +3.98%)와 디지털 자산(비트코인 +2.93%)은 홀로 버텨내며 색깔의 차별화를 보였습니다.\n━━━━━━━━━━━━━━━\n🔥 [1]…",
+   "[신한 전략 12-08 08:00] ★ Daily Market Digest - 2026년 12월 8일\n시황 강진혁 ☎02-3772-2329\n▶ Daily Review Summary\n- 미국 시장은 Nvidia·Tesla 등 대형 기술주 이슈 가운데 반도체 중심 낙폭 확대. S&P500 -1.0%, NASDAQ -1.5%, Dow -0.4%, SOX -4.0%\n- NVDA(-5.7%), 中과 인수 기업 핵심 기술 美 이전 금지 합의설+재무제표 노이즈\n- TSLA(-10.4%), 기업가치 평가 등 이견에 SPCX(-2.9%)와 합병 협…",
+   "[유진 전략(허재환) 12-08 07:56] 안녕하세요, 유진투자증권 시황 담당 이준영입니다. 자세한 내용은 자료 참고 부탁드립니다. 감사합니다!\n[5200선 공방 속 ADR은 석 달 만의 최고치(12/8) - 유진 시황 이준영]\n📍간밤 해외 증시: 엔비디아, 테슬라 동반 급락, FOMC 앞 경계\n- 뉴욕증시 3대 지수는 AI주 매도세 & FOMC 경계감에 약세(다우 -0.7%·S&P500 -1.0%·나스닥 -1.5%·필 반도체 -4.0%). 필 반도체 구성종목은 ASML ADR을 제외하고 전 종목 하락.\n- 엔비디아(-5.7%)는 분기보고…",
+   "[한화 투자전략 12-08 07:52] ★ 주식 아침 시황 (12/8)\n- 다우지수 50,420.61pt -0.67%\n  S&P500지수 7,222.54pt -1.02%\n  나스닥지수 23,826.04pt -1.49%\n- 뉴욕 증시는 AI 관련주 약세 지속에 하락 마감. 엔비디아발 불안 확대와 번스타인의 메모리 반도체 가격 정점 언급에 투자심리 악화. 마이크론(-6.73%)의 투자 의견 하향 조정까지 더해지며 관련 업종 전반 약세. 테슬라(-10.4%)도 스페이스X와 합병 무산 소식에 주가 급락. 반면, 메타(+3.98%) 등 일부 대…",
+   "[키움 전략(한지영) 12-08 07:45] [12/8, 장 시작 전 생각: 계속 받고 있는 도전, 키움 한지영]\n- 다우 0.7%, S&P500 -1.0%, 나스닥 -1.5%\n- 엔비디아 -5.7%, 테슬라 -10.4%, 마이크론 -6.8%\n- 미 10년물 금리 4.99%, 30년물 금리 5.36%, WTI 81.2달러\n1.\n미국 증시는 어제도 급락이 나왔네요.\n11월 기대 인플레이션 둔화(3.5% vs 컨센 3.7%), 메타(+4.0%)의 에이전트 AI 유럽 출시 소식에도, \n테슬라(-10.4%)와 스페이스X(-2.9%)의 합병 무산, …",
+   "[글로벌마켓인사이트 12-08 07:40] 글로벌 마켓 브리핑(12월 8일)\n▶기술주 겹악재..나스닥 -1.5%(ft. 테슬라, 엔비디아)\n*Key Indices\n1. 미국증시 주요지수\n-다우존스 산업평균: 50,420.61./ -0.67%\n- S&P500: 7,222.54/ -1.02%\n- 나스닥 종합: 23,826.03/ -1.49%\n- 나스닥100: 26,454.18/ -1.64%\n- 러셀2000: 2,725.25/ -1.72%\n- 필라델피아 반도체: 8,991.85/ -3.96%\n- VIX: 23.26/ +7.34%\n2. S&P50…",
+   "[미래에셋 채권 12-08 07:39] 2026년 12월 8일 채권시장\n1) 폴리마켓은 젠슨황 CEO의 엔비디아 내년도 재사임 가능성을 47%로 예측했습니다.\n2) 엔비디아 지배구조 불확실성 등 기술주 조정 이어져 미 국채 커브 불 플랫됐습니다.\n3) 미국 고용 부진과 국내 증시 조정에 위험 회피 심리 높아져 국내 금리 내렸습니다.\n- 미국 국채 10Y 4.99% (-1.6bp)\n- 미국 국채 2Y 4.79% (-0.6bp)\n- 미 10Y-2Y 장단기 금리차 +20.4bp (-1.0bp)\n- 국고채 3Y 3.70% (-3.7bp)\n- …",
+   "[대신 전략 12-08 07:28] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 8일 주요국 이슈] 보내드립니다.\n# 미국\n테슬라·스페이스X, 기업가치 평가에 합의하지 못해 역대 최대 규모 합병 협상 종료. 테슬라는 미국 증권거래위원회(SEC) 공시에서 양사 특별위원회가 밸류에이션을 포함한 조건에 합의하지 못해 논의를 끝냈다고 발표했으며, 테슬라 특별위원회와 자문단도 해산. CNBC에 따르면 협상에서는 테슬라 주식에 10~30%의 프리미엄을 얹는 방안이 논의됐으나 이 범위 안에서 합의에…",
+   "[미래에셋 ETF(윤재홍) 12-08 07:05] # ETF로 보는 미국 시장 동향(12/7): AI주·테슬라 급락/커뮤니케이션 강세\n기준: 미국 12/7 16:00 ET (한국 12/8 06:00)\n📌시장동인\n- 엔비디아와 테슬라 급락에 나스닥 -1.5%, S&P500 -1.0%, 다우 -0.7%로 동반 하락\n- 기술·경기소비재에 이어 산업재(XLI -2.2%)도 약세였고, 캐터필러(-3.9%)와 페덱스(-4.7%)가 밀린 가운데 커뮤니케이션은 상승\n- 미 10년물 시장금리 5.00%(-1bp), 브렌트유 배럴당 89.89달러(-1.9%), 연…",
+   "[미래에셋 시황(서상영) 12-08 06:19] *한국 증시 관련 수치: 외국인 수급 주목\nMSCI 한국 증시 ETF는 2.65% 하락. MSCI 신흥지수 ETF도 1.86% 하락. 필라델피아 반도체 지수는 3.96% 하락. 러셀2000지수는 1.72% 하락. 다우 운송지수는 2.31% 하락. KOSPI 야간 선물은 1.10% 하락. 전일 서울 환시에서 달러/원 환율은 1,314.40원을 기록. NDF 달러/원 환율 1개월물은 1,311.70원을 기록. \n한국 증시는 엔비디아의 내부통제 문제에 더해 블룸버그 인텔리전스의 AI 설비투자 전망 하향…",
+   "[미래에셋 시황(서상영) 12-08 06:19] *특징 종목: 엔비디아, 테슬라, 마이크론 급락 Vs. 메타, 알파벳, 애플, MS 상승\n메모리, 스토리지 반도체: 번스타인의 메모리 가격 정점 전망에 급락\n마이크론(-6.80%)은 대규모 자사주 매입 발표에 대한 기대에도 번스타인이 투자의견을 시장수익률 상회에서 중립으로, 목표주가를 1,300달러에서 760달러로 하향 조정하자 급락. 특히 NAND와 DRAM 가격이 각각 6개월과 12개월 이내에 정점을 형성할 것으로 전망한 점이 부담. SK하이닉스 ADR(-5.84%)은 번스타인이 시장수익률 상…",
+   "[미래에셋 시황(서상영) 12-08 06:18] 12/07 미 증시, AI 투자 및 메모리 가격 정점 우려에 기술주 중심 하락\n미 증시는 엔비디아(-5.72%)의 내부통제 문제와 테슬라(-10.37%)의 스페이스X(-2.89%)와의 합병 무산 소식에 기술주 중심으로 하락 출발. 특히 네오클라우드 및 하이퍼스케일러의 투자 전망 하향 조정과 마이크론(-6.80%)에 대한 투자의견 하향 조정을 빌미로 AI, 반도체 업종 전반에 걸쳐 매물 확대. 반면 일부 대형 기술주와 방어주가 상대적으로 견조한 모습을 보이며 업종별 차별화가 진행. 그러나 반도체 업…",
+   "[미래에셋 ETF(윤재홍) 12-07 20:52] 테슬라·스페이스X, 기업결합 협상 종료\n테슬라는 12월 7일 8-K에서 양사 특별위원회가 기업가치 평가(밸류에이션) 등 거래 조건에 합의하지 못해 잠재적 기업결합 협상을 종료했다고 공시\n테슬라는 특별위원회를 해산하고 자문사 계약도 종료\n공시 링크\nhttps://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+   "[유안타 투자전략 12-07 17:35] [국내주식 마감시황] 대만 -5%, 여전한 불확실성 (12/07)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,224pt(-0.3%), KOSDAQ 707pt(-0.6%)\n① 해외 시황 : AI 불확실성 재부각, 반도체 중심 약세\n-지난 금요일 미국 주식시장은 다우 -0.8%, S&P500 -1.5%, 나스닥 -2.4% 하락(필라델피아 반도체지수 -6.4%, 엔비디아 -7.8%). Open AI의 매출이 내부 목표를 약 20% 하회했다는 보도에 AI 투자에 대한 수익성 우려 …"
+  ]
+ },
+ "usage": {
+  "in": 8085,
+  "out": 1581,
+  "model": "gemini-3.5-flash-lite"
+ }
+}

@@ -1,5 +1,5 @@
 # ======================================================
-#  시황두뇌 v21 — 새틀라이트 개별 종목 중심(후보 확장, 개별 60%↑, ETF 바구니당 1개) + 예약 분산 + Gemini 모델 선택 개선
+#  시황두뇌 v22 — 국제금융센터(KCIF) 속보·브리핑·분석보고서 통합 + 예약 분산 + Gemini 모델 선택 개선
 #  저장 위치: .github/workflows/market-brain.yml
 #  필요: GitHub Secret  GEMINI_API_KEY
 # ======================================================
@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q "yfinance>=0.2.40" "pandas>=2.0" "anthropic>=0.40"
+      - run: pip install -q "yfinance>=0.2.40" "pandas>=2.0" "anthropic>=0.40" "pypdf>=4.0"
 
       - name: 코드 준비
         run: |
@@ -194,6 +194,50 @@ jobs:
               out.sort(key=lambda x: x["ts"], reverse=True)
               return out, status
           
+          # ---------- 국제금융센터(KCIF) ----------
+          KCIF_LISTS = {"국제금융속보": "https://www.kcif.or.kr/annual/newsflashList", "KCIF 이슈브리핑": "https://www.kcif.or.kr/brief/briefList",
+                        "KCIF 분석보고서": "https://www.kcif.or.kr/analysis/analysisList"}
+          KCIF_MAX_PER_LIST = 4
+          KCIF_BODY_CHARS = 1500
+
+          def _kcif_body(url):
+              """상세 페이지 → PDF 링크가 열리면 앞부분 텍스트. 유료/차단이면 빈 문자열"""
+              try:
+                  page = urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0 (market-brain)"}), timeout=20).read().decode("utf-8", errors="replace")
+                  m = re.search(r'href="([^"]+\.pdf[^"]*)"', page, re.I)
+                  if not m: return ""
+                  pdf_url = m.group(1); pdf_url = pdf_url if pdf_url.startswith("http") else "https://www.kcif.or.kr" + (pdf_url if pdf_url.startswith("/") else "/" + pdf_url)
+                  data = urlopen(Request(pdf_url, headers={"User-Agent": "Mozilla/5.0 (market-brain)", "Referer": url}), timeout=30).read()
+                  if not data.startswith(b"%PDF"): return ""
+                  from pypdf import PdfReader; import io
+                  rd = PdfReader(io.BytesIO(data)); text = " ".join((pg.extract_text() or "") for pg in rd.pages[:2])
+                  return re.sub(r"\s+", " ", text).strip()[:KCIF_BODY_CHARS]
+              except Exception:
+                  return ""
+
+          def fetch_kcif():
+              """목록(제목·날짜)은 공개. 본문은 가능할 때만"""
+              items, status = [], {}
+              for src, url in KCIF_LISTS.items():
+                  try:
+                      page = urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0 (market-brain)"}), timeout=20).read().decode("utf-8", errors="replace")
+                      found = []
+                      for m in re.finditer(r'href="([^"]*reportView\?rpt_no=(\d+)[^"]*)"[^>]*>(.*?)</a>', page, re.S | re.I):
+                          title = html.unescape(re.sub(r"<[^>]+>", " ", m.group(3))); title = re.sub(r"\s+", " ", title).strip()
+                          if len(title) < 8 or any(f["no"] == m.group(2) for f in found): continue
+                          link = m.group(1).replace("&amp;", "&"); link = link if link.startswith("http") else "https://www.kcif.or.kr" + (link if link.startswith("/") else "/" + link)
+                          found.append({"no": m.group(2), "title": title[:140], "link": link})
+                          if len(found) >= KCIF_MAX_PER_LIST: break
+                      got_body = 0
+                      for f in found:
+                          body = _kcif_body(f["link"]) if got_body < 2 else ""
+                          if body: got_body += 1
+                          items.append({"src": src, "title": f["title"], "link": f["link"], "body": body})
+                      status[src] = f"{len(found)}건(본문 {got_body})"
+                  except Exception as e:
+                      status[src] = f"실패 {type(e).__name__}"
+              return items, status
+
           # ---------- 뉴스 ----------
           def fetch_news():
               items, status = [], {}
@@ -276,7 +320,7 @@ jobs:
           입력 JSON 설명:
           - session / session_guide: 지금 시간대와 그에 맞는 서술 지침. 반드시 따른다.
           - key_figures: 핵심 수치 목록(지수·환율·VIX·금리 등). 글(summary, overnight_us, korea, issues.detail)에는 이 수치를 직접 인용한다. 입력에 없는 수치는 절대 만들지 않는다.
-          - news: 뉴스 헤드라인. telegram_by_channel: 증권사 애널리스트 텔레그램 채널별 최근 메시지(검증되지 않은 의견이지만 전문가 시각으로 가치가 있음).
+          - news: 뉴스 헤드라인. kcif_reports: 국제금융센터(KCIF) 공식 보고서 제목(본문 일부가 있으면 함께). 공신력 높은 거시·국제금융 시각이므로 overnight_us와 issues에 적극 반영하고 출처를 "국제금융센터"로 밝힌다. telegram_by_channel: 증권사 애널리스트 텔레그램 채널별 최근 메시지(검증되지 않은 의견이지만 전문가 시각으로 가치가 있음).
           - regime / rule_signals / base_weights: 규칙 기반 레짐과 기본 비중. previous_weights / previous_as_of / previous_action: 직전 실행의 비중과 결론.
           - asset_desc: 각 바구니가 무엇인지. 자산배분 원칙(하우스 뷰): ① 방어는 장기채 베팅이 아니라 단기채(미국 단기국채·국내 단기채)로 이자를 받으며 대기한다(금리 급락 베팅 금지). 원화 약세 국면엔 미국 단기국채, 원화 강세 국면엔 국내 단기채 쪽을 상대적으로 선호한다. ② 장기채는 금리 하락 기대가 뚜렷할 때만 전술적으로 소량 늘린다. ③ 위험회피 국면에도 주식은 40% 안팎을 지킨다(과도한 방어 금지, 성장 기회 선별). ④ 미국 성장 축은 미국 대형(S&P500/나스닥100)·미국 반도체·AI 응용·보안 세 바구니다. AI 인프라(반도체) 노이즈가 클 때는 AI 응용·보안 쪽으로 무게를 옮기는 식으로 '같은 테마 안에서의 선별'을 한다. 국내 대형(반도체 비중 큼)과 미국 반도체는 같은 사이클이므로 합산 노출을 의식한다. ⑤ 분산은 자산군 수가 아니라 수익동인 기준으로 본다(달러 자산인 단기채가 원화 약세 국면의 완충 역할). ⑥ 투자자 선호는 미국 중심이다: 국내 대형은 10% 안팎의 핵심 최소선으로 유지하되 크게 늘리지 않고, 국내 중소형은 국내 대형이 상승 추세일 때만 늘리며 대형이 꺾이면 중소형부터 먼저 줄인다. 환율(원화 강세는 미국 자산 수익을 깎고, 약세는 완충)을 비중 판단에 함께 쓴다.
           
@@ -967,6 +1011,10 @@ jobs:
               try: picks = picks_table(collect(PICK_TICKERS))
               except Exception as e: picks = {}; print("picks 수집 실패:", e)
               news, status = fetch_news()
+              try: kcif, kcif_status = fetch_kcif()
+              except Exception as e: kcif, kcif_status = [], {"KCIF": f"실패 {type(e).__name__}"}
+              status.update(kcif_status)
+              news = [{"src": k["src"], "title": k["title"], "link": k["link"]} for k in kcif] + news   # KCIF 제목을 뉴스 맨 앞에
               tg, tg_status = fetch_telegram()
               session, guide = session_of(NOW)
               p = DATA / "latest.json"; prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
@@ -976,7 +1024,7 @@ jobs:
               sig = {"as_of": NOW.strftime("%Y-%m-%d %H:%M KST"), "regime": regime, "score": score, "reasons": why, "session": session,
                      "weights": prev_w or BASE_WEIGHTS[regime], "base_weights": BASE_WEIGHTS[regime], "prev_weights": prev_w, "prev_as_of": (prev or {}).get("as_of"),
                      "headline_ind": {TICKERS[s]: ind[s] for s in TICKERS if ind.get(s)},
-                     "news": news, "news_status": status, "telegram": tg, "telegram_status": tg_status, "picks": picks, "groups": GROUPS,
+                     "news": news, "news_status": status, "telegram": tg, "telegram_status": tg_status, "picks": picks, "groups": GROUPS, "kcif": kcif,
                      "prev_satellite": (prev or {}).get("satellite") or [], "core": CORE, "satellite_buckets": SATELLITE}
               use, reason = needs_llm(sig, prev, news); sig["ai_reason"] = reason; sig["need_ai"] = use
               PEND.write_text(json.dumps(sig, ensure_ascii=False), encoding="utf-8")
@@ -993,7 +1041,8 @@ jobs:
                          "previous_satellite": (prev or {}).get("satellite") or [], "previous_satellite_as_of": (prev or {}).get("satellite_as_of"),
                          "refresh_satellite": bool(os.getenv("FORCE_AI") or session == "개장 전" or not (prev or {}).get("satellite") or (prev or {}).get("regime") != regime),
                          "indicators": {k: {kk: v[kk] for kk in ("last", "d1", "d5", "d20")} for k, v in sig["headline_ind"].items()},
-                         "news": [f"[{n['src']}] {n['title']}" for n in news], "telegram_by_channel": by_ch}
+                         "news": [f"[{n['src']}] {n['title']}" for n in news], "telegram_by_channel": by_ch,
+                         "kcif_reports": [f"[{k['src']}] {k['title']}" + (f" — {k['body']}" if k.get("body") else "") for k in kcif]}
               Path("ai_payload.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
               print("prepare:", regime, reason, "need_ai=", use, status)
           

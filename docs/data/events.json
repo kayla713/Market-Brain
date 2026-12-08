@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-08-us-tech-noise-fomc",
+  "slug": "us-tech-noise-fomc",
+  "name": "미국 기술주 노이즈 및 FOMC 경계감",
+  "title": "미국 기술주 노이즈 및 FOMC 경계감 속 국내 증시 반등",
+  "one_liner": "미국 대형 기술주 악재와 FOMC 경계감에도 국내 증시는 견조한 흐름을 보이며 상승 마감했습니다.",
+  "severity": "중간",
+  "created_at": "2026-12-08T15:23+09:00",
+  "updated_at": "2026-12-08T15:23+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-08-ai-profitability-concerns",
   "slug": "ai-profitability-concerns",
   "name": "AI 수익성 우려 및 반도체 업종 노이즈 확산",

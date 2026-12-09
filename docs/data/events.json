@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-09-december-fomc-decision",
+  "slug": "december-fomc-decision",
+  "name": "12월 FOMC 금리 결정",
+  "title": "12월 FOMC 대기 속 시장 경계감 확산",
+  "one_liner": "금리 인상 확실시 속 트럼프의 연준 압박과 점도표 확인을 앞둔 관망세 및 하락세",
+  "severity": "중간",
+  "created_at": "2026-12-09T16:38+09:00",
+  "updated_at": "2026-12-09T16:38+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-08-dec-fomc-and-tech-correction",
   "slug": "dec-fomc-and-tech-correction",
   "name": "미국 12월 FOMC 회의 및 기술주 조정",

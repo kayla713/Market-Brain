@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-09-december-fomc-meeting",
+  "slug": "december-fomc-meeting",
+  "name": "12월 FOMC 금리 결정",
+  "title": "12월 FOMC 대기: 금리 인상 경계감과 시장 변동성 확대",
+  "one_liner": "12월 FOMC 금리 결정 앞둔 경계감에 국내 증시 하락 및 관망세 심화",
+  "severity": "중간",
+  "created_at": "2026-12-09T20:06+09:00",
+  "updated_at": "2026-12-09T20:06+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-09-december-fomc-decision",
   "slug": "december-fomc-decision",
   "name": "12월 FOMC 금리 결정",

@@ -1,0 +1,713 @@
+{
+ "id": "2026-12-09-december-fomc-meeting",
+ "slug": "december-fomc-meeting",
+ "name": "12월 FOMC 금리 결정",
+ "created_at": "2026-12-09T20:06+09:00",
+ "updated_at": "2026-12-09T20:06+09:00",
+ "as_of": "2026-12-09 20:06 KST",
+ "versions": 1,
+ "shock": [],
+ "key_figures": [
+  "코스피 5,261 (-1.27%)",
+  "코스닥 724.63 (-0.67%)",
+  "원달러 1,321원 (+0.71%)",
+  "S&P500 7,257 (+0.48%)",
+  "나스닥 24,026 (+0.84%)",
+  "VIX 22.84",
+  "미10년물 5.00%",
+  "WTI 81.98$ (-0.38%)",
+  "금ETF 344.61 (-0.51%)",
+  "KODEX반도체 89,865 (-2.32%)",
+  "KODEX2차전지 13,065 (-0.19%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.37
+    },
+    {
+     "t": "09:30",
+     "p": 0.54
+    },
+    {
+     "t": "09:45",
+     "p": 0.17
+    },
+    {
+     "t": "10:00",
+     "p": -0.35
+    },
+    {
+     "t": "10:15",
+     "p": -0.08
+    },
+    {
+     "t": "10:30",
+     "p": -0.0
+    },
+    {
+     "t": "10:45",
+     "p": 0.38
+    },
+    {
+     "t": "11:00",
+     "p": 0.22
+    },
+    {
+     "t": "11:15",
+     "p": 0.2
+    },
+    {
+     "t": "11:30",
+     "p": -0.2
+    },
+    {
+     "t": "11:45",
+     "p": -0.12
+    },
+    {
+     "t": "12:00",
+     "p": 0.06
+    },
+    {
+     "t": "12:15",
+     "p": -0.02
+    },
+    {
+     "t": "12:30",
+     "p": 0.13
+    },
+    {
+     "t": "12:45",
+     "p": 0.21
+    },
+    {
+     "t": "13:00",
+     "p": 0.0
+    },
+    {
+     "t": "13:15",
+     "p": -0.24
+    },
+    {
+     "t": "13:30",
+     "p": -0.02
+    },
+    {
+     "t": "13:45",
+     "p": -0.07
+    },
+    {
+     "t": "14:00",
+     "p": -0.13
+    },
+    {
+     "t": "14:15",
+     "p": -0.39
+    },
+    {
+     "t": "14:30",
+     "p": -0.37
+    },
+    {
+     "t": "14:45",
+     "p": -0.3
+    }
+   ],
+   "low": {
+    "t": "14:15",
+    "p": -0.39
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.54
+   },
+   "last": {
+    "t": "14:45",
+    "p": -0.3
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.28
+    },
+    {
+     "t": "09:30",
+     "p": 0.73
+    },
+    {
+     "t": "09:45",
+     "p": 0.7
+    },
+    {
+     "t": "10:00",
+     "p": 0.46
+    },
+    {
+     "t": "10:15",
+     "p": 1.37
+    },
+    {
+     "t": "10:30",
+     "p": 1.47
+    },
+    {
+     "t": "10:45",
+     "p": 1.93
+    },
+    {
+     "t": "11:00",
+     "p": 2.07
+    },
+    {
+     "t": "11:15",
+     "p": 1.85
+    },
+    {
+     "t": "11:30",
+     "p": 1.11
+    },
+    {
+     "t": "11:45",
+     "p": 1.05
+    },
+    {
+     "t": "12:00",
+     "p": 1.19
+    },
+    {
+     "t": "12:15",
+     "p": 1.1
+    },
+    {
+     "t": "12:30",
+     "p": 1.28
+    },
+    {
+     "t": "12:45",
+     "p": 1.25
+    },
+    {
+     "t": "13:00",
+     "p": 1.0
+    },
+    {
+     "t": "13:15",
+     "p": 0.79
+    },
+    {
+     "t": "13:30",
+     "p": 0.9
+    },
+    {
+     "t": "13:45",
+     "p": 0.97
+    },
+    {
+     "t": "14:00",
+     "p": 1.01
+    },
+    {
+     "t": "14:15",
+     "p": 0.49
+    },
+    {
+     "t": "14:30",
+     "p": 0.72
+    },
+    {
+     "t": "14:45",
+     "p": 0.69
+    }
+   ],
+   "low": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "high": {
+    "t": "11:00",
+    "p": 2.07
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.69
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "00:15",
+     "p": 0.0
+    },
+    {
+     "t": "01:30",
+     "p": -0.14
+    },
+    {
+     "t": "02:45",
+     "p": 0.41
+    },
+    {
+     "t": "04:00",
+     "p": 0.44
+    },
+    {
+     "t": "05:15",
+     "p": 0.5
+    },
+    {
+     "t": "06:30",
+     "p": 0.3
+    },
+    {
+     "t": "08:45",
+     "p": -0.06
+    },
+    {
+     "t": "10:00",
+     "p": -0.11
+    },
+    {
+     "t": "11:15",
+     "p": -0.14
+    },
+    {
+     "t": "12:30",
+     "p": -0.63
+    },
+    {
+     "t": "13:45",
+     "p": -0.62
+    },
+    {
+     "t": "15:00",
+     "p": -0.6
+    },
+    {
+     "t": "16:15",
+     "p": -0.3
+    },
+    {
+     "t": "17:30",
+     "p": -0.47
+    },
+    {
+     "t": "18:45",
+     "p": -0.63
+    },
+    {
+     "t": "19:45",
+     "p": -0.49
+    }
+   ],
+   "low": {
+    "t": "15:30",
+    "p": -0.73
+   },
+   "high": {
+    "t": "05:00",
+    "p": 0.53
+   },
+   "last": {
+    "t": "19:45",
+    "p": -0.49
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "00:15",
+     "p": 0.0
+    },
+    {
+     "t": "01:30",
+     "p": -0.22
+    },
+    {
+     "t": "02:45",
+     "p": 0.16
+    },
+    {
+     "t": "04:00",
+     "p": 0.28
+    },
+    {
+     "t": "05:15",
+     "p": 0.33
+    },
+    {
+     "t": "06:30",
+     "p": 0.12
+    },
+    {
+     "t": "08:45",
+     "p": -0.1
+    },
+    {
+     "t": "10:00",
+     "p": -0.14
+    },
+    {
+     "t": "11:15",
+     "p": -0.1
+    },
+    {
+     "t": "12:30",
+     "p": -0.34
+    },
+    {
+     "t": "13:45",
+     "p": -0.39
+    },
+    {
+     "t": "15:00",
+     "p": -0.28
+    },
+    {
+     "t": "16:15",
+     "p": -0.17
+    },
+    {
+     "t": "17:30",
+     "p": -0.24
+    },
+    {
+     "t": "18:45",
+     "p": -0.35
+    },
+    {
+     "t": "19:45",
+     "p": -0.29
+    }
+   ],
+   "low": {
+    "t": "15:30",
+    "p": -0.41
+   },
+   "high": {
+    "t": "05:00",
+    "p": 0.35
+   },
+   "last": {
+    "t": "19:45",
+    "p": -0.29
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 중소형": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 18,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "12월 FOMC 대기: 금리 인상 경계감과 시장 변동성 확대",
+  "one_liner": "12월 FOMC 금리 결정 앞둔 경계감에 국내 증시 하락 및 관망세 심화",
+  "severity": "중간",
+  "what_happened": [
+   "00:41 매일경제 등, 미 연준 0.25% 금리 인상 확률 95% 보도",
+   "03:20 S&P500 선물, FOMC 대기 속 하락세",
+   "08:03 코스피, FOMC 경계감으로 1.27% 하락 마감",
+   "09:29 원/달러 환율, FOMC 관망세 속 1,310원 후반대 유지",
+   "15:56 한화투자증권, FOMC 경계 및 반도체 노이즈로 인한 외국인·기관 순매도 확인"
+  ],
+  "why_it_matters": "이번 FOMC는 단순 금리 인상 여부보다 향후 통화정책 방향성을 담은 '점도표'가 핵심입니다. 매파적 신호가 확인될 경우 고금리 장기화 우려가 커지며 자산 가격의 하방 압력이 강화될 수 있습니다. 반면, 인플레이션 압력 완화 신호가 동반된다면 시장의 불확실성이 해소되며 유동성 장세로의 전환 가능성도 열려 있습니다.",
+  "market_reaction": "코스피는 FOMC 경계감으로 1.27% 하락하며 5,261선으로 밀렸고, 코스닥은 0.67% 하락했습니다. 원/달러 환율은 0.71% 상승하며 원화 약세가 지속되었습니다. 장중 코스피는 10시 이후 하락세로 전환되어 14시 15분경 저점(-0.39%)을 기록하는 등 투자 심리 위축이 뚜렷했습니다.",
+  "broker_takes": [
+   "신한투자증권: FOMC와 브로드컴 실적 경계감으로 반도체 중심의 부진 지속",
+   "한화투자증권: FOMC 경계 심리와 중국 수출 규제 불안이 AI 투자 심리를 악화",
+   "대신증권: 외국인 순매도 지속과 함께 FOMC 결과 대기 모드 진입",
+   "하나증권: 매출 둔화보다 금리 고점 확인이 중요하며, 금리 고점 시그널 시 유동성 장세 기대"
+  ],
+  "scenarios": [
+   {
+    "name": "매파적 결과 (금리 인상 + 점도표 상향)",
+    "likelihood": "중간",
+    "trigger": "점도표상 내년 금리 인상 횟수 2회 이상 제시",
+    "market": "국채 금리 급등 및 기술주 중심의 조정 심화",
+    "portfolio": "현금 비중 확대 및 단기채 비중 유지"
+   },
+   {
+    "name": "비둘기파적 결과 (금리 인상 + 향후 동결 시사)",
+    "likelihood": "중간",
+    "trigger": "점도표상 금리 인상 종료 시사 및 인플레 둔화 언급",
+    "market": "불확실성 해소에 따른 안도 랠리",
+    "portfolio": "성장주 및 반도체 비중 점진적 확대"
+   }
+  ],
+  "historical_analogs": [
+   "2023년 금리 인상 사이클 종료 시점의 시장 반등 사례"
+  ],
+  "watch_next": [
+   "FOMC 성명서 및 점도표 발표 내용",
+   "제롬 파월 연준 의장 기자회견 발언",
+   "미국 10년물 국채 금리 5.0% 지지 여부",
+   "엔비디아 및 브로드컴 관련 실적 및 규제 이슈"
+  ],
+  "portfolio_note": "현재 미국 대형주(22%)와 단기국채(27%) 비중이 높아 변동성 방어에 유리한 구조입니다. FOMC 결과 발표 후 시장 방향성이 확정될 때까지 추가적인 리스크 테이킹은 자제하고 현금(5%)을 활용한 대응 준비가 필요합니다.",
+  "bottom_line": "FOMC 결과에 따른 시장 변동성 확대가 불가피하므로, 점도표 확인 전까지는 관망세를 유지하며 포트폴리오의 방어력을 점검해야 합니다.",
+  "key_sources": [
+   "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감 (MBC)",
+   "美 0.25% 금리 인상 확률 95%…시장 눈길은 ‘내년 금리 점도표’로 (매일경제)",
+   "FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감 (Chosunbiz)",
+   "FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? (StoneX)"
+  ],
+  "usage": {
+   "in": 7578,
+   "out": 1224,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "[미리보는 FOMC] \"관건은 점도표...매파 신호 나오면 변동성↑\" - 오피니언뉴스",
+    "desc": "[미리보는 FOMC] \"관건은 점도표...매파 신호 나오면 변동성↑\" 오피니언뉴스",
+    "src": "오피니언뉴스",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5SDl6NWJkTy1XSEJuelNSNGhjVXUzUkFJVUpyQkk2Yk1laDBsTzRsMFg2ZGliZUVvd3g3S3dway1UTDZCQXdHbUtuWkhEZU5oNUlxM21jOFF5bW0zZXJ3QzQ5MHQ0aXkyM3l6N1F5S210QQ?oc=5",
+    "pub": "Wed, 09 Dec 2026 05:04"
+   },
+   {
+    "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주] - 머니투데이",
+    "desc": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주] 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
+    "pub": "Wed, 09 Dec 2026 04:29"
+   },
+   {
+    "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감 - MBC 뉴스",
+    "desc": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
+    "pub": "Wed, 09 Dec 2026 07:03"
+   },
+   {
+    "title": "[외환-마감] FOMC 보고 가자…1,310원 후반대 제자리걸음 - 연합인포맥스",
+    "desc": "[외환-마감] FOMC 보고 가자…1,310원 후반대 제자리걸음 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjUUNLSElMQXZWU1FDdDFDLTZBcVZqRlVFYVdja1F6U2pZV0FHTFJMbjBlczdqWnFCWGYta0ZZaThqaE5wcXFoem5iLThPVkxSamk5WTRSbGhuNjcxZGVCVk5KWng1QldtQmZ0WWVWR0U?oc=5",
+    "pub": "Wed, 09 Dec 2026 09:29"
+   },
+   {
+    "title": "코스피, 미국 FOMC 앞두고 1%대 하락 마감 - YTN",
+    "desc": "코스피, 미국 FOMC 앞두고 1%대 하락 마감 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpZktDQkM3ZmxsUS1ydjQ4T2RwQVkyWW1XVl9ld203Z29VaU5lbVEzdTBqenFFLV9oOU1aR05JbFpvVFNial9TVWNSNUNCR19FY2pzcGxxZWIyZ3l0ZlBwb2o3TTJrWnZEUHZrY2I0OA?oc=5",
+    "pub": "Wed, 09 Dec 2026 08:01"
+   },
+   {
+    "title": "[김대호 진단] FOMC 금리인상... 그 다음이 문제 - 글로벌이코노믹",
+    "desc": "[김대호 진단] FOMC 금리인상... 그 다음이 문제 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmd6RE9uZk9rOGZoTFZDR04xZTNuek5mcERJLVNuVGlMWGhNcFN5NFBhODZFTnFJajNYQVlZLTF5V0I1R1dDeUMzNk5tX2ROdkNrbzRiSzVqS3JfMGhiTjZRS0Fkb3JpM1dYN0JjTDZ2dlR3bi1oRnFZVm50NWpqc0liUQ?oc=5",
+    "pub": "Wed, 09 Dec 2026 05:40"
+   },
+   {
+    "title": "'FOMC 경계' 코스피 1%대 하락…하루 만에 5300선 반납 - 뉴스토마토",
+    "desc": "'FOMC 경계' 코스피 1%대 하락…하루 만에 5300선 반납 뉴스토마토",
+    "src": "뉴스토마토",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LSVNkSUtVSTZjSzRwQW1VNDZIMVV5ZTlLOUVrWnYtYW5ETHRvZVlUS2RENTFXcGRNOXdWdzRlc2VOTkV1bWFkNUpDLUxPMWp2b08weUZNUEtrVXdHRUozaw?oc=5",
+    "pub": "Wed, 09 Dec 2026 08:03"
+   },
+   {
+    "title": "美 0.25% 금리 인상 확률 95%…시장 눈길은 ‘내년 금리 점도표’로 - 매일경제",
+    "desc": "美 0.25% 금리 인상 확률 95%…시장 눈길은 ‘내년 금리 점도표’로 매일경제",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SRlZQcUJWVVNDSG5QblRSMERUR0NBNF9SdWVYTXhHazhGWGVfWkZNa1ZoX1hQdVhwRXRKbmpTUElEMXVfWjhIVlBhTzBRTGI4U1E?oc=5",
+    "pub": "Wed, 09 Dec 2026 00:41"
+   },
+   {
+    "title": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감 - Chosunbiz",
+    "desc": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감 Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEZKVXNSbmRMQTM1dHZFeERTbFB0Qi1ta2xfaFFabGFEcEJacWtBV0xyOVZJNy00NE51cU81djg3VllXSzRtTXVuWDVJZFBmWkQ4WFpHb0RrYnRrZEQ5WVNvOEhaOXBlWnQwck1CcS1LOF8zb3FJV3lVM0ZldUk1UDl0YWVtNDFO0gGcAUFVX3lxTE80MTVLMUZfYVZqdTZTVm5lRTZmeGhROTVFUXJKUU5rU0ZzWmhDLU5xWGUyZS1LejZSY3pwcGYzRFc1elpIelpPSXd6XzAzVVNWc09fS1BrNGc4WVctTkk0WDhRSGc5bFI4T3NVOGVDTk4wT1M1QlN3LUR5Z0VVX09QZUtzMWVMLVg0cTdZRktScEJQa0ZUZWlHZHVFMg?oc=5",
+    "pub": "Wed, 09 Dec 2026 07:07"
+   },
+   {
+    "title": "크레이머 \"美금리 인상으로 인플레 해결 못 해…소비자 부담만 가중\" - 연합인포맥스",
+    "desc": "크레이머 \"美금리 인상으로 인플레 해결 못 해…소비자 부담만 가중\" 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQlRXWnFyYUczSXVSV1o3end5ZjIyb2xfZWt2aTRuX1FXUjRFTV9PQkl6UDlySm0wSGFNQzRpRk1BT1F2YjlxYi1nOXVra09oV2Nhb3RZX3pnUDMyX29aY1V6cGZSMTFpTVVVZFRXQkvSAXRBVV95cUxOVWFYa3pEODhiRE9vQ1BJZlJrd1FtQUFBYW8zcFlmdk90c1VYai1iVGcwWU5lOEJWVlgwUHVwNDRNNGxoaS03amk0R1gzbGxHbXZkcHZZNGtpQlpkTUFmcjJNX3BaUG8tUHdlRktmb1RwdHY0Zg?oc=5",
+    "pub": "Wed, 09 Dec 2026 03:21"
+   },
+   {
+    "title": "보안·기술주 강세 보였던 지수‥FOMC 금리 결정 앞두고 약세 - MBC 뉴스",
+    "desc": "보안·기술주 강세 보였던 지수‥FOMC 금리 결정 앞두고 약세 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TRkdVdF9WTXdYaUdrMkxob3FtcDg5V29UVV9GTjhKdzlJSm5Qak1Rd3ZURVU0WWJrTHRRV3FpYnNkY05VVnZYdEdZeHpISE9BNWFQOC0yTEgxOGM3U3ctdjYyRXJ0U3RxSE9lcFg2RnducG1vTTBabtIBeEFVX3lxTE9pemFLZnpqSjR0VElQQ0dTR1RjQ1MxZUtrQm41eWdUd0RVSzZadnRhbExod2tWU2VJOVMtSTVMdEdsUHcxSkpQb20xWUJYSkpvRTg2eVgzbUpobTJVWXFOcnd4dXg0QVkzR1BjY3dQT2xGX3I5VzZVTQ?oc=5",
+    "pub": "Wed, 09 Dec 2026 08:04"
+   },
+   {
+    "title": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 - 연합인포맥스",
+    "desc": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Q0xNYndZUld2V1BlYmF1VzlLbmxsTVFJZ2pBUVNITnJSVkVRemxiODFjc1lTbXZabzJoanFrMFRCN0VJMGh0SjhkMm5qYXdNN2pRY3RhVDRlc25DdFh2eXdQNWx0b1duSktOeFRYcmY?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:19"
+   },
+   {
+    "title": "S&P500 선물, FOMC 금리 결정 대기 속 하락…美 국채금리↓ | - 연합인포맥스",
+    "desc": "S&P500 선물, FOMC 금리 결정 대기 속 하락…美 국채금리↓ | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Eakx1bGtCbmthTEhuOFVMSVk3LWswZVFSeEpseUNwakIzUkRJMUFvbm5ES1ZOUnB3X2ZHd2RqNkxRbE5rTXRmcUd6SmhxRmU5cWJ1SURFUTA5UW1rVlRJOHNyVmpnOHVja0FLS2hZTzBQQ0Rk?oc=5",
+    "pub": "Wed, 09 Dec 2026 03:20"
+   },
+   {
+    "title": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세 | - 연합인포맥스",
+    "desc": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세 | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nZS1SZHRxOENfaXBtTkd0SUJOXzh6REcwRE1iZ1NBZzdpaFJhUldvdEhVbmllZE5ocGw1Rkp4QjlyeXNDcmZjZ0UyMlVZY25PS3NnRmFtSk9ycGVXazFldDZ2cnE2TkJQQ1lBVTVfS0dMZ01N?oc=5",
+    "pub": "Wed, 09 Dec 2026 08:58"
+   },
+   {
+    "title": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75% - 연합인포맥스",
+    "desc": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75% 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzMzdPY0QzUWUycWpfM1F2ZG5TZXg1cHdhMFBrT3BTcUVEeW9USmxIdzJMWng4Z3lOQWdBTHV6Sk9oZ1V2YUxMdnhfWGs2LTYwTHhBbGdEWUxMMzluSER6WHF4d014dndlSHh4aHR1eDhhWTct0gF0QVVfeXFMUDMzN09jRDNRZTJxal8zUXZkblNleDVwd2EwUGtPcFNxRUR5b1RKbEh3MkxaeDhneU5BZ0FMdXpKT2hnVXZhTEx2eF9YazYtNjBMeEFsZ0RZTEwzOW5IRHpYcXh3TXh2d2VIeHhodHV4OGFZNy0?oc=5",
+    "pub": "Wed, 09 Dec 2026 07:19"
+   }
+  ],
+  "en": [
+   {
+    "title": "Warsh risks Trump’s wrath with Fed poised for another rate hike - Politico",
+    "desc": "Warsh risks Trump’s wrath with Fed poised for another rate hike Politico",
+    "src": "Politico",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXdtVzFZbEdzQ1hvOU4yNlVkZDVQUUpLWnYyR21EV18xVUhGd2pBVWRxY2pfZ2Y0aFlLbFJjekxXUmRLWEFkaFlyVGlfZWRKNzFYUTU4cUM0UF9jbllKMmFyZ1UtblR6NDN6RWNweUM0TGYzaVpkeFR3M0l0SXNXbGJGdTRWZXBnZzdWNWxpZUxQZFFoS2RhX0ZrNC1lMFYtQmpaLVEydWJINVViVXI4YmRR?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:00"
+   },
+   {
+    "title": "E-mini S&P 500 futures fell 1% ahead of December FOMC decision. - CME Group",
+    "desc": "E-mini S&P 500 futures fell 1% ahead of December FOMC decision. CME Group",
+    "src": "CME Group",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczJEcmVtVW14VE9mVTduREJacE1hMU5Nb3d1bjdHYVFUcmZwbks1RDF3dy1uQUlpdUhrV01oclFDWVNpSDRtRGNNRFNJSFAwNHhzcDhTdzdzemlXRXRDcG5rdkpVSHNlbC1SSkR4SFllR19IM3BHNzdORUE4WFp3UXE4SF8tUHNEX3dwSjVuTU1EVTFYNnM0QUpybDdIU0VueVR2Rl9vdlB5REJ2NDFJ?oc=5",
+    "pub": "Wed, 09 Dec 2026 07:09"
+   },
+   {
+    "title": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike - WSJ",
+    "desc": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
+    "pub": "Wed, 09 Dec 2026 09:52"
+   },
+   {
+    "title": "Cincinnati City Council to take full vote on steep water rate hike - AZ Family",
+    "desc": "Cincinnati City Council to take full vote on steep water rate hike AZ Family",
+    "src": "AZ Family",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnNvellycnhOUzRpWGxrX0x3aVRsblBCR2xLUndONDhBQks0UUVPWWFhWnNKVEhpOEJrcnFWVDBmMnV3RHFYSHZhNWZnVWM2TkdlYlhHZnhHbW53VEcxOWhUazlQZHZnOU9TV1ZEYlpodnJMQmVtcERMVXpoSDZKUHQ2NUd2Y3JFXy1QZGUxanprLTlyaGFiZEtlcW5aSGFRdTVQb2xR?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:24"
+   },
+   {
+    "title": "Watch Nvidia Fears Overshadow the FOMC: Market Analysis - Bloomberg.com",
+    "desc": "Watch Nvidia Fears Overshadow the FOMC: Market Analysis Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN25MU1FJTGxYUk1tYkZ6eWZ5TkZBbThhUXk5c1BBcDM2OFVzUGZJckMxREZVRURSbnA5Wm1UeVRJR0k1TnlGWUdLQjlNLTNWVExKNVNGZHpuQmltdHJhLTdKbnhzeGZiclczTXVyR0tHeEI3dlZ4SlVMTFNwRFY5TkFTZlBianNQYlplTWVTRkxqZ05rM1dTNnNrY2lZV0ZQamM4Vg?oc=5",
+    "pub": "Wed, 09 Dec 2026 08:18"
+   },
+   {
+    "title": "Eversource rate hike: Here's how Connecticut customers can weigh in on the proposed increase - NBC Connecticut",
+    "desc": "Eversource rate hike: Here's how Connecticut customers can weigh in on the proposed increase NBC Connecticut",
+    "src": "NBC Connecticut",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1V6Z0Zhc0NRcXlZTVAwdklYemRfd1lEMnpKRG9vTFk5M2ZzeUlNT3AtcGdVR2ZQY1ppWmFKbDVtLVpETHdWalBlUFYxQkoyNDFGaWttVENDZGFDaHdUT1ZndUp1NHQtNEJCLXp5bzNYTmpHRW5TTElEc1NCMVVVWEJGM2hGRmpJcXpzVzZuMlYtV2pDX0pCeldVYWtmTnZHbHdGSkMybEpFWm1FSDZMZzF4dXJCNmdyZW5kQ0REdS1RZFN5Q3VGajhBWERIbHN2Y2JMRDNleTHSAeABQVVfeXFMTzlqODlrVDhTalQtZ05PNDBTSk5LcXFBQkZCM29rUkxuVl91SkpUUjVJLUJRcEZiNEMwTEpHMUpqTlV4dDZHMnVKcVZZa2Y4UzNXSF9VczZvYlhXNzJWZmxqUHRRazVudEFtYzlnUkNQMG1vUlNtWFdIQWVYZFRGUG0wOHdXSDdIakpkNGJ6cWhmRUhJQUgtc2hmVTJaRzlMY0hISlZ2Q0ZfRXJOblZ4bnNDUHJyenRiNnE3QVlJLTB1aW44eWJYNVpWcEZoOHRBb2JTNWtNejNNWmxGal9RbFY?oc=5",
+    "pub": "Wed, 09 Dec 2026 09:47"
+   },
+   {
+    "title": "Nvidia is dominating headlines but the Fed poses the bigger overhang on markets - Opening Bell Daily",
+    "desc": "Nvidia is dominating headlines but the Fed poses the bigger overhang on markets Opening Bell Daily",
+    "src": "Opening Bell Daily",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWdXSkJYd1NnQUdzTHpaMEJWNmUxVVh0dDc1TDNuVDRuQmtFR3oxNVpVd1ZkYktBSUVoeGZRWW5KOWhRVTJCRWN0QWxtLVRVX0xoNWRfcnVqSlR0M1RYY3RxTHhrcTdjQkpZVG9JTU9YVmwwV3A2UVlaZjNuOVJUQlZBSEdXZWhCcTNGVDFKbU9IalE?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:52"
+   },
+   {
+    "title": "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier. - Business Insider",
+    "desc": "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier. Business Insider",
+    "src": "Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2x6dTBlS1h3MlgxV1l0ZGhpZmVReG5hWktrelVYNnhtT2w0S3ZRYUlSX0hPdHJFaHozNU1hOFlnWl9oLUZyZEU5NmxLNzJreFRwZWdZWEFrVG1KakVuVjhLRVVmXzdjNm94eEsxQ2RUYmRZU3RWc3laZExWc3B0d3pGUlZHSW9TQjlkTHlIWThrNENESnVTc3lMRHhsd1R6RldfcnVYZw?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:50"
+   },
+   {
+    "title": "Cincinnati City Council to take full vote on steep water rate hike - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "desc": "Cincinnati City Council to take full vote on steep water rate hike KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "src": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2ppLTVVYnJQVVNyVEpqNnh4MldzMmRfZTZEaEV4R0lBRzFaa05KVld2OTJiTW1uLWl2YzZlQWdyLWlXNkRHeWZOcXJkMm1lejlUR0VUbEZNcXRpSnZKemJtUVhLRml5WDJGMUJBN3ZvSHR6NmZKVDk3RDQ1aTYyRjRXcnBTdUtzSGltZGtmQWZHdkdHUUNRXzlobUpsc3FEMTFNRA?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:26"
+   },
+   {
+    "title": "Cincinnati City Council to take full vote on steep water rate hike - WSMV",
+    "desc": "Cincinnati City Council to take full vote on steep water rate hike WSMV",
+    "src": "WSMV",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjJuZmJJaS1nY25aUVJTQTFqR2tKeXRNWURLelJUSFVkanBYU1V4a3diU01XLTVKbXZKeWpDbE96STBDNGY3aExQbWNhLVp4TDVxbEJtaHlEdVJGbjEzbnJhWGtsYjBxMGstSEZaTjhYaDFwMHo0TjB1OW9LSFE3OElrT0Vhd080d3hWaXB6RlBfNEkyZ25CX2JYYUhvSzFm?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:57"
+   },
+   {
+    "title": "FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? - StoneX",
+    "desc": "FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? StoneX",
+    "src": "StoneX",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRWU5dE9ETW11dFA5SGpRdlAwVWNmZTFsT09tNFVzRDdEMlFWOGRhOHE4ZS12T2ZoYW9QM19vaG9SX25BdV9iaWVleG9qbWlzdU5INTkwS1dJeUJ2dmlzQk9La0dPaG5XWXRJNDY0eUh3TmZaZ09EY01VbXRLUVRYZVJvNDFLQm9lX1pvLTlzbzY3M2hEcGlKM0Y2VzVqeWtpVzUyelloSVM1QjNTdTBoNGx1UjNRTFJMUnBtT3hQRDl4NGNnNkdzOEZnVkwzSHZJUm5VY0tPbw?oc=5",
+    "pub": "Tue, 08 Dec 2026 19:42"
+   },
+   {
+    "title": "Cincinnati City Council to take full vote on steep water rate hike - WECT",
+    "desc": "Cincinnati City Council to take full vote on steep water rate hike WECT",
+    "src": "WECT",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0FiajZPaGt6MjhVSHpBQ1RGRE01c1Q4ZldWVHhCUk1uRHN3eTlPVmxqMkotTUNRaFo2ZzltcG04S3laWTJUM0xZdHNETFpzZjFDUHhKQl9CZklqMWluSmlpMExrSmEzcXdoU1AzTWFsZEtJU2VRdVo1SVNJQUhtZVl3ZGZQNU5qc01tSUFDWTRYekp2YUI0WkJYajhtZjJf?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:25"
+   },
+   {
+    "title": "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
+    "desc": "Trump berates Fed governors ahead of likely interest-rate hike The Washington Post",
+    "src": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVhYM2RORUxRQXN1SHotZUF0MndpQWZ1bGU5MWtWOE5JaVFpN0VWOF96bmxsOWpzTzBYN2NkTl9IVjJZUnFVc29ZRUNYWXIxczhHdjl4YjBMZkFIVDBuQ2pINmdKSE5QNnNRQXBRVGlQVjdDclg4M2dyc1FuQzdhZ1JyTWNUc25DSno3WUdqWmdwTzJ0QkhUZndQUTY3ODdQWTVSM0p3Q2tLcVR4OWtrQg?oc=5",
+    "pub": "Wed, 09 Dec 2026 11:00"
+   },
+   {
+    "title": "Milwaukee Water Works proposes nearly 30% rate hike - FOX6 News Milwaukee",
+    "desc": "Milwaukee Water Works proposes nearly 30% rate hike FOX6 News Milwaukee",
+    "src": "FOX6 News Milwaukee",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeHpjUlBnRXU3cVJXYng1QXc3ZXM4OEczQmZKVndEQk1UTE9BVnVuSEpHNU9qNlJRUXVLZmx6WTYySUdkaHV1c1gxSUdmdTNOdENQaFlqNWs2a25JSF83bjVNWFBKbERzUHNmTDFxMUhrV01DODVSNzdOM3M2TjcwYl9MVTlLUdIBiwFBVV95cUxQZldibF9yV29UQXRCWWR4eE10SGVEbEZJdzZqNXFGa0pSQTdVWHAtdEc2N1NrSkREeEVsX2JuMm1sQUxmRmpxVGNESUk2ejItcjFwN1RTQnRvUmVhT1JTVTRfV09DdXo0UEFuRDY0eF9OM0IwZ1FFX1JzeEY1Tm5GMmkyaGloRmhDQk1j?oc=5",
+    "pub": "Wed, 09 Dec 2026 01:29"
+   },
+   {
+    "title": "U.S. productivity jump eases inflation pressure ahead of FOMC. - CME Group",
+    "desc": "U.S. productivity jump eases inflation pressure ahead of FOMC. CME Group",
+    "src": "CME Group",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjZUMzdmTmhBTGc1eG5EZjlvbXpNblptVlh3b3JjRHkwSk11SVF5QXBtd2FRWjlwdDZqanFDa2VZcDg1TnlkdGRfMmsxSXZfRmpHTWxpdVR5OGgyR1I2Q1ljY3lDSV9VRUJKQy1vXzA2MGYzOWlndGJfNW5PZFMwcEQydmNhYmNhc2JKaVpvTWFiNmlLRklZOURCOGROTDUyYndEaE9FQVVTSzhWLThF?oc=5",
+    "pub": "Tue, 08 Dec 2026 20:52"
+   }
+  ],
+  "telegram": [
+   "[신한 전략 12-09 17:06] 국내 주식 마감 시황 - 12월 9일\n『반도체 삭풍 속 非반도체 선방』\n시황 강진혁 ☎️02-3772-2329\n코스피 5,260.88 (-1.27%), 코스닥 724.63 (-0.67%)\nFOMC·AVGO 실적 경계+반도체 노이즈 지속\n금일 KOSPI, KOSDAQ은 각각 1.3%, 0.7% 하락했습니다. 내일 새벽 FOMC와 Broadcom 실적 경계에 Nvidia(-0.8%) 노이즈 더해졌습니다. ① 美 법무부는 칩 우회 수출 혐의로 Megaspeed 연계 中 기업인을 추가 기소했고 ② 10-…",
+   "[한화 투자전략 12-09 15:56] ★ 주식 마감 시황 (12/9)\n- KOSPI 5,260.88pt -1.27%\n  KOSDAQ 724.63pt -0.67%\n- 국내 증시는 FOMC 회의 경계와 수급 영향에 하락 마감. 중국 수출 규제 불안에 AI 투자심리 악화되며 반도체 대형주 약세. 코스피는 외국인과 기관 동반 순매도에 FOMC 경계 심리까지 더해지며 하락. 반면, 삼성바이오로직스(+4.84%) 등 방어주 업종은 순환매 유입에 주가 상승. CES 2027을 앞두고 피지컬 AI 사업 재부각되며 현대모비스(+9.13%) 등 현대차…",
+   "[한화 투자전략 12-09 15:56] ★ 채권 마감 시황 (12/9)\n- 국고채 3년물 3.649% -3.3bp\n  국고채 10년물 3.786% -5.6bp\n- 국고채 시장은 FOMC 회의를 대기하며 강세 마감. 국내 증시 약세 영향으로 금리는 하락 압력. 12월 FOMC 회의에서 금리 인상이 확실시되는 가운데, 통화정책에 민감한 단기물은 장기물 대비 강세 폭 제한. 한편 뉴질랜드중앙은행(RBNZ)은 만장일치로 기준금리를 3.00%로 25bp 인상",
+   "[대신 전략 12-09 14:36] [장 중 시황] AI 악재에 외국인 순매도 지속, 12월 FOMC 대기 [FICC리서치부 전략/시황: 이경민]\n- 국내 증시 수익률(14시 30분): KOSPI -1.37% 하락 / 5,255.20pt\n (KOSDAQ: -0.93% 하락 / 722.73pt, KOSPI200: -1.77% 하락 / 807.8pt)\n- 원/달러 환율 1318.9원 (-0.1원, 종가대비)\n- 업종 Top3: 제약(+2.74%), 운송·창고(+2.28%), 종이·목재(+1.59%)\n- 업종 Bottom3: 전기·전자(…",
+   "[신한 전략 12-09 11:05] 마켓레이더(12월 9일, 오전)  \n『마지막 FOMC 대기, 외국인 등 짙은 관망세』\n시황 강진혁 ☎02-3772-2329\nKOSPI는 0.8% 하락한 5,285.8p. FOMC·Broadcom 실적 등 주요 이벤트 경계하며 반도체 중심 부진\nKOSDAQ은 0.2% 상승한 731.1p. 바이오·소부장 등 시총 상위 업종 부진 속 로봇주 약진에 강보합\nKOSPI는 0.8% 하락한 5,285.8p. FOMC·Broadcom 실적 등 주요 이벤트 경계하며 반도체 중심 부진\n:美 3Q 비농업생산성 상향 …",
+   "[유안타 투자전략 12-09 09:04] 🧿 유안타 AI 미국 주식시장 마감시황(12/9)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n금리 인상이 임박한 FOMC를 코앞에 두고도 기술주(나스닥 +0.84%)가 이틀간의 매도세를 딛고 반등을 시도한 하루였습니다. 다만 중소형주(러셀2000 -0.32%)와 방어주(유틸리티·소재)는 뒤처지며, 반등의 온기가 성장 핵심주에 쏠린 차별화 장세였습니다.\n━━━━━━━━━━━━━━━\n🔥 [1] 오늘의 핵심 이슈 5…",
+   "[한화 투자전략 12-09 08:04] ★ 환율 아침 시황 (12/9)\n- 원/달러 환율 1,318.7원 +6.4원\n 달러인덱스 104.74pt +0.10pt\n- 원/달러 환율은 수급과 달러 강세 영향으로 상승 마감. 주간 장중 수출업체 네고 물량이 여전히 출회되는 가운데, 외국인 코스피 순매도와 FOMC 회의 경계 심리에 따른 커스터디 달러 매수와 외국인 달러선물 순매수를 반영하며 원화 약세 압력. 달러인덱스 또한 미국 기술주 우려 소폭 완화와 FOMC 회의 대기 심리에 상승. 한편 프랑스 정부는 내년도 예산안 일부를 의회 표결 없이…",
+   "[한화 투자전략 12-09 08:04] ★ 채권 아침 시황 (12/9)\n- 미 국채 2년물 4.828% +3.8bp\n  미 국채 10년물 5.022% +2.8bp\n- 미 국채 시장은 경제시표와 증시를 살피며 약세 마감. 미국 3/4분기 비농업 부문 생산성이 전기 대비 연율 4.9% 급등한 것으로 수정 발표되며 장 초반 금리 하락. 이후 미 상승폭을 확대했고, 재무부의 장기물 바이백 실망감에 시장 약세 압력 우세. 내일 새벽(한국시간 기준) 미 연준 FOMC 예정",
+   "[미래에셋 채권 12-09 07:44] 2026년 12월 9일 채권시장\n1) 미국 3Q 비농업 부문 생산성은 전기비 연율 +4.9% 기록해 20년 3Q 이후 최고치로 올랐습니다.\n2) 생산성 개선에 따른 인플레 압력 완화 기대에 미 국채 금리 하락 출발 후 FOMC 관망세로 반등해 보합권 마감했습니다.\n3) RBA 긴축 속도 조절에 글로벌 금리 하락해 국내 금리도 내렸습니다.\n- 미국 국채 10Y 5.02% (+2.8bp)\n- 미국 국채 2Y 4.83% (+3.8bp)\n- 미 10Y-2Y 장단기 금리차 +19.4bp (-1.0bp)\n-…",
+   "[키움 전략(한지영) 12-09 07:42] [12/9, 장 시작 전 생각: 슈퍼위크 준비, 키움 한지영]\n- 다우 +0.6%, S&P500 +0.5%, 나스닥 +0.8%\n- 엔비디아 -0.8%, 마이크론 -1.9%, MS +4.0%\n- 미 10년물 금리 5.02%, WTI 82.2달러, VIX 21.8%\n1.\n미국 증시는 필반 지수를 제외하고 반등에 성공했네요.\n12월 FOMC 관망심리 및 엔비디아(-0.8%) 분기보고서 제출 경계감에도, \n저가매수세 유입 속 3분기 단위노동비용 하락(-2.0% vs 컨센 -0.7%)에 따른 인플레 부담 …",
+   "[미래에셋 시황(서상영) 12-09 06:23] 12/08 미 증시, 엔비디아 규제 불안과 금리 상승에도 소프트웨어 중심으로 상승 확대\n미 증시는 노동생산성 개선과 단위노동비용 감소에 힘입어 상승 출발했으나 FOMC 경계감과 AI 투자 정점 논란에 상승분을 반납. 특히 미 법무부가 엔비디아 반도체의 중국 우회 공급과 관련해 추가 기소를 발표하자 반도체 중심으로 매물 확대. 그러나 AI 수익화 및 보안 수요 확대 기대에 대형 기술주와 소프트웨어 기업들이 상승을 주도한 가운데 임시예산안 공개에 따른 셧다운 우려 완화도 긍정적. 여기에 VIX 하락을…",
+   "[하나 주식전략 12-08 20:39] [하나증권 퀀트 이경수] 매출 둔화보다 금리 고점이 중요\n※ 2027년 미국 매출 둔화에도 강세 가능성, FOMC 금리 고점 시그널 → 유동성(금융)장세 기대 ※\n▲ 내년 미국 매출 컨센서스 꾸준히 상향 중, 기준금리 고점 확인은 대세 강세장 시그널\n- 2027년 S&P500 매출 증가율 컨센서스는 전년 대비 +10.0%로 2026년 13.7%보다 3.7%p 낮음. 둔화는 맞지만 두 자릿수 유지\n- 매출 증가율 변화와 주가의 관계는 대체로 양(+)의 관계(상관계수 0.28, 통계적 유의 수준 X)…"
+  ]
+ },
+ "usage": {
+  "in": 7578,
+  "out": 1224,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

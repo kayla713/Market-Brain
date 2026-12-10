@@ -1,0 +1,606 @@
+{
+ "id": "2026-12-11-nscale-datacenter-halt",
+ "slug": "nscale-datacenter-halt",
+ "name": "엔스케일 데이터센터 건설 중단 및 AI 인프라 투자 경계감",
+ "created_at": "2026-12-11T08:04+09:00",
+ "updated_at": "2026-12-11T08:04+09:00",
+ "as_of": "2026-12-11 08:04 KST",
+ "versions": 1,
+ "shock": [
+  "NASDAQ -3.03%",
+  "S&P 500 -2.91%",
+  "VIX 26.23 (+26.5%)"
+ ],
+ "key_figures": [
+  "코스피 5,261 (-1.27%)",
+  "코스닥 724.63 (-0.67%)",
+  "원달러 1,328원 (+0.81%)",
+  "S&P500 7,047 (-2.91%)",
+  "나스닥 23,334 (-3.03%)",
+  "VIX 26.23",
+  "미10년물 4.93%",
+  "WTI 81.37$ (-0.78%)",
+  "금ETF 338.14 (-4.13%)",
+  "KODEX반도체 91,625 (+1.96%)",
+  "KODEX2차전지 13,235 (+1.3%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": 0.12
+    },
+    {
+     "t": "12:45",
+     "p": 0.07
+    },
+    {
+     "t": "13:00",
+     "p": -0.15
+    },
+    {
+     "t": "13:15",
+     "p": 0.01
+    },
+    {
+     "t": "13:30",
+     "p": 0.18
+    },
+    {
+     "t": "13:45",
+     "p": 0.01
+    },
+    {
+     "t": "14:00",
+     "p": -0.33
+    },
+    {
+     "t": "14:15",
+     "p": -0.04
+    },
+    {
+     "t": "14:30",
+     "p": -0.29
+    },
+    {
+     "t": "14:45",
+     "p": -0.06
+    }
+   ],
+   "low": {
+    "t": "14:00",
+    "p": -0.33
+   },
+   "high": {
+    "t": "13:30",
+    "p": 0.18
+   },
+   "last": {
+    "t": "14:45",
+    "p": -0.06
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": 0.12
+    },
+    {
+     "t": "12:45",
+     "p": 0.29
+    },
+    {
+     "t": "13:00",
+     "p": 0.28
+    },
+    {
+     "t": "13:15",
+     "p": 0.5
+    },
+    {
+     "t": "13:30",
+     "p": 0.25
+    },
+    {
+     "t": "13:45",
+     "p": 0.03
+    },
+    {
+     "t": "14:00",
+     "p": -0.18
+    },
+    {
+     "t": "14:15",
+     "p": 0.29
+    },
+    {
+     "t": "14:30",
+     "p": 0.08
+    },
+    {
+     "t": "14:45",
+     "p": 0.26
+    }
+   ],
+   "low": {
+    "t": "14:00",
+    "p": -0.18
+   },
+   "high": {
+    "t": "13:15",
+    "p": 0.5
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.26
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.3
+    },
+    {
+     "t": "14:45",
+     "p": -0.04
+    },
+    {
+     "t": "16:00",
+     "p": 0.21
+    },
+    {
+     "t": "17:15",
+     "p": -0.23
+    },
+    {
+     "t": "18:30",
+     "p": -0.02
+    },
+    {
+     "t": "19:45",
+     "p": 0.09
+    },
+    {
+     "t": "21:00",
+     "p": -0.01
+    },
+    {
+     "t": "22:15",
+     "p": 0.45
+    },
+    {
+     "t": "23:30",
+     "p": 1.28
+    },
+    {
+     "t": "00:45",
+     "p": -0.94
+    },
+    {
+     "t": "02:00",
+     "p": -1.17
+    },
+    {
+     "t": "03:15",
+     "p": -1.9
+    },
+    {
+     "t": "04:30",
+     "p": -1.87
+    },
+    {
+     "t": "05:45",
+     "p": -2.28
+    },
+    {
+     "t": "06:45",
+     "p": -2.54
+    }
+   ],
+   "low": {
+    "t": "06:30",
+    "p": -2.62
+   },
+   "high": {
+    "t": "23:30",
+    "p": 1.28
+   },
+   "last": {
+    "t": "06:45",
+    "p": -2.54
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.09
+    },
+    {
+     "t": "14:45",
+     "p": -0.02
+    },
+    {
+     "t": "16:00",
+     "p": 0.13
+    },
+    {
+     "t": "17:15",
+     "p": -0.2
+    },
+    {
+     "t": "18:30",
+     "p": -0.05
+    },
+    {
+     "t": "19:45",
+     "p": -0.01
+    },
+    {
+     "t": "21:00",
+     "p": -0.08
+    },
+    {
+     "t": "22:15",
+     "p": 0.21
+    },
+    {
+     "t": "23:30",
+     "p": 0.45
+    },
+    {
+     "t": "00:45",
+     "p": -1.21
+    },
+    {
+     "t": "02:00",
+     "p": -1.47
+    },
+    {
+     "t": "03:15",
+     "p": -2.03
+    },
+    {
+     "t": "04:30",
+     "p": -1.99
+    },
+    {
+     "t": "05:45",
+     "p": -2.35
+    },
+    {
+     "t": "06:45",
+     "p": -2.5
+    }
+   ],
+   "low": {
+    "t": "06:30",
+    "p": -2.54
+   },
+   "high": {
+    "t": "23:30",
+    "p": 0.45
+   },
+   "last": {
+    "t": "06:45",
+    "p": -2.5
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 중소형": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 18,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "엔스케일 데이터센터 건설 중단 및 AI 인프라 투자 경계감 리포트",
+  "one_liner": "엔스케일의 자금난에 따른 AI 데이터센터 공사 중단으로 미 증시 및 AI 인프라주 일제히 급락",
+  "severity": "높음",
+  "what_happened": [
+   "12월 9일, 영국 네오클라우드 기업 엔스케일이 자금 조달 난항으로 미국 웨스트버지니아주 모나크 앤트로픽용 데이터센터 건설 작업을 단계적으로 축소하고 공사를 일시 중단함.",
+   "12월 10일, 블루아울캐피털이 최대 250억 달러 규모의 스택인프라스트럭처 아태지역 데이터센터 자산 매각을 중단했다는 보도가 나오며 자금경색 우려 확산.",
+   "미국 11월 소비자물가지수(CPI) 발표에서 Core CPI가 전년 대비 2.9%로 상승하며 끈적한(sticky) 흐름을 보여 추가 긴축 우려 가중.",
+   "장 초반 브로드컴의 견조한 실적과 AI 매출 전망에 반도체 중심으로 매수세가 유입되며 나스닥이 한때 상승했으나, 엔스케일 쇼크 이후 매물이 확대되며 하락 전환.",
+   "뉴욕증시 마감 결과 나스닥 -3.03%, S&P 500 -2.91%, 다우지수 3.1% 하락 마감하며 3대 지수가 3% 안팎의 급락세를 기록함."
+  ],
+  "why_it_matters": "엔스케일의 데이터센터 공사 중단과 자산 매각 철회는 그동안 천문학적인 자금이 투입되던 AI 인프라 투자(CapEx)가 자금난과 수익성 장벽에 부딪혀 실질적인 타격을 입기 시작했음을 보여줍니다. 이는 AI 칩 수요의 전방 산업인 데이터센터 건설 및 네오클라우드 생태계의 자금줄 경색으로 이어져, 엔비디아를 비롯한 반도체 및 AI 밸류체인 전반의 성장 기대감을 급격히 냉각시키고 있습니다. 동시에 끈적한 CPI로 인한 긴축 공포가 겹치며 위험자산 전반에 대한 디스카운트 압력이 가중되고 있습니다.",
+  "market_reaction": "나스닥은 장 초반 브로드컴의 호실적으로 상승 전환했으나, 엔스케일 쇼크가 본격 반영된 이후 낙폭을 키워 최종 -3.03%로 마감했습니다. 변동성 지수(VIX)는 26.23으로 +26.5% 급등했으며, 달러지수는 2025년 4월 이후 최고치를 기록했습니다. 국내 증시는 코스피가 5,261(-1.27%), 코스닥이 724.63(-0.67%) 하락하며 충격을 일부 반영했고, 원달러 환율은 1,328원(+0.81%)으로 상승했습니다.",
+  "broker_takes": [
+   "대신증권(이경민): 엔스케일의 자금 조달 난항으로 앤트로픽용 미국 데이터센터 건설이 일시 중단되며 AI 인프라 투자 지연 우려가 현실화됨.",
+   "미래에셋증권(서상영): 마이크론 등 메모리 반도체는 장 초반 견조했으나 AI 자본지출 지연 우려와 풋옵션 거래 급증에 따른 수급 악영향으로 하락 전환함. 블루아울캐피털 등 대체투자 기업 및 은행주도 동반 약세 기록.",
+   "글로벌마켓인사이트: 11월 Core CPI가 2.9%로 상승해 끈적한 흐름을 보인 가운데, 엔스케일 사태가 겹치며 증시 하방 변동성과 달러 강세가 극대화됨."
+  ],
+  "scenarios": [
+   {
+    "name": "AI 인프라 투자 축소 장기화 및 신용경색 심화",
+    "likelihood": "중간",
+    "trigger": "여타 네오클라우드 및 빅테크의 추가적인 데이터센터 투자 보류 발표",
+    "market": "나스닥 및 AI 반도체 중심의 추가 하락, 안전자산 선호 심화",
+    "portfolio": "성장주 비중 축소 및 단기채·현금 비중 확대 고려"
+   },
+   {
+    "name": "개별 기업 이슈에 그치며 연말 저가 매수세 유입",
+    "likelihood": "중간",
+    "trigger": "타 빅테크의 견조한 실적 재확인 및 연준의 유동성 우려 완화 발언",
+    "market": "지수 반등 시도 및 반도체 업종 중심의 회복세",
+    "portfolio": "현재 포트폴리오 유지 및 분할 매수 기회 모색"
+   }
+  ],
+  "historical_analogs": [
+   "과거 거대 IT 인프라 투자 사이클 둔화 국면에서의 일시적 밸류에이션 조정기"
+  ],
+  "watch_next": [
+   "미 10년물 국채 금리 4.93% 부근의 추가 상승 여부",
+   "엔스케일 및 여타 클라우드 업체의 후속 자금조달 관련 뉴스",
+   "VIX 지수의 25선 안착 여부",
+   "국내 반도체 및 2차전지 관련 수급 동향"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 대형주(22%)와 반도체(4%), AI 응용·보안(4%) 등 성장 자산 비중이 일정 부분 존재하며, 미국 단기국채(27%), 국내 단기채·CD(18%), 장기채(10%), 현금(5%) 등으로 방어력을 갖추고 있습니다. AI 인프라 투자 경계감과 긴축 우려가 동시에 부각되는 국면이므로, 단기 변동성 확대에 대비해 현금 및 단기 채권 비중을 점검하고 변동성 추이를 모니터링할 필요가 있습니다.",
+  "bottom_line": "엔스케일 쇼크로 촉발된 AI 투자 경계감과 끈적한 물가 지표가 맞물려 시장 변동성이 급증했으므로, 단기 리스크 관리와 함께 인프라 생태계의 자금 흐름을 면밀히 주시해야 합니다.",
+  "key_sources": [
+   "Nscale’s Data-Center Pause Sparks AI Selloff (WSJ)",
+   "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch (Reuters)",
+   "엔스케일 AI 데이터센터 건설 중단 충격…엔비디아 연중 최저가 근접 (한국경제)",
+   "[뉴욕증시] 엔스케일·CPI 사이서 터진 '새우등'…3대 지수 3% 안팎↓ (연합인포맥스)"
+  ],
+  "usage": {
+   "in": 5728,
+   "out": 1677,
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "美 ‘해외 AI 칩 원격 접속 차단’ 여파에 동남아 데이터센터 건설 줄중단 - 글로벌이코노믹",
+    "desc": "美 ‘해외 AI 칩 원격 접속 차단’ 여파에 동남아 데이터센터 건설 줄중단 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0pkbDBkWUpzc2tEUVN5UG4tNXhFSUhvU3dBellEWWNVTEZmb05pcGtNSm9rRTdMNnJFLWlZbVR4ZWx1WG45WkZQWG0tcWJaT3lfX3RLSnd1Q3lFX0ZsXzB4enhpSXV5amozd19MTUtJOF84VVpfVjA3cE5kYWJiWU1R?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:45"
+   },
+   {
+    "title": "[사이언스얼라이브2026] \"AI데이터센터는 '물 먹는 하마'…인프라 기술 자립해야\" - DongA Science",
+    "desc": "[사이언스얼라이브2026] \"AI데이터센터는 '물 먹는 하마'…인프라 기술 자립해야\" DongA Science",
+    "src": "DongA Science",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ibEp6VWU2RjJrUkl4VjV1Qy1Pa3RjaHFxRnYtM2JhMklLaHhuQlBLQkNiTkJNQVBMcEpSWFFaUGM5TjJucDMwTVJ5b1VpQnZSdjgyVQ?oc=5",
+    "pub": "Thu, 10 Dec 2026 22:55"
+   },
+   {
+    "title": "[뉴욕증시] 엔스케일·CPI 사이서 터진 '새우등'…3대 지수 3% 안팎↓ | - 연합인포맥스",
+    "desc": "[뉴욕증시] 엔스케일·CPI 사이서 터진 '새우등'…3대 지수 3% 안팎↓ | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKb1lzYUYtcDlaWC1VX2ZxMDMwbC1YSk1GOUFBMGFxZmg3cDBucWszSTZETW00dHpHajRNQWlNQmY5RWNLNjdNNE9aWkhfM0hZX1NTZTQ1OEluTG9uTENHYmQ5amVKUFRKbk9sMzlvdVYxNDFY?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:37"
+   },
+   {
+    "title": "엔스케일, 앤스로픽용 데이터센터 공사 중단...\"모나크 부지 매각 검토\" - 뉴스핌",
+    "desc": "엔스케일, 앤스로픽용 데이터센터 공사 중단...\"모나크 부지 매각 검토\" 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vSU5obDFnT0R5b055elV3WjdzUzNhMkZwdGFGNzJXT0JRa1NmVTE5WG9LUlJ4aTNuLUZZbHpGY1FoWGVPOUo3eW9SMmV2ODdGeG9JR0RNTmhxc1BJ?oc=5",
+    "pub": "Thu, 10 Dec 2026 20:31"
+   },
+   {
+    "title": "AI 데이터센터, 이제 어디에 지을 것인가… 땅속, 바닷속, 그리고 우주로 - 디지털포용뉴스",
+    "desc": "AI 데이터센터, 이제 어디에 지을 것인가… 땅속, 바닷속, 그리고 우주로 디지털포용뉴스",
+    "src": "디지털포용뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14VmlITmg4YTZpd2x3YUJFV2JFR1RIUFNqNVlMN1VEdVZENDI5a2JiSlRqWXM5azl5bWlTRnIzUFBSZ0VzNEZNZGRkYkFtdw?oc=5",
+    "pub": "Thu, 10 Dec 2026 22:38"
+   },
+   {
+    "title": "AI 투자 불안·추가 긴축 우려에 급락…나스닥 3.03% 밀려 [뉴욕증시 브리핑] - 한국경제",
+    "desc": "AI 투자 불안·추가 긴축 우려에 급락…나스닥 3.03% 밀려 [뉴욕증시 브리핑] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUEtHbnYwTW4ySGMyeDM4MWdhVzc2ejVjbFpoTFgwTE0yLUJtQlQxQ0dORUkzMWEtREVlQ19QZjFWYnRkM2p6UDNNV3psYmY3N1doQ1YwbFdIZw?oc=5",
+    "pub": "Thu, 10 Dec 2026 22:16"
+   },
+   {
+    "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ - 연합뉴스",
+    "desc": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lTk1xNG8zSEN1dDBYOU91RWhRNDRteERxelBjVnl4UG5STDVfN3N5dzhaaXhhMVJvTVA1TlAxSFFPaTk2VElDOWRoVE1uZHAwRFk4cmc3MlBlbDTSAWBBVV95cUxPZU9YR05vbDdzdFpYbzlibjdLNUx6ZTBKLWtwWG1sbGpfU0k1bEpKUEwxY3RaUDBBVzJQdERoTTNET1FncUxPZ1kzYWpMY3RfT1g5cFRGdG9vdG5Sckh3QVo?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:16"
+   },
+   {
+    "title": "AI 데이터센터 특별법 시행 석 달 앞으로…신축ㆍ리트로핏 시장 확대되나 - 대한경제",
+    "desc": "AI 데이터센터 특별법 시행 석 달 앞으로…신축ㆍ리트로핏 시장 확대되나 대한경제",
+    "src": "대한경제",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NUDN2b016eW0tZnNOYXdnZEVEY1N5U29xa1RBekVEZkZFa3U1ZzlOYk82UjdTdkd3OE1UeFVZYkkyaVM5c1NtS2pVbldZOFpyWnJaeFlEdW9sb1hGV3B2cDJvYnYzRGRZdC1SRWJtSVcxVVU?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:00"
+   },
+   {
+    "title": "AI 데이터센터가 만드는 제조업 일자리… \"100MW가 300명 고용 효과\" - 한국일보",
+    "desc": "AI 데이터센터가 만드는 제조업 일자리… \"100MW가 300명 고용 효과\" 한국일보",
+    "src": "한국일보",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Hd2Zmb2F0ekFETGV1Z0dJanBMOFNKRkUwNXRqa1huNWFyMjVRSW1UR1BYOWU0VEc3VXVTdjlRd0FabktpRldVQ1YtMEVVaEcwUHNGUVE0V0pCb1JzMEhQeXJmdE1qdjRERHBhNnRn0gFzQVVfeXFMUDJGM2dQRHhBTkhGWjZVNWhEVVpSQ0lVU19PRDJiSktuVGliSnlWak0xOUNma0NyRmNaZW5zcVNGcE5rTDJlN0tBZkVZTF8yMUhZYXdqejVhSVN2OFdZZGIwVnFRU3lfV3RrT1Z3bnNUYjJwUQ?oc=5",
+    "pub": "Thu, 10 Dec 2026 19:30"
+   },
+   {
+    "title": "[글로벌증시] 뉴욕증시, 긴축·AI투자 불안…나스닥 3.03%↓ - 연합뉴스 한민족센터",
+    "desc": "[글로벌증시] 뉴욕증시, 긴축·AI투자 불안…나스닥 3.03%↓ 연합뉴스 한민족센터",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94eUw3UUx5X0xnUElqZDFvRWZIQ2FBb0hFU3RUQmdYZ0tLdFkwMzhNOWtrQm5CMzNJV0RkcHAwWDJQQkpUN2M2aXlNSVFucWNvc1Zab1c1OUNGbzUxQzF5MXlfRnR5dzhRY2ZEeHVGXzB5Y3RJ?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:48"
+   },
+   {
+    "title": "AI 데이터센터 투자 7000억 달러…IEA, 전력 협력체 출범 - 에너지안전신문",
+    "desc": "AI 데이터센터 투자 7000억 달러…IEA, 전력 협력체 출범 에너지안전신문",
+    "src": "에너지안전신문",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EV2FPSXpqVUxLcXF2M1B4NU4tYWZUWnN3X2dZNHpuNnFxRGxMQXdoR3BNWWpLNG13My1RLS1tWnFDQXVuZzBndXVHTTg2VlVoLVc4VE9KTXpWODYtR2RmOUUwNDA?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:02"
+   },
+   {
+    "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
+    "desc": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
+    "pub": "Thu, 10 Dec 2026 22:09"
+   },
+   {
+    "title": "돈줄 경색에 긴축 공포… 美 3대 지수 3% 급락 - 조선일보",
+    "desc": "돈줄 경색에 긴축 공포… 美 3대 지수 3% 급락 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUF1TUZvenZ5U2VMRWNlZjdSX28yVzBfZUFIVmVfY3lLNkpWUTZLU0tfeUlTT2RHaUN2WkE3UGpVR1FLTnJjREw5WEQ3bGRkb3BlRE9nencxMkQwLTR6YUpMT1VDWDJvRjgteWN4clNtaTBPazVmVUNHUzNPcjh4VnZ6MmtfVjRU?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:19"
+   },
+   {
+    "title": "엔스케일 AI 데이터센터 건설 중단 충격…엔비디아 연중 최저가 근접 [월가 업&다운] - 한국경제",
+    "desc": "엔스케일 AI 데이터센터 건설 중단 충격…엔비디아 연중 최저가 근접 [월가 업&다운] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tZDNScDRVRDVVLWZHWERzZkJmNnY4WXc1OFFDaWVMemY3UTRpSGRtLTJMRk8xVFkwV1hfbHduQjJKVWdJeW9UZVY2aXVBeWdQdVI1b25vdHpVdw?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:43"
+   },
+   {
+    "title": "자금난 시달리는 엔스케일, 美데이터센터 공사 '스톱' - 머니투데이",
+    "desc": "자금난 시달리는 엔스케일, 美데이터센터 공사 '스톱' 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85aHNXSzFIZ3N2YUpUVmFGTjhycGk1U09XYzNUWnV5bldrRXVHOGd5WUhSTmJ6YUpVeHZjVkhzdW5Nd0VEMTRsSXZSb093VmlEN3V3X053Wk95R00zU0VLdkVmeGhXeGtI0gFuQVVfeXFMT0tPbmVVc185T2I1eGl2NnlHUGlLSk1fcjBBTENCRlQ3Vi0zbTJVODRnYWdEUmg0ZEZHN19BeEhGMnk4bU91V3BvVmxXamI1REpHaUVVaExZRUhyV29mMHp3RjRERFZDZHBTT0ZKdkE?oc=5",
+    "pub": "Thu, 10 Dec 2026 18:00"
+   }
+  ],
+  "en": [
+   {
+    "title": "Nscale’s Data-Center Pause Sparks AI Selloff - WSJ",
+    "desc": "Nscale’s Data-Center Pause Sparks AI Selloff WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:21"
+   },
+   {
+    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+    "desc": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+    "pub": "Thu, 10 Dec 2026 20:10"
+   },
+   {
+    "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg",
+    "desc": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
+    "pub": "Thu, 10 Dec 2026 19:57"
+   },
+   {
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - TechCrunch",
+    "desc": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites TechCrunch",
+    "src": "TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5",
+    "pub": "Thu, 10 Dec 2026 14:58"
+   },
+   {
+    "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward - Yahoo Finance",
+    "desc": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdldlNTNxOWV2MEZJanBmNnJ6el91cE5Cc0pIS2xRTjJxMEhpRmhocmRCd0JPSDVNRl9WekptTnFqQVI5cGxfZXd1UExwWUJEODJSSWJPWl8zY0RnVHM3UEZidVh0Tm1QN2lmcVNJcFF4bWJJS1FQXzZyRUhFclItVmphaGgtYXhNc1lKWWtuaTJHUUJtX1F3ZFZKaTBKZmJodkVuYk1tbkE4TnNRdVFEcThuTVNyZE5JOWxsaW1ibUNxbkZSc0F0dTRsQ2xDVm5PTEE?oc=5",
+    "pub": "Thu, 10 Dec 2026 16:03"
+   },
+   {
+    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction - MarketWatch",
+    "desc": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction MarketWatch",
+    "src": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5",
+    "pub": "Thu, 10 Dec 2026 21:28"
+   },
+   {
+    "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures - The Guardian",
+    "desc": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures The Guardian",
+    "src": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGYycGtYdUxuNUNnR2FHYlpuV1VZSmV5YkYyZVV3VDdKaE96T0JIT3pXc21kQWFHMEJxdF9ZQmxHMU9LYWgtVmh5X3VPVnlqYllVQ2VYMndPWnVUX3MtQ0hZZmV3V1RYYldFUWN0eS1seE9BT0RSdjBCbUpYS1BPMUVtWWJ6aWd0ejNvaEo2STBPaUZsYWVOWWx4UlZXa0dRNmc?oc=5",
+    "pub": "Thu, 10 Dec 2026 17:52"
+   },
+   {
+    "title": "Nscale board considers selling its flagship data center to raise capital: report - Seeking Alpha",
+    "desc": "Nscale board considers selling its flagship data center to raise capital: report Seeking Alpha",
+    "src": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdG5QTFc2cE1iU1BrMUw0X3pTSS1CeWFOcnl0MkRhak9aY0tTRTZlOHJxVElIRF9sekhSbGRhSnM5WF9udlpMckNCdHh3dkc1aXlRLV9RXzhNYWltcmNuRnpHTkx6NGRvdmI4MGIwTWtsSC1kTTdWaldwZ0dQYlN1RWZfQVJ3Tk1BWm1Ma1FiSmptMXBCOUt2OXZra3lBdGJHVEl5MjdrRHZ0YmROeS0yXzJLbTRKdlpq?oc=5",
+    "pub": "Thu, 10 Dec 2026 20:12"
+   },
+   {
+    "title": "Elon Musk says there's 'little hope' for neoclouds after Nscale pauses $45 billion Anthropic data center - Business Insider",
+    "desc": "Elon Musk says there's 'little hope' for neoclouds after Nscale pauses $45 billion Anthropic data center Business Insider",
+    "src": "Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0NzNFJwV2VIZjZET3cwOTlZVWNhcnp2bkpxX2Mwc3otMk1oaGxQR09GallVOG5nVktzVGhMczd6cjcwWktYczNZRHU5dGJidW9FYng0YXZSdDZQUm4zWGEzSFYxS3lpT3FZZXRoVnMxRngxSEtlRU02Ym1QZmpmUUdnTGlucThKS0NZdElESmpFS21PQjdYbEIxZE85S1ZDQUhGZTVzUG84YUZx?oc=5",
+    "pub": "Thu, 10 Dec 2026 15:22"
+   },
+   {
+    "title": "Nscale’s Data-Center Pause Spreads the AI Pain - Barron's",
+    "desc": "Nscale’s Data-Center Pause Spreads the AI Pain Barron's",
+    "src": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGFYclR3eWVsVG5jSFZBLVRsRUlOZTJiOWZZMU5pNnVmb1d2b2VHeFNMcVpSa2V2R2t3ZmRxTGxwa2RDUkVJRW8wcGppaV8tSnJhUW1ZMHFlOTNYZG1OczZpS2pmdlA4cG9ZLXdfSEJIY2wtMWJfNmJPSk1ocUxaV01fSmh1TEhvbkkwMXR1UTBQSlA0eVk1TA?oc=5",
+    "pub": "Thu, 10 Dec 2026 18:53"
+   },
+   {
+    "title": "News | Delay of Nscale’s West Virginia data center signals financial challenges for AI expansion - CoStar",
+    "desc": "News | Delay of Nscale’s West Virginia data center signals financial challenges for AI expansion CoStar",
+    "src": "CoStar",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVzFPUnl1ZEhTeTdpLXptbGh0YWJuQ3ZCdHA1RUhKYkZpNEN3c0d2dlgxQU5jdkxieU1tT3RNd2tic09sUm04RjVxVDhHN2JtZ3NOWWg0VVNQUGhkdFE5TlNqZF9YT2ZNakN1UzlnZmljNVM0MnZLM3V1MkprRFFnUHZDeVdJVC00MFNDY3pvbmVaMTJpN09zeXpDamdyYVZ0YXpyTkZ1S0NkeEk2VzkzUF80X1otWGttT3pUY2ZrTVlpckFJREtwWkVR?oc=5",
+    "pub": "Thu, 10 Dec 2026 22:57"
+   },
+   {
+    "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup - WSJ",
+    "desc": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+    "pub": "Thu, 10 Dec 2026 06:20"
+   },
+   {
+    "title": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch - Bloomberg",
+    "desc": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmlkR3dFVXR5WllWSDlWZVdiYWRIN2VIcFB0cWZuYWQwcUxzcFZQSVVrWHE4SmFnVllrTDg1NnlYTXVUWmMwQjgzRnY2RWZQeHVmMWpZTmRhV3FMSGxGS1pwY19lRHhJLTdtMjl5ZEpYSXFMY1RKYzdhWnh0b0hucXJKWExwV3lhaERmZUdvZEhhTklvcXVZUWNBVTZqdFBHOHNvek9LenNYdjl4TEs2UmdzZW0?oc=5",
+    "pub": "Wed, 09 Dec 2026 23:47"
+   },
+   {
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - Yahoo Finance",
+    "desc": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTFJXzVmZW1MRGhNTThsWERvMXM1by1tM3BOV0p4SjRBX3d4dmI0ZUtSdGNlTUlNXzFlYjhPSGExZDhyOU02WkRBSWNzX1dXWVF5Q1ZsUjNDcUFrcE5nVHpsMmRDbDdyVndpTDl6R3pnM0NfWHN6eUVnOHJMVi0tTU5lTDYwNnhNbnRZODlkU0xrbFRvSGd2aXhqRGRCdw?oc=5",
+    "pub": "Thu, 10 Dec 2026 14:58"
+   },
+   {
+    "title": "Nvidia-Backed Nscale Faces Fresh IPO Setback Over Data Center Financing - Barron's",
+    "desc": "Nvidia-Backed Nscale Faces Fresh IPO Setback Over Data Center Financing Barron's",
+    "src": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkpoNzVlQVBqRkJCN2xIUmpDVUpFRXV3ZWpralk2a0NZMWZPVW5aeXg4YjRhQzluYW9YN1VOWjFhOXkxR042T3RCcGlyUUhrUHpIUVF1MUh4eWVhRlNzUjNtMEhOTmduaXJXYUtjSTlDdm4tSkk2dldLZkR6R0VVRHdiQTZOTFZiRzNtRFZmbXpPU25oOUE?oc=5",
+    "pub": "Thu, 10 Dec 2026 17:13"
+   }
+  ],
+  "telegram": [
+   "[대신 전략 12-11 07:42] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 11일 주요국 이슈] 보내드립니다.\n# 미국\n엔스케일, 자금 조달 난항으로 앤트로픽용 미국 데이터센터 건설 일시 중단. 영국 네오클라우드 기업 엔스케일은 9일 미국 웨스트버지니아주 모나크 데이터센터 건설 작업을 단계적으로 축소하고, 자금 조달 문제가 해결될 때까지 공사를 중단한다고 발표. 앤트로픽은 해당 프로젝트 1단계에 6년간 450억달러를 지출하기로 합의했으며, 엔스케일은 데이터센터 완공에 최소 300억…",
+   "[미래에셋 시황(서상영) 12-11 06:21] *특징 종목: 브로드컴 상승 Vs. 엔비디아, AMD, MS, 알파벳, 아마존 하락\n메모리 반도체: AI 자본지출 지연 우려에 하락 전환\n마이크론(-3.97%)은 브로드컴의 견조한 AI 반도체 매출 전망과 TSMC의 11월 매출 급증에 힘입어 장 초반 5% 넘게 상승했으나 엔스케일의 데이터센터 건설 중단에 따른 투자 지연 우려로 하락 전환. 특히 콜옵션 거래가 더 많아 여타 종목에 비해 견조했으나 장 후반 풋옵션 거래 급증에 따른 수급 영향에 하락이 확대. SK하이닉스 ADR(-6.85%), 샌디…",
+   "[미래에셋 시황(서상영) 12-11 06:21] 금융: 데이터센터 자산 매각 중단과 경기 둔화 우려에 하락\n블루아울캐피털(-4.40%)은 최대 250억 달러 규모로 평가됐던 스택인프라스트럭처의 아시아, 태평양 데이터센터 자산 매각을 중단했다는 보도에 하락. 데이터센터 건설을 위한 신규 자금조달뿐 아니라 기존 투자금 회수에도 어려움이 발생할 수 있다는 점에서 블랙스톤(-5.46%), 아폴로(-5.77%)등 대체투자 기업들이 하락. JP모건(-3.04%)등 은행주는 경기 둔화와 신용위험 확대 우려, 장단기 금리차 축소에 하락. 골드만삭스(-3.13…",
+   "[미래에셋 시황(서상영) 12-11 06:21] 12/10 미 증시, 연준 풋 기대 약화와 AI 자금조달 불안, 경기 위축 우려에 3% 내외 하락\n미 증시는 소비자물가지수가 추가 금리 인상 우려를 완화하지 못하자 하락 출발. 다만 브로드컴(+1.99%)의 견조한 실적과 AI 매출 전망에 반도체 중심으로 매수세가 유입되며 나스닥은 장 초반 상승 전환. 그러나 엔스케일의 데이터센터 건설 중단으로 AI 자금조달 불안이 확대되자 매물 확대. 특히 AI 자본지출 지연에 따른 경기 둔화 우려에도 연준의 긴축 기조가 지속될 수 있다는 점이 부각되며 국채 금…",
+   "[글로벌마켓인사이트 12-11 03:33] 결국 AI(f.엔스케일 사태) * 미국 증시가 2% 넘게 하락을 하고, 달러지수는 25년 4월 이후 최고치를 기록하는 등 증시의 하방 변동성이 확대되는 모습을 보임. 11월 소비자물가지수 '시장 예상'에 부합하는 수준을 보였으나, Core CPI가 지난달 전년대비 2.6%에서 2.9%로 상승하며 끈적한(sticky) 흐름을 보인 점은 부담이 됨. * 이번 11월 CPI의 연준의 금리 인상 경로를 크게 되돌리지는 못함. 그렇다고 '추가 금리 인상 우려'를…",
+   "[글로벌마켓인사이트 12-11 03:30] 결국 AI(f.엔스케일 사태)\n* 미국 증시가 2% 넘게 하락을 하고, 달러지수는 25년 4월 이후 최고치를 기록하는 등 증시의 하방 변동성이 확대되는 모습을 보임. 11월 소비자물가지수 '시장 예상'에 부합하는 수준을 보였으나, Core CPI가 지난달 전년대비 2.6%에서 2.9%로 상승하며 끈적한(sticky) 흐름을 보인 점은 부담이 됨.\n* 이번 11월 CPI의 연준의 금리 인상 경로를 크게 되돌리지는 못함. 그렇다고 '추가 금리 인상 우려'를 키웠다고도 볼 수 없음. 그 이유는 미 국채…"
+  ]
+ },
+ "usage": {
+  "in": 5728,
+  "out": 1677,
+  "model": "gemini-3.5-flash-lite"
+ }
+}

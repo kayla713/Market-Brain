@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-10-december-fomc-hike",
+  "slug": "december-fomc-hike",
+  "name": "12월 FOMC 금리 인상 및 점도표 상향",
+  "title": "12월 FOMC: 25bp 인상 및 매파적 점도표 상향",
+  "one_liner": "연준의 금리 인상과 내년 2회 추가 인상 시사로 시장 변동성 확대",
+  "severity": "중간",
+  "created_at": "2026-12-10T10:35+09:00",
+  "updated_at": "2026-12-10T10:35+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-09-december-fomc-meeting",
   "slug": "december-fomc-meeting",
   "name": "12월 FOMC 금리 결정",

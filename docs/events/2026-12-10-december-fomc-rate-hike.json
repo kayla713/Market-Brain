@@ -3,19 +3,19 @@
  "slug": "december-fomc-rate-hike",
  "name": "12월 FOMC 25bp 인상 및 매파적 점도표 발표",
  "created_at": "2026-12-10T20:15+09:00",
- "updated_at": "2026-12-10T20:15+09:00",
- "as_of": "2026-12-10 20:14 KST",
- "versions": 1,
+ "updated_at": "2026-12-10T23:19+09:00",
+ "as_of": "2026-12-10 23:19 KST",
+ "versions": 2,
  "shock": [],
  "key_figures": [
   "코스피 5,351 (+1.71%)",
   "코스닥 733.78 (+1.26%)",
-  "원달러 1,322원 (+0.32%)",
+  "원달러 1,323원 (+0.44%)",
   "S&P500 7,258 (+0.01%)",
   "나스닥 24,063 (+0.16%)",
-  "VIX 21.45",
-  "미10년물 4.94%",
-  "WTI 82.16$ (+0.18%)",
+  "VIX 21.83",
+  "미10년물 4.96%",
+  "WTI 82.80$ (+0.96%)",
   "금ETF 352.71 (+2.35%)",
   "KODEX반도체 91,625 (+1.96%)",
   "KODEX2차전지 13,235 (+1.3%)"
@@ -248,161 +248,161 @@
   "나스닥선물": {
    "path": [
     {
-     "t": "00:30",
+     "t": "03:30",
      "p": 0.0
     },
     {
-     "t": "01:45",
-     "p": -0.47
+     "t": "04:45",
+     "p": -0.18
     },
     {
-     "t": "03:00",
-     "p": -0.38
+     "t": "06:00",
+     "p": 0.34
     },
     {
-     "t": "04:15",
-     "p": -1.15
+     "t": "08:15",
+     "p": 0.59
     },
     {
-     "t": "05:30",
-     "p": -0.78
+     "t": "09:30",
+     "p": 0.52
     },
     {
-     "t": "06:45",
-     "p": 0.26
+     "t": "10:45",
+     "p": -1.28
     },
     {
-     "t": "09:00",
-     "p": 0.44
+     "t": "12:00",
+     "p": -0.71
     },
     {
-     "t": "10:15",
-     "p": -0.81
+     "t": "13:15",
+     "p": -0.5
     },
     {
-     "t": "11:30",
-     "p": -1.13
+     "t": "14:30",
+     "p": -0.77
     },
     {
-     "t": "12:45",
-     "p": -0.98
+     "t": "15:45",
+     "p": -0.45
     },
     {
-     "t": "14:00",
-     "p": -1.06
+     "t": "17:00",
+     "p": -0.7
     },
     {
-     "t": "15:15",
-     "p": -1.12
+     "t": "18:15",
+     "p": -0.77
     },
     {
-     "t": "16:30",
-     "p": -0.78
+     "t": "19:30",
+     "p": -0.64
     },
     {
-     "t": "17:45",
-     "p": -1.19
+     "t": "20:45",
+     "p": -0.42
     },
     {
-     "t": "19:00",
-     "p": -1.07
+     "t": "22:00",
+     "p": -0.26
     },
     {
-     "t": "20:00",
-     "p": -0.83
+     "t": "23:15",
+     "p": -0.99
     }
    ],
    "low": {
     "t": "10:45",
-    "p": -1.57
+    "p": -1.28
    },
    "high": {
     "t": "06:30",
-    "p": 0.6
+    "p": 0.9
    },
    "last": {
-    "t": "20:00",
-    "p": -0.83
+    "t": "23:15",
+    "p": -0.99
    }
   },
   "S&P선물": {
    "path": [
     {
-     "t": "00:30",
+     "t": "03:30",
      "p": 0.0
     },
     {
-     "t": "01:45",
-     "p": -0.34
+     "t": "04:45",
+     "p": -0.26
     },
     {
-     "t": "03:00",
-     "p": -0.34
+     "t": "06:00",
+     "p": 0.23
     },
     {
-     "t": "04:15",
-     "p": -1.08
+     "t": "08:15",
+     "p": 0.43
     },
     {
-     "t": "05:30",
-     "p": -0.64
+     "t": "09:30",
+     "p": 0.32
     },
     {
-     "t": "06:45",
-     "p": 0.07
+     "t": "10:45",
+     "p": -0.82
     },
     {
-     "t": "09:00",
-     "p": 0.28
+     "t": "12:00",
+     "p": -0.45
     },
     {
-     "t": "10:15",
-     "p": -0.57
+     "t": "13:15",
+     "p": -0.43
     },
     {
-     "t": "11:30",
-     "p": -0.73
+     "t": "14:30",
+     "p": -0.56
     },
     {
-     "t": "12:45",
-     "p": -0.75
+     "t": "15:45",
+     "p": -0.27
     },
     {
-     "t": "14:00",
-     "p": -0.84
+     "t": "17:00",
+     "p": -0.51
     },
     {
-     "t": "15:15",
-     "p": -0.73
+     "t": "18:15",
+     "p": -0.51
     },
     {
-     "t": "16:30",
-     "p": -0.57
+     "t": "19:30",
+     "p": -0.48
     },
     {
-     "t": "17:45",
-     "p": -0.8
+     "t": "20:45",
+     "p": -0.36
     },
     {
-     "t": "19:00",
-     "p": -0.8
+     "t": "22:00",
+     "p": -0.26
     },
     {
-     "t": "20:00",
-     "p": -0.68
+     "t": "23:15",
+     "p": -0.88
     }
    ],
    "low": {
     "t": "05:15",
-    "p": -1.23
+    "p": -0.96
    },
    "high": {
     "t": "08:30",
-    "p": 0.4
+    "p": 0.67
    },
    "last": {
-    "t": "20:00",
-    "p": -0.68
+    "t": "23:15",
+    "p": -0.88
    }
   }
  },
@@ -428,8 +428,8 @@
    "10일 06:40 국내 코스피 마감: 예견된 인상과 불확실성 해소로 전일 대비 1.71% 상승한 5,351포인트 기록",
    "10일 08:37 채권 시장 반응: 미 국채 10년물 금리가 5% 아래로 하락하며 플래트닝 장세 연출"
   ],
-  "why_it_matters": "미 연준이 기준금리를 25bp 인상하고 점도표를 통해 내년 추가 인상 가능성을 열어두면서 매파적 기조를 재확인했습니다. 그러나 시장이 예상했던 극단적 수준(50bp 인상 등)은 피했고, 워시 의장의 기자회견을 통해 인플레이션 통제에 대한 자신감이 확인되면서 할인율 부담이 완화되었습니다. 이에 따라 글로벌 증시와 국내 채권·주식시장은 불확실성 해소로 받아들이며 안도 랠리를 보였습니다.",
-  "market_reaction": "코스피는 장 초반 하락 압력을 받았으나 불확실성 해소와 반도체 주도주(마이크론 등) 강세에 힘입어 1.71% 상승한 5,351.09로 마감했습니다. 코스닥도 1.26% 상승한 733.78을 기록했습니다. 원/달러 환율은 1,322원(-0.32% 상승 압력 반영) 부근에서 마감되었고, 미 10년물 국채금리는 4.94%로 하락하며 채권 시장은 강세(금리 하락)를 나타냈습니다.",
+  "why_it_matters": "미 연준이 기준금리를 25bp 인상하고 점도표를 통해 내년 추가 인상 가능성을 열어두면서 매파적 기조를 재확인했습니다. 그러나 시장이 예상했던 극단적 수준은 피했고, 워시 의장의 기자회견을 통해 인플레이션 통제에 대한 자신감이 확인되면서 할인율 부담이 완화되었습니다. 이에 따라 글로벌 증시와 국내 채권·주식시장은 불확실성 해소로 받아들이며 안도 랠리를 보였습니다.",
+  "market_reaction": "코스피는 장 초반 하락 압력을 받았으나 불확실성 해소와 반도체 주도주 강세에 힘입어 1.71% 상승한 5,351.09로 마감했습니다. 코스닥도 1.26% 상승한 733.78을 기록했습니다. 원/달러 환율은 1,323원(+0.44%) 부근에서 마감되었고, 미 10년물 국채금리는 4.96%를 기록하며 채권 시장은 강세를 나타냈습니다.",
   "broker_takes": [
    "유안타증권: 매파적 FOMC에도 불구하고 금리가 하락하고 반도체 등 주도주가 강세를 보이며 불확실성이 해소됨.",
    "신한투자증권: 슈퍼위크의 첫 고비를 통과했으며, 점도표상 내년 2회 인상이 예상되나 시장 예상 범위 내에서 소화됨.",
@@ -461,7 +461,7 @@
    "미 국채 10년물 금리의 5% 선 안착 여부",
    "외국인 수급 및 원/달러 환율 1,320원대 공방"
   ],
-  "portfolio_note": "현재 포트폴리오는 미국 대형주(22%), 단기국채(27%), 국내 단기채·CD(18%) 등으로 안전자산과 위험자산이 균형 있게 구성되어 있습니다. FOMC라는 대형 이벤트의 불확실성이 해소되고 반도체 중심의 반등이 확인된 만큼, 현재의 주식 및 채권 배분 비율을 유지하면서 다가오는 물가 지표(CPI) 결과를 모니터링하는 전략이 유효합니다.",
+  "portfolio_note": "현재 포트폴리오는 미국 대형주(22%), 단기국채(27%), 국내 단기채·CD(18%) 등으로 안전자산과 위험자산이 균형 있게 구성되어 있습니다. FOMC라는 대형 이벤트의 불확실성이 해소되고 반도체 중심의 반등이 확인된 만큼, 현재의 주식 및 채권 배분 비율을 유지하면서 다가오는 물가 지표 결과를 모니터링하는 전략이 유효합니다.",
   "bottom_line": "매파적 FOMC라는 파도를 무사히 넘겼으나 향후 물가 지표와 연준의 추가 스탠스를 주시하며 유연한 대응이 필요합니다.",
   "key_sources": [
    "美 연준, 금리 전망 보여주는 ‘점도표’ 폐지 시사… “소통방식 변화”",
@@ -470,8 +470,8 @@
    "FOMC 기대 부합+호재 유입된 반도체 반등"
   ],
   "usage": {
-   "in": 8206,
-   "out": 1541,
+   "in": 9597,
+   "out": 1511,
    "model": "gemini-3.5-flash-lite"
   }
  },
@@ -485,18 +485,18 @@
     "pub": "Thu, 10 Dec 2026 02:16"
    },
    {
+    "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
+    "desc": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 네이버페이 머니스토리",
+    "src": "네이버페이 머니스토리",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5",
+    "pub": "Thu, 10 Dec 2026 01:00"
+   },
+   {
     "title": "12월 FOMC 성명 전문 번역 - 연합인포맥스",
     "desc": "12월 FOMC 성명 전문 번역 연합인포맥스",
     "src": "연합인포맥스",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ub2tWYjYxNzF5cl9XcVVmX1JPRlptWUctbDhBcTRaT1k0QnpseTM5ekhjaWN1UUU3ZzhQb2FYMTFEX2VEdEh6NDktZUg3dXZTaEh5YzJLZGF1ZS1weXNYWFVHTjZmOXhWdEtGUkxxUU0?oc=5",
     "pub": "Wed, 09 Dec 2026 21:28"
-   },
-   {
-    "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승 - YTN",
-    "desc": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승 YTN",
-    "src": "YTN",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
-    "pub": "Thu, 10 Dec 2026 06:40"
    },
    {
     "title": "'FOMC 파도' 넘었지만 … 美물가·외국인 귀환은 숙제 - 매일경제 마켓",
@@ -506,6 +506,13 @@
     "pub": "Thu, 10 Dec 2026 08:37"
    },
    {
+    "title": "미국 기준금리 인상…한은, 추가 긴축 나서나 - 연합뉴스TV",
+    "desc": "미국 기준금리 인상…한은, 추가 긴축 나서나 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWUDJ5eHVpMGFLUXotYS1jNUtET3poS3RDNUhmY3Q5WGU4bGNaRnpRbHhtem0tT0tPOTMtczBtWmwycWR1T0RoYkdob1FCbzJhQmdnZlVtUVJ3TmhPTzNUM3hnUTJmREk?oc=5",
+    "pub": "Thu, 10 Dec 2026 12:18"
+   },
+   {
     "title": "美 연준, 금리 전망 보여주는 ‘점도표’ 폐지 시사… “소통방식 변화” - 한국일보",
     "desc": "美 연준, 금리 전망 보여주는 ‘점도표’ 폐지 시사… “소통방식 변화” 한국일보",
     "src": "한국일보",
@@ -513,11 +520,11 @@
     "pub": "Thu, 10 Dec 2026 08:36"
    },
    {
-    "title": "[마감시황] “최악은 피했다”…한고비 넘긴 FOMC·엔비디아 분기 보고서에 코스피 상승 - 한국경제",
-    "desc": "[마감시황] “최악은 피했다”…한고비 넘긴 FOMC·엔비디아 분기 보고서에 코스피 상승 한국경제",
-    "src": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PeXVsbGhWRUhnUmQtR3N1Tkw4VTdtbnl1VlNfYzZtWnY1dDNvUTl5N3EwbkNMcDRPUDFrcDd2eDJqT0tqbDJuVzZRcThWdnZKSmhieGZwRDVlUQ?oc=5",
-    "pub": "Thu, 10 Dec 2026 07:12"
+    "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합) - 연합뉴스",
+    "desc": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZURIMkhEMXF1QldodEluU2xmMERtSUVEOXVfWWFxbXctYVRXbzNPbnJxR0pyRWM3ajVwY2RWMmxRMGRkYnlkRUFVZTJCbi0yTWdITERXTHQyenM?oc=5",
+    "pub": "Thu, 10 Dec 2026 08:18"
    },
    {
     "title": "코스피, 예견된 미국 기준금리 인상에 '선방'‥1.7% 상승 5,300선서 마감 - MBC 뉴스",
@@ -527,11 +534,18 @@
     "pub": "Thu, 10 Dec 2026 06:55"
    },
    {
-    "title": "연준 점도표는 얼마나 정확할까…\"역사는 반대 베팅 주문\" | - 연합인포맥스",
-    "desc": "연준 점도표는 얼마나 정확할까…\"역사는 반대 베팅 주문\" | 연합인포맥스",
+    "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승 - YTN",
+    "desc": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+    "pub": "Thu, 10 Dec 2026 06:40"
+   },
+   {
+    "title": "12월 FOMC 성명, 직전 회의와 달라진 점 - 연합인포맥스",
+    "desc": "12월 FOMC 성명, 직전 회의와 달라진 점 연합인포맥스",
     "src": "연합인포맥스",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVXFnQVo2MGVMWjFTSmllMngwSG9QN3o2enVRRzlkUUZ3b3FTcjR6aE5sWUNIb2FuU2szLTdvQjRjNENKR2lKM1YtYV8wQWp0WGlrWmFuYVBVNnR2cTFwajBRakV5UlY2Q1V4QV81ZE9tdlVr?oc=5",
-    "pub": "Thu, 10 Dec 2026 06:44"
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wVU51SG5XN0FHU1ZzaUlfNzQ5dGQyX1NXZDNMMzJwOVpSMG53WjFBWTllOGhVY2tubEZVZDNINHRnSXJuLXhrMDFJZ0Q4emdPdlRfZjJKQmlzNngxc242blZBODRSLUxfTFNrYlBZbFY?oc=5",
+    "pub": "Wed, 09 Dec 2026 21:16"
    },
    {
     "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방 - 머니투데이",
@@ -548,11 +562,11 @@
     "pub": "Thu, 10 Dec 2026 06:40"
    },
    {
-    "title": "12월 FOMC 성명, 직전 회의와 달라진 점 - 연합인포맥스",
-    "desc": "12월 FOMC 성명, 직전 회의와 달라진 점 연합인포맥스",
+    "title": "연준 점도표는 얼마나 정확할까…\"역사는 반대 베팅 주문\" | - 연합인포맥스",
+    "desc": "연준 점도표는 얼마나 정확할까…\"역사는 반대 베팅 주문\" | 연합인포맥스",
     "src": "연합인포맥스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wVU51SG5XN0FHU1ZzaUlfNzQ5dGQyX1NXZDNMMzJwOVpSMG53WjFBWTllOGhVY2tubEZVZDNINHRnSXJuLXhrMDFJZ0Q4emdPdlRfZjJKQmlzNngxc242blZBODRSLUxfTFNrYlBZbFY?oc=5",
-    "pub": "Wed, 09 Dec 2026 21:16"
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVXFnQVo2MGVMWjFTSmllMngwSG9QN3o2enVRRzlkUUZ3b3FTcjR6aE5sWUNIb2FuU2szLTdvQjRjNENKR2lKM1YtYV8wQWp0WGlrWmFuYVBVNnR2cTFwajBRakV5UlY2Q1V4QV81ZE9tdlVr?oc=5",
+    "pub": "Thu, 10 Dec 2026 06:44"
    },
    {
     "title": "FX스와프, 美 FOMC 소화하며 소폭 하락 - 연합인포맥스",
@@ -567,20 +581,6 @@
     "src": "연합인포맥스",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kSTV2ZWI3WVNuTEI0czM0cnVhbjY2bldBa3laNVJ1RmpTZHJMTU1ZS1huQm5DOTA4bG9jdXZkS1pXUnJTbWEwVHUycURGNmQ5SHNiTlNaVGs4VEs4ckk0VFVFZEFzcFVFTWt1VmlBLTQ?oc=5",
     "pub": "Thu, 10 Dec 2026 09:42"
-   },
-   {
-    "title": "서울채권시장 \"12월 FOMC 매파 점도표 금리에 덜 반영…국내는 주가가 중요\" | - 연합인포맥스",
-    "desc": "서울채권시장 \"12월 FOMC 매파 점도표 금리에 덜 반영…국내는 주가가 중요\" | 연합인포맥스",
-    "src": "연합인포맥스",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zZVJIdlpJdURTMlNMUHZTQWc2VXlYWUVVZllqMDJDbTVjRjczTFF5STd2UFNmVjctUmNiaGVsWUQxdGdHZ056eE1lcG5DOWFpR3V0V3Z5T3ZsX1FOWFlIbzE3c3NaeTVDbUJ2NV9NQm5Wb3dT?oc=5",
-    "pub": "Thu, 10 Dec 2026 01:15"
-   },
-   {
-    "title": "서울환시 \"FOMC서 매파적 점도표에도 워시 발언에 안도…CPI 대기\" | - 연합인포맥스",
-    "desc": "서울환시 \"FOMC서 매파적 점도표에도 워시 발언에 안도…CPI 대기\" | 연합인포맥스",
-    "src": "연합인포맥스",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05QWdvWjBpZEtMN3pBdVJlZkVfaXd4U1BIYTk0NkFVcThjdlhMRkpjRlZ4NWtVZFBzeXhVeTViR3UzTHMxRHdpSmFwYzdxU0ZqdnQ1cVR0a0xyVmE5UzVRT3luejBNOWxDYjM5U19EeTVvRERI?oc=5",
-    "pub": "Thu, 10 Dec 2026 01:48"
    }
   ],
   "en": [
@@ -592,6 +592,13 @@
     "pub": "Wed, 09 Dec 2026 23:15"
    },
    {
+    "title": "How the Fed's interest rate hike could affect consumer prices - NPR",
+    "desc": "How the Fed's interest rate hike could affect consumer prices NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWJYN2kyZlZ3Rjl2TEZjT0Fmcmk2eVdnNzNjMG91ZmJVdjRidFIxNUhfLV9NTGQ0UzB6U3pDZVVjclluMUhHeEtmQWl1OE9JTHNCT0FNN2s2OXZMNXgyVVRWY1ZKOV9KdDNYZTVLYm5TeVRxbGl2UlBENGFLMVlYNHZRVmNEWUtuUE5EWE5mdXV2RkVlS0VPRmtfN2Rsckg2WkR0Y3JpRmU?oc=5",
+    "pub": "Thu, 10 Dec 2026 09:45"
+   },
+   {
     "title": "The Fed - December 8-9, 2026 FOMC Meeting - Federal Reserve (.gov)",
     "desc": "The Fed - December 8-9, 2026 FOMC Meeting Federal Reserve (.gov)",
     "src": "Federal Reserve (.gov)",
@@ -599,11 +606,11 @@
     "pub": "Wed, 09 Dec 2026 21:25"
    },
    {
-    "title": "How the Fed's interest rate hike could affect consumer prices - NPR",
-    "desc": "How the Fed's interest rate hike could affect consumer prices NPR",
-    "src": "NPR",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWJYN2kyZlZ3Rjl2TEZjT0Fmcmk2eVdnNzNjMG91ZmJVdjRidFIxNUhfLV9NTGQ0UzB6U3pDZVVjclluMUhHeEtmQWl1OE9JTHNCT0FNN2s2OXZMNXgyVVRWY1ZKOV9KdDNYZTVLYm5TeVRxbGl2UlBENGFLMVlYNHZRVmNEWUtuUE5EWE5mdXV2RkVlS0VPRmtfN2Rsckg2WkR0Y3JpRmU?oc=5",
-    "pub": "Thu, 10 Dec 2026 09:45"
+    "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference. - MarketWatch",
+    "desc": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference. MarketWatch",
+    "src": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzBfemNDcHNBLVQ0Z2hWelB2SHFCdDRHWU1IeS1HcDcwSnNhbG9iSzdiamJvOG1QWTRSRGtxZ0J2SFlvaVhfWXFWaVl3ZTZhNUhmZW9LYVdhUnJsTXBEVjFEU1NTd0FaVGJyVTUxWFpxQWdhQTVZRkFLRmJJdnFkQzllZFlzNUhVN2QtZlp5dVhyWk9Wdk5mc3NSak1QVUJiWGJfMnpsMWJ1ZGs5Z2VNZWhwdmdNVmxwVXpsWmMwM2Vjai1aZ2ttalNERjZpeEFubGhBTU5WOGp6eUk?oc=5",
+    "pub": "Thu, 10 Dec 2026 12:01"
    },
    {
     "title": "Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News",
@@ -613,6 +620,13 @@
     "pub": "Thu, 10 Dec 2026 02:15"
    },
    {
+    "title": "How the Fed’s interest rate hike could affect consumer prices - VPM",
+    "desc": "How the Fed’s interest rate hike could affect consumer prices VPM",
+    "src": "VPM",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTZvcTR4NG9GbzVEQTJ4V0ZoQ3hQVzEtaXhFdXp5c2FobS1qQk1ORW9OZXotMGJGcHlDYXZoRG15a3BzajdqeUhBc3pmbDRqTEZsRmJZcDh0WURKR1lLTUVob2g4RDdCZHczanQ3U1BmSk9vQTJhRW1YanE5Qzh0UDd5ZS1NMGExZWhLNFhfMVZtVEJ5NGc?oc=5",
+    "pub": "Thu, 10 Dec 2026 09:45"
+   },
+   {
     "title": "What the Fed's rate hike — and more likely hikes next year — mean for you - Business Insider",
     "desc": "What the Fed's rate hike — and more likely hikes next year — mean for you Business Insider",
     "src": "Business Insider",
@@ -620,32 +634,25 @@
     "pub": "Wed, 09 Dec 2026 19:00"
    },
    {
-    "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference. - MarketWatch",
-    "desc": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference. MarketWatch",
-    "src": "MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzBfemNDcHNBLVQ0Z2hWelB2SHFCdDRHWU1IeS1HcDcwSnNhbG9iSzdiamJvOG1QWTRSRGtxZ0J2SFlvaVhfWXFWaVl3ZTZhNUhmZW9LYVdhUnJsTXBEVjFEU1NTd0FaVGJyVTUxWFpxQWdhQTVZRkFLRmJJdnFkQzllZFlzNUhVN2QtZlp5dVhyWk9Wdk5mc3NSak1QVUJiWGJfMnpsMWJ1ZGs5Z2VNZWhwdmdNVmxwVXpsWmMwM2Vjai1aZ2ttalNERjZpeEFubGhBTU5WOGp6eUk?oc=5",
-    "pub": "Thu, 10 Dec 2026 10:09"
-   },
-   {
-    "title": "Peru Central Bank’s Second Straight Rate Hike Looms as Inflation Soars - Bloomberg.com",
-    "desc": "Peru Central Bank’s Second Straight Rate Hike Looms as Inflation Soars Bloomberg.com",
+    "title": "How the Fed’s Dot Plot Predicts Interest Rates - Bloomberg.com",
+    "desc": "How the Fed’s Dot Plot Predicts Interest Rates Bloomberg.com",
     "src": "Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFRtUC12dHBKcVZvdlZacGY3NG5tSzBZNzJ6enVMdS1EMHFzemdIR2Z2a2FZVS0tUm0zZUVLc3Q5amxOeFVJRTdWZ3dhT3BGalZfUldoa3VtYVliMjR2b3QwMUNRem1xeU5Ra0d2VnRPeUctWmtUY3R2cWVMcFFnMXBpVUpWWVplMXBieXF5Z29mNGFnbmdiNVNNdmVUQnJ2YzZ6Tg?oc=5",
-    "pub": "Thu, 10 Dec 2026 10:00"
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJNMGI2Tng0WkJiN3hNcERUWmNiWXpsbWpQZ3h0RHFZTUlHeE1PZ1ZacmJ5cjd1VDFOdHo4MkxINEQ4MTlHVVhxaHpyUm9pd3loS3BueG9GcXV2UXhPMXpnTUxOdm04M0o1SkRBX3Zpb1A5LWR5Tm9wbzdMcnZrOFNJVFVwNFVLTFJybjlWaEU0RklvNG8yZlJMcHM0OWQwOHpwVmJTQ0lweHQxMExmLTZxT2tSWk0?oc=5",
+    "pub": "Wed, 09 Dec 2026 22:03"
    },
    {
-    "title": "What a Fed rate hike means for your mortgage, car loan and credit cards - The Washington Post",
-    "desc": "What a Fed rate hike means for your mortgage, car loan and credit cards The Washington Post",
-    "src": "The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2J1el8ybWFwZmFhV0VRNUIzTDRvem1DX1FIZFNjYy1FODJXZEpsWTM5OGY2OW5UeXpMWlo4Q1dRNkRRV0pVMVY2N1hYdEJ0aDNjV3RNMThlbVYzUlZmajBiOWIzZFRkYjNZVHMwSV8zaktFcXNIajV6YmIwMlpDYnJGT09aRmNmd2YtWjZhalY4ZHYxbE5lRXlXSWtPZzlXOHl0NmlCNm9sMkRvZERuR1RR?oc=5",
-    "pub": "Thu, 10 Dec 2026 04:00"
+    "title": "The Fed’s latest rate hike puts CFOs’ 2027 budgets to the test - Fortune",
+    "desc": "The Fed’s latest rate hike puts CFOs’ 2027 budgets to the test Fortune",
+    "src": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0x4V3ZxR2lLZE9IWUtqMmxycVFSNU5jWks1Ukx2OEpQZUd3VExCMWt0SnM2WlNQandmMXhtTklObjN2NGpTMUFjMkNxc2tVSnpVZlNaOGMyYmxIRW9VWGk5QUhoNmJGd2tzNkFicUNNTzQ5MFl0WUVyeUxpVHlwN1pzcjlFTnZSb1lfN2czVEJfQ0wx?oc=5",
+    "pub": "Thu, 10 Dec 2026 13:39"
    },
    {
-    "title": "How the Fed’s interest rate hike affects you - Vox",
-    "desc": "How the Fed’s interest rate hike affects you Vox",
-    "src": "Vox",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUN6VjFqMDNxd0xoQUliR0ZYOUhGRGhaU2N3ZXpfM2s2ekIyYWhGM3MxUHk1a3FZZktrOGJrOXl5bTlvaGtLcWNrRFVjVmtfUzJ1dm5NSTlnaXpfSmFvZnpQYkpaVkVjTDJZT2xkVmpETlFzNDVsRHptTlo5R1BIVTlqcmdRd21i?oc=5",
-    "pub": "Wed, 09 Dec 2026 22:00"
+    "title": "How the Fed interest rate hike impacts your bank account - CBS News",
+    "desc": "How the Fed interest rate hike impacts your bank account CBS News",
+    "src": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX002UjhFOGVsc1V1Q3JiNjc5bzJfMElWbjk5eWM1enVFV056MzlZTm1XTWpvOWdXVmsyNzQySE1OMGxaYjNETV9nUFoxUVoxSnl6U0dNTEUyc1pQSUtKQXZRdHZDRlhPUGNaZV9Ca05rOWVsQm12M0xLZjJzTjE2TUtFYXpmaFVFcFRfR2FHZVE?oc=5",
+    "pub": "Thu, 10 Dec 2026 12:08"
    },
    {
     "title": "Opinion | The Working Man’s Interest Rate Hike - WSJ",
@@ -655,39 +662,32 @@
     "pub": "Wed, 09 Dec 2026 22:49"
    },
    {
-    "title": "Federal Reserve rate hike could make borrowing more expensive at home - WVTM Channel 13",
-    "desc": "Federal Reserve rate hike could make borrowing more expensive at home WVTM Channel 13",
-    "src": "WVTM Channel 13",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xaVZ0NWpKVGdGUWZ5MmtILXYtQUNCTjh2VS1CR0syYTJnU1FnRDRnRWxCT3hYczNZcThpcjFFX3VHN1lteWtCVUtfMjl2djFHTGdzVHI2dkwyWlFjSXY3U0xYQ1RsdXZVZ0QtT2tfY2F5T1F1dzdrTW4wYnE1Zw?oc=5",
-    "pub": "Thu, 10 Dec 2026 04:19"
-   },
-   {
-    "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike - AFP.com",
-    "desc": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike AFP.com",
-    "src": "AFP.com",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
-    "pub": "Wed, 09 Dec 2026 21:56"
-   },
-   {
-    "title": "Fed rate hike could make holiday credit card debt more expensive - AZ Family",
-    "desc": "Fed rate hike could make holiday credit card debt more expensive AZ Family",
-    "src": "AZ Family",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTV6cnBGWVhTODJoZFRYWDd1ZXRDQ1k0RHM4T1p3WW9lckpZWmYzM01oWE1iY01YbE1hYmROZFZ2SnhjOTEwUzJGdzhVdjNQN3diMTNGeGZXOUhwdFZxczhna0hlcngwSTJFcEpwZ2xPeXJ3T3h6d21GakIxWFBxTmdxV280UUhwWmtjeDBkOHNPRHFFelRnQkZUN0s3OTFJZTkw0gG3AUFVX3lxTFBXM3p2b2ZwbS1qbDg1dG1kZ0NtcnY4M3Z0a0dtZFBSSnFkT0plVlRWXzBSNHlhOG9BSjB4T2N3dXQ2WTVYWGpQajJ2b2VKeV9FUUtWbU43aHNVd2lzZWhMVW5mTU1FSW05dUFLQ0dyQ1U3MzlYZFZLU0UyWkFaYlFKUV9qMmk0c01kTEZpWkIzNkNaU01MSWJfOFJoeElBQzMwb2VCTWhJemwzd3IwdVkwUTJJRmJYRQ?oc=5",
-    "pub": "Thu, 10 Dec 2026 00:31"
+    "title": "FOMC Watch – The dots move up - ABN AMRO",
+    "desc": "FOMC Watch – The dots move up ABN AMRO",
+    "src": "ABN AMRO",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFNCVGtlWm1Sc196dU9EcTdyOGN4MWJTNk85cjEybkwzaDZSQ1RTQWVueFo2SjdSdFkzYmM1bWp5OC04ejVnXzdZa2FRb2FzNTlEMHdVSzgzYVlGSlp5TFRIQUxEQ1JyZ1gwenJuNE5pc0w3NHloSGVxVGNUMzYyLWFR?oc=5",
+    "pub": "Thu, 10 Dec 2026 10:27"
    },
    {
     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
     "desc": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high Reuters",
     "src": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-    "pub": "Thu, 10 Dec 2026 05:19"
+    "pub": "Thu, 10 Dec 2026 10:43"
    },
    {
-    "title": "Fed Defies Trump With Rate Hike, Signals More Ahead - Bloomberg.com",
-    "desc": "Fed Defies Trump With Rate Hike, Signals More Ahead Bloomberg.com",
-    "src": "Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXE3V0ZTLXFQYWM2cHBxSTZSM29ycUdyY2ViSkkySUZ6a0k0RUNMa1l6Yl9Xc3psVFljdWw0eWhpTkxHVk0zaTNrZkV3Z3RXbk0yY0FXUmxfTW9GV29PZHBac0V3SVk4RUYycVNxakozVHBCNndkdEtxeERNdHFfc2lkOXFVenJMUWhBaUxPWFE0cW1mYW1JckQxOXJOdVItNWR0WUxqOA?oc=5",
-    "pub": "Thu, 10 Dec 2026 08:05"
+    "title": "One more Fed rate hike or three? Today’s inflation report could be the first test. - MarketWatch",
+    "desc": "One more Fed rate hike or three? Today’s inflation report could be the first test. MarketWatch",
+    "src": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbkY2OUpId194RmlENHJldHZHYi1fYWNaaXBSY1M3LVhmX28xdkdkTkdlY0FxbGJJYktSTFp3VmprenVtU3lhclkzV21BcVFVYVBzLXJzY0Fnckd1NWVTRkVjYVEwaWo1VUJqVmwtVm9rY2dvSVEtbVkyM2tYQjlza3RLS2ZJN3Q1dGFaRS1ublVvQVMxQXcyM0FXT2k4S0pfMmhVNm9LMHZ0VnRwM254LXdZRDR5NTFveU9ycm9IVQ?oc=5",
+    "pub": "Thu, 10 Dec 2026 12:27"
+   },
+   {
+    "title": "Fed rate hike exposes Trump's dimming influence over US central bank - Reuters",
+    "desc": "Fed rate hike exposes Trump's dimming influence over US central bank Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5",
+    "pub": "Thu, 10 Dec 2026 11:24"
    }
   ],
   "telegram": [
@@ -709,8 +709,8 @@
   ]
  },
  "usage": {
-  "in": 8206,
-  "out": 1541,
+  "in": 9597,
+  "out": 1511,
   "model": "gemini-3.5-flash-lite"
  }
 }

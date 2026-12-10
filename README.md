@@ -2,10 +2,12 @@
 
 ## 🟢 유지 — 매파적 FOMC 불확실성 완화와 반도체 반등을 반영해 비중을 유지합니다.
 
-**2026-12-10 20:14 KST** · 야간 · 레짐 🔴 위험회피  
-코스피 5,351 (+1.71%) · 코스닥 733.78 (+1.26%) · 원달러 1,322원 (+0.32%) · S&P500 7,258 (+0.01%) · 나스닥 24,063 (+0.16%) · VIX 21.45
+**2026-12-10 23:19 KST** · 야간 · 레짐 🔴 위험회피  
+코스피 5,351 (+1.71%) · 코스닥 733.78 (+1.26%) · 원달러 1,323원 (+0.44%) · S&P500 7,258 (+0.01%) · 나스닥 24,063 (+0.16%) · VIX 21.83
 
-> 🔎 **이벤트 심층 분석 (중간)** — [12월 FOMC 25bp 인상 및 매파적 점도표 발표에 따른 시장 영향](https://kayla713.github.io/Market-Brain/events/?id=2026-12-10-december-fomc-rate-hike) · 연준 25bp 금리 인상 및 매파적 점도표에도 최악은 면하며 국내 증시 반등 _(2026-12-10 20:15, 1차)_
+> ℹ️ 이번 시간 AI 해석 실패 → **2026-12-10 20:14 KST** 해석을 유지합니다. `Gemini 실패: RuntimeError gemini-3.5-flash-lite#1: 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand. Sp | gemini-3.5-flash-lite#2: 503 { "error": { "code": 503,`
+
+> 🔎 **이벤트 심층 분석 (중간)** — [12월 FOMC 25bp 인상 및 매파적 점도표 발표에 따른 시장 영향](https://kayla713.github.io/Market-Brain/events/?id=2026-12-10-december-fomc-rate-hike) · 연준 25bp 금리 인상 및 매파적 점도표에도 최악은 면하며 국내 증시 반등 _(2026-12-10 23:19, 2차)_
 
 > 🔎 **이벤트 심층 분석 (중간)** — [12월 FOMC: 매파적 점도표와 시장의 변동성 소화](https://kayla713.github.io/Market-Brain/events/?id=2026-12-10-december-fomc-hike) · 연준의 금리 인상과 내년 2회 추가 인상 시사로 시장 변동성 확대 및 경계감 지속 _(2026-12-10 15:04, 2차)_
 
@@ -230,12 +232,12 @@ _이전 = 2026-12-08 15:55 KST · 새틀라이트 종목 배분 기준 2026-12-0
 |---|---:|---:|---:|---:|
 | KOSPI | 5351.09 | +1.71% | -3.03% | +0.16% |
 | KOSDAQ | 733.78 | +1.26% | -2.96% | +5.35% |
-| USD/KRW | 1321.53 | +0.32% | -0.31% | -1.1% |
+| USD/KRW | 1323.12 | +0.44% | -0.19% | -0.98% |
 | S&P 500 | 7258.07 | +0.01% | -1.93% | -3.5% |
 | NASDAQ | 24063.38 | +0.16% | -2.53% | -4.0% |
-| VIX | 21.45 | +3.47% | +16.2% | +14.71% |
-| US 10Y | 4.94 | -1.34% | -2.74% | -0.92% |
-| WTI 유가 | 82.16 | +0.18% | -2.61% | -5.05% |
+| VIX | 21.83 | +5.31% | +18.26% | +16.74% |
+| US 10Y | 4.96 | +0.53% | -2.23% | -0.7% |
+| WTI 유가 | 82.8 | +0.96% | -1.85% | -4.31% |
 | 금 | 352.71 | +2.35% | +5.16% | -4.51% |
 | 미국 장기채 | 81.07 | +0.86% | +1.59% | +0.64% |
 | 미국 단기국채 | 100.49 | 0.0% | +0.07% | +0.28% |
@@ -253,8 +255,11 @@ _이전 = 2026-12-08 15:55 KST · 새틀라이트 종목 배분 기준 2026-12-0
 - S&P500 하락추세(20/60일선 아래)
 - NASDAQ 하락추세(20/60일선 아래)
 
-## 텔레그램 최근 메시지 (53건)
+## 텔레그램 최근 메시지 (54건)
 
+- **[미래에셋 채권 12-10 22:56]** <미국 CPI 코멘트 : 아직 둔화를 이야기하긴 이르지만 그래도 희망적인 이유> [↗](https://t.me/miraebond/3646)
+- **[미래에셋 투자전략 12-10 22:36]** <미국 11월 CPI 예상 부합> [↗](https://t.me/eqmirae/3361)
+- **[미래에셋 채권 12-10 22:31]** <미국 11월 CPI 예상 부합> [↗](https://t.me/miraebond/3644)
 - **[하나 매크로 12-10 17:52]** [자산배분의 창(窓)] 줄어든 프-독 스프레드, 그러나 낮은 수준에 머무는 유로화 [↗](https://t.me/HANA_Macro/2169)
 - **[글로벌마켓인사이트 12-10 17:45]** 한국&중국 마켓 클로징(12월 10일) [↗](https://t.me/globalmktinsight/8093)
 - **[유안타 투자전략 12-10 17:38]** [국내주식 마감시황] 많은 불확실성 해소된 하루 (12/10) [↗](https://t.me/yuantais/14138)
@@ -277,19 +282,13 @@ _이전 = 2026-12-08 15:55 KST · 새틀라이트 종목 배분 기준 2026-12-0
 - **[미래에셋 채권 12-10 08:50]** [미래에셋증권 채권/경제] 민지희, 정형기 pinned «[12월 FOMC] 워시 의장의 인플레 통제 자신감 미래에셋증권 민지희 - 연준은 만장일치 25bp 금리 인상(4.00~4 [↗](https://t.me/miraebond/3643)
 - **[미래에셋 채권 12-10 08:49]** <브라질 기준금리 13.75%에서 동결> [↗](https://t.me/miraebond/3642)
 - **[대신 전략 12-10 08:48]** 12월 FOMC: 매파적 금리인상. 점도표 2회 vs. 1회 전망 유지 [↗](https://t.me/daishinstrategy/6480)
-- **[하나 매크로 12-10 08:33]** 🍎🍎 이스라엘, 네타냐후 정권교체 카운트다운 시작 (D-Day) [↗](https://t.me/HANA_Macro/2168)
-- **[미래에셋 채권 12-10 08:24]** [12월 FOMC] 워시 의장의 인플레 통제 자신감 [↗](https://t.me/miraebond/3641)
-- **[글로벌마켓인사이트 12-10 08:12]** 글로벌 마켓 브리핑(12월 10일) [↗](https://t.me/globalmktinsight/8090)
 
-## 참고한 뉴스 (55건)
+## 참고한 뉴스 (52건)
 
 - [[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.7] 12월 FOMC, 금리인상 예상. 시장 관심은 점도표 등 향후 전망에 집중 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37773&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
-- [[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
 - [[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
 - [[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
 - [[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
@@ -297,25 +296,28 @@ _이전 = 2026-12-08 15:55 KST · 새틀라이트 종목 배분 기준 2026-12-0
 - [국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)](https://www.yna.co.kr/view/AKR20261210165651008) · 연합뉴스 경제
 - [빅스텝 피하고 엔비디아 악재 일단락…코스피 상승](https://www.hankyung.com/article/2026121027131) · 한국경제 증권
 - [주가 누르기 방지법 '진짜 수혜주'는 배당확대 기업](https://www.hankyung.com/article/2026121026461) · 한국경제 증권
-- [어도비, 매출 전망치 예상 하회·AI 경쟁 심화에 주가 급락](https://www.hankyung.com/article/202612102372i) · 한국경제 증권
+- [코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”](https://www.mk.co.kr/news/economy/12231428) · 매일경제 증권
 - [“오늘 증시 왜 괜찮죠?” 어리둥절…조용히 지나간 ‘네 마녀의 날’](https://www.mk.co.kr/news/stock/12231320) · 매일경제 증권
 - [IMM, 코오롱인더 반도체 소재 사업 품었다](https://www.mk.co.kr/news/stock/12231274) · 매일경제 증권
 - [네 마녀·지수 변경 … 충격 덜 받은 증시](https://www.mk.co.kr/news/stock/12231271) · 매일경제 증권
-- [“오늘은 5400선 넘나 했는데, 역시나”…외국인 매도에 밀린 코스피](https://www.mk.co.kr/news/stock/12231072) · 매일경제 증권
-- [[표] 외국환율고시표](https://www.mk.co.kr/news/economy/12231281) · 매일경제 경제
-- [Fed raises rates, sees more hikes coming; Warsh says inflation is too high](https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188) · Investing.com
-- [Nscale pauses key project; Nvidia flags "material" fines - what’s moving markets](https://www.investing.com/news/economy-news/nvidia-flags-material-fines-warsh-comments-cpi-ahead--whats-moving-markets-5078473) · Investing.com
-- [Morgan Stanley, Barclays see more Fed rate hikes in 2027 after hawkish policy meeting](https://www.investing.com/news/economy-news/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-5078169) · Investing.com
-- [RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says](https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735) · Investing.com
-- [GlaxoSmithKline stock rating upgraded by HSBC on portfolio value, HIV treatment potential](https://www.investing.com/news/analyst-ratings/glaxosmithkline-stock-rating-upgraded-by-hsbc-on-portfolio-value-hiv-treatment-potential-93CH-5078733) · Investing.com
-- [Citi raises Airbus stock price target on euro decline and production outlook](https://www.investing.com/news/stock-market-news/citi-raises-airbus-stock-price-target-on-euro-decline-and-production-outlook-93CH-5078732) · Investing.com
-- [Pfizer stock rating upgraded by HSBC on oncology pipeline potential](https://www.investing.com/news/analyst-ratings/pfizer-stock-rating-upgraded-by-hsbc-on-oncology-pipeline-potential-93CH-5078731) · Investing.com
+- [US monthly consumer prices fall in November; inflation still too high](https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522) · Investing.com
+- [Wall St set to open lower after inflation data fuels rate-hike bets](https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748) · Investing.com
+- [Earnings call transcript: Birkenstock Q4 2026 beats forecasts but shares slide](https://www.investing.com/news/transcripts/earnings-call-transcript-birkenstock-q4-2026-beats-forecasts-but-shares-slide-93CH-5079651) · Investing.com
+- [Truist cuts Broadcom stock price target to $490 on power, dividend concerns](https://www.investing.com/news/analyst-ratings/truist-cuts-broadcom-stock-price-target-to-490-on-power-dividend-concerns-93CH-5079648) · Investing.com
+- [U.S. consumer prices dip in November, but annual rate still 3.7%](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) · CNBC Markets
 - [The closely watched CPI inflation report will be released Thursday. Here's what to expect](https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html) · CNBC Markets
 - [Here is what changed in the new Fed statement](https://www.cnbc.com/2026/12/09/fed-decision-redline.html) · CNBC Markets
 - [Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again](https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html) · CNBC Markets
+- [Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html) · CNBC Markets
+- [Fed survey: After a December hike, inflation worries point to another one by spring](https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html) · CNBC Markets
+- [Peterson: Why this could be the last boring Fed meeting](https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html) · CNBC Markets
+- [As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock](https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories) · MarketWatch
+- [‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?](https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories) · MarketWatch
+- [Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client](https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories) · MarketWatch
+- [Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.](https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories) · MarketWatch
 
 ---
-_텔레그램 상태: 글로벌마켓인사이트 5, 미래에셋 ETF(윤재홍) 5, 유진 전략(허재환) 5, 미래에셋 투자전략 3, 미래에셋 시황(서상영) 4, 미래에셋 채권 5, 미래에셋 반도체 0, 키움 전략(한지영) 1, 대신 전략 3, 하나 매크로 3, 하나 주식전략 0, 메리츠 투자전략 2, 한투 매크로 2, 신한 전략 5, KB 시황(하인환) 0, 한화 투자전략 5, 유안타 투자전략 3, 현대차 투자전략 2_
-_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 3건(본문 0), KCIF 분석보고서 3건(본문 0)_
-_이벤트 분석: 신규 (gemini-3.5-flash-lite)_
-_평일 08~17시(KST) 매시 자동 갱신 · 작성 gemini-3.5-flash-lite · AI 호출 (시간대 전환(야간), Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_텔레그램 상태: 글로벌마켓인사이트 5, 미래에셋 ETF(윤재홍) 5, 유진 전략(허재환) 5, 미래에셋 투자전략 4, 미래에셋 시황(서상영) 4, 미래에셋 채권 5, 미래에셋 반도체 0, 키움 전략(한지영) 1, 대신 전략 3, 하나 매크로 3, 하나 주식전략 0, 메리츠 투자전략 2, 한투 매크로 2, 신한 전략 5, KB 시황(하인환) 0, 한화 투자전략 5, 유안타 투자전략 3, 현대차 투자전략 2_
+_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 실패 URLError, KCIF 분석보고서 3건(본문 0)_
+_이벤트 분석: 갱신 (gemini-3.5-flash-lite)_
+_평일 08~17시(KST) 매시 자동 갱신 · 작성 gemini-3.5-flash-lite · AI AI 실패 → 2026-12-10 20:14 KST 해석 유지 · 투자 권유가 아닌 참고 정보입니다._

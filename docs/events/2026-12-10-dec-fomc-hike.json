@@ -1,0 +1,591 @@
+{
+ "id": "2026-12-10-dec-fomc-hike",
+ "slug": "dec-fomc-hike",
+ "name": "12월 FOMC 금리 25bp 인상 및 매파적 점도표",
+ "created_at": "2026-12-10T14:04+09:00",
+ "updated_at": "2026-12-10T14:04+09:00",
+ "as_of": "2026-12-10 14:03 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI +2.38%"
+ ],
+ "key_figures": [
+  "코스피 5,386 (+2.38%)",
+  "코스닥 735.25 (+1.47%)",
+  "원달러 1,320원 (+0.23%)",
+  "S&P500 7,258 (+0.01%)",
+  "나스닥 24,063 (+0.16%)",
+  "VIX 20.73",
+  "미10년물 4.94%",
+  "WTI 82.01$ (-0.34%)",
+  "금ETF 352.71 (+2.35%)",
+  "KODEX반도체 91,935 (+2.3%)",
+  "KODEX2차전지 13,325 (+1.99%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.53
+    },
+    {
+     "t": "09:30",
+     "p": -0.57
+    },
+    {
+     "t": "09:45",
+     "p": -0.98
+    },
+    {
+     "t": "10:00",
+     "p": -1.47
+    },
+    {
+     "t": "10:15",
+     "p": -1.12
+    },
+    {
+     "t": "10:30",
+     "p": -1.68
+    },
+    {
+     "t": "10:45",
+     "p": -1.46
+    },
+    {
+     "t": "11:00",
+     "p": -1.15
+    },
+    {
+     "t": "11:15",
+     "p": -1.02
+    },
+    {
+     "t": "11:30",
+     "p": -0.86
+    },
+    {
+     "t": "11:45",
+     "p": -0.79
+    },
+    {
+     "t": "12:00",
+     "p": -0.86
+    },
+    {
+     "t": "12:15",
+     "p": -0.68
+    },
+    {
+     "t": "12:30",
+     "p": -0.56
+    },
+    {
+     "t": "12:45",
+     "p": -0.61
+    },
+    {
+     "t": "13:00",
+     "p": -0.83
+    },
+    {
+     "t": "13:15",
+     "p": -0.67
+    },
+    {
+     "t": "13:30",
+     "p": -0.51
+    }
+   ],
+   "low": {
+    "t": "10:30",
+    "p": -1.68
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "13:30",
+    "p": -0.51
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.81
+    },
+    {
+     "t": "09:30",
+     "p": -1.49
+    },
+    {
+     "t": "09:45",
+     "p": -1.9
+    },
+    {
+     "t": "10:00",
+     "p": -1.95
+    },
+    {
+     "t": "10:15",
+     "p": -1.71
+    },
+    {
+     "t": "10:30",
+     "p": -2.75
+    },
+    {
+     "t": "10:45",
+     "p": -2.53
+    },
+    {
+     "t": "11:00",
+     "p": -2.21
+    },
+    {
+     "t": "11:15",
+     "p": -2.12
+    },
+    {
+     "t": "11:30",
+     "p": -2.08
+    },
+    {
+     "t": "11:45",
+     "p": -1.94
+    },
+    {
+     "t": "12:00",
+     "p": -1.9
+    },
+    {
+     "t": "12:15",
+     "p": -1.65
+    },
+    {
+     "t": "12:30",
+     "p": -1.53
+    },
+    {
+     "t": "12:45",
+     "p": -1.36
+    },
+    {
+     "t": "13:00",
+     "p": -1.37
+    },
+    {
+     "t": "13:15",
+     "p": -1.15
+    },
+    {
+     "t": "13:30",
+     "p": -1.41
+    }
+   ],
+   "low": {
+    "t": "10:30",
+    "p": -2.75
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "13:30",
+    "p": -1.41
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "18:15",
+     "p": 0.0
+    },
+    {
+     "t": "19:15",
+     "p": 0.01
+    },
+    {
+     "t": "20:15",
+     "p": 0.27
+    },
+    {
+     "t": "21:15",
+     "p": 0.07
+    },
+    {
+     "t": "22:15",
+     "p": 0.6
+    },
+    {
+     "t": "23:15",
+     "p": 0.62
+    },
+    {
+     "t": "00:15",
+     "p": 1.48
+    },
+    {
+     "t": "01:15",
+     "p": 1.53
+    },
+    {
+     "t": "02:15",
+     "p": 1.26
+    },
+    {
+     "t": "03:15",
+     "p": 1.34
+    },
+    {
+     "t": "04:15",
+     "p": 0.46
+    },
+    {
+     "t": "05:15",
+     "p": 0.14
+    },
+    {
+     "t": "06:15",
+     "p": 1.57
+    },
+    {
+     "t": "08:15",
+     "p": 1.93
+    },
+    {
+     "t": "09:15",
+     "p": 1.99
+    },
+    {
+     "t": "10:15",
+     "p": 0.81
+    },
+    {
+     "t": "11:15",
+     "p": 0.27
+    },
+    {
+     "t": "13:45",
+     "p": 0.91
+    }
+   ],
+   "low": {
+    "t": "19:00",
+    "p": -0.02
+   },
+   "high": {
+    "t": "08:30",
+    "p": 2.25
+   },
+   "last": {
+    "t": "13:45",
+    "p": 0.91
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "18:15",
+     "p": 0.0
+    },
+    {
+     "t": "19:15",
+     "p": 0.01
+    },
+    {
+     "t": "20:15",
+     "p": 0.18
+    },
+    {
+     "t": "21:15",
+     "p": 0.04
+    },
+    {
+     "t": "22:15",
+     "p": 0.38
+    },
+    {
+     "t": "23:15",
+     "p": 0.33
+    },
+    {
+     "t": "00:15",
+     "p": 0.69
+    },
+    {
+     "t": "01:15",
+     "p": 0.63
+    },
+    {
+     "t": "02:15",
+     "p": 0.46
+    },
+    {
+     "t": "03:15",
+     "p": 0.45
+    },
+    {
+     "t": "04:15",
+     "p": -0.35
+    },
+    {
+     "t": "05:15",
+     "p": -0.51
+    },
+    {
+     "t": "06:15",
+     "p": 0.62
+    },
+    {
+     "t": "08:15",
+     "p": 0.9
+    },
+    {
+     "t": "09:15",
+     "p": 0.92
+    },
+    {
+     "t": "10:15",
+     "p": 0.16
+    },
+    {
+     "t": "11:15",
+     "p": -0.14
+    },
+    {
+     "t": "13:45",
+     "p": 0.08
+    }
+   ],
+   "low": {
+    "t": "05:15",
+    "p": -0.51
+   },
+   "high": {
+    "t": "08:30",
+    "p": 1.14
+   },
+   "last": {
+    "t": "13:45",
+    "p": 0.08
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 중소형": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 18,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "12월 FOMC: 25bp 인상과 매파적 점도표, 시장은 '안도'로 화답",
+  "one_liner": "연준의 25bp 금리 인상과 내년 2회 추가 인상 시사에도 시장은 불확실성 해소로 해석하며 상승.",
+  "severity": "중간",
+  "what_happened": [
+   "12/09 14:00(현지시간) 미 연준, 만장일치로 기준금리 25bp 인상(4.00~4.25%) 결정",
+   "경제전망 요약(SEP) 발표: 2027년 말 금리 중간값 4.6%로 상향, 내년 2회 추가 인상 시사",
+   "케빈 워시 연준 의장 기자회견: 금융 여건 긴축과 물가 안정에 대한 자신감 피력",
+   "12/10 09:00(KST) 코스피는 FOMC 결과 소화 및 반도체주 강세에 힘입어 전일 대비 상승 출발",
+   "12/10 10:30(KST) 장중 매물 출회로 코스피 -1.68%, 코스닥 -2.75%까지 낙폭 확대 후 반등"
+  ],
+  "why_it_matters": "이번 FOMC는 연준의 물가 통제 의지를 재확인하며 금리 경로를 상향 조정했으나, 시장은 '빅스텝' 우려가 사라진 점에 주목했습니다. 연준의 매파적 점도표와 워시 의장의 자신감 있는 발언이 충돌하며 시장은 단기 변동성을 보였으나, 결과적으로 긴축의 끝이 가시권에 들어왔다는 안도감이 자산 가격을 지지하고 있습니다.",
+  "market_reaction": "코스피는 장중 변동성을 겪었으나 전일 대비 2.38% 상승한 5,386p를 기록 중입니다. 미국 국채 금리는 긴축 누적에 따른 경기 둔화 우려로 하락세를 보였으며, 마이크론 등 반도체주가 랠리를 주도했습니다. 원/달러 환율은 1,320원 수준에서 등락하며 FOMC 결과를 소화하고 있습니다.",
+  "broker_takes": [
+   "메리츠증권: 3월 마지막 인상 후 11월 인하 전환 전망, 인플레 압력 약화와 금융여건 긴축 반영",
+   "현대차증권: 점도표는 의욕적이나 1분기 1회 인상 후 동결 예상, 추가 긴축 필요성은 과대평가",
+   "대신증권: 매파적 결과이나 반도체 및 AI 주도주 비중 확대 전략 유지, 변동성은 매수 기회",
+   "유진투자증권: 점도표는 매파적이나 워시 의장의 기자회견은 비둘기적, 시장은 이를 안도감으로 해석"
+  ],
+  "scenarios": [
+   {
+    "name": "금리 인상 조기 종료",
+    "likelihood": "높음",
+    "trigger": "물가 둔화 및 고용 시장 냉각 데이터 확인 시",
+    "market": "성장주 중심의 강세 및 국채 금리 하락",
+    "portfolio": "반도체 및 기술주 비중 유지 및 확대"
+   },
+   {
+    "name": "고금리 장기화(Higher for Longer)",
+    "likelihood": "중간",
+    "trigger": "인플레이션 재반등 및 견조한 경제지표 지속",
+    "market": "시장 변동성 확대 및 가치주 선호",
+    "portfolio": "현금 비중 확대 및 단기채 위주 방어적 포트폴리오"
+   }
+  ],
+  "historical_analogs": [
+   "2022년 하반기 FOMC: 점도표 상향 시마다 시장이 일시적 충격 후 안도 랠리를 보였던 사례"
+  ],
+  "watch_next": [
+   "미국 소비자물가지수(CPI) 발표",
+   "엔비디아 및 브로드컴 분기 실적 가이던스",
+   "미 10년물 국채 금리 5% 돌파 여부",
+   "한국은행의 금리 결정 및 통화정책 방향"
+  ],
+  "portfolio_note": "현재 미국 대형주(22%)와 반도체(4%) 비중은 시장의 안도 랠리에 긍정적입니다. 다만, 매파적 점도표에 따른 변동성 확대 가능성이 있으므로 단기채(27%)와 현금(5%)을 활용해 리스크를 관리하며 주도주 조정 시 분할 매수 전략이 유효합니다.",
+  "bottom_line": "연준의 매파적 점도표에도 불구하고 시장은 불확실성 해소로 반응했습니다. 반도체 주도주 중심의 상승세가 이어질지 향후 물가 지표를 확인하며 대응해야 합니다.",
+  "key_sources": [],
+  "usage": {
+   "in": 7169,
+   "out": 1196,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주] - 머니투데이",
+    "desc": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주] 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
+    "pub": "Thu, 10 Dec 2026 02:16"
+   },
+   {
+    "title": "12월 FOMC 성명, 직전 회의와 달라진 점 - 연합인포맥스",
+    "desc": "12월 FOMC 성명, 직전 회의와 달라진 점 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wVU51SG5XN0FHU1ZzaUlfNzQ5dGQyX1NXZDNMMzJwOVpSMG53WjFBWTllOGhVY2tubEZVZDNINHRnSXJuLXhrMDFJZ0Q4emdPdlRfZjJKQmlzNngxc242blZBODRSLUxfTFNrYlBZbFY?oc=5",
+    "pub": "Wed, 09 Dec 2026 21:16"
+   },
+   {
+    "title": "연준 3개월만에 또 0.25%p 금리 인상 - VOA 한국어 홈페이지",
+    "desc": "연준 3개월만에 또 0.25%p 금리 인상 VOA 한국어 홈페이지",
+    "src": "VOA 한국어 홈페이지",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsdXI0akJOOV9nOWpmdnBoa0RvMEdtLWJ4azQtZzVFWjdIbEwtcVNSNGNZamp3SVZhMXpYeUUwU0Vwemw4TGxuYXNZNjlpWW1WSVpGV29td1FJY29vUUNQQ0Fn0gFkQVVfeXFMUF84SlFvN2Jid2JSOVdDTEpNN1Z6Q2lEeGF4VUY5SFVmM0hiVE9fXzlqZFpGTjRsR2F6TzY3ckxKNEJGb2dtVXpsLUdZamdKWVFObzFTanJiaU92ZlFTS3hrTTgwNA?oc=5",
+    "pub": "Wed, 09 Dec 2026 21:01"
+   },
+   {
+    "title": "[특징주] 美연준 금리인상에 부동산·리츠 약세…SK리츠 장중 3%↓ - 연합뉴스",
+    "desc": "[특징주] 美연준 금리인상에 부동산·리츠 약세…SK리츠 장중 3%↓ 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tX1NPM2Z5bHh4MXFkbjFuQ1hkYl9XelF3ZjFCdnhVcFc0UWlUNUNwU3dZS3NVMV9vMC0tRzd3Vk5zZXp6dDJjb0Y3dWhUeFVLeHRfdjk1eUZybUU?oc=5",
+    "pub": "Thu, 10 Dec 2026 01:33"
+   },
+   {
+    "title": "미 연준 금리 인상에도 코스피 3% 상승 출발‥삼성전자 4%↑·SK하이닉스 5%↑ - MBC 뉴스",
+    "desc": "미 연준 금리 인상에도 코스피 3% 상승 출발‥삼성전자 4%↑·SK하이닉스 5%↑ MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JWXd4MEJjWUVCRWdYYXVyaGdaMDdVUHZFRUFfU2RVTUpublJuYS0welhzUTMxQmRpazdMLXUxWkc4dkhVRWNtdmktXzFoUnIwanBid0VWU3FIdnNNX3JnMHVPa2xSX2NybzlVQlVUZDVYUTVJ0gF0QVVfeXFMUFAxeFdLRDNVcm5rMWJjSlI2NUdGZW9yNXZaQkZENVFOd1dRZFZmNjhJRm56c3lRQkZ5U004OGtENkZBQVlmOE81TWRyTlJVNUdQZU1tSXVMNnZBUmk0blB6R055N3hDZi1JUGZFRk5FZTRNRzg?oc=5",
+    "pub": "Thu, 10 Dec 2026 00:23"
+   },
+   {
+    "title": "연준 점도표는 얼마나 정확할까…\"역사는 반대 베팅 주문\" - KB Think",
+    "desc": "연준 점도표는 얼마나 정확할까…\"역사는 반대 베팅 주문\" KB Think",
+    "src": "KB Think",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SbG9iaUFabzliVFlXdG1OT1d5Ymlhd2dwSHJVRl9qTUlXRE83bFFFVnVBV0VqeW9HdDVrLXlhdWlrSVpvaFM5cFJfd25pYVBCMWdkR3NkbURNdERKWGViYUVWYkJlUFZ0S09WaVh0dXM1dw?oc=5",
+    "pub": "Thu, 10 Dec 2026 04:37"
+   },
+   {
+    "title": "美 금리인상 예상했던 수준대로 ... 마이크론發 반도체 랠리 - 매일경제",
+    "desc": "美 금리인상 예상했던 수준대로 ... 마이크론發 반도체 랠리 매일경제",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByQTByYmhOQlR0RlYxMkdOd3BUZTU4bEd5ZUdCeDlGdXNaNHJOencwZkU3ZDhyb2o3cjFMUXczVmxXNDZNX0FJOFV3aENTeXFVYkE?oc=5",
+    "pub": "Thu, 10 Dec 2026 03:30"
+   },
+   {
+    "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭 - 경향신문",
+    "desc": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭 경향신문",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
+    "pub": "Thu, 10 Dec 2026 03:42"
+   },
+   {
+    "title": "[뉴스줌인] 한미 금리차 다시 1.00%p…한은 금리 인상 압박·내수 위축 우려 커진다 - 전자신문",
+    "desc": "[뉴스줌인] 한미 금리차 다시 1.00%p…한은 금리 인상 압박·내수 위축 우려 커진다 전자신문",
+    "src": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VT1MycDNPM3h4SWpzMXVtRFZZNV9qRXFYcXFvbGd3cTkyTmVUY3BMaklGWXhNaFFUakRLWTNhRVZPQ2ZlbzY1SFM2Nng4dw?oc=5",
+    "pub": "Thu, 10 Dec 2026 02:11"
+   },
+   {
+    "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) - 연합인포맥스",
+    "desc": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
+    "pub": "Wed, 09 Dec 2026 21:21"
+   },
+   {
+    "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 - 연합뉴스",
+    "desc": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+    "pub": "Wed, 09 Dec 2026 23:09"
+   },
+   {
+    "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방 - 머니투데이",
+    "desc": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHJKWjV3NEhLaDBuS1EzVldfUjVOb0xTdDBFNl9GbmIwRlJlT241cXdRUDlKWjVuQWtjYkZLLXZYbm1iTEt0bVZtblBfT1A1RUhsSkpRWlJhQ2hhZmpCV3dCSDZhOUM10gFuQVVfeXFMUHVVZ0lzTVA4Qm9FZWw4Q1NoY2JxcHhLTVlTbkJmNFRZNlhUYzhZRXdIeWpvelJPWlpLZmVOVGs3bGpBR245Z1M1MXhjTDc3SE9vUzdtM0p4WEVqUnAtY2Y2N1BZb3NKM0xqQV9jNFE?oc=5",
+    "pub": "Thu, 10 Dec 2026 02:44"
+   },
+   {
+    "title": "이형일 \"금리 상승에 취약차주 부담 우려‥채무조정 확대할 것\" - MBC 뉴스",
+    "desc": "이형일 \"금리 상승에 취약차주 부담 우려‥채무조정 확대할 것\" MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nRmhLdDFHYjhXdmFkX09URkxSQWVVVVFyVzBUYzlPZUVsT1B1aktHX3dmUlF0cnZXS1ZNQ3JrM1BpM2NLVmdPaUZUM1VSMkxta3M1eTlua2Z3bU1ZeUMzNnVWS2k0c25jVE1BTDRFWVVaVHFB0gF0QVVfeXFMUDVGZXh4SlRNLUR1Q0N4WUJMdHYyZUpfdk9qVXV6UkdoMEc5QzJGTzZyVXlVWXA0c0NvSExVNFNwRi01NzJ6QTBxSGkzN2RJTHIwLUszRkZuSTRGWkpjb29MRDk4TW1BTUZVZ3lhTEI5eGdZdkE?oc=5",
+    "pub": "Thu, 10 Dec 2026 02:41"
+   },
+   {
+    "title": "12월 FOMC 성명 전문 번역 - 연합인포맥스",
+    "desc": "12월 FOMC 성명 전문 번역 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ub2tWYjYxNzF5cl9XcVVmX1JPRlptWUctbDhBcTRaT1k0QnpseTM5ekhjaWN1UUU3ZzhQb2FYMTFEX2VEdEh6NDktZUg3dXZTaEh5YzJLZGF1ZS1weXNYWFVHTjZmOXhWdEtGUkxxUU0?oc=5",
+    "pub": "Wed, 09 Dec 2026 21:28"
+   },
+   {
+    "title": "\"빅스텝 우려 사라졌다\"…美연준 금리인상에도 증권가 '안도' - 연합뉴스",
+    "desc": "\"빅스텝 우려 사라졌다\"…美연준 금리인상에도 증권가 '안도' 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jc2ZpWHpveEpjd19qM29rS1BmT0x4SS01Zy1pVEs2WTdXMzdiV2VNTXJYSFY4SHFjSVRvMDdiNmZNSWZxU2pFaUdnRDF5eFdGTXNYVVVxa0Q5ZzjSAWBBVV95cUxQRzBiclA4OWdSdk96a0kzNDAxUkZjc2RxZzg3VG1NZkdabGJyNnBqRmNxNElZZEYtV2RrNDBFTDl6OVg5WXpEbEdleEJHQXBneXhMdnNqOW8wOU9yNDc4VW8?oc=5",
+    "pub": "Wed, 09 Dec 2026 23:50"
+   }
+  ],
+  "en": [
+   {
+    "title": "(검색 실패 HTTPError)",
+    "desc": "",
+    "src": "",
+    "link": "",
+    "pub": ""
+   }
+  ],
+  "telegram": [
+   "[신한 전략 12-10 11:08] 마켓레이더(12월 10일, 오전)  \n『슈퍼위크 본격 개막, 안도하긴 이른 시장』\n시황 강진혁 ☎02-3772-2329\nKOSPI는 1.2% 상승한 5,323.3p. FOMC 소화+NVDA 10-Q 제출+AVGO 호실적 vs 美 CPI 대기 등\nKOSDAQ은 0.1% 상승한 725.6p. 대형주 전반 선방에도 일부 소부장 등 매물 출회되며 상승분 반납\nKOSPI는 1.2% 상승한 5,323.3p. FOMC 소화+NVDA 10-Q 제출+AVGO 호실적 vs 美 CPI 대기 등\n:FOMC는 대체로 금…",
+   "[메리츠 투자전략 12-10 09:22] 📮[메리츠증권 경제분석 이승훈]\n데이터 경제脈_2026.12.10(목)\n<12월 FOMC: 3월에 이번 사이클 마지막 인상>\n- 연준은 12월 FOMC에서 만장일치로 FFR을 25bp 인상(4.00~4.25%)\n- 수정 경제전망: 더딘 디스인플레이션에 대응 필요성 강조; 중위수는 2회 인상 예상\n- 당사는 3월 마지막 인상 예상. 내년 11월은 소비부진 근거로 인하 전환 전망\n- 근거: 1) 인플레 압력 약화, 2) 금융여건 긴축 선회, 3) 가계 기대인플레 안정\n(자료) https://tinyu…",
+   "[현대차 투자전략 12-10 09:07] [현대차증권 경제 최제민]\n[12월 FOMC] 조금은 의욕적인 점도표\n- 12월 FOMC, 만장일치 25bp 인상(4.00~4.25%). 물가안정 우선 기조 재확인\n- 27년 점도표 50bp 상향(4.1→4.6%). 18명 중 8명이 3회 인상을 전망하는 등 강한 긴축 성향 확인\n- 당사는 1분기 한 차례 인상 후 동결 전망 유지. 생산성 개선과, 제한적인 임금상승 압력,\n2분기 이후 물가 둔화에 따른 실질 긴축 효과를 감안하면 추가 긴축 필요성은 다소 과대평가\n- 하반기 금리 상승 압력 완화 전…",
+   "[미래에셋 채권 12-10 08:50] [미래에셋증권 채권/경제] 민지희, 정형기 pinned «[12월 FOMC] 워시 의장의 인플레 통제 자신감 미래에셋증권 민지희 - 연준은 만장일치 25bp 금리 인상(4.00~4.25%), 27년 2차례 추가 금리 인상 예상 - 시장은 연준 의장의 인플레 통제에 대한 자신감과 긴축 누적에 따른 경기 둔화 우려를 반영, 미 국채 금리 하락 - 최근 증시 조정 심화 등에 채권시장과 소비자 기대 인플레 하락. 원유 재고 증가는 유가 상승 제한 요인 - 워시 의장은 금융 환경의 긴축이 인플레 통제를 견…",
+   "[대신 전략 12-10 08:48] 12월 FOMC: 매파적 금리인상. 점도표 2회 vs. 1회 전망 유지\n[대신증권 이경민]\n#이경민 #미국연준\n금리 결정 전망\n12월 FOMC에서 25bp 금리 인상이 예상되며, 2027년까지 2회 추가 금리 인상 가능성이 시사됨.\n#주식 #반도체\n투자 전략 제시\n반도체 및 AI 밸류체인 주도주 비중 확대 전략을 유지하며, 변동성은 매수 기회로 활용.\n#시장 #전망\n향후 시장 전망\n1회 금리 인상 기본 시나리오 유지, 1분기부터 할인율 부담 완화 및 반도체 주도주 상승 기대.\n📎PDF | ➡️보고…",
+   "[미래에셋 채권 12-10 08:24] [12월 FOMC] 워시 의장의 인플레 통제 자신감\n미래에셋증권 민지희\n- 연준은 만장일치 25bp 금리 인상(4.00~4.25%), 27년 2차례 추가 금리 인상 예상\n- 시장은 연준 의장의 인플레 통제에 대한 자신감과 긴축 누적에 따른 경기 둔화 우려를 반영, 미 국채 금리 하락\n- 최근 증시 조정 심화 등에 채권시장과 소비자 기대 인플레 하락. 원유 재고 증가는 유가 상승 제한 요인\n- 워시 의장은 금융 환경의 긴축이 인플레 통제를 견인할 수 있다고 판단하는 등 물가 안정에 대한 자신감을 드…",
+   "[한화 투자전략 12-10 08:08] ★ 환율 아침 시황 (12/10)\n- 원/달러 환율 1,320.0원 +1.3원\n 달러인덱스 104.58pt -0.17pt\n- 원/달러 환율은 FOMC 회의를 살피는 가운데 상승 마감. 오전부터 환율은 상승세를 이어갔지만, 외국인이 장중 달러선물 순매도로 돌아서며 추가 상승은 제한. 캐나다중앙은행과 연준 FOMC는 모두 기준금리 25bp 인상. 환율도 연준의 매파적인 점도표로 상승 압력 더해졌지만, 워시 연준 의장의 물가와 금융여건 관련 발언 이후 달러인덱스는 하락 압력. 한편 엔화는 일본 관방장관…",
+   "[한화 투자전략 12-10 08:08] ★ 주식 아침 시황 (12/10)\n- 다우지수 50,735.17pt -0.01%\n  S&P500지수 7,258.07pt +0.01%\n  나스닥지수 24,063.38pt +0.16%\n- 뉴욕 증시는 FOMC 회의 영향과 변동성 확대에 혼조 마감. 연준이 기준금리를 25bp 인상하며 장중 지수 급락. 다만, 워시 의장의 발언에 공격적인 추가 긴축 우려가 완화되며 낙폭 축소. 마이크론(+11.1%)은 반도체지원법(CHIPS Act) 따른 자사주 매입 제한 만료에 주가 급등하며 반도체주 강세 주도. 반면…",
+   "[한화 투자전략 12-10 08:07] ★ 채권 아침 시황 (12/10)\n- 미 국채 2년물 4.790% -3.8bp\n  미 국채 10년물 4.951% -7.1bp\n- 미 국채 시장은 FOMC 회의 결과를 소화하며 강세 마감. FOMC, 기준금리 4.00~4.25%로 25bp 인상. 점도표에서도 내년 2회 추가 인상 시사. 발표 직후 금리 낙폭이 축소됐으나, 추가 긴축이 중장기 물가 압력을 낮출 것이라는 기대에 시장 매수세 유입. 10년물 금리 재차 5% 아래로 내려오며 플래트닝 장세",
+   "[메리츠 투자전략 12-10 08:06] 📮 [메리츠증권 채권전략 윤여삼]\nPolicy Watcher: 미국 FOMC (12월): 점도표를 믿으십니까? 4.5%까지 인상은 인정 2026.12.10(목)\n- 연방금리 4.25% 인상은 예상된 경로, 점도표 중위값 4.75%까지 상향은 매파적. 5.00% 인상까지 8표나 제시되었지만 우려했던 50bp 인상 주장도 없어\n- 그럼에도 점도표 제시 이후 연준의 실제 의사결정은 점도표와 달랐던 다수의 경험. 우리는 내년 1분기 4.50%까지 인상까지는 인정하나 그 이상은 쉽지 않다고 판단\n- 워시 …",
+   "[신한 전략 12-10 08:01] ★ Daily Market Digest - 2026년 12월 10일\n시황 강진혁 ☎02-3772-2329\n▶ Daily Review Summary\n- 미국 시장은 FOMC 결과 소화하는 가운데 반도체 반등에도 빅테크 부진 등에 혼조. S&P500 +0.01%, NASDAQ +0.2%, Dow -0.01%, SOX +3.3%\n- FOMC 만장일치 25bp 인상(4.00~4.25%)+내년 2회 인상 전망 9명 vs 3회 8명\n- Warsh, 물가 안정 필요성에도 취임 이후에 인플레 추가 악화되지 않았…",
+   "[유진 전략(허재환) 12-10 07:59] [Web발신]\n안녕하십니까 \n유진투자증권 허재환입니다 \n \n=FOMC= \n \n* 이번 FOMC회의에서 점도표는 다소 매파적이었으나, 워시 의장의 기자회견은 그렇지 않았습니다. 특징은 다음과 같습니다. \n \n* 1) 점도표에서 나타난 내년 기준금리 중간값은 2회 인상(4.5~4.75%)이었습니다. 그런데 3회 인상(4.75~5.0%)을 예상하는 연준의원들이 8명으로, 2회 인상 9명과 1명 차이에 불과했습니다. \n \n* 즉 현재 시장은 내년 1~2회 인상을 예상하고 있는데 반해, 연준 내에서는 2~…",
+   "[한투 매크로 12-10 07:47] [한투증권 문다운] 12월 FOMC: wall street vs main street\nFOMC는 기준금리를 4.00-4.25%로 25bp 만장일치 인상했습니다. 함께 발표된 경제전망에서는 성장률과 인플레이션 전망이 9월대비 높아지며 기준금리 경로도 동반 상향 조정되었습니다. 2027년말 기준금리 중간값은 4.6%로 앞으로 추가 2회의 인상 가능성을 시사합니다. \n기자회견에서 케빈 워시는 금융여건이 긴축되고 있고 높은 인플레이션을 경계하고 있으며 노동시장은 대체로 균형이고 실물경제는 견조하다고 평가…",
+   "[유안타 투자전략 12-10 07:44] 🧿유안타 [Economist 김호정(02-3770-3630)]\n[높아진 점도표, 달라지지 않은 대응 강도] 12월 FOMC 리뷰: 점도표 상향의 내용과 거시경제적 시사점\n■ 핵심 요약\n1. 12월 FOMC는 만장일치로 25bp 인상을 결정. ’27년 말 점도표 중간값은 4.125%에서 4.625%로 상향되며 내년 두 차례 추가 인상을 시사.\n2. 점도표 상향은 연준의 반응함수 변화보다 근원물가 전망과 장기 중립금리 상향에 기인. 당사는 최종금리 상단 전망을 기존 4.50%에서 4.75%로 상향.\n…",
+   "[키움 전략(한지영) 12-10 07:42] [12/10, 장 시작 전 생각: 나쁘지 않은 슈퍼위크, 키움 한지영]\n- 다우 -0.01%, S&P500 +0.01%, 나스닥 +0.16%\n- 마이크론 +11.1%, 엔비디아 +2.4%, 브로드컴 +1.4%(시간외 +2%대)\n- 미 10년물 금리 4.95%, 30년물 금리 5.33%, WTI 82.4달러\n1.\n미국 증시는 변동성이 높았지만, 내용은 나쁘지 않았습니다.\n장 중반까지는 마이크론(+11.1%)의 자사주 매입 기대, AI주 저가매수세 유입에도, 25bp 인상 및 점도표 상향 등 매파적이…"
+  ]
+ },
+ "usage": {
+  "in": 7169,
+  "out": 1196,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

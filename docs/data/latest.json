@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10 13:03 KST",
+ "as_of": "2026-12-10 14:03 KST",
  "regime": "risk_off",
  "score": -2,
  "reasons": [
@@ -40,31 +40,31 @@
   "장기채": 10,
   "현금": 5
  },
- "prev_as_of": "2026-12-10 12:04 KST",
+ "prev_as_of": "2026-12-10 13:03 KST",
  "headline_ind": {
   "KOSPI": {
-   "last": 5380.25,
-   "d1": 2.27,
-   "d5": -2.5,
-   "d20": 0.7,
-   "vs_ma20": 5.2,
-   "vs_ma60": -7.01
+   "last": 5386.0,
+   "d1": 2.38,
+   "d5": -2.4,
+   "d20": 0.81,
+   "vs_ma20": 5.31,
+   "vs_ma60": -6.92
   },
   "KOSDAQ": {
-   "last": 733.27,
-   "d1": 1.19,
-   "d5": -3.02,
-   "d20": 5.27,
-   "vs_ma20": 5.6,
-   "vs_ma60": -3.11
+   "last": 735.25,
+   "d1": 1.47,
+   "d5": -2.76,
+   "d20": 5.56,
+   "vs_ma20": 5.87,
+   "vs_ma60": -2.85
   },
   "USD/KRW": {
-   "last": 1318.82,
-   "d1": 0.12,
-   "d5": -0.51,
-   "d20": -1.31,
-   "vs_ma20": -0.86,
-   "vs_ma60": -1.57
+   "last": 1320.28,
+   "d1": 0.23,
+   "d5": -0.4,
+   "d20": -1.2,
+   "vs_ma20": -0.75,
+   "vs_ma60": -1.46
   },
   "S&P 500": {
    "last": 7258.07,
@@ -99,12 +99,12 @@
    "vs_ma60": -2.43
   },
   "WTI 유가": {
-   "last": 81.96,
-   "d1": -0.4,
-   "d5": -5.78,
-   "d20": -4.74,
-   "vs_ma20": -2.67,
-   "vs_ma60": -10.56
+   "last": 82.01,
+   "d1": -0.34,
+   "d5": -5.72,
+   "d20": -4.68,
+   "vs_ma20": -2.61,
+   "vs_ma60": -10.51
   },
   "금": {
    "last": 352.71,
@@ -139,36 +139,36 @@
    "vs_ma60": -16.26
   },
   "KODEX 200": {
-   "last": 84125.0,
-   "d1": 2.56,
-   "d5": -3.19,
-   "d20": -0.14,
-   "vs_ma20": 5.03,
-   "vs_ma60": -7.76
+   "last": 84190.0,
+   "d1": 2.64,
+   "d5": -3.12,
+   "d20": -0.06,
+   "vs_ma20": 5.1,
+   "vs_ma60": -7.69
   },
   "KODEX 코스닥150": {
-   "last": 11865.0,
-   "d1": 1.28,
-   "d5": -5.27,
-   "d20": 3.9,
-   "vs_ma20": 4.1,
-   "vs_ma60": -5.72
+   "last": 11895.0,
+   "d1": 1.54,
+   "d5": -5.03,
+   "d20": 4.16,
+   "vs_ma20": 4.35,
+   "vs_ma60": -5.49
   },
   "KODEX 반도체": {
-   "last": 91965.0,
-   "d1": 2.34,
-   "d5": -7.33,
-   "d20": -7.44,
-   "vs_ma20": 2.0,
-   "vs_ma60": -16.62
+   "last": 91935.0,
+   "d1": 2.3,
+   "d5": -7.36,
+   "d20": -7.47,
+   "vs_ma20": 1.96,
+   "vs_ma60": -16.65
   },
   "KODEX 2차전지": {
-   "last": 13330.0,
-   "d1": 2.03,
-   "d5": 3.57,
-   "d20": 3.65,
-   "vs_ma20": 8.72,
-   "vs_ma60": -1.98
+   "last": 13325.0,
+   "d1": 1.99,
+   "d5": 3.54,
+   "d20": 3.62,
+   "vs_ma20": 8.68,
+   "vs_ma60": -2.01
   },
   "美 Tech": {
    "last": 160.87,
@@ -217,46 +217,6 @@
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37773&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[26.12월] 글로벌 리스크 워치",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37775&mn=001004&pe=004008&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[26.12월] 글로벌 리스크 워치",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37775&mn=001004&pe=004008&skey=&sval=&pg=1&pp=10"
-  },
-  {
    "src": "한국경제 증권",
    "title": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회",
    "link": "https://www.hankyung.com/article/202612101387i"
@@ -302,11 +262,6 @@
    "link": "https://www.mk.co.kr/news/stock/12230721"
   },
   {
-   "src": "매일경제 증권",
-   "title": "초강력 매파 연준... 시장은 왜 겁먹지 않았나",
-   "link": "https://www.mk.co.kr/news/stock/12230672"
-  },
-  {
    "src": "매일경제 경제",
    "title": "대출금리 올라도 가계 빚 5.8조 불어…“고가주택·고액 주담대 문턱 높인다”",
    "link": "https://www.mk.co.kr/news/economy/12230871"
@@ -327,59 +282,39 @@
    "link": "https://www.mk.co.kr/news/economy/12230531"
   },
   {
-   "src": "매일경제 경제",
-   "title": "[속보] 연준, 금리인상 재개…내년에도 2번 더",
-   "link": "https://www.mk.co.kr/news/economy/12230463"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "[속보] 연준, 석달만에 다시 인상…고용보다 물가 우선",
-   "link": "https://www.mk.co.kr/news/economy/12230461"
+   "src": "Investing.com",
+   "title": "Why is Steel Authority of India stock sliding today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-steel-authority-of-india-stock-sliding-today-93CH-5078142"
   },
   {
    "src": "Investing.com",
-   "title": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
-   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099"
+   "title": "Why is Kolon TissueGene stock surging today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-kolon-tissuegene-stock-surging-today-93CH-5078141"
   },
   {
    "src": "Investing.com",
-   "title": "IES Holdings director buys $468,474 in common stock",
-   "link": "https://www.investing.com/news/insider-trading-news/ies-holdings-director-buys-468474-in-common-stock-93CH-5078097"
+   "title": "Veralto officer sells $765,589 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/veralto-officer-sells-765589-in-common-stock-93CH-5078138"
   },
   {
    "src": "Investing.com",
-   "title": "Hong Kong Monetary Authority raises base rate to 4.50% following U.S. Fed hike",
-   "link": "https://www.investing.com/news/economy-news/hong-kong-monetary-authority-raises-base-rate-to-450-following-us-fed-hike-5078089"
+   "title": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+   "link": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954"
   },
   {
    "src": "Investing.com",
-   "title": "Consensus Cloud Solutions officer sells $191,980 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/consensus-cloud-solutions-officer-sells-191980-in-stock-93CH-5078085"
+   "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+   "link": "https://www.investing.com/news/stock-market-news/sk-hynix-samsung-shares-jump-tracking-micron-rally-broadcom-earnings-5078128"
   },
   {
    "src": "Investing.com",
-   "title": "VeriSign evp sells $163,280 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/verisign-evp-sells-163280-in-company-stock-93CH-5078084"
+   "title": "LandBridge Holdings sells $120 million in LandBridge stock",
+   "link": "https://www.investing.com/news/insider-trading-news/landbridge-holdings-sells-120-million-in-landbridge-stock-93CH-5078115"
   },
   {
    "src": "Investing.com",
-   "title": "Kinder Morgan executive sells $897,440 in common stock",
-   "link": "https://www.investing.com/news/insider-trading-news/kinder-morgan-executive-sells-897440-in-common-stock-93CH-5078083"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Why is Suzhou Ribo Life Science stock surging today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-suzhou-ribo-life-science-stock-surging-today-93CH-5078077"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Bitcoin falls back below $50k as post-Fed rebound stalls",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-back-below-50k-as-postfed-rebound-stalls-5078075"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Golub Capital BDC director Anita J. Rival buys $243,760 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/golub-capital-bdc-director-anita-j-rival-buys-243760-in-stock-93CH-5078072"
+   "title": "LandBridge director David N. Capobianco sells $120M in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/landbridge-director-david-n-capobianco-sells-120m-in-stock-93CH-5078114"
   },
   {
    "src": "CNBC Markets",
@@ -453,33 +388,58 @@
   },
   {
    "src": "연합뉴스 경제",
-   "title": "경제계, 서비스발전기본법 제정 촉구…\"기업성장·삶의 질 개선\"",
-   "link": "https://www.yna.co.kr/view/AKR20261210079600003"
+   "title": "중기중앙회, 내년 중소기업공제기금 대출 8천100억원으로 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261210047900030"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "10월 건설수주, 민간 호조로 75%↑…체감경기 지수는 부진",
-   "link": "https://www.yna.co.kr/view/AKR20261210107200003"
+   "title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주째 하락",
+   "link": "https://www.yna.co.kr/view/AKR20261210100200003"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "부산 이전 해운사 친환경 선박 건조 지원…직원 정착금 지급",
-   "link": "https://www.yna.co.kr/view/AKR20261210048100051"
+   "title": "주택공급 통합지원센터 출범…인허가·자금조달 한곳서 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261210112400003"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "군 경력증명서도 11일부터 정부24서 발급…전군 8종 통합",
-   "link": "https://www.yna.co.kr/view/AKR20261210042800530"
+   "title": "김해 도시재생 거점공간, 수익 악화에 운영 중단 장기간 방치",
+   "link": "https://www.yna.co.kr/view/AKR20261210117800052"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "채용플랫폼, 재택알바·해외취업 허위광고 검증 의무화",
-   "link": "https://www.yna.co.kr/view/AKR20261210061500530"
+   "title": "[경제스냅] 우리금융, 비인기종목 스포츠 꿈나무와 진천선수촌 현장투어",
+   "link": "https://www.yna.co.kr/view/AKR20261210119400002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "세금 신고 스마트폰으로 더 쉽게…AI 탑재한 홈택스 앱 개통",
-   "link": "https://www.yna.co.kr/view/AKR20261210060900002"
+   "title": "KB금융 계열사 CEO 인사…손보 등 3곳 교체·4곳 연임 추천",
+   "link": "https://www.yna.co.kr/view/AKR20261210117200002"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "캠핑의자 펴고 자정부터 '오픈런'…젠틀몬스터 AI안경 매장 북적",
+   "link": "https://www.yna.co.kr/view/AKR20261210113600030"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "[게시판] iM금융지주, 일·가정 양립 '가족친화인증' 획득",
+   "link": "https://www.yna.co.kr/view/AKR20261210115800053"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "아세안 사무총장 \"한-아세안 FTA 개선협상 내년 마무리 기대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210103800371"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "붕괴 참사 1년 광주대표도서관, 철거 범위 정할 안전진단 착수",
+   "link": "https://www.yna.co.kr/view/AKR20261210100300054"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "15년째 제정 못 한 서비스산업기본법…\"법 기반 속히 마련하라\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210106900002"
   }
  ],
  "news_status": {
@@ -492,8 +452,8 @@
   "CNBC Markets": 12,
   "MarketWatch": 10,
   "국제금융속보": "4건(본문 0)",
-  "KCIF 이슈브리핑": "4건(본문 0)",
-  "KCIF 분석보고서": "4건(본문 0)"
+  "KCIF 이슈브리핑": "실패 URLError",
+  "KCIF 분석보고서": "실패 URLError"
  },
  "telegram": [
   {
@@ -887,27 +847,27 @@
     "ticker": "069500",
     "name": "KODEX 200",
     "note": "코스피200 대표 ETF",
-    "last": 84140.0,
-    "d1": 2.58,
-    "d20": -0.12,
+    "last": 84170.0,
+    "d1": 2.62,
+    "d20": -0.08,
     "kr": true
    },
    {
     "ticker": "102110",
     "name": "TIGER 200",
     "note": "동일 지수",
-    "last": 83860.0,
-    "d1": 2.54,
-    "d20": -0.1,
+    "last": 83920.0,
+    "d1": 2.62,
+    "d20": -0.02,
     "kr": true
    },
    {
     "ticker": "091160",
     "name": "KODEX 반도체",
     "note": "반도체만 따로 더 싣고 싶을 때",
-    "last": 91965.0,
-    "d1": 2.34,
-    "d20": -7.44,
+    "last": 91985.0,
+    "d1": 2.36,
+    "d20": -7.42,
     "kr": true
    },
    {
@@ -923,18 +883,18 @@
     "ticker": "000660",
     "name": "SK하이닉스",
     "note": "HBM 주도",
-    "last": 1284000.0,
-    "d1": 4.48,
-    "d20": 4.37,
+    "last": 1283000.0,
+    "d1": 4.39,
+    "d20": 4.29,
     "kr": true
    },
    {
     "ticker": "105560",
     "name": "KB금융",
     "note": "고배당·밸류업",
-    "last": 153500.0,
-    "d1": -0.39,
-    "d20": 1.12,
+    "last": 153000.0,
+    "d1": -0.71,
+    "d20": 0.79,
     "kr": true
    }
   ],
@@ -943,54 +903,54 @@
     "ticker": "229200",
     "name": "KODEX 코스닥150",
     "note": "ETF, 코스닥 대표",
-    "last": 11865.0,
-    "d1": 1.28,
-    "d20": 3.9,
+    "last": 11895.0,
+    "d1": 1.54,
+    "d20": 4.16,
     "kr": true
    },
    {
     "ticker": "196170",
     "name": "알테오젠",
     "note": "개별 · 바이오 플랫폼",
-    "last": 180600.0,
-    "d1": 0.33,
-    "d20": 1.8,
+    "last": 180400.0,
+    "d1": 0.22,
+    "d20": 1.69,
     "kr": true
    },
    {
     "ticker": "247540",
     "name": "에코프로비엠",
     "note": "개별 · 2차전지",
-    "last": 97700.0,
-    "d1": 0.31,
-    "d20": 8.68,
+    "last": 98200.0,
+    "d1": 0.82,
+    "d20": 9.23,
     "kr": true
    },
    {
     "ticker": "058470",
     "name": "리노공업",
     "note": "개별 · 반도체 소켓",
-    "last": 55000.0,
-    "d1": 5.16,
-    "d20": 4.76,
+    "last": 54900.0,
+    "d1": 4.97,
+    "d20": 4.57,
     "kr": true
    },
    {
     "ticker": "403870",
     "name": "HPSP",
     "note": "개별 · 반도체 장비",
-    "last": 41050.0,
-    "d1": 1.36,
-    "d20": 1.48,
+    "last": 41000.0,
+    "d1": 1.23,
+    "d20": 1.36,
     "kr": true
    },
    {
     "ticker": "035900",
     "name": "JYP Ent.",
     "note": "개별 · 엔터(한중 FTA 수혜)",
-    "last": 47200.0,
-    "d1": -0.21,
-    "d20": 4.66,
+    "last": 47550.0,
+    "d1": 0.53,
+    "d20": 5.43,
     "kr": true
    }
   ],
@@ -999,18 +959,18 @@
     "ticker": "360750",
     "name": "TIGER 미국S&P500",
     "note": "국내 상장 S&P500(연금·ISA 가능)",
-    "last": 23610.0,
-    "d1": 0.08,
-    "d20": -5.56,
+    "last": 23645.0,
+    "d1": 0.23,
+    "d20": -5.42,
     "kr": true
    },
    {
     "ticker": "133690",
     "name": "TIGER 미국나스닥100",
     "note": "국내 상장 나스닥100",
-    "last": 155180.0,
-    "d1": 0.69,
-    "d20": -6.13,
+    "last": 155715.0,
+    "d1": 1.04,
+    "d20": -5.81,
     "kr": true
    },
    {
@@ -1055,9 +1015,9 @@
     "ticker": "381180",
     "name": "TIGER 미국필라델피아반도체나스닥",
     "note": "ETF, 국내 상장",
-    "last": 31255.0,
-    "d1": 4.1,
-    "d20": -11.77,
+    "last": 31470.0,
+    "d1": 4.81,
+    "d20": -11.16,
     "kr": true
    },
    {
@@ -1192,9 +1152,9 @@
     "ticker": "485540",
     "name": "KODEX 미국AI테크TOP10",
     "note": "ETF, 국내 상장",
-    "last": 12120.0,
-    "d1": 0.29,
-    "d20": -10.32,
+    "last": 12170.0,
+    "d1": 0.7,
+    "d20": -9.95,
     "kr": true
    },
    {
@@ -1273,9 +1233,9 @@
     "ticker": "018260",
     "name": "삼성SDS",
     "note": "개별 · 국내 AX",
-    "last": 289500.0,
-    "d1": 4.14,
-    "d20": 25.6,
+    "last": 288000.0,
+    "d1": 3.6,
+    "d20": 24.95,
     "kr": true
    }
   ],
@@ -1311,9 +1271,9 @@
     "ticker": "329750",
     "name": "TIGER 미국달러단기채권액티브",
     "note": "국내 상장(원화로 달러채)",
-    "last": 12355.0,
-    "d1": -0.12,
-    "d20": -0.7,
+    "last": 12360.0,
+    "d1": -0.08,
+    "d20": -0.66,
     "kr": true
    }
   ],
@@ -1322,7 +1282,7 @@
     "ticker": "459580",
     "name": "KODEX CD금리액티브",
     "note": "CD금리 추종, 파킹용",
-    "last": 1074290.0,
+    "last": 1074285.0,
     "d1": 0.03,
     "d20": 0.26,
     "kr": true
@@ -1340,9 +1300,9 @@
     "ticker": "153130",
     "name": "KODEX 단기채권",
     "note": "국내 단기채",
-    "last": 113452.0,
+    "last": 113445.0,
     "d1": 0.02,
-    "d20": 0.23,
+    "d20": 0.22,
     "kr": true
    }
   ],
@@ -1360,18 +1320,18 @@
     "ticker": "148070",
     "name": "KOSEF 국고채10년",
     "note": "국내 장기채",
-    "last": 110335.0,
-    "d1": 0.03,
-    "d20": 1.43,
+    "last": 110300.0,
+    "d1": 0.0,
+    "d20": 1.4,
     "kr": true
    },
    {
     "ticker": "453850",
     "name": "ACE 미국30년국채액티브(H)",
     "note": "환헤지 미국 장기채",
-    "last": 7090.0,
-    "d1": 0.57,
-    "d20": 0.49,
+    "last": 7080.0,
+    "d1": 0.43,
+    "d20": 0.35,
     "kr": true
    }
   ],
@@ -1419,54 +1379,6 @@
    "src": "국제금융속보",
    "title": "[12.7] 12월 FOMC, 금리인상 예상. 시장 관심은 점도표 등 향후 전망에 집중 등",
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37773&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[26.12월] 글로벌 리스크 워치",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37775&mn=001004&pe=004008&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[26.12월] 글로벌 리스크 워치",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37775&mn=001004&pe=004008&skey=&sval=&pg=1&pp=10",
    "body": ""
   }
  ],
@@ -1528,89 +1440,89 @@
   "국내 중소형"
  ],
  "satellite_as_of": "2026-12-08 16:43 KST",
- "headline_title": "FOMC 매파적 점도표에도 반도체 반등으로 안도 랠리",
- "summary": "연준은 12월 FOMC에서 만장일치로 0.25%p 금리를 인상하고 내년 2회 추가 인상을 시사하는 매파적 점도표를 제시했습니다. 국제금융센터에 따르면 시장은 이를 긴축의 장기화로 해석했으나, 워시 의장이 금융 여건 긴축을 통한 물가 통제 자신감을 피력하며 시장의 공포를 완화했습니다. 증권사 채널에 따르면 브로드컴의 호실적과 마이크론의 자사주 매입 기대가 반도체 섹터의 반등을 주도했습니다. 다만, 여전히 높은 금리 수준과 내년 추가 인상 경로가 남아있어 투자자들은 12일 발표될 CPI 결과에 주목하고 있습니다.",
+ "headline_title": "FOMC 매파적 점도표에도 반도체 훈풍에 힘입어 5300선 회복",
+ "summary": "FOMC가 만장일치로 25bp 금리 인상을 단행하고 내년 2회 추가 인상을 시사하며 매파적 기조를 보였으나, 시장은 워시 의장의 물가 통제 자신감과 반도체 업황 개선 기대감으로 안도하는 모습입니다. 증권사 채널에 따르면 마이크론의 자사주 매입 기대와 브로드컴의 호실적이 반도체 섹터의 저가 매수세를 자극했습니다. 다만, 여전히 높은 금리 수준과 내일 발표될 CPI 대기 심리가 시장의 추가 상승을 제한하고 있습니다. 전문가들은 AI 인프라 투자 둔화 우려와 닷컴 시대의 조정을 복기하며, 실적 기반의 선별적 대응을 권고하고 있습니다.",
  "issues": [
   {
-   "title": "FOMC 매파적 점도표",
-   "detail": "기준금리 4.00~4.25%로 0.25%p 인상, 내년 2회 추가 인상 시사(중간값 4.6%)",
-   "impact": "혼재"
+   "title": "12월 FOMC 매파적 결과",
+   "detail": "기준금리 4.00~4.25%로 25bp 인상, 내년 2회 추가 인상 시사(점도표 중간값 4.6%)",
+   "impact": "부정"
   },
   {
-   "title": "반도체 섹터 반등",
-   "detail": "마이크론(+11.1%) 및 브로드컴 호실적에 필라델피아 반도체 지수 3.29% 급등",
+   "title": "반도체 업황 반등",
+   "detail": "마이크론(+11.1%) 자사주 매입 기대 및 브로드컴 호실적 발표",
    "impact": "긍정"
   },
   {
-   "title": "국내 지수 정기변경",
-   "detail": "코스피 200, 코스닥 150 등 주요 지수 정기변경 실행일로 장마감 전 변동성 주의",
-   "impact": "혼재"
+   "title": "AI 보안 테마 부상",
+   "detail": "오픈AI·앤트로픽의 암호 해독 발견 등 AI 보안 중요성 증대",
+   "impact": "긍정"
   }
  ],
  "rationale": {
-  "국내 대형": "정보 우위 및 원화 강세 완충을 위한 핵심 최소선 10% 유지.",
-  "국내 중소형": "대형주 중심의 수급 장세로 중소형 비중은 0% 유지.",
-  "미국 대형": "포트폴리오의 핵심 축으로 22% 비중 유지.",
-  "미국 반도체": "반도체 훈풍이 불고 있으나 변동성 관리를 위해 4% 유지.",
-  "AI 응용·보안": "AI 인프라 다음 테마로 4% 비중 유지.",
-  "미국 단기국채": "원화 약세 국면의 완충 역할로 27% 유지.",
-  "국내 단기채·CD": "원화 대기자금으로 18% 유지.",
-  "장기채": "금리 하락 기대가 뚜렷하지 않아 10% 유지.",
-  "현금": "최소 유동성 확보를 위해 5% 유지."
+  "국내 대형": "반도체 훈풍에 따른 지수 방어력 확인으로 기존 비중 유지.",
+  "국내 중소형": "대형주 중심의 수급 장세로 비중 0% 유지.",
+  "미국 대형": "핵심 코어 자산으로 시장 변동성 대응을 위해 유지.",
+  "미국 반도체": "마이크론 등 반도체 랠리 확인, 전술적 비중 유지.",
+  "AI 응용·보안": "사이버보안 등 AI 테마의 구조적 성장성 고려 유지.",
+  "미국 단기국채": "고금리 환경 하의 달러 자산 완충 역할 수행.",
+  "국내 단기채·CD": "원화 대기자금으로서의 유동성 확보 목적.",
+  "장기채": "금리 인상 사이클 지속에 따른 전술적 비중 유지.",
+  "현금": "최소 유동성 확보를 위한 기본 비중 유지."
  },
  "watch": [
-  "12월 12일 발표될 미국 CPI 결과",
-  "코스피 5,300선 지지력 및 외국인 수급",
-  "장마감 전 지수 정기변경에 따른 변동성"
+  "12월 11일 미국 CPI 발표",
+  "반도체 섹터 외국인 수급 지속성",
+  "연준 위원들의 추가 발언 및 금융여건 변화"
  ],
  "telegram_takeaways": [
   "AI 보안이 초미의 관심사로 부상하며 사이버보안 ETF 주목",
   "국민성장펀드 지원 대상에 AI 보안 및 인프라 포함",
-  "반도체 기판주 및 AI 전력 인프라 관련주 강세"
+  "마이크론 자사주 매입 기대가 반도체 랠리 주도"
  ],
  "action": "FOMC 불확실성 해소와 반도체 훈풍에 비중 유지하며 대응하십시오.",
  "action_type": "유지",
- "overnight_us": "미국 증시는 FOMC의 0.25%p 금리 인상과 내년 2회 추가 인상 예고에도 불구하고, 워시 의장의 물가 안정 자신감 발언에 힘입어 S&P500(+0.01%)과 나스닥(+0.16%)이 혼조세 속 강보합을 기록했습니다. 특히 마이크론(+11.1%) 등 반도체주가 강세를 보이며 필라델피아 반도체 지수는 3.29% 상승했습니다.",
- "korea": "코스피는 미 반도체 훈풍과 FOMC 불확실성 해소에 힘입어 5,380(+2.27%)으로 상승 출발했으나 장중 상승폭이 다소 축소되는 모습입니다. 외국인 수급이 반도체 대형주를 중심으로 유입되고 있으나, 개인 매도세가 상단을 제한하며 5,300선 부근에서 등락 중입니다.",
+ "overnight_us": "미국 증시는 FOMC의 25bp 금리 인상과 내년 2회 추가 인상 예고라는 매파적 결과에도 불구하고, 워시 의장의 금융여건 긴축 발언과 마이크론(+11.1%) 등 반도체주 강세에 힘입어 혼조세로 마감했습니다. S&P500은 7,258.07(+0.01%), 나스닥은 24,063.38(+0.16%)을 기록했습니다.",
+ "korea": "국내 증시는 미 반도체 훈풍과 FOMC 불확실성 해소로 코스피 5,386(+2.38%), 코스닥 735.25(+1.47%)로 상승 출발했습니다. 다만 장중 개인 매도세가 출회되며 상승폭은 다소 축소되는 흐름입니다.",
  "broker_view": {
-  "bullish": 3,
-  "neutral": 2,
+  "bullish": 2,
+  "neutral": 3,
   "bearish": 0,
-  "consensus": "FOMC 불확실성 해소로 단기 안도 랠리가 가능하나, 내년 추가 인상 경로를 고려해 보수적 접근 필요.",
-  "divergence": "내년 금리 인상 횟수에 대해 연준의 매파적 의지와 시장의 경기 둔화 우려 사이의 시각차 존재.",
+  "consensus": "FOMC 매파적 점도표는 충격적이나, 워시 의장의 발언이 시장의 긴축 공포를 완화하며 반도체 주도주 중심의 반등을 이끌고 있음.",
+  "divergence": "내년 추가 금리 인상 횟수에 대해 2회(중간값)와 3회(일부 위원) 사이의 해석 차이가 존재하며, 향후 금융여건 변화가 통화정책의 핵심 변수가 될 전망.",
   "by_channel": [
    {
-    "channel": "대신증권",
+    "channel": "대신 전략",
     "stance": "강세",
-    "point": "반도체 및 AI 밸류체인 주도주 비중 확대 전략 유지"
+    "point": "반도체 및 AI 밸류체인 주도주 비중 확대 유지"
    },
    {
-    "channel": "메리츠증권",
+    "channel": "유안타 투자전략",
     "stance": "중립",
-    "point": "3월 마지막 인상 예상, 내년 11월 인하 전환 전망"
+    "point": "매파적 연준과 버티는 위험선호의 긴장은 CPI가 가를 것"
    },
    {
-    "channel": "유안타증권",
-    "stance": "강세",
-    "point": "매파 연준에도 위험선호 심리 유지, 오늘 밤 CPI가 분기점"
-   },
-   {
-    "channel": "현대차증권",
+    "channel": "메리츠 투자전략",
     "stance": "중립",
-    "point": "추가 긴축 필요성은 다소 과대평가, 하반기 금리 상승 압력 완화 기대"
+    "point": "3월 마지막 인상 예상, 11월 인하 전환 전망"
    },
    {
-    "channel": "미래에셋증권",
+    "channel": "한화 투자전략",
     "stance": "강세",
-    "point": "AI 보안 및 인프라 투자 확대 모멘텀 유효"
+    "point": "추가 긴축 우려 완화로 반도체주 강세 지속"
+   },
+   {
+    "channel": "신한 전략",
+    "stance": "중립",
+    "point": "FOMC 소화했으나 CPI 대기 등 안도하긴 이른 시장"
    }
   ]
  },
  "weight_changes": [],
  "event": {
-  "is_major": false,
-  "name": "12월 FOMC 금리 인상 및 점도표 발표",
-  "slug": "december-fomc-hike",
+  "is_major": true,
+  "name": "12월 FOMC 금리 25bp 인상 및 매파적 점도표",
+  "slug": "dec-fomc-hike",
   "keywords_ko": [
    "FOMC",
    "금리인상",
@@ -1666,25 +1578,25 @@
    "why": "국내 AX 성장 모멘텀 유효."
   }
  ],
- "allocation_note": "FOMC 불확실성 해소에 따른 시장 안도감을 반영하여 기존 코어 60·새틀 40 구조를 유지합니다. 반도체 섹터의 기술적 반등을 확인했으나 CPI 발표 전까지는 변동성 관리에 집중합니다.",
+ "allocation_note": "FOMC 매파적 결과에도 반도체 훈풍이 시장을 지지하고 있어 코어 60·새틀 40의 안정적 구조를 유지합니다. 반도체 섹터의 변동성이 크지만, 실적 기반의 개별 종목과 ETF를 혼합하여 하락 리스크를 관리합니다.",
  "usage": {
-  "in": 16304,
-  "out": 1691,
+  "in": 15733,
+  "out": 1684,
   "model": "gemini-3.1-flash-lite"
  },
- "llm_reason": "호출 (새 뉴스 13건, Gemini gemini-3.1-flash-lite)",
+ "llm_reason": "호출 (새 뉴스 18건, Gemini gemini-3.1-flash-lite)",
  "key_figures": [
-  "코스피 5,380 (+2.27%)",
-  "코스닥 733.27 (+1.19%)",
-  "원달러 1,319원 (+0.12%)",
+  "코스피 5,386 (+2.38%)",
+  "코스닥 735.25 (+1.47%)",
+  "원달러 1,320원 (+0.23%)",
   "S&P500 7,258 (+0.01%)",
   "나스닥 24,063 (+0.16%)",
   "VIX 20.73",
   "미10년물 4.94%",
-  "WTI 81.96$ (-0.4%)",
+  "WTI 82.01$ (-0.34%)",
   "금ETF 352.71 (+2.35%)",
-  "KODEX반도체 91,965 (+2.34%)",
-  "KODEX2차전지 13,330 (+2.03%)"
+  "KODEX반도체 91,935 (+2.3%)",
+  "KODEX2차전지 13,325 (+1.99%)"
  ],
  "asset_desc": {
   "국내 대형": "코스피200(반도체 포함). 정보 우위·비과세·원화 강세 완충용 최소선",
@@ -1927,8 +1839,20 @@
    }
   ]
  },
- "event_status": "3시간 내 갱신됨",
+ "event_status": "신규 (gemini-3.1-flash-lite)",
+ "event_id": "2026-12-10-dec-fomc-hike",
  "recent_events": [
+  {
+   "id": "2026-12-10-dec-fomc-hike",
+   "slug": "dec-fomc-hike",
+   "name": "12월 FOMC 금리 25bp 인상 및 매파적 점도표",
+   "title": "12월 FOMC: 25bp 인상과 매파적 점도표, 시장은 '안도'로 화답",
+   "one_liner": "연준의 25bp 금리 인상과 내년 2회 추가 인상 시사에도 시장은 불확실성 해소로 해석하며 상승.",
+   "severity": "중간",
+   "created_at": "2026-12-10T14:04+09:00",
+   "updated_at": "2026-12-10T14:04+09:00",
+   "versions": 1
+  },
   {
    "id": "2026-12-10-december-fomc-hike",
    "slug": "december-fomc-hike",

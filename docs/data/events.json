@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-11-nscale-datacenter-halt",
+  "slug": "nscale-datacenter-halt",
+  "name": "엔스케일 데이터센터 공사 중단 및 AI 자금조달 불안",
+  "title": "엔스케일 발 AI 인프라 자금난 확산과 국내외 증시 급락 리서치",
+  "one_liner": "엔스케일 쇼크에 코스피 2.59%·반도체 6.6% 급락하며 AI 투자 불안 확산",
+  "severity": "높음",
+  "created_at": "2026-12-11T08:04+09:00",
+  "updated_at": "2026-12-11T11:04+09:00",
+  "versions": 2
+ },
+ {
   "id": "2026-12-11-ai-infrastructure-funding-crunch",
   "slug": "ai-infrastructure-funding-crunch",
   "name": "AI 인프라 자금 경색 및 데이터센터 공사 중단",
@@ -8,17 +19,6 @@
   "severity": "높음",
   "created_at": "2026-12-11T09:04+09:00",
   "updated_at": "2026-12-11T09:04+09:00",
-  "versions": 1
- },
- {
-  "id": "2026-12-11-nscale-datacenter-halt",
-  "slug": "nscale-datacenter-halt",
-  "name": "엔스케일 데이터센터 건설 중단 및 AI 인프라 투자 경계감",
-  "title": "엔스케일 데이터센터 건설 중단 및 AI 인프라 투자 경계감 리포트",
-  "one_liner": "엔스케일의 자금난에 따른 AI 데이터센터 공사 중단으로 미 증시 및 AI 인프라주 일제히 급락",
-  "severity": "높음",
-  "created_at": "2026-12-11T08:04+09:00",
-  "updated_at": "2026-12-11T08:04+09:00",
   "versions": 1
  },
  {

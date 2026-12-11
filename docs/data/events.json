@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-11-ai-infrastructure-funding-crunch",
+  "slug": "ai-infrastructure-funding-crunch",
+  "name": "AI 인프라 자금조달 불안 및 글로벌 증시 폭락",
+  "title": "엔스케일 자금조달 불안 및 글로벌 증시 폭락",
+  "one_liner": "엔스케일 데이터센터 공사 중단과 물가 불안으로 코스피 매도 사이드카 발동 및 글로벌 증시 3%대 급락",
+  "severity": "높음",
+  "created_at": "2026-12-11T09:04+09:00",
+  "updated_at": "2026-12-11T21:00+09:00",
+  "versions": 2
+ },
+ {
   "id": "2026-12-11-nscale-datacenter-halt-funding-crisis",
   "slug": "nscale-datacenter-halt-funding-crisis",
   "name": "엔스케일 데이터센터 공사 중단 및 AI 자금조달 경색",
@@ -31,17 +42,6 @@
   "created_at": "2026-12-11T08:04+09:00",
   "updated_at": "2026-12-11T11:04+09:00",
   "versions": 2
- },
- {
-  "id": "2026-12-11-ai-infrastructure-funding-crunch",
-  "slug": "ai-infrastructure-funding-crunch",
-  "name": "AI 인프라 자금 경색 및 데이터센터 공사 중단",
-  "title": "엔스케일 자금난과 데이터센터 공사 중단 쇼크",
-  "one_liner": "엔스케일의 AI 데이터센터 공사 중단 및 자금조달 우려로 미 증시 3% 급락",
-  "severity": "높음",
-  "created_at": "2026-12-11T09:04+09:00",
-  "updated_at": "2026-12-11T09:04+09:00",
-  "versions": 1
  },
  {
   "id": "2026-12-10-december-fomc-rate-hike",

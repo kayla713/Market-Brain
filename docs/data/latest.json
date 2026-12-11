@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-11 20:59 KST",
+ "as_of": "2026-12-11 23:54 KST",
  "regime": "risk_off",
  "score": -5,
  "reasons": [
   "S&P500 하락추세(20/60일선 아래)",
   "NASDAQ 하락추세(20/60일선 아래)",
   "KOSPI 하락추세(20/60일선 아래)",
-  "VIX 25 공포 구간"
+  "VIX 26 공포 구간"
  ],
  "session": "야간",
  "weights": {
@@ -42,7 +42,7 @@
   "장기채": 10,
   "현금": 5
  },
- "prev_as_of": "2026-12-11 17:03 KST",
+ "prev_as_of": "2026-12-11 20:59 KST",
  "headline_ind": {
   "KOSPI": {
    "last": 5064.32,
@@ -60,77 +60,85 @@
    "vs_ma20": 1.88,
    "vs_ma60": -6.26
   },
+  "USD/KRW": {
+   "last": 1326.58,
+   "d1": 0.72,
+   "d5": 0.77,
+   "d20": -0.54,
+   "vs_ma20": -0.24,
+   "vs_ma60": -0.93
+  },
   "S&P 500": {
-   "last": 7046.57,
-   "d1": -2.91,
-   "d5": -4.85,
-   "d20": -7.52,
-   "vs_ma20": -3.39,
-   "vs_ma60": -6.68
+   "last": 7054.14,
+   "d1": 0.11,
+   "d5": -3.33,
+   "d20": -7.09,
+   "vs_ma20": -2.93,
+   "vs_ma60": -6.46
   },
   "NASDAQ": {
-   "last": 23334.34,
-   "d1": -3.03,
-   "d5": -5.81,
-   "d20": -8.37,
-   "vs_ma20": -3.57,
-   "vs_ma60": -9.16
+   "last": 23404.79,
+   "d1": 0.3,
+   "d5": -3.23,
+   "d20": -7.73,
+   "vs_ma20": -2.89,
+   "vs_ma60": -8.71
   },
   "VIX": {
-   "last": 25.39,
-   "d1": -3.2,
-   "d5": 17.17,
-   "d20": 31.55,
-   "vs_ma20": 4.42,
-   "vs_ma60": 28.17
+   "last": 25.84,
+   "d1": -1.49,
+   "d5": 19.24,
+   "d20": 33.89,
+   "vs_ma20": 6.17,
+   "vs_ma60": 30.4
   },
   "US 10Y": {
-   "last": 4.93,
-   "d1": -0.16,
-   "d5": -2.9,
-   "d20": -1.38,
-   "vs_ma20": -1.56,
-   "vs_ma60": -2.56
+   "last": 4.88,
+   "d1": -0.93,
+   "d5": -2.77,
+   "d20": -4.31,
+   "vs_ma20": -2.26,
+   "vs_ma60": -3.45
   },
   "WTI 유가": {
-   "last": 77.27,
-   "d1": -5.66,
-   "d5": -7.07,
-   "d20": -12.93,
-   "vs_ma20": -7.36,
-   "vs_ma60": -14.98
+   "last": 76.51,
+   "d1": -6.59,
+   "d5": -7.99,
+   "d20": -13.78,
+   "vs_ma20": -8.23,
+   "vs_ma60": -15.81
   },
   "금": {
-   "last": 338.14,
-   "d1": -4.13,
-   "d5": -1.37,
-   "d20": -7.4,
-   "vs_ma20": -0.62,
-   "vs_ma60": -7.6
+   "last": 338.48,
+   "d1": 0.1,
+   "d5": -2.43,
+   "d20": -4.62,
+   "vs_ma20": -0.28,
+   "vs_ma60": -7.25
   },
   "미국 장기채": {
-   "last": 81.55,
-   "d1": 0.59,
-   "d5": 2.1,
-   "d20": 1.18,
-   "vs_ma20": 1.43,
-   "vs_ma60": 2.31
+   "last": 81.83,
+   "d1": 0.35,
+   "d5": 1.65,
+   "d20": 3.06,
+   "vs_ma20": 1.63,
+   "vs_ma60": 2.64
   },
   "미국 단기국채": {
-   "last": 100.5,
-   "d1": 0.01,
-   "d5": 0.06,
-   "d20": 0.3,
-   "vs_ma20": 0.13,
-   "vs_ma60": 0.44
+   "last": 100.54,
+   "d1": 0.04,
+   "d5": 0.07,
+   "d20": 0.33,
+   "vs_ma20": 0.16,
+   "vs_ma60": 0.47
   },
   "美 반도체": {
-   "last": 128.74,
-   "d1": -5.02,
-   "d5": -12.6,
-   "d20": -17.16,
-   "vs_ma20": -6.61,
-   "vs_ma60": -20.15
+   "last": 130.77,
+   "d1": 1.58,
+   "d5": -4.96,
+   "d20": -15.63,
+   "vs_ma20": -4.29,
+   "vs_ma60": -18.53
   },
   "KODEX 200": {
    "last": 78885.0,
@@ -165,28 +173,28 @@
    "vs_ma60": -6.1
   },
   "美 Tech": {
-   "last": 154.2,
-   "d1": -4.15,
-   "d5": -7.71,
-   "d20": -11.56,
-   "vs_ma20": -4.59,
-   "vs_ma60": -13.97
+   "last": 154.8,
+   "d1": 0.39,
+   "d5": -3.74,
+   "d20": -10.92,
+   "vs_ma20": -3.65,
+   "vs_ma60": -13.37
   },
   "美 금융": {
-   "last": 54.67,
-   "d1": -2.72,
-   "d5": -3.41,
-   "d20": -6.75,
-   "vs_ma20": -3.38,
-   "vs_ma60": -2.27
+   "last": 54.54,
+   "d1": -0.24,
+   "d5": -3.38,
+   "d20": -6.3,
+   "vs_ma20": -3.29,
+   "vs_ma60": -2.47
   },
   "美 에너지": {
-   "last": 61.79,
-   "d1": -1.64,
-   "d5": -1.66,
-   "d20": -2.49,
-   "vs_ma20": -0.85,
-   "vs_ma60": -3.63
+   "last": 59.06,
+   "d1": -4.41,
+   "d5": -6.11,
+   "d20": -8.18,
+   "vs_ma20": -4.82,
+   "vs_ma60": -7.76
   }
  },
  "news": [
@@ -251,6 +259,31 @@
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
+   "src": "한국경제 증권",
+   "title": "금융위기도 아닌데 반토막 난 증시…반등의 조건은",
+   "link": "https://www.hankyung.com/article/202612102319i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "조슈아 크랩 \"韓 증시 AI에 국한된 것 아냐…방산·금융도 매력\"",
+   "link": "https://www.hankyung.com/article/2026121150901"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "개미들 비명 속 '20%' 뛰었다…뜻밖의 '주가 반전' 쓴 회사",
+   "link": "https://www.hankyung.com/article/2026121150921"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "점점 낮아지는 상장사 실적 눈높이…싸늘해진 증권가 전망",
+   "link": "https://www.hankyung.com/article/202612115188i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "“2년전 회귀 中증시, 내년 담아라” [한경 프리미엄9 TODAY]",
+   "link": "https://www.hankyung.com/article/2026121151511"
+  },
+  {
    "src": "매일경제 증권",
    "title": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
    "link": "https://www.mk.co.kr/news/stock/12232247"
@@ -277,28 +310,58 @@
   },
   {
    "src": "Investing.com",
-   "title": "Morning Bid: Don’t fight the Fed",
-   "link": "https://www.investing.com/news/commodities-news/morning-bid-dont-fight-the-fed-5081731"
+   "title": "RVT stock hits 52-week low at 15.14 USD",
+   "link": "https://www.investing.com/news/company-news/rvt-stock-hits-52week-low-at-1514-usd-93CH-5082241"
   },
   {
    "src": "Investing.com",
-   "title": "US Senate poised to pass spending bill to avert government shutdown",
-   "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632"
+   "title": "Cypherpunk Technologies stock hits 52-week high at 11.57 USD",
+   "link": "https://www.investing.com/news/company-news/cypherpunk-technologies-stock-hits-52week-high-at-1157-usd-93CH-5082238"
   },
   {
    "src": "Investing.com",
-   "title": "Oracle stock price target cut to $250 by Mizuho ahead of Q2 earnings",
-   "link": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-250-by-mizuho-ahead-of-q2-earnings-93CH-5081714"
+   "title": "First Horizon Corporation stock hits 52-week low at 20.55 USD",
+   "link": "https://www.investing.com/news/company-news/first-horizon-corporation-stock-hits-52week-low-at-2055-usd-93CH-5082239"
   },
   {
    "src": "Investing.com",
-   "title": "Telsey cuts Birkenstock stock price target to $35 on US reset concerns",
-   "link": "https://www.investing.com/news/analyst-ratings/telsey-cuts-birkenstock-stock-price-target-to-35-on-us-reset-concerns-93CH-5081713"
+   "title": "Goldman Sachs cuts RH stock price target to $65 after 3Q26 miss",
+   "link": "https://www.investing.com/news/analyst-ratings/goldman-sachs-cuts-rh-stock-price-target-to-65-after-3q26-miss-93CH-5082237"
   },
   {
    "src": "Investing.com",
-   "title": "Guggenheim reiterates Humana stock Buy rating on 2028 earnings outlook",
-   "link": "https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-humana-stock-buy-rating-on-2028-earnings-outlook-93CH-5081709"
+   "title": "RBC Capital reiterates Costco stock rating amid valuation concerns",
+   "link": "https://www.investing.com/news/analyst-ratings/rbc-capital-reiterates-costco-stock-rating-amid-valuation-concerns-93CH-5082232"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Humana stock price target maintained at $563 by RBC on strong 2028 outlook",
+   "link": "https://www.investing.com/news/analyst-ratings/humana-stock-price-target-maintained-at-563-by-rbc-on-strong-2028-outlook-93CH-5082231"
+  },
+  {
+   "src": "Investing.com",
+   "title": "NVIDIA stock price target cut to $200 by StoneX on rental model shift",
+   "link": "https://www.investing.com/news/analyst-ratings/nvidia-stock-price-target-cut-to-200-by-stonex-on-rental-model-shift-93CH-5082230"
+  },
+  {
+   "src": "Investing.com",
+   "title": "FTAI Aviation stock target held at $250 by RBC on 2030 growth targets",
+   "link": "https://www.investing.com/news/analyst-ratings/ftai-aviation-stock-target-held-at-250-by-rbc-on-2030-growth-targets-93CH-5082229"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Energy Transfer stock price target raised to $24 by RBC Capital on strong growth outlook",
+   "link": "https://www.investing.com/news/analyst-ratings/energy-transfer-stock-price-target-raised-to-24-by-rbc-capital-on-strong-growth-outlook-93CH-5082228"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Mesoblast stock hits 52-week low at 10.82 USD",
+   "link": "https://www.investing.com/news/company-news/mesoblast-stock-hits-52week-low-at-1082-usd-93CH-5082227"
+  },
+  {
+   "src": "CNBC Markets",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
   },
   {
    "src": "CNBC Markets",
@@ -331,44 +394,9 @@
    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
   },
   {
-   "src": "CNBC Markets",
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-  },
-  {
    "src": "MarketWatch",
-   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
-  },
-  {
-   "src": "MarketWatch",
-   "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from ",
-   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
-  },
-  {
-   "src": "MarketWatch",
-   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
-  },
-  {
-   "src": "MarketWatch",
-   "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-   "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
-  },
-  {
-   "src": "MarketWatch",
-   "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
-  },
-  {
-   "src": "MarketWatch",
-   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal",
-   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
-  },
-  {
-   "src": "MarketWatch",
-   "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-   "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+   "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+   "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories"
   },
   {
    "src": "연합뉴스 경제",
@@ -431,54 +459,34 @@
    "link": "https://www.yna.co.kr/view/AKR20261211158600008"
   },
   {
-   "src": "매일경제 증권",
-   "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
-   "link": "https://www.mk.co.kr/news/world/12232318"
+   "src": "한국경제 증권",
+   "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+   "link": "https://www.hankyung.com/article/2026121145866"
   },
   {
-   "src": "매일경제 증권",
-   "title": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라” [한국의 위대한 투자자]",
-   "link": "https://www.mk.co.kr/news/stock/12232299"
+   "src": "한국경제 증권",
+   "title": "두달새 22% 뜀박질…'괜히 팔았나' 외국인 쓸어담은 종목",
+   "link": "https://www.hankyung.com/article/2026121150951"
   },
   {
-   "src": "매일경제 증권",
-   "title": "한공회 올해의 기자상에 본지 신윤재 증권부기자",
-   "link": "https://www.mk.co.kr/news/stock/12232267"
+   "src": "한국경제 증권",
+   "title": "\"적자\" \"흑자\" 엇갈린 에코프로비엠 전망치",
+   "link": "https://www.hankyung.com/article/2026121150931"
   },
   {
-   "src": "매일경제 증권",
-   "title": "한투금융, 카디프생명 산다 … 숙원이던 보험업 진출",
-   "link": "https://www.mk.co.kr/news/stock/12232229"
+   "src": "한국경제 증권",
+   "title": "순자산 상위 20% 가구, 작년 재산소득만 2100만원 넘어",
+   "link": "https://www.hankyung.com/article/2026121151541"
   },
   {
-   "src": "매일경제 증권",
-   "title": "상장사 1530개, 올해 리포트 한 건도 없었다",
-   "link": "https://www.mk.co.kr/news/stock/12232227"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“이런 한국차는 처음인데” 뉴욕에 등장한 2억원대 SUV",
-   "link": "https://www.mk.co.kr/news/business/12232119"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“안전한 투자라고 믿었는데”…67% 올라야 겨우 본전이라는 금값, 어디로?",
-   "link": "https://www.mk.co.kr/news/stock/12232087"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“석유·가스 남아돌던 시대 끝났지만 … 에너지 부족이 투자 기회 될 것”",
-   "link": "https://www.mk.co.kr/news/economy/12232064"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "씽크풀, 주식 투자 AI 챗봇 ‘AI PB Pro’ 오픈…질문에 맞춰 차트와 표 만들어 답한다",
-   "link": "https://www.mk.co.kr/news/stock/12232043"
+   "src": "한국경제 증권",
+   "title": "이젠 돈줄 말라 못 짓는다…AI 인프라 신용위기 확산",
+   "link": "https://www.hankyung.com/article/2026121151011"
   }
  ],
  "news_status": {
   "연합뉴스 경제": 12,
-  "한국경제 증권": "실패 HTTPError",
+  "한국경제 증권": 12,
   "매일경제 증권": 12,
   "매일경제 경제": 12,
   "Yahoo Finance": "실패 HTTPError",
@@ -811,20 +819,13 @@
    "ts": "2026-12-11T06:21:19+09:00",
    "text": "12/10 미 증시, 연준 풋 기대 약화와 AI 자금조달 불안, 경기 위축 우려에 3% 내외 하락\n미 증시는 소비자물가지수가 추가 금리 인상 우려를 완화하지 못하자 하락 출발. 다만 브로드컴(+1.99%)의 견조한 실적과 AI 매출 전망에 반도체 중심으로 매수세가 유입되며 나스닥은 장 초반 상승 전환. 그러나 엔스케일의 데이터센터 건설 중단으로 AI 자금조달 불안이 확대되자 매물 확대. 특히 AI 자본지출 지연에 따른 경기 둔화 우려에도 연준의 긴축 기조가 지속될 수 있다는 점이 부각되며 국채 금…",
    "link": "https://t.me/ehdwl/11387"
-  },
-  {
-   "src": "미래에셋 투자전략",
-   "time": "12-10 22:36",
-   "ts": "2026-12-10T22:36:21+09:00",
-   "text": "<미국 11월 CPI 예상 부합>\n- 헤드라인 MoM: -0.1% (예상 -0.1%, 이전 +0.4%)\n- 근원 MoM : +0.2% (예상 +0.2%, 이전 +0.3%)\n- 헤드라인 YoY 기준: +3.7%\n- 근원 YoY 기준: +2.9%",
-   "link": "https://t.me/eqmirae/3361"
   }
  ],
  "telegram_status": {
   "글로벌마켓인사이트": 5,
   "미래에셋 ETF(윤재홍)": 5,
   "유진 전략(허재환)": 5,
-  "미래에셋 투자전략": 2,
+  "미래에셋 투자전략": 1,
   "미래에셋 시황(서상영)": 4,
   "미래에셋 채권": 5,
   "미래에셋 반도체": 0,
@@ -976,27 +977,27 @@
     "ticker": "VOO",
     "name": "Vanguard S&P 500",
     "note": "미국 상장, 최저 보수",
-    "last": 646.73,
-    "d1": -2.91,
-    "d20": -7.39,
+    "last": 647.27,
+    "d1": 0.08,
+    "d20": -7.0,
     "kr": false
    },
    {
     "ticker": "QQQ",
     "name": "Invesco QQQ",
     "note": "미국 상장 나스닥100",
-    "last": 632.6,
-    "d1": -3.23,
-    "d20": -8.37,
+    "last": 635.48,
+    "d1": 0.46,
+    "d20": -7.66,
     "kr": false
    },
    {
     "ticker": "QQQM",
     "name": "Invesco Nasdaq 100",
     "note": "QQQ 저보수판",
-    "last": 260.51,
-    "d1": -3.22,
-    "d20": -8.35,
+    "last": 261.74,
+    "d1": 0.47,
+    "d20": -7.64,
     "kr": false
    }
   ],
@@ -1005,9 +1006,9 @@
     "ticker": "SOXX",
     "name": "iShares Semiconductor",
     "note": "ETF, 블랙록 대표",
-    "last": 128.74,
-    "d1": -5.02,
-    "d20": -17.16,
+    "last": 130.69,
+    "d1": 1.51,
+    "d20": -15.68,
     "kr": false
    },
    {
@@ -1023,108 +1024,108 @@
     "ticker": "NVDA",
     "name": "엔비디아",
     "note": "개별 · GPU",
-    "last": 125.57,
-    "d1": -5.46,
-    "d20": -27.61,
+    "last": 125.44,
+    "d1": -0.1,
+    "d20": -24.4,
     "kr": false
    },
    {
     "ticker": "TSM",
     "name": "TSMC",
     "note": "개별 · 파운드리",
-    "last": 324.26,
-    "d1": -4.73,
-    "d20": -21.31,
+    "last": 325.14,
+    "d1": 0.27,
+    "d20": -19.57,
     "kr": false
    },
    {
     "ticker": "AVGO",
     "name": "브로드컴",
     "note": "개별 · 맞춤형 AI칩",
-    "last": 322.66,
-    "d1": 1.99,
-    "d20": -6.53,
+    "last": 335.1,
+    "d1": 3.86,
+    "d20": -8.03,
     "kr": false
    },
    {
     "ticker": "MRVL",
     "name": "마벨테크놀로지",
     "note": "개별 · 데이터센터 반도체",
-    "last": 145.17,
-    "d1": -5.66,
-    "d20": -14.0,
+    "last": 145.18,
+    "d1": 0.01,
+    "d20": -11.71,
     "kr": false
    },
    {
     "ticker": "ARM",
     "name": "ARM",
     "note": "개별 · 설계 IP",
-    "last": 152.12,
-    "d1": -5.6,
-    "d20": -25.2,
+    "last": 154.19,
+    "d1": 1.36,
+    "d20": -22.82,
     "kr": false
    },
    {
     "ticker": "AMD",
     "name": "AMD",
     "note": "개별 · GPU/CPU",
-    "last": 407.45,
-    "d1": -6.94,
-    "d20": -26.31,
+    "last": 411.84,
+    "d1": 1.08,
+    "d20": -29.64,
     "kr": false
    },
    {
     "ticker": "MU",
     "name": "마이크론",
     "note": "개별 · HBM 메모리",
-    "last": 709.77,
-    "d1": -3.97,
-    "d20": -12.51,
+    "last": 737.57,
+    "d1": 3.92,
+    "d20": -7.62,
     "kr": false
    },
    {
     "ticker": "GEV",
     "name": "GE버노바",
     "note": "개별 · AI 전력 인프라",
-    "last": 691.76,
-    "d1": -6.71,
-    "d20": -14.41,
+    "last": 690.66,
+    "d1": -0.16,
+    "d20": -15.62,
     "kr": false
    },
    {
     "ticker": "VRT",
     "name": "버티브",
     "note": "개별 · 데이터센터 냉각·전력",
-    "last": 170.46,
-    "d1": -7.87,
-    "d20": -17.41,
+    "last": 169.99,
+    "d1": -0.27,
+    "d20": -18.87,
     "kr": false
    },
    {
     "ticker": "COHR",
     "name": "코히런트",
     "note": "개별 · 광통신",
-    "last": 239.19,
-    "d1": -0.65,
-    "d20": 2.0,
+    "last": 245.86,
+    "d1": 2.79,
+    "d20": 5.94,
     "kr": false
    },
    {
     "ticker": "LITE",
     "name": "루멘텀",
     "note": "개별 · 광통신",
-    "last": 552.6,
-    "d1": -5.15,
-    "d20": -14.73,
+    "last": 552.1,
+    "d1": -0.09,
+    "d20": -11.61,
     "kr": false
    },
    {
     "ticker": "BE",
     "name": "블룸에너지",
     "note": "개별 · 연료전지 전력",
-    "last": 180.31,
-    "d1": -6.86,
-    "d20": -13.92,
+    "last": 175.01,
+    "d1": -2.94,
+    "d20": -13.33,
     "kr": false
    }
   ],
@@ -1133,18 +1134,18 @@
     "ticker": "AIBF",
     "name": "iShares AI Adopters",
     "note": "ETF, 블랙록 'AI 도입 수혜'",
-    "last": 26.39,
-    "d1": -2.08,
-    "d20": -1.53,
+    "last": 26.52,
+    "d1": 0.49,
+    "d20": -0.41,
     "kr": false
    },
    {
     "ticker": "IHAK",
     "name": "iShares Cybersecurity & Tech",
     "note": "ETF, 블랙록 사이버보안",
-    "last": 81.4,
-    "d1": -2.64,
-    "d20": 17.58,
+    "last": 80.9,
+    "d1": -0.61,
+    "d20": 18.39,
     "kr": false
    },
    {
@@ -1160,72 +1161,72 @@
     "ticker": "MSFT",
     "name": "마이크로소프트",
     "note": "개별 · AI 적용 대표",
-    "last": 441.6,
-    "d1": -3.56,
-    "d20": -15.1,
+    "last": 438.15,
+    "d1": -0.78,
+    "d20": -16.06,
     "kr": false
    },
    {
     "ticker": "GOOG",
     "name": "알파벳",
     "note": "개별 · 검색·클라우드 AI",
-    "last": 268.34,
-    "d1": -3.68,
-    "d20": -7.6,
+    "last": 261.92,
+    "d1": -2.39,
+    "d20": -11.25,
     "kr": false
    },
    {
     "ticker": "META",
     "name": "메타",
     "note": "개별 · 광고 AI",
-    "last": 649.34,
-    "d1": -0.28,
-    "d20": 3.27,
+    "last": 673.43,
+    "d1": 3.71,
+    "d20": 7.99,
     "kr": false
    },
    {
     "ticker": "TSLA",
     "name": "테슬라",
     "note": "개별 · 자율주행·로봇",
-    "last": 347.87,
-    "d1": -0.33,
-    "d20": -10.99,
+    "last": 347.03,
+    "d1": -0.24,
+    "d20": -12.69,
     "kr": false
    },
    {
     "ticker": "PLTR",
     "name": "팔란티어",
     "note": "개별 · AI 플랫폼",
-    "last": 180.87,
-    "d1": -4.0,
-    "d20": 4.91,
+    "last": 175.65,
+    "d1": -2.88,
+    "d20": 2.37,
     "kr": false
    },
    {
     "ticker": "NOW",
     "name": "서비스나우",
     "note": "개별 · 기업 AX",
-    "last": 79.95,
-    "d1": -4.8,
-    "d20": -22.2,
+    "last": 78.57,
+    "d1": -1.72,
+    "d20": -21.94,
     "kr": false
    },
    {
     "ticker": "CRWD",
     "name": "크라우드스트라이크",
     "note": "개별 · 보안",
-    "last": 234.57,
-    "d1": -4.79,
-    "d20": 2.41,
+    "last": 235.03,
+    "d1": 0.2,
+    "d20": 2.24,
     "kr": false
    },
    {
     "ticker": "PANW",
     "name": "팔로알토",
     "note": "개별 · 보안",
-    "last": 439.12,
-    "d1": -3.67,
-    "d20": 31.29,
+    "last": 443.0,
+    "d1": 0.88,
+    "d20": 37.3,
     "kr": false
    },
    {
@@ -1243,27 +1244,27 @@
     "ticker": "SGOV",
     "name": "iShares 0-3M Treasury",
     "note": "초단기, 블랙록 대표",
-    "last": 100.5,
-    "d1": 0.01,
-    "d20": 0.3,
+    "last": 100.55,
+    "d1": 0.05,
+    "d20": 0.34,
     "kr": false
    },
    {
     "ticker": "BIL",
     "name": "SPDR 1-3M T-Bill",
     "note": "동일 성격",
-    "last": 91.48,
-    "d1": 0.01,
-    "d20": 0.3,
+    "last": 91.51,
+    "d1": 0.03,
+    "d20": 0.33,
     "kr": false
    },
    {
     "ticker": "SHY",
     "name": "iShares 1-3Y Treasury",
     "note": "1~3년",
-    "last": 81.32,
-    "d1": 0.05,
-    "d20": 0.32,
+    "last": 81.44,
+    "d1": 0.14,
+    "d20": 0.68,
     "kr": false
    },
    {
@@ -1310,9 +1311,9 @@
     "ticker": "TLT",
     "name": "iShares 20+Y Treasury",
     "note": "미국 장기채 대표",
-    "last": 81.55,
-    "d1": 0.59,
-    "d20": 1.18,
+    "last": 81.84,
+    "d1": 0.36,
+    "d20": 3.07,
     "kr": false
    },
    {
@@ -1435,163 +1436,6 @@
    "ticker": "SOXX",
    "name": "iShares Semiconductor",
    "weight": 2,
-   "why": "반도체 투매 국면에서 개별주 낙폭 확대를 방어하는 대표 분산 ETF로 활용합니다."
-  },
-  {
-   "asset": "미국 반도체",
-   "ticker": "COHR",
-   "name": "코히런트",
-   "weight": 1,
-   "why": "광통신 경쟁력을 바탕으로 반도체 급락 속에서도 상대적 방어력을 유지하고 있습니다."
-  },
-  {
-   "asset": "미국 반도체",
-   "ticker": "BE",
-   "name": "블룸에너지",
-   "weight": 1,
-   "why": "데이터센터 전력 수요를 지탱하는 핵심 개별주로서 기술적 방어력을 보유합니다."
-  },
-  {
-   "asset": "AI 응용·보안",
-   "ticker": "IHAK",
-   "name": "iShares Cybersecurity & Tech",
-   "weight": 2,
-   "why": "사이버보안 섹터의 독자적인 상승 탄력과 방어력을 대변합니다."
-  },
-  {
-   "asset": "AI 응용·보안",
-   "ticker": "PANW",
-   "name": "팔로알토",
-   "weight": 1,
-   "why": "사이버보안 대장주로서 견고한 모멘텀을 유지하고 있습니다."
-  },
-  {
-   "asset": "AI 응용·보안",
-   "ticker": "018260",
-   "name": "삼성SDS",
-   "weight": 1,
-   "why": "국내 AX 솔루션 성장세를 바탕으로 코스피 급락에 대응하는 대안입니다."
-  }
- ],
- "core": [
-  "미국 대형",
-  "국내 대형",
-  "미국 단기국채",
-  "국내 단기채·CD",
-  "장기채",
-  "현금"
- ],
- "satellite_buckets": [
-  "미국 반도체",
-  "AI 응용·보안",
-  "국내 중소형"
- ],
- "satellite_as_of": "2026-12-11 08:04 KST",
- "headline_title": "AI 자금조달 불안과 연준 긴축 우려에 글로벌 증시 동반 급락",
- "summary": "미국 11월 소비자물가가 전년대비 3.7% 상승하며 예상에 부합했으나, 끈적한 물가 속 연준의 추가 긴축 신호가 시장을 압박했습니다. 여기에 엔비디아가 투자한 데이터센터 건설사 엔스케일의 자금 조달 난항과 공사 중단 소식이 겹치며 AI 인프라 투자에 대한 회의론이 확산되었습니다. 이로 인해 뉴욕 증시 4대 지수가 3% 안팎으로 급락했고, 국내 증시 역시 코스피가 5% 넘게 폭락하며 매도 사이드카가 발동되는 등 위험회피(Risk-off) 심리가 극에 달했습니다. 안전자산 선호 속 달러인덱스가 강세를 보였고, VIX는 25.39로 급등하며 공포 구간에 진입했습니다. 증권사 채널에 따르면 주요 기관들은 AI 산업의 성장 기대 약화와 자본 제약 리스크를 경고하고 있습니다.",
- "issues": [
-  {
-   "title": "AI 데이터센터 건설 중단 및 자금조달 불안",
-   "detail": "영국 네오클라우드 기업 엔스케일이 자금 조달 난항으로 웨스트버지니아주 앤트로픽용 데이터센터 건설 작업을 일시 중단하면서 AI 인프라 투자 실효성에 대한 우려가 증폭되었습니다.",
-   "impact": "부정"
-  },
-  {
-   "title": "미국 11월 CPI와 연준 긴축 우려",
-   "detail": "미국 11월 소비자물가지수(CPI)가 전년대비 3.7% 상승해 예상치에 부합했으나, 서비스 부문의 경직된 물가 상승세로 인해 연준의 추가 금리 인상 및 긴축 장기화 경계감이 유지되었습니다.",
-   "impact": "혼재"
-  },
-  {
-   "title": "코스피 5%대 폭락 및 매도 사이드카 발동",
-   "detail": "뉴욕 증시 급락과 외국인의 반도체 중심 순매도 집중으로 코스피가 5.36% 하락한 5,064를 기록하며 개장 직후 매도 사이드카가 발동되었습니다.",
-   "impact": "부정"
-  }
- ],
- "rationale": {
-  "국내 대형": "원화 약세 완충과 정보 우위를 고려해 최소선인 10%를 유지합니다.",
-  "국내 중소형": "하락 추세 및 수급 부진을 고려해 비중 0%를 유지합니다.",
-  "미국 대형": "S&P500 중심의 핵심 포지션을 규격 범위 내에서 유지합니다.",
-  "미국 반도체": "AI 인프라 노이즈와 투매 국면을 감안해 최소 수준인 4%를 유지합니다.",
-  "AI 응용·보안": "인프라 대안으로 선별된 보안 및 응용 섹터 비중 4%를 지킵니다.",
-  "미국 단기국채": "원화 약세 국면과 위험회피 대응을 위해 35%로 적극 방어합니다.",
-  "국내 단기채·CD": "국내 대기자금 성격으로 12%를 유지합니다.",
-  "장기채": "전술적 분산을 위해 10%를 유지합니다.",
-  "현금": "최소 유동성 5%를 확보합니다."
- },
- "watch": [
-  "미국 11월 CPI 후속 해석 및 연준 위원 발언",
-  "코스피 5,000선 지지력 및 외국인 선물 순매도 추이",
-  "VIX 25선 안착 여부 및 AI 데이터센터 자금조달 관련 추가 뉴스"
- ],
- "telegram_takeaways": [
-  "엔스케일 데이터센터 공사 중단으로 AI 자금조달 불안 확산",
-  "코스피 매도 사이드카 발동 및 외국인의 대형 반도체 매도 집중",
-  "미국 11월 CPI 컨센서스 부합에도 연준 긴축 경계 지속"
- ],
- "action": "미국 단기국채 비중을 유지하고 리스크오프 장세를 방어하라",
- "action_type": "유지",
- "overnight_us": "밤사이 미국 증시는 S&P500이 7,047 (-2.91%), 나스닥이 23,334 (-3.03%)로 급락했습니다. 11월 CPI가 예상에 부합했으나 연준의 추가 긴축 우려가 지속되었고, 엔스케일의 데이터센터 건설 중단 여파로 AI 자금조달 불안이 증폭되었습니다.",
- "korea": "국내 장은 코스피가 5,064 (-5.36%), 코스닥이 707.88 (-3.53%)로 폭락하며 코스피 매도 사이드카가 발동되었습니다. 외국인 순매도가 대형 반도체주에 집중되었고, KODEX반도체(-6.86%)와 KODEX2차전지(-3.74%) 등 주요 지표가 크게 밀렸습니다.",
- "broker_view": {
-  "bullish": 0,
-  "neutral": 1,
-  "bearish": 5,
-  "consensus": "미국 CPI가 예상에 부합했음에도 연준의 추가 긴축 우려와 AI 인프라 자금조달 리스크가 겹치면서 글로벌 자산시장에 강력한 Risk-off 심리가 확산되고 있다.",
-  "divergence": "금리 인하 기대가 후퇴하며 위험자산 회피가 지배적인 가운데, 일부 채권 및 대안 섹터 중심의 방어력에 대해서는 시각이 엇갈리고 있습니다.",
-  "by_channel": [
-   {
-    "channel": "유안타 투자전략",
-    "stance": "약세",
-    "point": "엔스케일 데이터센터 건설 중단과 긴축 장기화 우려로 안전자산마저 밀리는 리스크오프 하루를 기록했습니다."
-   },
-   {
-    "channel": "글로벌마켓인사이트",
-    "stance": "약세",
-    "point": "물가·네오클라우드 충격으로 외국인·기관 순매도가 집중되며 코스피가 5% 이상 폭락했습니다."
-   },
-   {
-    "channel": "신한 전략",
-    "stance": "약세",
-    "point": "AI 자본 제약과 긴축 경계로 VIX가 급등하고 극단적 공포 국면에 재진입했습니다."
-   },
-   {
-    "channel": "미래에셋 채권",
-    "stance": "중립",
-    "point": "12월 FOMC의 추가 인상 시사와 서비스 물가 경직성 속에서 커브 플랫 압력이 지속되고 있습니다."
-   },
-   {
-    "channel": "한화 투자전략",
-    "stance": "약세",
-    "point": "뉴욕 증시 급락 연동으로 코스피 매도 사이드카가 발동되었으며 반도체 업종이 부진했습니다."
-   },
-   {
-    "channel": "유진 전략(허재환)",
-    "stance": "약세",
-    "point": "물가 안정감이 부족한 가운데 엔스케일의 자금난으로 기술주 중심의 무자비한 조정이 발생했습니다."
-   }
-  ]
- },
- "weight_changes": [],
- "event": {
-  "is_major": true,
-  "name": "AI 인프라 자금조달 불안 및 글로벌 증시 폭락",
-  "slug": "ai-infrastructure-funding-crunch",
-  "keywords_ko": [
-   "AI자금조달",
-   "엔스케일",
-   "매도사이드카"
-  ],
-  "keywords_en": [
-   "Nscale",
-   "AI funding",
-   "market selloff"
-  ]
- },
- "satellite": [
-  {
-   "asset": "미국 반도체",
-   "ticker": "SOXX",
-   "name": "iShares Semiconductor",
-   "weight": 2,
    "why": "반도체 투매 속에서 개별주 낙폭 확대를 방어하는 대표 분산 ETF입니다."
   },
   {
@@ -1630,22 +1474,185 @@
    "why": "국내 AX 솔루션 성장세를 바탕으로 코스피 급락에 대응하는 대안입니다."
   }
  ],
- "allocation_note": "S&P500이 -2.91%, 코스피가 -5.36% 폭락하는 극단적 리스크오프 국면에서 미국 단기국채(35%)와 현금성 자산을 통해 변동성을 철저히 방어하고 있습니다. AI 인프라 노이즈에 대응해 새틀라이트는 전력 및 보안 중심으로 압축 관리 중입니다.",
- "usage": {
-  "in": 16159,
-  "out": 2253,
-  "model": "gemini-3.5-flash-lite"
+ "core": [
+  "미국 대형",
+  "국내 대형",
+  "미국 단기국채",
+  "국내 단기채·CD",
+  "장기채",
+  "현금"
+ ],
+ "satellite_buckets": [
+  "미국 반도체",
+  "AI 응용·보안",
+  "국내 중소형"
+ ],
+ "satellite_as_of": "2026-12-11 08:04 KST",
+ "headline_title": "AI 인프라 신용위기와 긴축 경계감에 흔들린 시장, 단기채 중심 방어 전략 유지",
+ "summary": "국제금융센터에 따르면 연준의 추가 금리인상 전망과 더불어 네오클라우드 기업 엔스케일의 데이터센터 건설 중단 소식이 전해지며 AI 인프라 자금조달 우려가 글로벌 시장을 강타했습니다. 증권사 채널에 따르면 물가 지표가 예상에 부합했음에도 서비스 물가의 경직성으로 인해 긴축 장기화 경계감이 위험자산 전반의 투매로 이어졌습니다. 이로 인해 주간 국내 증시는 반도체 대형주 중심의 외국인 순매도 속에 매도 사이드카가 발동되며 5%대 급락을 기록했습니다. 현재 야간 미국 증시는 낙폭 과대 후 기술적 반등을 시도하고 있으나 VIX 25.84 및 고금리 환경이 지속되고 있어 당분간 보수적 대응이 불가피합니다.",
+ "issues": [
+  {
+   "title": "AI 인프라 자금조달 우려 및 신용 리스크 확산",
+   "detail": "영국 네오클라우드 기업 엔스케일이 자금 조달 난항으로 웨스트버지니아주 모나크 데이터센터 건설을 일시 중단하면서 AI 인프라 투자 회수 지연 및 신용위기 우려가 불거졌습니다.",
+   "impact": "부정"
+  },
+  {
+   "title": "미국 긴축 장기화 경계 및 국채금리 고공행진",
+   "detail": "12월 FOMC의 추가 인상 예고와 미 11월 CPI 발표 이후 서비스 물가 경직성 우려로 미 10년물 국채금리가 4.88% 수준을 유지하며 밸류에이션 부담을 지속시키고 있습니다.",
+   "impact": "부정"
+  },
+  {
+   "title": "국내 증시 대형 반도체 급락 및 환율 상승",
+   "detail": "KODEX반도체가 -6.86% 급락하고 원달러 환율이 1,327원으로 상승하며 코스피가 5,064선으로 밀렸고 외국인의 반도체 차익실현 수급 이탈이 심화되었습니다.",
+   "impact": "부정"
+  }
+ ],
+ "rationale": {
+  "국내 대형": "코스피가 5,064로 급락하며 20/60일선을 하회하고 있으나 원화 자산 방어를 위한 필수 최소선 10%를 유지합니다.",
+  "국내 중소형": "국내 대형주 추세가 강하게 꺾인 리스크오프 국면이므로 원칙에 따라 0% 비중을 지속합니다.",
+  "미국 대형": "S&P500 7,054선 하락추세 구간에서 핵심 주식 축을 지키되 과도한 확대 없이 20%로 통제합니다.",
+  "미국 반도체": "KODEX반도체 -6.86% 등 AI 인프라 자금조달 노이즈가 극심하여 최소 수준인 4%로 방어합니다.",
+  "AI 응용·보안": "인프라 노이즈 국면에서 소프트웨어 및 사이버보안의 독자적 모멘텀을 기대하며 4%로 압축 유지합니다.",
+  "미국 단기국채": "VIX 25.84 및 원달러 1,327원 환율 상승 국면에서 최적의 방어와 이자 수익을 위해 35% 최대 비중을 유지합니다.",
+  "국내 단기채·CD": "원화 유동성 대기자금이자 안전판 역할을 수행하도록 12%를 배분합니다.",
+  "장기채": "미 10년물 4.88%의 고금리 부담 속에서 전술적 완충 역할로 10% 비중을 지킵니다.",
+  "현금": "변동성 장세에 기민하게 대응하기 위한 기본 유동성 5%를 유지합니다."
  },
- "llm_reason": "호출 (시간대 전환(야간), Gemini gemini-3.5-flash-lite)",
+ "watch": [
+  "미국 기술주 실적 가이던스 및 엔스케일 등 네오클라우드 자금 조달 후속 뉴스",
+  "미 10년물 국채금리 4.88% 레벨의 안정화 여부 및 추가 상승 제한성",
+  "외국인의 국내 코스피 선물 롤오버 및 반도체 현물 순매도 진정 여부"
+ ],
+ "telegram_takeaways": [
+  "엔스케일의 모나크 데이터센터 건설 중단은 앤트로픽향 450억 달러 계약 이행 차질 및 AI 신용 경색으로 연결될 수 있다는 경고",
+  "한국은행 신현송 총재 발언을 통해 한은이 미국 연준의 긴축 속도에 기계적으로 동조하지 않을 정책 재량을 확보했다는 점",
+  "인프라 하드웨어 투자 둔화 우려 속에서 로봇 부품 및 사이버보안 관련주로의 단기 압축 수급 쏠림 현상"
+ ],
+ "action": "미국 단기국채 35%로 방어벽 유지하고 반등 확인 전까지 주식 확대 금지",
+ "action_type": "유지",
+ "overnight_us": "현재 뉴욕 증시는 급락 후 S&P500이 7,054(+0.11%), 나스닥이 23,405(+0.30%)로 소폭 반등하며 숨고르기 양상을 보이고 있습니다. 그러나 VIX가 25.84로 여전히 공포 구간에 머물러 있고 미 10년물 국채금리가 4.88%에 달해 금리 부담이 지속되고 있습니다. WTI 유가는 배럴당 76.51$(-6.59%)로 경기 둔화 우려를 반영하며 급락했습니다.",
+ "korea": "주간 국내 증시는 코스피가 5,064(-5.36%), 코스닥이 707.88(-3.53%)로 폭락하며 매도 사이드카가 발동되는 충격을 겪었습니다. KODEX반도체가 85,340원(-6.86%)으로 밀리며 외국인 매도세가 집중되었고, 원달러 환율은 1,327원(+0.72%)으로 상승하며 외국인 수급 이탈을 가속화했습니다.",
+ "broker_view": {
+  "bullish": 0,
+  "neutral": 2,
+  "bearish": 5,
+  "consensus": "대다수 증권사는 연준의 매파적 긴축 신호와 AI 인프라 투자에 대한 자본 제약(자금 조달 난항)이 결합되어 시장 전반의 리스크오프가 심화되고 있다고 평가합니다.",
+  "divergence": "물가 둔화 과정에서 금리 하향 안정에 따른 반등 여지를 모색하는 중립적 시각이 일부 존재하는 반면, AI 투자 피크아웃과 추가 금리인상으로 인한 추세적 하락을 경고하는 약세론이 팽팽히 맞서고 있습니다.",
+  "by_channel": [
+   {
+    "channel": "신한 전략",
+    "stance": "약세",
+    "point": "AI 자본 제약 우려와 긴축 경계로 VIX 급등 및 극단적 공포 구간 진입, 자산시장 전반 리스크오프 확산"
+   },
+   {
+    "channel": "유안타 투자전략",
+    "stance": "약세",
+    "point": "엔스케일 데이터센터 공사 중단으로 AI 자금조달 불안 심화 및 연준의 추가 긴축 신호 부담"
+   },
+   {
+    "channel": "한화 투자전략",
+    "stance": "약세",
+    "point": "데이터센터 건설 중단에 따른 미국 기술주 급락 연동으로 코스피 매도 사이드카 발동 및 수급 악화"
+   },
+   {
+    "channel": "글로벌마켓인사이트",
+    "stance": "약세",
+    "point": "주요 기관들의 AI 투자 전망 하향과 네오클라우드 충격으로 대형 반도체 중심 투심 악화"
+   },
+   {
+    "channel": "대신 전략",
+    "stance": "약세",
+    "point": "엔스케일 자금 조달 난항과 AI 인프라 투자 회의론 대두, 외국인 수급 이탈로 지수 지지선 하회"
+   },
+   {
+    "channel": "현대차 투자전략",
+    "stance": "중립",
+    "point": "11월 CPI는 예상 부합했으나 서비스 물가 경직성으로 1월 연준 인상 가능성 확인 필요"
+   },
+   {
+    "channel": "미래에셋 채권",
+    "stance": "중립",
+    "point": "미국 코어 CPI 부합 후 네오클라우드 자금 경색으로 금리 반락, 커브 플래트닝 장세 전개"
+   }
+  ]
+ },
+ "weight_changes": [],
+ "event": {
+  "is_major": true,
+  "name": "엔스케일 데이터센터 건설 중단에 따른 AI 인프라 신용 경색 우려",
+  "slug": "nscale-datacenter-halt-credit-crunch",
+  "keywords_ko": [
+   "엔스케일",
+   "데이터센터 중단",
+   "AI 신용위기"
+  ],
+  "keywords_en": [
+   "Nscale",
+   "datacenter halt",
+   "AI credit crunch"
+  ]
+ },
+ "satellite": [
+  {
+   "asset": "미국 반도체",
+   "ticker": "SOXX",
+   "name": "iShares Semiconductor",
+   "weight": 2,
+   "why": "20일 수익률 -15.68%로 인프라 우려 속에 개별주 낙폭 확대를 방어하는 대표 분산 ETF입니다."
+  },
+  {
+   "asset": "미국 반도체",
+   "ticker": "COHR",
+   "name": "코히런트",
+   "weight": 1,
+   "why": "20일 수익률 5.94%로 반도체 급락 국면에서도 독보적인 기술적 방어력을 입증하고 있습니다."
+  },
+  {
+   "asset": "미국 반도체",
+   "ticker": "BE",
+   "name": "블룸에너지",
+   "weight": 1,
+   "why": "데이터센터 전력 공급망 핵심 기업으로 자금경색 이슈 속에서도 개별 경쟁력을 유지합니다."
+  },
+  {
+   "asset": "AI 응용·보안",
+   "ticker": "IHAK",
+   "name": "iShares Cybersecurity & Tech",
+   "weight": 2,
+   "why": "20일 수익률 18.39%로 AI 인프라 노이즈를 회피하는 강력한 대체 방어처 역할을 수행합니다."
+  },
+  {
+   "asset": "AI 응용·보안",
+   "ticker": "PANW",
+   "name": "팔로알토",
+   "weight": 1,
+   "why": "20일 수익률 37.30%를 기록하며 사이버보안 대장주로서 시장 하락과 무관한 상승 탄력을 보입니다."
+  },
+  {
+   "asset": "AI 응용·보안",
+   "ticker": "018260",
+   "name": "삼성SDS",
+   "weight": 1,
+   "why": "20일 수익률 18.12%로 국내 코스피 급락장 속에서도 독자적인 AX 성장 모멘텀을 유지합니다."
+  }
+ ],
+ "allocation_note": "코어 87%, 새틀라이트 8%, 현금 5%로 극단적 리스크오프 국면에 맞춘 견고한 방어 포트폴리오를 유지했습니다. 반도체 사이클이 급격히 흔들리는 가운데 미국 단기국채 35%로 원화 약세(1,327원)를 방어하고, AI 노출은 보안 중심의 압축 새틀라이트로 방어력을 높였습니다.",
+ "usage": {
+  "in": 16243,
+  "out": 3093,
+  "model": "gemini-3.8-flash"
+ },
+ "llm_reason": "호출 (새 뉴스 22건, Gemini gemini-3.8-flash)",
  "key_figures": [
   "코스피 5,064 (-5.36%)",
   "코스닥 707.88 (-3.53%)",
-  "S&P500 7,047 (-2.91%)",
-  "나스닥 23,334 (-3.03%)",
-  "VIX 25.39",
-  "미10년물 4.93%",
-  "WTI 77.27$ (-5.66%)",
-  "금ETF 338.14 (-4.13%)",
+  "원달러 1,327원 (+0.72%)",
+  "S&P500 7,054 (+0.11%)",
+  "나스닥 23,405 (+0.3%)",
+  "VIX 25.84",
+  "미10년물 4.88%",
+  "WTI 76.51$ (-6.59%)",
+  "금ETF 338.48 (+0.1%)",
   "KODEX반도체 85,340 (-6.86%)",
   "KODEX2차전지 12,740 (-3.74%)"
  ],
@@ -1775,7 +1782,7 @@
     "prev": 2,
     "cur": 2,
     "tag": "",
-    "why": "반도체 투매 속에서 개별주 낙폭 확대를 방어하는 대표 분산 ETF입니다."
+    "why": "20일 수익률 -15.68%로 인프라 우려 속에 개별주 낙폭 확대를 방어하는 대표 분산 ETF입니다."
    },
    {
     "grp": "새틀라이트 · 미국 반도체",
@@ -1784,7 +1791,7 @@
     "prev": 1,
     "cur": 1,
     "tag": "",
-    "why": "광통신 경쟁력을 바탕으로 반도체 급락 속 상대적 방어력을 유지합니다."
+    "why": "20일 수익률 5.94%로 반도체 급락 국면에서도 독보적인 기술적 방어력을 입증하고 있습니다."
    },
    {
     "grp": "새틀라이트 · 미국 반도체",
@@ -1793,7 +1800,7 @@
     "prev": 1,
     "cur": 1,
     "tag": "",
-    "why": "데이터센터 전력 수요를 지탱하는 핵심 개별주로 기술적 방어력을 보유합니다."
+    "why": "데이터센터 전력 공급망 핵심 기업으로 자금경색 이슈 속에서도 개별 경쟁력을 유지합니다."
    },
    {
     "grp": "새틀라이트 · AI 응용·보안",
@@ -1802,7 +1809,7 @@
     "prev": 2,
     "cur": 2,
     "tag": "",
-    "why": "사이버보안 섹터의 독자적인 상승 탄력과 방어력을 대변합니다."
+    "why": "20일 수익률 18.39%로 AI 인프라 노이즈를 회피하는 강력한 대체 방어처 역할을 수행합니다."
    },
    {
     "grp": "새틀라이트 · AI 응용·보안",
@@ -1811,7 +1818,7 @@
     "prev": 1,
     "cur": 1,
     "tag": "",
-    "why": "사이버보안 대장주로서 견고한 모멘텀을 유지하고 있습니다."
+    "why": "20일 수익률 37.30%를 기록하며 사이버보안 대장주로서 시장 하락과 무관한 상승 탄력을 보입니다."
    },
    {
     "grp": "새틀라이트 · AI 응용·보안",
@@ -1820,7 +1827,7 @@
     "prev": 1,
     "cur": 1,
     "tag": "",
-    "why": "국내 AX 솔루션 성장세를 바탕으로 코스피 급락에 대응하는 대안입니다."
+    "why": "20일 수익률 18.12%로 국내 코스피 급락장 속에서도 독자적인 AX 성장 모멘텀을 유지합니다."
    }
   ],
   "core": [
@@ -1890,8 +1897,7 @@
    }
   ]
  },
- "event_status": "갱신 (gemini-3.5-flash-lite)",
- "event_id": "2026-12-11-ai-infrastructure-funding-crunch",
+ "event_status": "일일 한도",
  "recent_events": [
   {
    "id": "2026-12-11-ai-infrastructure-funding-crunch",

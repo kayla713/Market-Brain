@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-11-nscale-datacenter-halt-funding-crisis",
+  "slug": "nscale-datacenter-halt-funding-crisis",
+  "name": "엔스케일 데이터센터 공사 중단 및 AI 자금조달 경색",
+  "title": "엔스케일 데이터센터 공사 중단과 AI 자금조달 경색 충격",
+  "one_liner": "엔스케일의 공사 중단으로 AI 자금조달 경색 우려가 확산되며 글로벌 증시 급락",
+  "severity": "높음",
+  "created_at": "2026-12-11T14:04+09:00",
+  "updated_at": "2026-12-11T14:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-11-nscale-datacenter-halt-risk",
   "slug": "nscale-datacenter-halt-risk",
   "name": "엔스케일 AI 데이터센터 건설 중단 및 자금조달 리스크",

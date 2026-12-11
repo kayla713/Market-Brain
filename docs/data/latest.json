@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11 16:03 KST",
+ "as_of": "2026-12-11 17:03 KST",
  "regime": "risk_off",
  "score": -5,
  "reasons": [
@@ -15,8 +15,8 @@
   "미국 대형": 20,
   "미국 반도체": 4,
   "AI 응용·보안": 4,
-  "미국 단기국채": 33,
-  "국내 단기채·CD": 14,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
   "장기채": 10,
   "현금": 5
  },
@@ -37,12 +37,12 @@
   "미국 대형": 20,
   "미국 반도체": 4,
   "AI 응용·보안": 4,
-  "미국 단기국채": 30,
-  "국내 단기채·CD": 18,
+  "미국 단기국채": 33,
+  "국내 단기채·CD": 14,
   "장기채": 10,
-  "현금": 4
+  "현금": 5
  },
- "prev_as_of": "2026-12-11 15:04 KST",
+ "prev_as_of": "2026-12-11 16:03 KST",
  "headline_ind": {
   "KOSPI": {
    "last": 5064.32,
@@ -61,12 +61,12 @@
    "vs_ma60": -6.26
   },
   "USD/KRW": {
-   "last": 1327.83,
-   "d1": 0.81,
-   "d5": 0.87,
-   "d20": -0.45,
-   "vs_ma20": -0.15,
-   "vs_ma60": -0.83
+   "last": 1325.93,
+   "d1": 0.67,
+   "d5": 0.72,
+   "d20": -0.59,
+   "vs_ma20": -0.29,
+   "vs_ma60": -0.97
   },
   "S&P 500": {
    "last": 7046.57,
@@ -101,12 +101,12 @@
    "vs_ma60": -2.56
   },
   "WTI 유가": {
-   "last": 79.1,
-   "d1": -3.43,
-   "d5": -4.87,
-   "d20": -10.86,
-   "vs_ma20": -5.27,
-   "vs_ma60": -13.0
+   "last": 78.55,
+   "d1": -4.1,
+   "d5": -5.53,
+   "d20": -11.48,
+   "vs_ma20": -5.89,
+   "vs_ma60": -13.59
   },
   "금": {
    "last": 338.14,
@@ -199,34 +199,59 @@
  },
  "news": [
   {
-   "src": "연합뉴스 경제",
-   "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261211125051008"
+   "src": "국제금융속보",
+   "title": "[12.11] 미국 나스닥지수, 큰 폭 하락. 금리인상 전망 속 AI 데이터센터 건설 우려 증폭 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37787&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
-   "link": "https://www.yna.co.kr/view/AKR20261211129900002"
+   "src": "국제금융속보",
+   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "아시아 증시 '검은 금요일'…韓·日·대만 동반 급락",
-   "link": "https://www.yna.co.kr/view/AKR20261211125800009"
+   "src": "국제금융속보",
+   "title": "[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "코스피, 5% 넘게 급락해 5,000대까지 밀려…코스닥도 3%대↓",
-   "link": "https://www.yna.co.kr/view/AKR20261211125000008"
+   "src": "국제금융속보",
+   "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "[외환] 원/달러 환율 6.5원 오른 1,327.7원(15:30 기준가)",
-   "link": "https://www.yna.co.kr/view/AKR20261211123600002"
+   "src": "KCIF 이슈브리핑",
+   "title": "[Fund Flow] 신흥국을 중심으로 주식펀드 유입 지속, 채권펀드 유입 전환",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37792&mn=001003&pe=003003&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "[속보] 또 '검은 금요일'…코스피, 5.4% 급락한 5,064 마감",
-   "link": "https://www.yna.co.kr/view/AKR20261211124400008"
+   "src": "KCIF 이슈브리핑",
+   "title": "[26.12월] 국제금융 INSIGHT",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37789&mn=001004&pe=004001&skey=&sval=&pg=1&pp=10"
+  },
+  {
+   "src": "KCIF 이슈브리핑",
+   "title": "[12.11] 미국 나스닥지수, 큰 폭 하락. 금리인상 전망 속 AI 데이터센터 건설 우려 증폭 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37787&mn=001002&skey=&sval=&pg=1&pp=10"
+  },
+  {
+   "src": "KCIF 이슈브리핑",
+   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "[마감시황] 코스피 5% 하락한 '검은 금요일'...보안 새내기주는 3배 폭등",
+   "link": "https://www.hankyung.com/article/202612114744i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "또 덮친 '검은 금요일'…코스피 5%대 급락해 5064 마감",
+   "link": "https://www.hankyung.com/article/2026121146746"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "[속보] 또 '검은 금요일'…코스피, 5.36% 급락한 5064.32 마감",
+   "link": "https://www.hankyung.com/article/2026121147206"
   },
   {
    "src": "한국경제 증권",
@@ -249,34 +274,14 @@
    "link": "https://www.hankyung.com/article/2026121144237"
   },
   {
-   "src": "한국경제 증권",
-   "title": "한국 증시서 무려 '237조' 빼갔다…외국인 '역대급 이탈'",
-   "link": "https://www.hankyung.com/article/2026121142967"
-  },
-  {
-   "src": "한국경제 증권",
-   "title": "[오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세",
-   "link": "https://www.hankyung.com/article/202612114162i"
-  },
-  {
-   "src": "한국경제 증권",
-   "title": "\"이미 알려진 악재\"…반도체 대장주·장비주 쓸어담은 초고수들",
-   "link": "https://www.hankyung.com/article/202612113881i"
-  },
-  {
-   "src": "한국경제 증권",
-   "title": "코스피 '매도 사이드카' 울렸는데…8% 치솟은 '이 회사' [종목+]",
-   "link": "https://www.hankyung.com/article/2026121139216"
-  },
-  {
-   "src": "한국경제 증권",
-   "title": "[개장시황] 코스피, 4% 하락에 매도 사이드카…엔스케일 리스크에 '흔들'",
-   "link": "https://www.hankyung.com/article/202612113605i"
-  },
-  {
    "src": "매일경제 증권",
    "title": "코스피 5% 빠지자… 삼전닉스 집중 매수 [주식 초고수는 지금]",
    "link": "https://www.mk.co.kr/news/stock/12232042"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "[속보] 또 ‘검은 금요일’…코스피, 5.4% 급락한 5064 마감",
+   "link": "https://www.mk.co.kr/news/stock/12232020"
   },
   {
    "src": "매일경제 증권",
@@ -290,43 +295,48 @@
   },
   {
    "src": "Investing.com",
-   "title": "HB Fuller stock gets Buy rating, $56 target from Jefferies on valuation",
-   "link": "https://www.investing.com/news/analyst-ratings/hb-fuller-stock-gets-buy-rating-56-target-from-jefferies-on-valuation-93CH-5081149"
+   "title": "Bernstein SocGen initiates Watsco stock with Underperform, $280 target",
+   "link": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-initiates-watsco-stock-with-underperform-280-target-93CH-5081237"
   },
   {
    "src": "Investing.com",
-   "title": "Jefferies raises Palo Alto Networks stock price target to $550 from $450",
-   "link": "https://www.investing.com/news/analyst-ratings/jefferies-raises-palo-alto-networks-stock-price-target-to-550-from-450-93CH-5081148"
+   "title": "Logitech stock rating reiterated Underweight by JPMorgan on earnings risk",
+   "link": "https://www.investing.com/news/analyst-ratings/logitech-stock-rating-reiterated-underweight-by-jpmorgan-on-earnings-risk-93CH-5081235"
   },
   {
    "src": "Investing.com",
-   "title": "Barclays sees limited upside in facilities services stock despite earnings growth",
-   "link": "https://www.investing.com/news/stock-market-news/barclays-sees-limited-upside-in-facilities-services-stock-despite-earnings-growth-5081147"
+   "title": "French inflation slows to 3.1% in November",
+   "link": "https://www.investing.com/news/economic-indicators/french-inflation-slows-to-31-in-november-5081231"
   },
   {
    "src": "Investing.com",
-   "title": "Aflac officer Charles D. Lake II sells $2.28M in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/aflac-officer-charles-d-lake-ii-sells-228m-in-company-stock-93CH-5081144"
+   "title": "NB Bancorp EVP buys $10,245 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/nb-bancorp-evp-buys-10245-in-company-stock-93CH-5081230"
   },
   {
    "src": "Investing.com",
-   "title": "Morgan Stanley resumes IQVIA stock coverage with Overweight rating, $320 target",
-   "link": "https://www.investing.com/news/analyst-ratings/morgan-stanley-resumes-iqvia-stock-coverage-with-overweight-rating-320-target-93CH-5081136"
+   "title": "Matador Resources director buys $239,500 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/matador-resources-director-buys-239500-in-company-stock-93CH-5081229"
   },
   {
    "src": "Investing.com",
-   "title": "Stocks dive on AI financing worries, boosting bonds and dollar",
-   "link": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+   "title": "Wayfair CFO Kate Gulliver sells $1.01M in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/wayfair-cfo-kate-gulliver-sells-101m-in-stock-93CH-5081228"
   },
   {
    "src": "Investing.com",
-   "title": "Jefferies upgrades Cloudflare stock rating to Buy, lifts price target to $500",
-   "link": "https://www.investing.com/news/analyst-ratings/jefferies-upgrades-cloudflare-stock-rating-to-buy-lifts-price-target-to-500-93CH-5081133"
+   "title": "CoreWeave stock price target raised to $55 by Bernstein SocGen on funding news",
+   "link": "https://www.investing.com/news/analyst-ratings/coreweave-stock-price-target-raised-to-55-by-bernstein-socgen-on-funding-news-93CH-5081218"
   },
   {
    "src": "Investing.com",
-   "title": "Ardent Health stock rating cut to Underweight by Morgan Stanley on valuation",
-   "link": "https://www.investing.com/news/analyst-ratings/ardent-health-stock-rating-cut-to-underweight-by-morgan-stanley-on-valuation-93CH-5081125"
+   "title": "Netflix stock price target cut to $75 by Bernstein SocGen on growth outlook",
+   "link": "https://www.investing.com/news/analyst-ratings/netflix-stock-price-target-cut-to-75-by-bernstein-socgen-on-growth-outlook-93CH-5081217"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Analysis-The days of BOJ’s ’magic’ guidance for markets may be numbered",
+   "link": "https://www.investing.com/news/economy-news/analysisthe-days-of-bojs-magic-guidance-for-markets-may-be-numbered-5081216"
   },
   {
    "src": "CNBC Markets",
@@ -389,43 +399,73 @@
    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "중기부, '올해의 K-스타트업' 대상에 트레이스위브…상금 5억원",
-   "link": "https://www.yna.co.kr/view/AKR20261211060700030"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "[게시판] 농식품부, '농어촌 기본소득 성과공유 워크숍' 개최",
-   "link": "https://www.yna.co.kr/view/AKR20261211106000030"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "금융당국, 해킹에 뚫린 현대카드·예탁원 현장점검",
-   "link": "https://www.yna.co.kr/view/AKR20261211126700002"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "외국환시세(12월11일·15:30 기준가)",
-   "link": "https://www.yna.co.kr/view/AKR20261211125600002"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "올해 울주 자활사업 '결실'…우수센터 선정에 창업도전 사업단도",
-   "link": "https://www.yna.co.kr/view/AKR20261211119200057"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "블랙록 \"AI투자, 인프라 확충→수익성 검증…관건은 수익성\"",
-   "link": "https://www.yna.co.kr/view/AKR20261211113800008"
+   "src": "한국경제 증권",
+   "title": "대만·일본도 흘러내렸다…외국인 3조 던지자 오천피도 위태",
+   "link": "https://www.hankyung.com/article/202612114702i"
   },
   {
    "src": "한국경제 증권",
-   "title": "여전히 물려있는 이차전지 개미들…탈출 전략 짜보니",
-   "link": "https://www.hankyung.com/article/202612102402i"
+   "title": "삼성전자 11% 내릴 때…나홀로 20% 급등한 '이곳'",
+   "link": "https://www.hankyung.com/article/202612114778i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "이란전쟁 장기화에 글로벌 '천연가스 대란'…레버리지 ETN 폭등",
+   "link": "https://www.hankyung.com/article/202612114800i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "\"150억 흑자\" vs \"116억 적자\"…에코프로비엠 전망 엇갈린 이유",
+   "link": "https://www.hankyung.com/article/202612114355i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "\"마스가 이어 새 호재?\"…美 전략 상선 수주 길 열리자 조선사 '방긋'",
+   "link": "https://www.hankyung.com/article/202612114376i"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "“이런 한국차는 처음인데” 뉴욕에 등장한 2억원대 SUV",
+   "link": "https://www.mk.co.kr/news/business/12232119"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "“안전한 투자라고 믿었는데”…67% 올라야 겨우 본전이라는 금값, 어디로?",
+   "link": "https://www.mk.co.kr/news/stock/12232087"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "“석유·가스 남아돌던 시대 끝났지만 … 에너지 부족이 투자 기회 될 것”",
+   "link": "https://www.mk.co.kr/news/economy/12232064"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "씽크풀, 주식 투자 AI 챗봇 ‘AI PB Pro’ 오픈…질문에 맞춰 차트와 표 만들어 답한다",
+   "link": "https://www.mk.co.kr/news/stock/12232043"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "소프트센, 3분기 해외 매출 136억원…전년 동기 대비 약 10% ↑",
+   "link": "https://www.mk.co.kr/news/stock/12231989"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
+   "link": "https://www.mk.co.kr/news/stock/12231956"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융[엠블록레터]",
+   "link": "https://www.mk.co.kr/news/stock/12231950"
+  },
+  {
+   "src": "매일경제 증권",
+   "title": "KB증권, 퇴직연금 수수료 낮춘다…장기고객 할인 혜택도 확대",
+   "link": "https://www.mk.co.kr/news/stock/12231842"
   }
  ],
  "news_status": {
-  "연합뉴스 경제": 12,
+  "연합뉴스 경제": "실패 URLError",
   "한국경제 증권": 12,
   "매일경제 증권": 12,
   "매일경제 경제": 12,
@@ -433,11 +473,46 @@
   "Investing.com": 10,
   "CNBC Markets": 12,
   "MarketWatch": 10,
-  "국제금융속보": "실패 URLError",
-  "KCIF 이슈브리핑": "실패 URLError",
+  "국제금융속보": "4건(본문 0)",
+  "KCIF 이슈브리핑": "4건(본문 0)",
   "KCIF 분석보고서": "실패 URLError"
  },
  "telegram": [
+  {
+   "src": "글로벌마켓인사이트",
+   "time": "12-11 16:59",
+   "ts": "2026-12-11T16:59:03+09:00",
+   "text": "한국&중국 마켓 클로징(12월 11일)\n \n12월, 두 번째 검은 금요일\n \n# 국내 마감\n▶️ Summary\n· 코스피 5,064.32(-5.36%), 코스닥 707.88(-3.53%)\n· 미국발 물가·네오클라우드 충격에 외국인·기관 동반 순매도. 대형 반도체주 중심 지수 낙폭 확대\n· 지난 4일 오픈AI 매출 부진 우려, 오늘은 엔스케일 유동성 위기에 투심 악화\n· 달러-원 환율 1,328원대↑, 위험회피 분위기에 달러 강세·원화 약세\n· BofA, 펀드메니저 서베이, 47% 스테그플레이션 예…",
+   "link": "https://t.me/globalmktinsight/8103"
+  },
+  {
+   "src": "신한 전략",
+   "time": "12-11 16:58",
+   "ts": "2026-12-11T16:58:26+09:00",
+   "text": "국내 주식 마감 시황 - 12월 11일\n『AI 넘어 자산시장 전반 Risk-off 확산』\n시황 강진혁 ☎️02-3772-2329\n코스피 5,064.32 (-5.36%), 코스닥 707.88 (-3.53%)\nRisk-off 가운데 AI 악재에 KOSPI 매도 사이드카\nKOSPI, KOSDAQ 각각 5.4%, 3.5% 하락했습니다. 긴축 경계와 AI 자본 제약이 유발한 위험자산 회피 심리에 주가·유가·금리 동반 출렁였습니다(VIX +26.5% 급등&Fear&Greed 24p 극단적 공포 재진입). ①…",
+   "link": "https://t.me/shStrategy/7261"
+  },
+  {
+   "src": "미래에셋 채권",
+   "time": "12-11 16:29",
+   "ts": "2026-12-11T16:29:57+09:00",
+   "text": "신현송 한은 총재 한은·대한상의 공동세미나 특별대담 주요 발언(26/12/11)\n1. 통화정책 경로\n- 내년 주요국은 금리를 계속 올릴 것으로 보이며, 대외적으로 환율과 금융 가격에 영향이 줄 것으로 전망\n- 주요국이 금리를 올리더라도 한국이 같은 속도로 올리는 것은 \"반드시 그렇지는 않다\"고 답변\n- \"호미로 막을 것을 가래로 막지 말고 호미로 막을 수 있을 때 호미로 막자는 것\". 올해 선제적으로 대응해 그만큼 정책 재량을 확보했다고 강조\n2. 성장·물가\n- 올해 중동 전쟁에 따른 공급 충격보…",
+   "link": "https://t.me/miraebond/3652"
+  },
+  {
+   "src": "미래에셋 ETF(윤재홍)",
+   "time": "12-11 16:28",
+   "ts": "2026-12-11T16:28:34+09:00",
+   "text": "(⏰ 게시글 업데이트, KRX 주가지수 공지) 엔켐 관리종목 지정에 따른 지수구성종목 수시변경 안내 (12/11, 15:41)\n——————\n(본문 없음)\n——————\n🔗 https://data.krx.co.kr/contents/MDC/COMS/board/MDCCOMS010_S1.cmd?boardId=MDCINFO005",
+   "link": "https://t.me/qooowooo/6183"
+  },
+  {
+   "src": "글로벌마켓인사이트",
+   "time": "12-11 16:27",
+   "ts": "2026-12-11T16:27:46+09:00",
+   "text": "월스트리트파인더 Ep.218\n- AI 투자에 대한 주요 기관의 전망 변화\n* 10월 이후 달라진 점은 금융환경 악화에 더해 AI 산업의 성장 기대가 약해지기 시작했다는 것입니다.\n* 6월 이후 나스닥100의 12개월 선행 EPS는 21.6% 증가했지만, PER은 약 30% 하락했습니다. 이익 성장의 * 지속성에 대한 시장의 평가가 달라진 것입니다.\n* 최근 SemiAnalysis, 블룸버그 인텔리전스 등 주요 기관의 AI 투자 전망 하향이 잇따르고 있습니다. 특히 2028년 이후 투자 전망의 하향…",
+   "link": "https://t.me/globalmktinsight/8102"
+  },
   {
    "src": "유안타 투자전략",
    "time": "12-11 16:02",
@@ -684,20 +759,6 @@
    "link": "https://t.me/globalmktinsight/8099"
   },
   {
-   "src": "글로벌마켓인사이트",
-   "time": "12-11 07:38",
-   "ts": "2026-12-11T07:38:54+09:00",
-   "text": "(12/11) Global Market Snapshot\n◆ 미국 증시 \n- DOW: 49,148.59p (-1,586.58p, -3.13%)\n- S&P500: 7,046.57p (-211.50p, -2.91%)\n- NASDAQ: 23,334.34p (-729.04p, -3.03%)\n- 러셀2000: 2,653.03p (-81.83p, -2.99%)\n◆ 한국 관련\n- MSCI 한국지수 ETF: $142.93 (-7.93, -5.26%)\n- MSCI 이머징지수 ETF: $57.00 (-2.00, -3…",
-   "link": "https://t.me/globalmktinsight/8098"
-  },
-  {
-   "src": "미래에셋 ETF(윤재홍)",
-   "time": "12-11 06:59",
-   "ts": "2026-12-11T06:59:07+09:00",
-   "text": "# ETF로 보는 미국 시장 동향(12/10): 물가 부담에 증시 급락/천연가스 강세\n기준: 미국 12/10 16:00 ET (한국 12/11 06:00)\n📌시장동인\n- 11월 물가 상승률이 3%대 후반에 머물며 추가 금리 인상 우려가 이어졌고, 다우 -3.1%, 나스닥 -3.0%, S&P500 -2.9%\n- S&P500 11개 섹터 ETF가 모두 하락했고 기술(XLK -4.1%)·소재(XLB -3.9%)가 낙폭을 주도, 러셀2000도 -3.0%\n- 11월 CPI는 전년 대비 +3.7%, 근원 +…",
-   "link": "https://t.me/qooowooo/6176"
-  },
-  {
    "src": "미래에셋 시황(서상영)",
    "time": "12-11 06:22",
    "ts": "2026-12-11T06:22:06+09:00",
@@ -726,20 +787,6 @@
    "link": "https://t.me/ehdwl/11387"
   },
   {
-   "src": "글로벌마켓인사이트",
-   "time": "12-11 03:33",
-   "ts": "2026-12-11T03:33:00+09:00",
-   "text": "결국 AI(f.엔스케일 사태) * 미국 증시가 2% 넘게 하락을 하고, 달러지수는 25년 4월 이후 최고치를 기록하는 등 증시의 하방 변동성이 확대되는 모습을 보임. 11월 소비자물가지수 '시장 예상'에 부합하는 수준을 보였으나, Core CPI가 지난달 전년대비 2.6%에서 2.9%로 상승하며 끈적한(sticky) 흐름을 보인 점은 부담이 됨. * 이번 11월 CPI의 연준의 금리 인상 경로를 크게 되돌리지는 못함. 그렇다고 '추가 금리 인상 우려'를…",
-   "link": "https://t.me/globalmktinsight/8095"
-  },
-  {
-   "src": "미래에셋 채권",
-   "time": "12-10 22:56",
-   "ts": "2026-12-10T22:56:21+09:00",
-   "text": "<미국 CPI 코멘트 : 아직 둔화를 이야기하긴 이르지만 그래도 희망적인 이유>\n- 11월 CPI는 에너지 가격 하락 등의 영향으로 전월비 -0.1%를 기록하며 시장 예상 부합했으며 전월(+0.4%) 대비 하락 전환. 근원 CPI도 내구재 가격 하락 및 일부 서비스 물가 상승세 둔화로 +0.2%를 기록하며 시장 예상에 부합(전월 +0.3%)\n- 세부 항목별로는 식품(+7.0bp), 주거비(+14.4bp) 및 주거비 제외 서비스(+5.8bp)가 물가 상승 요인으로 작용한 반면, 에너지(-34.7bp…",
-   "link": "https://t.me/miraebond/3646"
-  },
-  {
    "src": "미래에셋 투자전략",
    "time": "12-10 22:36",
    "ts": "2026-12-10T22:36:21+09:00",
@@ -759,13 +806,6 @@
    "ts": "2026-12-10T17:38:19+09:00",
    "text": "[국내주식 마감시황] 많은 불확실성 해소된 하루 (12/10)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,351pt(+1.7%), KOSDAQ 734pt(+1.3%)\n① 해외 시황 : 매파적 FOMC에도 금리 하락, 반도체는 강세\n-미국 증시) 간밤 미국 주식시장은 다우 -0%, S&P500 +0%, 나스닥 +0.2%로 보합권 혼조 마감(필라델피아 반도체지수 +3.3%, 마이크론 +11.1%, 엔비디아 +2.3%). FOMC 직후 매파적인 점도표에 하락했으나 워시 의장 기자…",
    "link": "https://t.me/yuantais/14138"
-  },
-  {
-   "src": "신한 전략",
-   "time": "12-10 16:56",
-   "ts": "2026-12-10T16:56:01+09:00",
-   "text": "국내 주식 마감 시황 - 12월 10일\n『슈퍼위크 첫 고비 통과, 5,400p 재접근』\n시황 강진혁 ☎️02-3772-2329\n코스피 5,351.09 (+1.71%), 코스닥 733.78 (+1.26%)\nFOMC 기대 부합+호재 유입된 반도체 반등\n금일 KOSPI, KOSDAQ 각각 1.7%, 1.3% 상승했습니다. FOMC는 기존 시장 예상 부합에 영향 제한됐습니다. 기준금리 25bp 인상(4.00~4.25%)했고 점도표상 내년 2회 추가 인상 점쳐졌습니다(9명 vs 3회 8명). 내년 물가 전…",
-   "link": "https://t.me/shStrategy/7255"
   }
  ],
  "telegram_status": {
@@ -1303,49 +1343,98 @@
    "현금"
   ]
  },
- "kcif": [],
+ "kcif": [
+  {
+   "src": "국제금융속보",
+   "title": "[12.11] 미국 나스닥지수, 큰 폭 하락. 금리인상 전망 속 AI 데이터센터 건설 우려 증폭 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37787&mn=001002&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "국제금융속보",
+   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "국제금융속보",
+   "title": "[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37781&mn=001002&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "국제금융속보",
+   "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "KCIF 이슈브리핑",
+   "title": "[Fund Flow] 신흥국을 중심으로 주식펀드 유입 지속, 채권펀드 유입 전환",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37792&mn=001003&pe=003003&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "KCIF 이슈브리핑",
+   "title": "[26.12월] 국제금융 INSIGHT",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37789&mn=001004&pe=004001&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "KCIF 이슈브리핑",
+   "title": "[12.11] 미국 나스닥지수, 큰 폭 하락. 금리인상 전망 속 AI 데이터센터 건설 우려 증폭 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37787&mn=001002&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "KCIF 이슈브리핑",
+   "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  }
+ ],
  "prev_satellite": [
   {
    "asset": "미국 반도체",
    "ticker": "SOXX",
    "name": "iShares Semiconductor",
    "weight": 2,
-   "why": "20일 수익률 -17.16%로 반도체 인프라 투매 국면에서 개별주 낙폭 확대를 방어하는 대표 분산 ETF입니다."
+   "why": "반도체 투매 국면에서 개별주 낙폭 확대를 방어하는 대표 분산 ETF로 활용합니다."
   },
   {
    "asset": "미국 반도체",
    "ticker": "COHR",
    "name": "코히런트",
    "weight": 1,
-   "why": "20일 수익률 2.0%로 반도체 전반의 급락 속에서도 광통신 경쟁력으로 플러스 수익률을 유지하며 선방하고 있습니다."
+   "why": "광통신 경쟁력을 바탕으로 반도체 급락 속에서도 상대적 방어력을 유지하고 있습니다."
   },
   {
    "asset": "미국 반도체",
    "ticker": "BE",
    "name": "블룸에너지",
    "weight": 1,
-   "why": "20일 수익률 -13.92%로 데이터센터 분산 전력 수요를 지탱하는 핵심 개별주로서 기술적 방어력을 유지합니다."
+   "why": "데이터센터 전력 수요를 지탱하는 핵심 개별주로서 기술적 방어력을 보유합니다."
   },
   {
    "asset": "AI 응용·보안",
    "ticker": "IHAK",
    "name": "iShares Cybersecurity & Tech",
    "weight": 2,
-   "why": "20일 수익률 17.58%로 AI 자본지출 축소 우려 속에서도 보안 섹터의 독자적인 상승 탄력을 대변합니다."
+   "why": "사이버보안 섹터의 독자적인 상승 탄력과 방어력을 대변합니다."
   },
   {
    "asset": "AI 응용·보안",
    "ticker": "PANW",
    "name": "팔로알토",
    "weight": 1,
-   "why": "20일 수익률 31.29%를 기록하며 시장 급락장에서도 사이버보안 대장주로서 견고한 실적 모멘텀을 과시 중입니다."
+   "why": "사이버보안 대장주로서 견고한 모멘텀을 유지하고 있습니다."
   },
   {
    "asset": "AI 응용·보안",
    "ticker": "018260",
    "name": "삼성SDS",
    "weight": 1,
-   "why": "20일 수익률 18.76%로 국내 AX 솔루션 시장의 독자적 성장세를 바탕으로 코스피 급락에 흔들리지 않는 대안입니다."
+   "why": "국내 AX 솔루션 성장세를 바탕으로 코스피 급락에 대응하는 대안입니다."
   }
  ],
  "core": [
@@ -1362,136 +1451,133 @@
   "국내 중소형"
  ],
  "satellite_as_of": "2026-12-11 08:04 KST",
- "headline_title": "AI 자금조달 우려와 물가 경계감 속 코스피 5,000선 이탈 및 글로벌 증시 급락",
- "summary": "미국 11월 소비자물가지수가 예상치에 부합했으나 서비스 물가 경직성에 따른 연준의 추가 긴축 우려가 부각되었고, 엔비디아가 투자한 엔스케일의 데이터센터 건설 중단 소식이 AI 자금조달 및 인프라 투자 불안을 자극했습니다. 이로 인해 뉴욕증시가 급락 마감한 여파가 아시아 증시 전반으로 전파되며 한국 코스피 역시 5% 넘게 폭락했습니다. 증권사 채널에 따르면 외국인 매물이 반도체와 대형주에 집중되며 코스피 매도 사이드카가 발동되는 등 위험회피(Risk-off) 심리가 극에 달했습니다. 달러 강세와 안전자산 선호가 겹치며 원/달러 환율은 1,320원대 후반으로 상승했습니다.",
+ "headline_title": "또 덮친 검은 금요일, 코스피 5%대 급락 속 방어적 자산 배분 강화",
+ "summary": "미국발 인플레이션 경계감과 AI 인프라 자금 제약 이슈가 뉴욕증시 급락을 유발하며 글로벌 위험회피(Risk-off) 심리를 격화시켰습니다. 국제금융센터에 따르면 나스닥지수는 AI 데이터센터 건설 우려와 금리 인상 전망 속에 큰 폭으로 하락했습니다. 국내 증시 역시 외국인 매물 출회와 반도체 약세로 코스피가 5% 넘게 밀리며 매도 사이드카가 발동되는 충격을 받았습니다. 증권사 채널에 따르면 VIX가 26.23으로 급등하고 안전자산마저 동반 조정을 받는 등 피할 곳 없는 장세가 연출되었습니다. 이에 따라 위험자산 비중을 낮추고 달러 표시 미국 단기국채를 확대해 방어력을 높이는 전략이 요구됩니다.",
  "issues": [
   {
-   "title": "AI 인프라 자금조달 우려 부각",
-   "detail": "영국 네오클라우드 기업 엔스케일이 자금 조달 난항으로 앤트로픽용 미국 데이터센터 건설 작업을 일시 중단하면서 AI 인프라 투자 지속성에 대한 경계감이 확산되었습니다.",
+   "title": "미국 11월 CPI와 연준 추가 긴축 우려",
+   "detail": "미국 11월 소비자물가지수(CPI)가 전년 동기 대비 3.7% 상승해 예상치에 부합했으나, 서비스 물가 경직성에 따른 연준의 추가 금리 인상 전망이 부각되며 시장 압박으로 작용했습니다.",
    "impact": "부정"
   },
   {
-   "title": "미국 11월 CPI 발표와 연준 긴축 경계",
-   "detail": "11월 헤드라인 CPI가 전년 대비 3.7% 상승하며 예상치에 부합했으나, 서비스 부문의 견조한 물가 상승세로 인해 연준의 추가 금리 인상 가능성이 제기되었습니다.",
+   "title": "AI 인프라 자금조달 및 엔스케일 쇼크",
+   "detail": "영국 네오클라우드 기업 엔스케일이 자금 조달 난항으로 앤트로픽용 미국 웨스트버지니아주 데이터센터 건설을 일시 중단하면서 AI 산업의 성장 기대와 자본 제약 우려가 증폭되었습니다.",
+   "impact": "부정"
+  },
+  {
+   "title": "국내증시 '검은 금요일' 매도 사이드카 발동",
+   "detail": "코스피가 5,064.32(-5.36%)로 급락하고 코스닥이 707.88(-3.53%)을 기록하는 과정에서 개장 직후 매도 사이드카가 발동되며 대형 반도체주 중심의 투매가 발생했습니다.",
+   "impact": "부정"
+  },
+  {
+   "title": "국제금융센터 거시 진단 및 자금 흐름",
+   "detail": "국제금융센터에 따르면 신흥국 주식펀드로의 유입은 지속되고 있으나 채권펀드로의 유입 전환 및 나스닥 대폭 하락 등 대외 불확실성 모니터링이 강화되고 있습니다.",
    "impact": "혼재"
-  },
-  {
-   "title": "코스피 매도 사이드카 발동 및 급락",
-   "detail": "외국인 매도세가 집중되면서 코스피가 5.36% 급락하여 5,064선으로 밀려났고, 장중 매도 사이드카가 발동되는 등 국내 증시 변동성이 극대화되었습니다.",
-   "impact": "부정"
   }
  ],
  "rationale": {
-  "국내 대형": "코스피 5,064선 급락 및 외국인 이탈 속에서 비과세 및 원화 강세 완충용 최소선인 10%를 유지합니다.",
-  "국내 중소형": "코스닥 하락 추세와 위험회피 레짐을 반영하여 비중 0%를 유지합니다.",
-  "미국 대형": "S&P500 하락추세 진입과 변동성 확대에 따라 포트폴리오 핵심 비중을 20%로 소폭 낮춰 잡습니다.",
-  "미국 반도체": "필라델피아 반도체 급락 및 AI 인프라 노이즈를 고려해 최소 노출(4%)만 유지합니다.",
-  "AI 응용·보안": "AI 인프라 우려 속 보안 및 응용 섹터의 상대적 방어력을 고려해 4%를 유지합니다.",
-  "미국 단기국채": "원화 약세와 위험회피 국면에서 높은 이자와 완충 역할을 수행하도록 비중을 33%로 확대합니다.",
-  "국내 단기채·CD": "원화 대기자금 성격으로 전술적 조정을 거쳐 14%로 유지합니다.",
-  "장기채": "금리 하락 기대가 뚜렷하지 않은 상황에서 전술적 방어 목적으로 10%를 유지합니다.",
-  "현금": "시장 급변 및 추가 변동성에 대비하기 위해 유동성 5%를 유지합니다."
+  "국내 대형": "코스피 5,064선 급락 국면에서 정보 우위와 원화 완충용 최소선인 10%를 유지합니다.",
+  "국내 중소형": "하락 추세와 위험회피 국면이므로 코스닥 150 등 중소형 비중은 0%로 동결합니다.",
+  "미국 대형": "S&P500 하락 추세 속에서도 포트폴리오 핵심 성장 축으로서 20%를 유지합니다.",
+  "미국 반도체": "필라델피아 반도체 급락 및 AI 인프라 노이즈를 반영해 최소 허용 수준인 4%를 유지합니다.",
+  "AI 응용·보안": "AI 인프라 노이즈 속에서 응용·보안 세자산군 내실을 다지기 위해 4%를 유지합니다.",
+  "미국 단기국채": "VIX 26 공포 구간과 원화 약세 압력에 대응해 비중을 35%로 확대하여 이자 및 완충 역할을 강화합니다.",
+  "국내 단기채·CD": "원화 대기자금으로서 전체 비중 균형을 맞추기 위해 12%로 조정합니다.",
+  "장기채": "금리 하락 기대가 뚜렷하지 않은 현 시점에서 전술적 소량인 10%를 유지합니다.",
+  "현금": "돌발 변동성에 대응하기 위한 최소 유동성 5%를 유지합니다."
  },
  "watch": [
-  "12월 FOMC 이후 연준의 추가 금리 인상 관련 발언 및 경제지표 추이",
-  "엔스케일 데이터센터 자금조달 이슈 및 AI 인프라 투자 심리 회복 여부",
-  "코스피 5,000선 지지력 및 외국인 선물·현물 수급 동향"
+  "VIX 지수의 25포인트 상회 여부 및 공포 심리 진정 시점",
+  "미국 데이터센터 자금조달 및 엔스케일 관련 AI 인프라 후속 뉴스",
+  "국내 코스피 5,000선 지지력 및 외국인 현·선물 수급 동향"
  ],
  "telegram_takeaways": [
-  "엔스케일의 데이터센터 공사 중단이 AI 자금조달 불안을 키우며 글로벌 기술주 전반에 하방 압력을 가함",
-  "미국 11월 CPI는 예상치에 부합했으나 서비스 물가 경직성으로 연준 긴축 경계감이 지속됨"
+  "엔스케일의 자금 조달 난항과 데이터센터 건설 중단이 AI 기술주 조정을 촉발함",
+  "VIX +26.5% 급등 및 Fear&Greed 24p의 극단적 공포 재진입으로 안전자산마저 조정 받음",
+  "한은 총재의 선제적 대응 발언과 금통위 의사록 등 국내 통화정책 경로 주목"
  ],
- "action": "미국 단기국채 비중을 늘리며 변동성 장세에 철저히 대비하라",
+ "action": "미국 단기국채 비중을 늘리고 변동성 장세에 철저히 대비하라",
  "action_type": "조정",
- "overnight_us": "밤사이 뉴욕증시는 11월 CPI가 예상치에 부합했음에도 불구하고 연준의 추가 긴축 경계감과 엔스케일의 데이터센터 건설 중단 여파에 따른 AI 자금조달 우려가 겹치며 다우(-3.13%), S&P500(-2.91%), 나스닥(-3.03%) 등 4대 지수가 일제히 3% 안팎 급락했습니다. 특히 필라델피아 반도체 지수가 4.69% 급락하고 VIX지수가 26.23으로 치솟으며 극단적 공포 국면에 진입했습니다.",
- "korea": "오늘 국내 증시는 외국인 순매도와 매도 사이드카 발동 속에서 코스피가 5.36% 급락한 5,064.32에 마감되었고, 코스닥도 3.53% 내린 707.88을 기록했습니다. 원/달러 환율은 안전자산 선호와 달러 강세 여파로 6.5원 오른 1,327.83원에 거래를 마쳤습니다.",
+ "overnight_us": "밤사이 뉴욕증시는 11월 CPI 발표와 연준의 추가 긴축 경계, AI 데이터센터 건설사 엔스케일의 자금 조달 차질 우려가 겹치며 S&P500(-2.91%)과 나스닥(-3.03%)이 큰 폭으로 하락했습니다. 공포 지수인 VIX는 26.23(+26.53%)으로 치솟으며 극단적 공포 국면에 진입했습니다.",
+ "korea": "국내 장은 코스피가 5,064.32(-5.36%), 코스닥이 707.88(-3.53%)으로 급락하며 매도 사이드카가 발동되는 '검은 금요일'을 맞았습니다. 외국인과 기관의 동반 순매도 속 대형 반도체주(SK하이닉스 -8.12% 등)가 크게 흔들렸고, 달러-원 환율은 1,325.93원(+0.67%)으로 상승했습니다.",
  "broker_view": {
   "bullish": 0,
-  "neutral": 3,
-  "bearish": 6,
-  "consensus": "미국 물가 경직성과 AI 인프라 자금조달 우려가 맞물려 단기 변동성과 위험회피 장세가 불가피하다는 시각이 지배적입니다.",
-  "divergence": "브로드컴의 실적 호조 등 개별 기업의 펀더멘털을 근거로 반등 가능성을 보는 의견과, 수급 이탈과 매크로 불확실성 완화 시기까지 보수적 대응을 권고하는 의견이 엇갈립니다.",
+  "neutral": 1,
+  "bearish": 7,
+  "consensus": "인플레이션 경계감과 AI 자금 제약 이슈가 겹치며 글로벌 증시 전반에 리스크오프가 확산되었으므로 방어적 태세가 필요합니다.",
+  "divergence": "금리 인상 속도와 관련해 연준의 추가 긴축 우려를 경계하는 시각과 국내 주식의 밸류에이션 매력을 저가 매수 기회로 보려는 의견이 일부 엇갈립니다.",
   "by_channel": [
    {
-    "channel": "유안타 투자전략",
+    "channel": "글로벌마켓인사이트",
     "stance": "약세",
-    "point": "끈적한 물가와 엔스케일 데이터센터 중단 여파로 4대 지수 및 암호화폐까지 급락하는 리스크오프 장세 전개"
-   },
-   {
-    "channel": "한화 투자전략",
-    "stance": "약세",
-    "point": "코스피 매도 사이드카 발동 및 외국인 순매도 확대 속 반도체 중심의 가파른 약세 마감"
-   },
-   {
-    "channel": "대신 전략",
-    "stance": "약세",
-    "point": "AI 인프라 투자 우려와 외국인 수급 이탈로 코스피 5,100선 하회 및 변동성 확대"
-   },
-   {
-    "channel": "키움 전략(한지영)",
-    "stance": "약세",
-    "point": "피봇 기대감 약화 및 규제 불확실성으로 증시 하방 압력 지속"
-   },
-   {
-    "channel": "미래에셋 ETF(윤재홍)",
-    "stance": "중립",
-    "point": "물가 부담과 데이터센터 자금조달 우려가 겹치며 글로벌 전반의 조정 국면 지속"
-   },
-   {
-    "channel": "미래에셋 채권",
-    "stance": "중립",
-    "point": "서비스 물가 경직성 및 네오클라우드 자금 경색 우려 속 금리 및 환율 변동성 주목"
+    "point": "미국발 물가·네오클라우드 충격으로 코스피 5%대 급락 및 VIX 급등."
    },
    {
     "channel": "신한 전략",
     "stance": "약세",
-    "point": "인플레 부담과 AI 자본제약 우려 속 반도체 중심의 Risk-off 심화"
+    "point": "AI 자금 제약과 긴축 경계로 자산시장 전반에 Risk-off 확산."
    },
    {
-    "channel": "글로벌마켓인사이트",
+    "channel": "미래에셋 채권",
     "stance": "중립",
-    "point": "코스피 갭 하락 및 사이드카 발동 속에서도 로봇 및 일부 개별 테마 수급 유입 공존"
+    "point": "서비스 물가 경직과 데이터센터 자금 경색 우려 속 커브 플랫 진행."
+   },
+   {
+    "channel": "유안타 투자전략",
+    "stance": "약세",
+    "point": "끈적한 물가와 엔스케일 사태로 안전자산마저 밀리는 피할 곳 없는 장세."
+   },
+   {
+    "channel": "한화 투자전략",
+    "stance": "약세",
+    "point": "반도체 약세와 외국인 매도세로 코스피 매도 사이드카 발동 및 급락 마감."
+   },
+   {
+    "channel": "대신 전략",
+    "stance": "약세",
+    "point": "엔스케일 자금 조달 난항에 따른 AI 인프라 투자 우려 고조."
+   },
+   {
+    "channel": "키움 전략(한지영)",
+    "stance": "약세",
+    "point": "FOMC와 CPI 해석 변화 및 엔비디아 규제 불확실성으로 증시 급락."
    },
    {
     "channel": "유진 전략(허재환)",
     "stance": "약세",
-    "point": "미국 물가 불안과 엔스케일 자금 조달 난항으로 무자비한 증시 급락 연출"
+    "point": "미국 11월 물가 불안과 엔스케일 자금난이 무자비한 증시 하락 유발."
    }
   ]
  },
  "weight_changes": [
   {
    "asset": "미국 단기국채",
-   "from": 30,
-   "to": 33,
-   "why": "AI 자금조달 우려와 VIX 26 공포 구간 진입에 대응하여 안전자산 및 달러 자산 비중을 확대합니다."
+   "from": 33,
+   "to": 35,
+   "why": "VIX 26 공포 구간과 리스크오프 심화에 대응해 달러 자산 기반의 방어력을 높임."
   },
   {
    "asset": "국내 단기채·CD",
-   "from": 18,
-   "to": 14,
-   "why": "미국 단기국채 비중 확대를 위해 원화 대기자금 비중을 소폭 조정합니다."
-  },
-  {
-   "asset": "현금",
-   "from": 4,
-   "to": 5,
-   "why": ""
+   "from": 14,
+   "to": 12,
+   "why": "미국 단기국채 비중 확대에 맞춰 국내 대기자금 비중을 소폭 조정함."
   }
  ],
  "event": {
   "is_major": true,
-  "name": "엔스케일 데이터센터 건설 중단에 따른 AI 자금조달 우려 부각",
-  "slug": "nscale-datacenters-construction-halt",
+  "name": "검은 금요일 코스피 5% 급락 및 AI 인프라 자금조달 쇼크",
+  "slug": "black-friday-kospi-plunge-and-ai-funding-shock",
   "keywords_ko": [
+   "검은금요일",
+   "코스피급락",
    "엔스케일",
-   "데이터센터",
    "AI자금조달"
   ],
   "keywords_en": [
+   "black-friday",
+   "kospi-plunge",
    "nscale",
-   "datacenters",
-   "ai-financing"
+   "ai-funding-crisis"
   ]
  },
  "satellite": [
@@ -1538,22 +1624,22 @@
    "why": "국내 AX 솔루션 성장세를 바탕으로 코스피 급락에 대응하는 대안입니다."
   }
  ],
- "allocation_note": "VIX가 26.23의 공포 구간에 진입하고 S&P500과 코스피가 모두 하락 추세를 보임에 따라, 미국 대형 비중을 20%로 낮추고 미국 단기국채를 33%로 확대해 방어력을 강화했습니다. AI 인프라 노이즈 속에서도 새틀라이트는 보안 및 선별된 개별주 중심의 분산 기조를 유지합니다.",
+ "allocation_note": "VIX가 26.23으로 급등하고 코스피가 5% 이상 하락하는 극단적 위험회피 국면을 맞아, 미국 단기국채 비중을 35%로 확대하여 달러 자산 기반의 완충력을 강화했습니다. 반도체 및 AI 인프라 노이즈가 큰 만큼 새틀라이트는 방어력이 검증된 종목 중심으로 엄격하게 관리합니다.",
  "usage": {
-  "in": 15829,
-  "out": 2522,
+  "in": 16194,
+  "out": 2710,
   "model": "gemini-3.5-flash-lite"
  },
- "llm_reason": "호출 (시간대 전환(마감 후), Gemini gemini-3.5-flash-lite)",
+ "llm_reason": "호출 (새 뉴스 34건, Gemini gemini-3.5-flash-lite)",
  "key_figures": [
   "코스피 5,064 (-5.36%)",
   "코스닥 707.88 (-3.53%)",
-  "원달러 1,328원 (+0.81%)",
+  "원달러 1,326원 (+0.67%)",
   "S&P500 7,047 (-2.91%)",
   "나스닥 23,334 (-3.03%)",
   "VIX 26.23",
   "미10년물 4.93%",
-  "WTI 79.10$ (-3.43%)",
+  "WTI 78.55$ (-4.1%)",
   "금ETF 338.14 (-4.13%)",
   "KODEX반도체 85,340 (-6.86%)",
   "KODEX2차전지 12,740 (-3.74%)"
@@ -1650,7 +1736,7 @@
     "name": "미국 단기국채 ETF",
     "sub": "미국 단기국채",
     "prev": 27,
-    "cur": 33,
+    "cur": 35,
     "tag": ""
    },
    {
@@ -1658,7 +1744,7 @@
     "name": "국내 CD금리·단기채 ETF",
     "sub": "국내 단기채·CD",
     "prev": 18,
-    "cur": 14,
+    "cur": 12,
     "tag": ""
    },
    {
@@ -1760,14 +1846,14 @@
     "bucket": "미국 단기국채",
     "name": "TIGER 미국달러단기채권액티브",
     "code": "329750",
-    "cur": 33
+    "cur": 35
    },
    {
     "grp": "코어",
     "bucket": "국내 단기채·CD",
     "name": "KODEX CD금리액티브",
     "code": "459580",
-    "cur": 14
+    "cur": 12
    },
    {
     "grp": "코어",
@@ -1887,17 +1973,6 @@
    "severity": "중간",
    "created_at": "2026-12-09T20:06+09:00",
    "updated_at": "2026-12-09T20:06+09:00",
-   "versions": 1
-  },
-  {
-   "id": "2026-12-09-december-fomc-decision",
-   "slug": "december-fomc-decision",
-   "name": "12월 FOMC 금리 결정",
-   "title": "12월 FOMC 대기 속 시장 경계감 확산",
-   "one_liner": "금리 인상 확실시 속 트럼프의 연준 압박과 점도표 확인을 앞둔 관망세 및 하락세",
-   "severity": "중간",
-   "created_at": "2026-12-09T16:38+09:00",
-   "updated_at": "2026-12-09T16:38+09:00",
    "versions": 1
   }
  ]

@@ -1,0 +1,326 @@
+{
+ "id": "2026-12-13-fomc-rate-hike-and-hawkish-path",
+ "slug": "fomc-rate-hike-and-hawkish-path",
+ "name": "연준 12월 0.25%p 추가 금리인상 및 연속 긴축 예고",
+ "created_at": "2026-12-13T08:04+09:00",
+ "updated_at": "2026-12-13T08:04+09:00",
+ "as_of": "2026-12-13 08:03 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,324원 (-0.17%)",
+  "S&P500 7,066 (+0.28%)",
+  "나스닥 23,588 (+1.09%)",
+  "VIX 23.25",
+  "미10년물 4.88%",
+  "WTI 77.20$ (-5.75%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 85,340 (-6.86%)",
+  "KODEX2차전지 12,740 (-3.74%)"
+ ],
+ "intraday": {},
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 중소형": 0,
+  "미국 대형": 20,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "연준 12월 전격 금리인상과 연속 긴축 시사: 글로벌 유동성 충격과 국내 증시 급락",
+  "one_liner": "연준의 12월 금리인상과 매파 기조 재개로 코스피 5.3% 급락 및 긴축 공포 확산",
+  "severity": "높음",
+  "what_happened": [
+   "12월 11일 00:40 트럼프, 기준금리를 인상한 연준 워시 의장에 대해 실망감 표명 및 비판",
+   "12월 11일 02:21 블랙록 CIO, 연준 금리 인상이 AI 투자는 억제하지 못하고 서민 경제만 압박한다고 지적",
+   "12월 11일 06:40 한국 정부, 이 부총리가 미 금리 인상 충격에 대응해 증권시장안정펀드(증안펀드) 가동 준비 발표",
+   "12월 12일 06:00 미 연준 당국자들, 지속적인 인플레이션 경계감 표명하며 추가 금리인상 필요성 제기",
+   "12월 12일 15:29 UBS, 연준의 인플레이션 및 성장 전망 상향에 따라 2027년 1월 추가 금리인상 위험 제기"
+  ],
+  "why_it_matters": "연준의 0.25%p 기준금리 인상과 연속 긴축 시사는 시장의 완화 전환 기대를 완전히 무너뜨렸습니다. 정책금리 인상과 미 10년물 국채금리 4.88% 급등은 주식 등 위험자산에 대한 할인율을 급격히 높였습니다. 특히 고밸류에이션 기술주와 신흥국 자산군 전반의 자금 이탈 압력을 촉발하는 메커니즘으로 작동하고 있습니다.",
+  "market_reaction": "국내 증시는 코스피가 5,064pt로 -5.36% 폭락하고 코스닥은 707.88pt로 -3.53% 급락하는 직격탄을 맞았습니다. KODEX 반도체(-6.86%)와 KODEX 2차전지(-3.74%) 등 주요 성장 업종이 크게 하락했습니다. 반면 미 증시는 S&P500(+0.28%), 나스닥(+1.09%)으로 버텼으나, 미 10년물 금리가 4.88%에 도달하고 VIX가 23.25를 기록했으며 WTI는 경기 둔화 우려로 -5.75% 급락한 77.20달러를 기록했습니다. 원/달러 환율은 1,324원(-0.17%) 수준을 나타냈습니다.",
+  "broker_takes": [
+   "월가 전문가: 美 실질금리가 지나치게 높은 상황에서 단행된 이번 연준 금리 인상은 명백한 정책 실수 (연합인포맥스)",
+   "블랙록: 연준 금리 인상이 AI 설비투자는 식히지 못하고 민간 경제만 압박하는 부작용 야기 (뉴스1)",
+   "UBS: 연준의 성장·인플레 전망 상향으로 인해 2027년 1월 추가 금리 인상 가능성 급증 (Yahoo Finance)",
+   "신현송: 연준의 선제적 금리 인상 대응은 정책 여력 확보 차원의 행보로 해석 (주간한국)"
+  ],
+  "scenarios": [
+   {
+    "name": "연속 긴축 현실화 (1월 추가 인상)",
+    "likelihood": "높음",
+    "trigger": "미국 근원 물가지표 반등 지속 및 연준 위원들의 연속 인상 발언",
+    "market": "미 10년물 금리 5.0% 상회 시도, 신흥국 증시 추가 조정 및 국내 성장주 밸류에이션 압박 심화",
+    "portfolio": "현금 및 단기국채 비중 유지, 국내외 주식 신규 편입 보류"
+   },
+   {
+    "name": "정책 속도조절 및 동결",
+    "likelihood": "중간",
+    "trigger": "정치권(트럼프 등)의 긴축 비판 격화 및 경기 선행지표 둔화 확인",
+    "market": "국채금리 반락, 코스피 기술적 반등 및 반도체/2차전지 낙폭 과대 인식 유입",
+    "portfolio": "장기채 비중 점진적 확대 및 낙폭 과대 대형주 선별 대응"
+   },
+   {
+    "name": "글로벌 동반 긴축 확산",
+    "likelihood": "낮음",
+    "trigger": "유럽·영국·일본(BOJ)의 동반 금리 인상 단행",
+    "market": "글로벌 유동성 위축 가속, 외환시장 변동성 급증 및 증시 2차 충격",
+    "portfolio": "주식 비중 축소, 안전자산(미국 단기채) 비중 극대화"
+   }
+  ],
+  "historical_analogs": [
+   "2022년 연준의 급격한 자이언트 스텝 단행 당시 코스피와 고PER 기술주의 선제적 급락 및 밸류에이션 재평가 국면"
+  ],
+  "watch_next": [
+   "국내 금융당국의 증안펀드 실제 투입 일정 및 세부 집행 규모",
+   "미국 10년물 국채금리의 4.90% 돌파 여부",
+   "한국은행 등 주요국 중앙은행(ECB, BOJ)의 후속 금리 정책 방향",
+   "트럼프 등 주요 인사들의 연준 긴축에 대한 추가 정치적 발언 수위"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채 35%, 국내 단기채·CD 12%, 현금 5% 등 방어성 자산이 52%에 달해 금번 국내 증시 폭락 충격을 상당 부분 완충하고 있습니다. 다만 코스피(-5.36%)와 KODEX반도체(-6.86%)의 급락세가 거센 만큼, 보유 중인 국내 대형(10%) 및 미국 반도체/AI(8%) 비중의 저가 매수는 유동성 변동성이 진정될 때까지 유보하는 것이 바람직합니다.",
+  "bottom_line": "연준의 전격 긴축 재개로 국내 증시 변동성이 극대화된 상태이므로, 증안펀드 효과 및 금리 안정세를 확인할 때까지 단기채 중심의 방어적 포지션을 유지해야 합니다.",
+  "key_sources": [
+   "블로터 - 美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기",
+   "연합인포맥스 - 월가 전문가 \"美 실질금리 지나치게 높아…연준 금리 인상은 정책 실수\"",
+   "대한민국 정책브리핑 - 이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
+   "KBS 뉴스 - 추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓\"",
+   "Yahoo Finance - UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections"
+  ],
+  "usage": {
+   "in": 3197,
+   "out": 1588,
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "[주간금융이슈] 美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져 - 뉴스핌",
+    "desc": "[주간금융이슈] 美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjUHF3VG1rZ0NyeGt5WkdoWkI1OWNRUDhiQkZvczEzQ3NrVDRZam94bDJQdW53TW5UdThBS1hzYWkyOXdJRUQ3RG5YMjJULXp5MUFuanY2cFA1T0ty?oc=5",
+    "pub": "Sat, 12 Dec 2026 22:00"
+   },
+   {
+    "title": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥금리 인상·주가 하락 도미노 오나 - MBC 뉴스",
+    "desc": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥금리 인상·주가 하락 도미노 오나 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZMXJtOFhmcTlqOEV6Y19vV2NaeU9ISmNFUm94Q2pEc3FMU2dEZ2xuOTdMQmpIV2htOTJrX2NYcC1kUWlpYUpYd3Q1WW03THhRczB3WjVHVEpURzB2eEVVbVBFcTA2ZjhFbGM4QUxyc21ybV83cFlpVG5R0gF6QVVfeXFMUDc3dy1MTnQ0VEpKUzhKOFppRXNia1E0Y1VDSl9qRXJocm1MQWJWdjBVcEVQTkE2ajl6TDhjbnJxdzlaTWNrYXVmWktfMnlDdkNpR2NkaDJqZ2FNcFZtU2pGU2FwVjdMUmJUY1FSWVV0QTJqTlZfUW5IZ1E?oc=5",
+    "pub": "Sat, 12 Dec 2026 11:11"
+   },
+   {
+    "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴 수도 - 파이낸셜뉴스",
+    "desc": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴 수도 파이낸셜뉴스",
+    "src": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85N0xsV2FwbVFDX2ZBdG03TmQ5RHd6VmxDRjdqU0JLYVhBZkM1OTltUlo4MmowdnI2RVpWcGRqV2FnN2hXMXhaZGotNThHbG5iOHNteVVDa0FfQQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 19:00"
+   },
+   {
+    "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\" - 대한민국 정책브리핑",
+    "desc": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\" 대한민국 정책브리핑",
+    "src": "대한민국 정책브리핑",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWW1sRzc5aVIxVi1CdTV1ZGtVTEU5RWxuWm00TF9aWWczS0F3SDdtMGVoLVRvcUFpWGtNTmlrV2Y4a1lMc2ZBZkYzNXppOTNFbXpBVmk4aURJTEJ4bVMwODRZY1BEOVhxN0Foeg?oc=5",
+    "pub": "Fri, 11 Dec 2026 06:40"
+   },
+   {
+    "title": "슈카 \"2027년 생각보다 안 어려울 수도\"…금리 인상에도 긍정 전망 - 뉴시스",
+    "desc": "슈카 \"2027년 생각보다 안 어려울 수도\"…금리 인상에도 긍정 전망 뉴시스",
+    "src": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85RlRJeDM0bkdabnNlS0RMTU9Ndkw0U0NCc2xfdEQzM2VUNDJudmxrMTBBZVhIUFVGNDV3N0Vic3lnUTByVUVhRGNkRlktRVphWlRfUkNfZFpqenlZYXlaTtIBeEFVX3lxTE4yN01zZkIxZEkwajFTa1hRcHBQMzR0bnlFNXN4MnhQdlg3T3Jka2dHM3RfcnhfTng1WUptUGF6TnJqU284YUlfTkZCQTlhcTBnYUR6V2Y4ZldhV1B6clMtb0t3TmxyOUk3MTRyMk1oRXB1eFdQY1g1Rg?oc=5",
+    "pub": "Sat, 12 Dec 2026 05:49"
+   },
+   {
+    "title": "美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기 - 블로터",
+    "desc": "美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기 블로터",
+    "src": "블로터",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmV29zMGtkQXR1eEVfUmlmaTUyZklySmFmMTctS0RuX0JPYm1hT1NEZGNnR2VNblFPQWZmS0p0b04xSWk2cFpJUFlhTEVXWDlWRFgxSmdsMFFUcnB6S09NX3FMNERlYnBv0gFsQVVfeXFMTzJjNXM3MHE4T2F6TzlUUHh1MjNvRGZzdkl6ejRyLXcwSXdVMWRUaDM1REFQNXczVEdKYWRDRDgtOC0zOGhUX1Vrb2JhTUFJRlFONXlPWkk2N1B0QjR3Z21OMEZRamp6NFZKaFNl?oc=5",
+    "pub": "Sat, 12 Dec 2026 06:00"
+   },
+   {
+    "title": "[전문] 연준의 2026년 마지막 FOMC 회의 기자회견 내용은? - 네이버 프리미엄콘텐츠",
+    "desc": "[전문] 연준의 2026년 마지막 FOMC 회의 기자회견 내용은? 네이버 프리미엄콘텐츠",
+    "src": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXBuSm5ZeUdYSG13OWFVUUsyazRldGJaeTFSbzE4aFRQemZHZUtUSDBFVnZtWm9wcTF4XzQ1VFF1bUxQUVMzb3I4QXFxTUZYM2NLSktLOEJYR3RtV0EzVWhwa2hncG1lR1BRdHVpUkVFQUtnSTMtbi15NGJRanlpd0ZKSnhib25O?oc=5",
+    "pub": "Sat, 12 Dec 2026 03:31"
+   },
+   {
+    "title": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓” - KBS 뉴스",
+    "desc": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HWENLMTdyZFM5SllVRnFvNU83UUp5VV81b2h4VDhVQ1FZX2ZaSVZOTUVnLUlJX2h2TDVqSVp3dlBzVGNpaTU4dmE4VW9qQ3BJODFHNGZ4aVFHb2c?oc=5",
+    "pub": "Fri, 11 Dec 2026 10:17"
+   },
+   {
+    "title": "투자자, 피델리티 비트코인 ETF에 7.69억 달러 유입…연준 금리 인상 - BeInCrypto",
+    "desc": "투자자, 피델리티 비트코인 ETF에 7.69억 달러 유입…연준 금리 인상 BeInCrypto",
+    "src": "BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUOHRfSmRsRG1uRkp6T1QxRUJPbnRoNHk1cUJOOEEwMzJZdk5hdE5zRHJIS3lnUjVJeFp1UkI0REdhMHQ1UmQ3X2tWU3hyOXlncmYzTTN4Vlp6MXF1WWRqdFJsMnE2RHlhUld2TnltTnBBa0E?oc=5",
+    "pub": "Sat, 12 Dec 2026 10:26"
+   },
+   {
+    "title": "월가 전문가 \"美 실질금리 지나치게 높아…연준 금리 인상은 정책 실수\" | - 연합인포맥스",
+    "desc": "월가 전문가 \"美 실질금리 지나치게 높아…연준 금리 인상은 정책 실수\" | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ITm1NV2pPNUlUUXpnZHY3dDl1aUR3TDRDV3hYdTlFbmtOZG1TSWRjZEF6dzVESEphTFEtUHo2aDlqeXNLc01KUVo3dF9rT2FMdDZuS0lrdE02VmtwUUIyeF92ZlBrQkN1RU1QVlU1elh4YmND?oc=5",
+    "pub": "Fri, 11 Dec 2026 03:03"
+   },
+   {
+    "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 - 이로운넷",
+    "desc": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 이로운넷",
+    "src": "이로운넷",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SjA4UFRqOWdGTEJKS3E2ellzTmVFWDZUOS1kRkJ2NGs1VXE4eEJfeG9iNWd5WEhFZTlaLVRKT1oyVmVwTzl2R1JHQ2k5d3hLMXh3RzRFQlpiLWI1SEdfYzJnekxxUQ?oc=5",
+    "pub": "Fri, 11 Dec 2026 03:07"
+   },
+   {
+    "title": "최태원 금리 인상 질문에 신현송 “선제 대응으로 정책 여력 확보” - 주간한국",
+    "desc": "최태원 금리 인상 질문에 신현송 “선제 대응으로 정책 여력 확보” 주간한국",
+    "src": "주간한국",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUENKVVFnOUFobHhIODMwSkJVZjUtZkRKTHctZ3ZENWVFYW1RNlZBV0pfbWlibWFfcTVTVUk2dEVSLUlRUl94TEJnYTJ1RzZkdjJrWkRtTVMzck91bXBhMUdKTkFfOVF4NzdMLWl3MFPSAXRBVV95cUxPS2FLemNEY2NaVnZSZjh4Yy1lWkRLTGxNWklkOHVaX1ZabF9pMU9jbHdvbDBJd2xDYy1oQUhXbFU1UDhqLWZobUk1SF85SlAxblVkTkRvandlb3ZGdEVSWDdJS09Xa1VUa3h6bG9DMVpScFhXcA?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:43"
+   },
+   {
+    "title": "블랙록 CIO \"연준 금리 인상, AI 투자 못 식히고 서민만 압박\" - 뉴스1",
+    "desc": "블랙록 CIO \"연준 금리 인상, AI 투자 못 식히고 서민만 압박\" 뉴스1",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIRGVBbUNiWi1ndEt5aEJ1NjlRa2w5RHhTcmh4THNmZmlFa1FlUXEwVy1yQkhXVzd1eDQ3Uzh5bDBBWTBKcElFNmY1X2NtUTBFd3lYR2FTZGw?oc=5",
+    "pub": "Fri, 11 Dec 2026 02:21"
+   },
+   {
+    "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다” - KBS 뉴스",
+    "desc": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5",
+    "pub": "Fri, 11 Dec 2026 00:40"
+   },
+   {
+    "title": "비트코인 랠리…연준 금리 인상 앞둔 이유? - BeInCrypto",
+    "desc": "비트코인 랠리…연준 금리 인상 앞둔 이유? BeInCrypto",
+    "src": "BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90anJ2bGoxMzRCVG1EZzRJaUJGbTVtaUhoRzRFd0tlc2FZcTlWRWlTeGk5bzN1TTJFZzhoZUZoX1FrTHJ2REx5cENEc1lnckNGa1VESUVoME5PTWNrSGE2ZHlnTGphbjJXbjhoNA?oc=5",
+    "pub": "Fri, 11 Dec 2026 22:00"
+   }
+  ],
+  "en": [
+   {
+    "title": "FOMC Summary of Economic Projections, December 2026 - Federal Reserve Bank of St. Louis",
+    "desc": "FOMC Summary of Economic Projections, December 2026 Federal Reserve Bank of St. Louis",
+    "src": "Federal Reserve Bank of St. Louis",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVFsb2FrZ2JDYU02amR5YjltbjM2dFo4NVlKbkYtd3d1dEdQVThzY0ZFM3NMWG8yMjdCS2xnay10TkltWjJGSnVNRmFGN19veFVmRXk3TW0wU1VZVS10YVVRTjlPZExucWpoRDVOM1FYSlRLd0FaREZaYmN0Zy1ZQ3M5UlNpMEtvY2p1VVk0RnIwSVg1WFE?oc=5",
+    "pub": "Sat, 12 Dec 2026 09:16"
+   },
+   {
+    "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation - WSJ",
+    "desc": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 11:24"
+   },
+   {
+    "title": "This Fed Rate Hike May Be A Policy Mistake - TalkMarkets - Howl.Link",
+    "desc": "This Fed Rate Hike May Be A Policy Mistake - TalkMarkets Howl.Link",
+    "src": "Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2WU5QM0VmT2hBTlAycWJUcWhGRnNNY3Bjd3BQQVh3Qk1YQ051d3l3TXpmWlNHYjVsc1JB?oc=5",
+    "pub": "Sat, 12 Dec 2026 21:00"
+   },
+   {
+    "title": "Fed rate hike could benefit savers but raise credit card costs - WTOP News",
+    "desc": "Fed rate hike could benefit savers but raise credit card costs WTOP News",
+    "src": "WTOP News",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHlKR3NKSmNFNEJEUjVORVZWbTFac0ZQeTRjQnd5Vmc1aFdLNTNHUnBETDFZRENaNHE3WVJrSm5ST0pWci1fX195S2J4dlk1aDFpZjE3SEc3Nk1rSDZ1YVBEZmY0R2FCa0dkcEpfNHJCRFctNUNTX29KcXFhM1NqOHE4b3EyYjBkcVZPNmJjamtpQ3NqQ0JzR1RXbkZETDNxZmVKSURuQ1F4MDdZOUgwOEgtbkR6QlFnc1E?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:12"
+   },
+   {
+    "title": "Fed Interest Rate Hike, Great Places to Live - AARP",
+    "desc": "Fed Interest Rate Hike, Great Places to Live AARP",
+    "src": "AARP",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPX0NHNkVHdzhvc0VRc3ZGanpXQkVrTG9ZU0R2QzFzZ3dJZWlCanFNMDZOdTNsS1JaV2E2anRmcmgzWjVBd21xTkZaMDdGMTQxbVRUQ2cteUd6amt2V0RGSE5fWHVnTmNzNEJsdTRWOHc4LUc3ZUE?oc=5",
+    "pub": "Sat, 12 Dec 2026 20:03"
+   },
+   {
+    "title": "How The Fed's Rate Hike Could Affect Wallets In VA - Patch",
+    "desc": "How The Fed's Rate Hike Could Affect Wallets In VA Patch",
+    "src": "Patch",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGYxYzZMaERJdGpRMzA4R1VGLTRETE42Y0JwTDVyUVU5SHByZFJ3S3ZPZjQ5ZlFGMHc2eDdDZExNcnF3SmtLLXVpb280bURiM2ZpRHJmU2xXNTVadEpPbkU5LXY3S25RN0JabVdFOF92a3haOW5HVGVYZldVWjFKaWRuSG40M2_SAaIBQVVfeXFMTno5OGJrcmJZRTNNYXpsUk5RckkzNVR4ZFVqaXU2MGYtNzFMREtrQnBGT3pYZWxySUZhNkJyYmdPSDYxNVVDdmlyOUsxZ2hpWVFlWVM0QWZJdjBhOTVXQWUtblJUalpraS1yWmVOc1YyYUVGWXFKZmJ6ZHBIWWVzbTdDMllBZldUTVhTRWVJbWFfVkdPRHpST1B5RFlsbWt5Q2pR?oc=5",
+    "pub": "Sat, 12 Dec 2026 19:06"
+   },
+   {
+    "title": "Fed Chair Kevin Warsh admits that he faced a ‘massive revolt’ over a sacred cow: Lunch - Fortune",
+    "desc": "Fed Chair Kevin Warsh admits that he faced a ‘massive revolt’ over a sacred cow: Lunch Fortune",
+    "src": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3B1ZmE2Zmt1UnJvQkxwX1l1Y0NFQmJzWFpka2UxZ3ZHRWkxQlg4dl9FRDRTTEt0RExtb2xENnlhaTRadlpxOFV3b1ZBV2V3UXN0Ml9XM1FuNmJiOG81eVFJaWR3TVpHZVFPcUpjdHlwMTBIcjdhVjVseTh3eFN4QjhvWktvNlRLVjNkdG5Md0kzMHNPbGNrbG9VajVnRW1WOHNYa2J4RndqeTlhWWYyaTNaYnpYUQ?oc=5",
+    "pub": "Fri, 11 Dec 2026 17:16"
+   },
+   {
+    "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation (XLRE:NYSEARCA) - Seeking Alpha",
+    "desc": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation (XLRE:NYSEARCA) Seeking Alpha",
+    "src": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnYwMHJPMnFBYi0yVDhxZ3FYVXdIWFlrOEFNUW1TdEhUWXhULWtqdDFPNDVlZG5yZUdsWHJzcVN0ZVROOVVNSmRibnpGVHJwbkRzRS1YazlqWl9fRnVfUzZFMEFQcVc5YkhUdXZnc1lkU0JZZUprODBpLWRfVWZhbEVkZkFpeGlQLVlpWG9nSzQtYm9GZWhpaXVnXzRlQTdLQnFieVBCQ0w5d25rbmpCb3ZyZGZYWjc3SnE2X1BLRQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 17:00"
+   },
+   {
+    "title": "Fed rate hike will hit those with credit card debt hardest - ABC11 News",
+    "desc": "Fed rate hike will hit those with credit card debt hardest ABC11 News",
+    "src": "ABC11 News",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2txeDFmbEVWMW93UjNGXzJnNGVpQlFmazlkNVFMTVBFMnlpTmU4enp6b01EdGFwOHBLdU90c1BmZFpRNE1yMGNEdElxUlBIUDYxSG85M0EwanN4MjA2OXc4b2N1cFlUejllV0xHUVBRVWFnZ1ZfM1pXMTd0dFg4SEhmejdBVnBS?oc=5",
+    "pub": "Fri, 11 Dec 2026 13:31"
+   },
+   {
+    "title": "UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections - Yahoo Finance",
+    "desc": "UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRhUHd3empjS2ZrQmo0b2ZxVXZvVTFiNFRjQ2djU2ZXeHk1RmhqekYyQjdsXzBOeDQ5VTJSczItQlZlVHZUcFNVckVQV21FSmFrM2VjZmZ4U05kU1FZN2tMbkNuVl9lWE5qRml1SEJPdkFycGFYa01nd2toa25vb2FNd2ticDY4RmkwcEhQbGEwRGp0SkduQTRBdDM?oc=5",
+    "pub": "Sat, 12 Dec 2026 15:29"
+   },
+   {
+    "title": "What the Fed rate hike means for credit cards, mortgages and savings - New Hampshire Union Leader",
+    "desc": "What the Fed rate hike means for credit cards, mortgages and savings New Hampshire Union Leader",
+    "src": "New Hampshire Union Leader",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWV9RODc2Ull4bENkb2lZSWhoYl8zUzFqeF9xT2VEUmlkZnRadFE0WE1RTGxMNldrbl93ZjN0THZZMVFRU1pIZ1czREx4MjJwREF4Qm13cjV1RTRvNnB4YzhCU2M3cHJHekNnZHRzM1ZWY28tX2lKWlJlUkxhLWFNWmszdVNZcXVia004Ry15MnRaWU5wQnppY0xPbkc1QjlIdnZBOTM2MnBSbWU3b2F3MnRUbVRRaV9KS2JCNHVvblU?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:39"
+   },
+   {
+    "title": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages - Mone",
+    "desc": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages MoneyWise.com",
+    "src": "MoneyWise.com",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDRVTVhUVmtiM29Ma3VqMlZrNlc5d0JteHRGNHlOaVNqbi02ZE0yX2MwWV9nR0FKLXBCMmVaZS04bEpkcmp2UXY1ekVZVW1SN0FGVTd2QVR1N05na1VJckEzVDVtZlBTazRFaHRocFFMQ2dyTE1Ba3RaUXFHS3d3YjRab2dGMkJXemFoRzNScFVjZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:30"
+   },
+   {
+    "title": "Weekend Drive: Stellantis reverses Brampton sale; House passes Chinese car ban - Automotive News",
+    "desc": "Weekend Drive: Stellantis reverses Brampton sale; House passes Chinese car ban Automotive News",
+    "src": "Automotive News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM251WEl5NW1OSmxJaXdETXNzZFR1UHFaNHk1VWw1UnFRV1V2VUt1d2dwVnptR09FVUFhbEdFai1ETzUybFlfekpTb1NBR3lCbGdLNzlMSDJyOTI1WXNHenptODB4aUNOYlE1eEJEd3ROcllrNzZkdUpNcE9HNmN4NVh4NHBhQmhEMGI1c3J3SVBDakFrS2tndXhfZmp4NmFzM29LanJFa3RtdHlqNEE?oc=5",
+    "pub": "Sat, 12 Dec 2026 11:00"
+   },
+   {
+    "title": "Commentary: A Memphis Light Gas and Water rate hike raises questions about who pays for progress in Memphis - Tennessee Lookout",
+    "desc": "Commentary: A Memphis Light Gas and Water rate hike raises questions about who pays for progress in Memphis Tennessee Lookout",
+    "src": "Tennessee Lookout",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZG5NUW9WczFPNk9NUHgzNThkWmctWWpELWZQY1FZQ19wTVI0Wnd6M3NjTDNwd242YXVQUzM3dG1Hb1k2Ui1jLWp3dHBYVm1EaHJZWWxWUzJESjM0cWdTbHpsWmFfOHFrSFlhY0lBeWhmMzZmYjdhWUM5alVkbEMwT2htTFpyZ09DNzFzWjRaZG1KelJOTGgwdzNrSTRuSTNXVWltUnVReklEM0JKeGlCcWJfTXdrMUd2Z2c3UjZrX0l1MXduRm1NUVNXTGNialpYcHc?oc=5",
+    "pub": "Fri, 11 Dec 2026 11:07"
+   },
+   {
+    "title": "LG&E, KU requesting another rate hike for next year—despite commitment not to - WLKY",
+    "desc": "LG&E, KU requesting another rate hike for next year—despite commitment not to WLKY",
+    "src": "WLKY",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjlvazRRMGlfVF9IMUlxRFJXLUJyNWJia3JJTlRFb0JSTkdBU3RodGFVQWZFUE5tZWhxMUFFRGhrNW1OMFNrRGI0RmVXVE1TVkRUTzNPN2l0S05DeDhxelhVU3pNRDhSeFAtZFBzWkdHSDh0ZmRXOXZzdi1RcnhzYWNKS1kxQ0VvTDZLQw?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:51"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 3197,
+  "out": 1588,
+  "model": "gemini-3.8-flash"
+ }
+}

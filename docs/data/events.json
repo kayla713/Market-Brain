@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-12-oil-plunge-and-tech-rebound",
+  "slug": "oil-plunge-and-tech-rebound",
+  "name": "국제유가 폭락 및 기술주 반발 매수",
+  "title": "국제유가 급락과 기술주 반발 매수 속 국내외 증시 차별화",
+  "one_liner": "유가 급락에 따른 뉴욕 기술주 반등에도 국내 증시는 급락 마감",
+  "severity": "높음",
+  "created_at": "2026-12-12T19:12+09:00",
+  "updated_at": "2026-12-12T19:12+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-11-ai-infrastructure-funding-crunch",
   "slug": "ai-infrastructure-funding-crunch",
   "name": "AI 인프라 자금조달 불안 및 글로벌 증시 폭락",

@@ -1,0 +1,478 @@
+{
+ "id": "2026-12-12-oil-plunge-and-tech-rebound",
+ "slug": "oil-plunge-and-tech-rebound",
+ "name": "국제유가 폭락 및 기술주 반발 매수",
+ "created_at": "2026-12-12T19:12+09:00",
+ "updated_at": "2026-12-12T19:12+09:00",
+ "as_of": "2026-12-12 19:11 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,324원 (-0.17%)",
+  "S&P500 7,066 (+0.28%)",
+  "나스닥 23,588 (+1.09%)",
+  "VIX 23.25",
+  "미10년물 4.88%",
+  "WTI 77.20$ (-5.75%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 85,340 (-6.86%)",
+  "KODEX2차전지 12,740 (-3.74%)"
+ ],
+ "intraday": {
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "23:15",
+     "p": 0.0
+    },
+    {
+     "t": "23:45",
+     "p": -0.2
+    },
+    {
+     "t": "00:15",
+     "p": 0.53
+    },
+    {
+     "t": "00:45",
+     "p": 1.04
+    },
+    {
+     "t": "01:15",
+     "p": 1.56
+    },
+    {
+     "t": "01:45",
+     "p": 1.41
+    },
+    {
+     "t": "02:15",
+     "p": 1.36
+    },
+    {
+     "t": "02:45",
+     "p": 1.59
+    },
+    {
+     "t": "03:15",
+     "p": 1.52
+    },
+    {
+     "t": "03:45",
+     "p": 1.49
+    },
+    {
+     "t": "04:15",
+     "p": 1.29
+    },
+    {
+     "t": "04:45",
+     "p": 1.18
+    },
+    {
+     "t": "05:15",
+     "p": 0.86
+    },
+    {
+     "t": "05:45",
+     "p": 1.05
+    },
+    {
+     "t": "06:15",
+     "p": 1.17
+    },
+    {
+     "t": "06:45",
+     "p": 1.07
+    }
+   ],
+   "low": {
+    "t": "23:45",
+    "p": -0.2
+   },
+   "high": {
+    "t": "03:00",
+    "p": 1.64
+   },
+   "last": {
+    "t": "06:45",
+    "p": 1.07
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "23:15",
+     "p": 0.0
+    },
+    {
+     "t": "23:45",
+     "p": -0.05
+    },
+    {
+     "t": "00:15",
+     "p": 0.36
+    },
+    {
+     "t": "00:45",
+     "p": 0.73
+    },
+    {
+     "t": "01:15",
+     "p": 1.02
+    },
+    {
+     "t": "01:45",
+     "p": 0.92
+    },
+    {
+     "t": "02:15",
+     "p": 0.84
+    },
+    {
+     "t": "02:45",
+     "p": 0.98
+    },
+    {
+     "t": "03:15",
+     "p": 0.94
+    },
+    {
+     "t": "03:45",
+     "p": 0.94
+    },
+    {
+     "t": "04:15",
+     "p": 0.75
+    },
+    {
+     "t": "04:45",
+     "p": 0.64
+    },
+    {
+     "t": "05:15",
+     "p": 0.39
+    },
+    {
+     "t": "05:45",
+     "p": 0.36
+    },
+    {
+     "t": "06:15",
+     "p": 0.6
+    },
+    {
+     "t": "06:45",
+     "p": 0.38
+    }
+   ],
+   "low": {
+    "t": "23:45",
+    "p": -0.05
+   },
+   "high": {
+    "t": "03:30",
+    "p": 1.04
+   },
+   "last": {
+    "t": "06:45",
+    "p": 0.38
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 중소형": 0,
+  "미국 대형": 20,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "국제유가 급락과 기술주 반발 매수 속 국내외 증시 차별화",
+  "one_liner": "유가 급락에 따른 뉴욕 기술주 반등에도 국내 증시는 급락 마감",
+  "severity": "높음",
+  "what_happened": [
+   "12/11 21:14 뉴욕증시 개장 직후 기술주 중심의 반발 매수세 유입 보도",
+   "12/12 00:02 WTI 5.75% 급락 마감 및 나스닥 1%대 반등세 분석 기사 발표",
+   "12/12 00:43 원/달러 환율 유가 급락 및 기술주 반등 영향으로 1,320원대 중반(1,324원) 마감",
+   "12/12 01:43 앤트로픽의 나스닥 100 지수 편입 및 코어위브 제외 정기 리밸런싱 발표",
+   "12/12 04:37 전일 '엔스케일 쇼크' 여진 속 뉴욕 나스닥 반등 성공 반면, 국내 코스피(-5.36%) 및 코스닥(-3.53%) 급락 마감 기록"
+  ],
+  "why_it_matters": "국제유가 폭락(WTI $77.20, -5.75%)은 인플레이션 압력을 완화하고 금리 부담을 낮춰 나스닥(+1.09%) 중심의 성장주 반발 매수를 유인했습니다. 그러나 미 10년물 국채금리가 4.88%의 높은 수준을 유지하고 있어 할인율 부담이 완전히 해소되지 못했습니다. 특히 국내 증시는 반도체 ETF(-6.86%) 등 핵심 주도주 급락 영향으로 코스피가 -5.36% 폭락하며 미국 시장의 반등 훈풍을 전혀 반영하지 못하는 극단적 디커플링을 보였습니다.",
+  "market_reaction": "WTI 유가가 77.20달러로 -5.75% 폭락하며 에너지 섹터(XLE -4.8%)가 크게 밀린 반면, 나스닥은 +1.09%(23,588), S&P500은 +0.28%(7,066) 상승 마감했습니다. 나스닥 선물은 23:45 저점(-0.2%) 형성 후 03:00 고점(+1.64%)까지 가파르게 올랐으나 장 후반 상승폭을 일부 반납하며 +1.07%로 마쳤습니다. 반면 국내 시장은 충격을 흡수하지 못하고 코스피 -5.36%(5,064), 코스닥 -3.53%(707.88), KODEX반도체 -6.86%를 기록하며 급락세를 나타냈습니다.",
+  "broker_takes": [
+   "미래에셋 ETF(윤재홍): 유가 급락과 AI 관련주 반등으로 기술·커뮤니케이션 업종 및 항공주가 강세를 보인 반면, 에너지·유틸리티 섹터는 약세를 나타냈다고 분석"
+  ],
+  "scenarios": [
+   {
+    "name": "기술주 반등 지속 및 글로벌 온기 확산",
+    "likelihood": "중간",
+    "trigger": "유가 하향 안정화 지속 및 미 10년물 금리 하향 안정세 확인",
+    "market": "나스닥 추가 상승 및 국내 반도체주 낙폭 과대에 따른 기술적 반등",
+    "portfolio": "미국 반도체(4%) 및 국내 대형주(10%) 보유 유지, 변동성 완화 확인 후 대응"
+   },
+   {
+    "name": "고금리 장기화 우려 속 박스권 변동성 장세",
+    "likelihood": "높음",
+    "trigger": "미 10년물 4.88%대 고착화 및 국내 증시 수급 이탈 지속",
+    "market": "국내 증시의 저점 탐색 지속, 나스닥 내 AI 선별 장세 전개",
+    "portfolio": "미국 단기국채(35%) 및 국내 단기채(12%), 현금(5%) 등 안전자산 비중 유지하며 관망"
+   }
+  ],
+  "historical_analogs": [
+   "유가 급락 직후 기술주 안도 랠리 형성 뒤 고금리 지속으로 지수 상단이 제약되었던 국면"
+  ],
+  "watch_next": [
+   "WTI 배럴당 75~77달러 지지선 유지 여부",
+   "미 10년물 국채금리 4.88% 상회 지속 여부",
+   "VIX 지수 23.25선의 추가 하향 여부",
+   "12월 21일 앤트로픽 나스닥 100 지수 편입 전후 패시브 자금 흐름"
+  ],
+  "portfolio_note": "현재 포트폴리오는 단기국채·단기채·현금 등 안전자산 비중이 52%에 달해 코스피(-5.36%) 급락 충격을 상당 부분 방어하고 있습니다. 국내 대형주(10%) 및 국내외 반도체/AI 자산(8%)의 변동성이 확대된 상태이므로 지수 진정 확인 전까지 방어적 자산 배분을 유지할 필요가 있습니다.",
+  "bottom_line": "유가 급락에 따른 뉴욕 기술주 반등에도 불구하고 국내 증시는 심각한 하방 변동성을 겪고 있으므로, 높은 현금성 자산을 바탕으로 금리 및 수급 안정을 먼저 확인해야 합니다.",
+  "key_sources": [
+   "[한국경제] 유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\"",
+   "[연합뉴스] 뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합)",
+   "[연합인포맥스] [외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
+   "[Reuters] Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil"
+  ],
+  "usage": {
+   "in": 4104,
+   "out": 1358,
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
+    "desc": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:37"
+   },
+   {
+    "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승 - 연합뉴스TV",
+    "desc": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBobjRXYlZfVkMtU2xSaE1hSWFsNlZBVmtJWDhwYWNzUGpFTWNJdF9QRkg2aGJrTlIwcFQxcElPVzd4RTJwNXZzc3FsOUFOUFNpSElpYkVQMTlpbnlZYzNTNEdJaVpoNWM?oc=5",
+    "pub": "Fri, 11 Dec 2026 22:10"
+   },
+   {
+    "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감 | - 연합인포맥스",
+    "desc": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감 | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qQktmRy0tUWJBTmJkWTg5bWhmNmxyNy1IWURzRzZjc1dZaTlfemxTNEZlUkNJaHM5TTRHRlBrX2lHZWdyVUhQbUs3RVIyMFhtam5EMnNobUF3SnBLZGdmOUQ4UEU0bjlXY0FWTjZOb2tFYlh1?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:43"
+   },
+   {
+    "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 상승 - 연합뉴스 한민족센터",
+    "desc": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 상승 연합뉴스 한민족센터",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HS1hORi1jaVdSbWhNN0RGdFJqQ0ZfaFN6aEZvQ2JoVmg3eEhOM0VxNVpfZ1h4S05xbUozNzk2cmJTc3RQRWd3UWJZMVZldkFjS0JnXzNMbENOLXJnNWhGMVNTZHR5RWVVSzBKQUxvcE9WSjd6?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:14"
+   },
+   {
+    "title": "미국 주식 거래시간 확대: 나스닥 주식, 이제 낮에도 사고팔아요 🇺🇸📈 - 뉴닉",
+    "desc": "미국 주식 거래시간 확대: 나스닥 주식, 이제 낮에도 사고팔아요 🇺🇸📈 뉴닉",
+    "src": "뉴닉",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Q3hJRWUwNTFpYUtqdV9HUXd2LWtzM3Y3NEZKaXBGSjNaZ2tKbkhQNEItcXZFQ3A0UmFOdGNCVllEd2FFNU1JdGhVaG5aUVlnWVRqQVpB?oc=5",
+    "pub": "Sat, 12 Dec 2026 03:00"
+   },
+   {
+    "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑ - 연합뉴스",
+    "desc": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑ 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGWE5FMG1BVmVDTWhJVlBXU2tZUlA2cWg1NzAtTXZJWUU5MDY5LUVyTFdSQUw0bXNWampoc2dLeW15dVJDRUdRY2VHMlRxNnlfY01tRmV5WmppVE3SAWBBVV95cUxNSjdPRE9QNThNaTZHdE5veHNLMFNmMEZlOXFsOWQxRjc2Qk5NcEQtcG4tZXQ3dFFmbEwycXEyLTVhTE5tZE9oWFowWXJObFd4OUpLcXpfZGVPdHRPS0V0d3I?oc=5",
+    "pub": "Fri, 11 Dec 2026 21:14"
+   },
+   {
+    "title": "앤트로픽, 나스닥100 입성 확정…127억 달러 규모 패시브 자금 유입 전망 - 제민일보",
+    "desc": "앤트로픽, 나스닥100 입성 확정…127억 달러 규모 패시브 자금 유입 전망 제민일보",
+    "src": "제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fM3hMNkttbHB0aDBOZXd5SWdlU3lVQzh3Wk9PRUxBOXlyREp4Q1JQZGoyekVtYzAwY3NkZTFfREZXazI0cHNfdk5WeXhBX2tTN1dPMkNnQkptYk5DY1RQNDhwMVFhdw?oc=5",
+    "pub": "Sat, 12 Dec 2026 07:54"
+   },
+   {
+    "title": "뉴욕증시, 기술주 반발 매수 속 혼조‥나스닥 1.1%↑ - MBC 뉴스",
+    "desc": "뉴욕증시, 기술주 반발 매수 속 혼조‥나스닥 1.1%↑ MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ncnpHX05SWDQ3R3NSWVRWQ0UxZHlpNHNUTTdzZmRwMloxRV9UTDY0a0JBNDRQWG5kMDlaRlJhRDVrcklRRVh6R0dFVjk1ekoza1A3eXlXcHZaaUpDaG8yVmprZHJydFdRYkpxa0ZGbFRwZG1sY2fSAXZBVV95cUxPNWRWVG9USWxSX0wyU0dIMzRPdWxIbzVMZTMzbTJobjhqeEF1WVowXzBCT1JfekNWa0VqbzBBVVlzMVZ2UU1reWluVVRPZHdBZHhPUHd0dGxEVEQzUG5EekdqVnVaMktHM3BRaGVZMmlkMHo0ZjJ3?oc=5",
+    "pub": "Fri, 11 Dec 2026 21:47"
+   },
+   {
+    "title": "반도체주에 돌아온 매수세…나스닥 1.09% 반등 - 블루밍비트",
+    "desc": "반도체주에 돌아온 매수세…나스닥 1.09% 반등 블루밍비트",
+    "src": "블루밍비트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JZ015MUJwc09xSmgxX2UxRzN5b0xOUGttOHNaM0pNM3M3NEFTSXNPV2k4STBqVWxMVGdwY2czVHpGTkF1cklYR2g5UnB4aThE?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:10"
+   },
+   {
+    "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세 - 서울신문",
+    "desc": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세 서울신문",
+    "src": "서울신문",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MR1NtTEZHb0wyNm14SkhvX2FjaEVMUlp4akw3dm1xb2laX05qUVJLREtNYTlRejhSX0I2Nl9iNzh3WWV6UHlfclBUNk52ajlxTUNfX0wwa2E4UmlGU0liM3ppdWtObmNjQ3FSSWZwLTN3QlRhalBfSzlaSk9JZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 01:05"
+   },
+   {
+    "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우] - 한국경제",
+    "desc": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GWnd2eloyalVXUVFHVFJoMmxtdXB6cGFINEtUbVV0X09md1UwbHZnd0lJSUpVdktvNlBpTUpjVGUtanpEV0ZrMVhnVEh6NDc4UDFVVXlRTHMyZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:02"
+   },
+   {
+    "title": "Anthropic, 나스닥 100 편입…CoreWeave는 연례 재편서 제외 - Investing.com 한국어",
+    "desc": "Anthropic, 나스닥 100 편입…CoreWeave는 연례 재편서 제외 Investing.com 한국어",
+    "src": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HR08tVmxGcF9aWXZzWVYyTHpWRER1NS0yRTd6UXlFNlNfdjhGYy1LT21rVWtJTTBaMHUxdkxFRGlrc2xwZHRLTEZGbjdtVGEwVzNBRjVFYXVOVWVlSnozejdxbnk5YW9SbXpwdHROcDA?oc=5",
+    "pub": "Sat, 12 Dec 2026 07:06"
+   },
+   {
+    "title": "[오늘의 글로벌마켓] 뉴욕증시, 기술주 반등 속 3대지수 혼조세 - 오피니언뉴스",
+    "desc": "[오늘의 글로벌마켓] 뉴욕증시, 기술주 반등 속 3대지수 혼조세 오피니언뉴스",
+    "src": "오피니언뉴스",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoVDk0QWZ6OTZCcUhQdnl1ZXhfVTRNanZDS0Vja3dLanlrV0djaEpYS0s2T2lKclRXMEJlOEQ0eWVaeHdyVXlXajFodUdlQXV1TUNnWnRvZXdGLUpHeXM0eTZHS0Z5R1V0dzBLWEdMbGw3Zw?oc=5",
+    "pub": "Fri, 11 Dec 2026 22:18"
+   },
+   {
+    "title": "나스닥, 저가 매수세에 1.1% 상승… 기술주 반등 - IT조선",
+    "desc": "나스닥, 저가 매수세에 1.1% 상승… 기술주 반등 IT조선",
+    "src": "IT조선",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43UjNIelVhMkFxZmp6ZTM4akFCQVlIZXJuRHptSWZPeHk4Y3NBOFJxZmZ0QWk2LWVIU3RGYWhvRE1rOFBlem95anlGRXFqWXlRVkVYcFRVM0xIZjFXRXl3dHByaWRGUHdOdHd6Zi0yOHhNQXlU0gF0QVVfeXFMTjdSM0h6VWEyQXFmanplMzhqQUJBWUhlcm5Eem1JZk94eThjc0E4UnFmZnRBaTYtZUhTdEZhaG9ETWs4UGV6b3lqeUZFcWpZeVFWRVhwVFUzTEhmMVdFeXd0cHJpZEZQd050d3pmLTI4eE1BeVQ?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:43"
+   },
+   {
+    "title": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합) - 연합뉴스",
+    "desc": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVjNxUy01UXM4N3ZseG1uZl9rU2UxaTFJTXNLNjZxbmNKMXBQYVdyOWtpMkw5ZmNpaUxrWVJMQ293THVXM1JZMWdnX1NaYzBYRkxnbjl6a2ZiN1XSAWBBVV95cUxQQTF5Z19oOWlneGd5Skg3cXF5T3lmWVlzSDAzRmc3d2RFOU44SkstWkNRU2Q5OFlwVGROX3pUWTBfRVUwc1FHal8tMXl1VFZ3OUpHQS00YTZCblRidS1ZQXc?oc=5",
+    "pub": "Fri, 11 Dec 2026 21:56"
+   }
+  ],
+  "en": [
+   {
+    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+    "desc": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+    "pub": "Sat, 12 Dec 2026 01:16"
+   },
+   {
+    "title": "Safe & Green Holdings Corp. Receives Nasdaq Delisting Notice - Nasdaq",
+    "desc": "Safe & Green Holdings Corp. Receives Nasdaq Delisting Notice Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcVVIeXlxOGRBQ3lWbE5SWE5rR09TbHI3aEozTUJpSTJEb1VDRE9oalJqNF9YLWRlQWg4eXFwVTktbEEyd3Z0LUFvYlUwQlZOXzY5a2dkTjZlVXdLN29wYjBDV293RXNyMHBHcGl2dDAxczBWU3hmVUpEZWgyMWxvWTRoWC1qYTVDdWpEYklVZE9hblU?oc=5",
+    "pub": "Sat, 12 Dec 2026 01:58"
+   },
+   {
+    "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Bloomberg",
+    "desc": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjZKWno2eHJod2Nyb290UGpkREg5WVM3TFFTNTFoZ2VUS3hpYjVNZ2VlQlBrTWpXdVJGRTdYNTVrMTg1bXg4UllLWGI0OVROd3BJeHpNSE1pbG9Vczhpelo0akxJd1VvV0NBeVlWVVFobmp6dUt6TzN4SEUxOWxWUnAzZzZxRzRtTWRHWm9QNjY4SkZ3MmhBMHJEa2lNZ2dGcUdHTkhmeHpyLVVkcy1SY0d5VTc?oc=5",
+    "pub": "Sat, 12 Dec 2026 01:43"
+   },
+   {
+    "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 - Reuters",
+    "desc": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:04"
+   },
+   {
+    "title": "Celularity Inc. Receives Nasdaq Deficiency Notices for Bid Price and Market Value of Listed Securities - Nasdaq",
+    "desc": "Celularity Inc. Receives Nasdaq Deficiency Notices for Bid Price and Market Value of Listed Securities Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1lRZEpITzVfa2E2c3QtM1VkY0lRT05oSEpIdjBpVmlUbkpRVlB2bElhdVVJZFM1N2s5SjJ6em4zV3JpSWJKUjdZc09lalNlSk1rSVhWdG9jZWVMSVh5S2tpR1h6RVYtVVlmYkdQS3BCbk1jenNodTB3OWt2MXV0Z3RtS2FwOUpLTEFzbGRtTFFwc0VubTczWDlfS2dWdjRfamFxUXRCYmJuaGxGZXVISmcxVmxtZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 03:18"
+   },
+   {
+    "title": "Vivid Seats Inc. Receives Nasdaq Non-Compliance Notice Over $15.0 Million Market Value Requirement - Nasdaq",
+    "desc": "Vivid Seats Inc. Receives Nasdaq Non-Compliance Notice Over $15.0 Million Market Value Requirement Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTnQwbk5HeHJHN1NuUXE4Z09rWFRKQ29YMm1TVWNxdjJlbFVkWVRUZTRXNlBUU2lGV2hSd2ZaXzYwdS1FZkw0UzN6U0JiMS1sOUlxUFYzVU45aDlsOUtjMUtMNl9qYkV2cjNBZXNsUmZMTWhLRGZkY3EtenB2NE5yU1I0WE9ibTRtTzloWFBIMGRpZEZQY2dVZzNwQnhJQUpOVjZndzRYUHB2ejF6Q0hkbUQwVlBvQQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:48"
+   },
+   {
+    "title": "Imunon, Inc. Receives Nasdaq Deficiency Notice Regarding Minimum Bid Price - Nasdaq",
+    "desc": "Imunon, Inc. Receives Nasdaq Deficiency Notice Regarding Minimum Bid Price Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2x2MjJMODdPQjhSajNFYW1PcldGM3g0bm1KZWNFME1sOTBfczV6YUJvNjM1NktlWTNoNUUySGNBcVhwOG5MYXM3M2UyeUVBUWFrTjN5YjFZTEhhZE5VR3dPREZqbHJjUk5DcjZRdlpoVjFiSkhwbTQydU5nX2JjUXp3WS1VSlVrejVmSTIwbm1GdzNLb195S0JMUThjWUZQSW91YmFndw?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:29"
+   },
+   {
+    "title": "Biofrontera Inc. Received Nasdaq Notice Regarding Continued Listing Requirement - Nasdaq",
+    "desc": "Biofrontera Inc. Received Nasdaq Notice Regarding Continued Listing Requirement Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemlHcU1JaE5GMDhEMEduYnkyN0ZmN3A1dmlNRGs1RmRvOVN2eDFjOTdaa2FiUHJ0eUpucFBiR1kteUlCVmNsT0xIa0FxVmZVNXRudExXSEpqbnBxQUxid3R2RjVYQzFzcmJYUjZ5QnAwaFBHODNLVXNnWjJVNnNpZzJ0NXdKc1Fmdm93QTQ5OE9JdlZCNjZzNTdrZzE0dU15RHY3NG5GZ0xua2habUpR?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:29"
+   },
+   {
+    "title": "My Size, Inc. Receives Nasdaq Notice Regarding Minimum Bid Price Deficiencies and Requests Hearing - Nasdaq",
+    "desc": "My Size, Inc. Receives Nasdaq Notice Regarding Minimum Bid Price Deficiencies and Requests Hearing Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXJkWURYa3g2ZEdYYktsODJmYlFZZHFyV3VsSklObVpla1Y3bEFnVVdnRnlSM1V1a0hJajJycUFOUlBxRmlWSlkzZEx6NWhoZF9GaGFLMFIxeW5MV08yc1l4c2g1OEotSDUxN25HUlZ4eEJ5RkRhWEZVOEU0R3NPWnhYay1tcEtjXzNXVU1nQmRicklWUUpMbGlHbmIwSEFhaG54blRNeXkyUGEwb0x3dFBDTFlEYS04YjU4dg?oc=5",
+    "pub": "Sat, 12 Dec 2026 03:08"
+   },
+   {
+    "title": "Is Google's Pain Meta's Gain? - Nasdaq",
+    "desc": "Is Google's Pain Meta's Gain? Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NV3MyVl9wNU4yV0dsb0VhYlZNbTZHWDR2dC1rNGJvdl8wY042S181aHJyUHIxSjV6RWM0OW9La1ZwYXJqNkR4Vk9xTkpwQmhWVGRaMjlRLUNhTVRDa01NNVhhdGlTUQ?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:50"
+   },
+   {
+    "title": "Chartstopper: December 11, 2026 - Nasdaq",
+    "desc": "Chartstopper: December 11, 2026 Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NdHIzOFVGRktwWDhjdVpqMnVQZ0ROTkFTUEhFX20xTkxVczRjRkJDM1phUVlsVGpXeUIzTVFhQmNpckZ3M2lFb2ltWmR1anhXREVPMEF4UFp2LWtfYVYyNHpHbGs5dms1VTY2REtn?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:08"
+   },
+   {
+    "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - Nasdaq",
+    "desc": "Could Nvidia Stock Fall Below $100 Before the End of 2026? Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40aXlNTVRzR1VwMWdoTlZvdEJGcHpuckpMUU1sbTkyaDdtM2xWeXNKRmhOSnpLQ3pmZFd4TTAyeTlLeVk3Z2NrTExzTW5SYWdWN2pNSzctUWVwV2FKM3hHam03WU5XOEFpRHpoaU5Nb1dBc0lZczJ1V2xuVUtvNjg?oc=5",
+    "pub": "Fri, 11 Dec 2026 22:20"
+   },
+   {
+    "title": "Nauticus Robotics: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "desc": "Nauticus Robotics: 3 Key Takeaways for Long-Term Investors Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHBoREo0VFVEaWFMUjlNNUpMTVdZQ00zaEhhT0JkOUdKTWpEQzA1azdURVQwa3JPODFTZ0lKaXFMcThZZVVfMnZvMmh6ZDRnYzNqZUIyWnlHYW9sWlpOMlpxWUllSGpSZ3Q5T19ELThidDd3YnhkejgxTkhINUdqU2VRR1FUZUtpZDM4OTlB?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:25"
+   },
+   {
+    "title": "Is UiPath Stock a Buy for 2027? - Nasdaq",
+    "desc": "Is UiPath Stock a Buy for 2027? Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOUVNUFBNQU1OU2xhbjU2LVJwZWk5ZTJIQzlHWlhCQnk2V0ptNGVnY1pmaHV2czdValphSDFkUXJaQ08ySVB2OG5palQzcHdmbl9WNWlodEhzTFo3NWUzYXF3OA?oc=5",
+    "pub": "Sat, 12 Dec 2026 09:28"
+   },
+   {
+    "title": "Nasdaq, Inc. Discloses Compensation Details for Laura DeLorenzo - Nasdaq",
+    "desc": "Nasdaq, Inc. Discloses Compensation Details for Laura DeLorenzo Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUExCbG12SmRxa182Zk1GRjJtRlZFU1lJTjh3ZnhKWHhvUGxyVXFNVHJja3JSbU0wdXNGSTVCbFdBbWtqS2xFQWhVOVZubk5JejY0dFRmMHBxMExTUDBtV1NuaGlXeFR6Vy1IVEFzZ0pUUXI1eGdKcnQxN1FETEcwUEJXV1R4Q1ZGUDB2aVlubWk2S2c?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:08"
+   }
+  ],
+  "telegram": [
+   "[미래에셋 ETF(윤재홍) 12-12 07:19] # ETF로 보는 미국 시장 동향(12/11): 반도체 반등/유가 급락에 항공주 강세\n기준: 미국 12/11 16:00 ET (한국 12/12 06:00)\n📌시장동인\n- 유가 급락과 AI 관련주 반등에 나스닥 +1.1%, S&P500 +0.3%로 올랐고 다우는 -0.3%\n- 커뮤니케이션(XLC +1.3%)·기술(XLK +1.2%)은 올랐지만 에너지(XLE -4.8%)·유틸리티(XLU -2.5%)가 밀렸고, 러셀2000도 -0.3%\n- 미 10년물 시장금리 4.89%(-4bp), 브렌트유 배럴당 8…"
+  ]
+ },
+ "usage": {
+  "in": 4104,
+  "out": 1358,
+  "model": "gemini-3.8-flash"
+ }
+}

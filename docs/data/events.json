@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-14-us-stopgap-spending-bill-signed",
+  "slug": "us-stopgap-spending-bill-signed",
+  "name": "미 연방정부 임시예산안 타결 및 셧다운 회피",
+  "title": "미 연방정부 임시예산안 서명으로 셧다운 모면, 국내 증시 급락과 미국 시장의 디커플링 점검",
+  "one_liner": "미 셧다운은 피했으나 국내 증시는 급락하며 대외 변수 민감도 확대",
+  "severity": "중간",
+  "created_at": "2026-12-14T08:04+09:00",
+  "updated_at": "2026-12-14T08:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-13-fomc-rate-hike-hawkish-shock",
   "slug": "fomc-rate-hike-hawkish-shock",
   "name": "FOMC 0.25%p 금리 인상 및 추가 긴축 예고 충격",

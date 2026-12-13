@@ -1,0 +1,320 @@
+{
+ "id": "2026-12-14-us-stopgap-spending-bill-signed",
+ "slug": "us-stopgap-spending-bill-signed",
+ "name": "미 연방정부 임시예산안 타결 및 셧다운 회피",
+ "created_at": "2026-12-14T08:04+09:00",
+ "updated_at": "2026-12-14T08:04+09:00",
+ "as_of": "2026-12-14 08:03 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,325원 (-0.07%)",
+  "S&P500 7,066 (+0.28%)",
+  "나스닥 23,588 (+1.09%)",
+  "VIX 23.25",
+  "미10년물 4.88%",
+  "WTI 77.20$ (-5.75%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 85,340 (-6.86%)",
+  "KODEX2차전지 12,740 (-3.74%)"
+ ],
+ "intraday": {},
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 중소형": 0,
+  "미국 대형": 20,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "미 연방정부 임시예산안 서명으로 셧다운 모면, 국내 증시 급락과 미국 시장의 디커플링 점검",
+  "one_liner": "미 셧다운은 피했으나 국내 증시는 급락하며 대외 변수 민감도 확대",
+  "severity": "중간",
+  "what_happened": [
+   "12월 12일 02:16 (현지시각 기준 추정): 미 상원이 찬성 82표, 반대 14표로 임시예산안(stopgap funding bill)을 가결",
+   "12월 12일 04:03: 미 정부 셧다운 위기 직전 의회 통과 소식 보도",
+   "12월 12일 06:29: 이란 관련 자금 제한 조항 등이 제외된 임시예산안 통과 및 내년 3월 갈등 재점화 가능성 보도",
+   "12월 12일 16:00~21:44: 트럼프 대통령이 임시예산안에 공식 서명하며 연말 셧다운 최종 회피"
+  ],
+  "why_it_matters": "임시예산안 통과로 미 연방정부 기능 마비라는 단기 꼬리 위험(tail risk)은 일단 해소되었습니다. 그러나 이번 조치는 임시방편(stopgap)에 불과해 내년 3월 본예산 협상 과정에서 재정 갈등이 다시 불거질 수 있는 구조입니다. 또한 미국 국채 발행 불확실성 완화 및 글로벌 유동성 흐름의 변화가 각국 증시의 수급 차별화로 이어지고 있습니다.",
+  "market_reaction": "미국 증시는 S&P500(+0.28%)과 나스닥(+1.09%)이 상승 마감하며 안도감을 보였으나, 국내 증시는 코스피 5,064(-5.36%), 코스닥 707.88(-3.53%)로 동반 급락세를 나타냈습니다. KODEX 반도체가 -6.86%, KODEX 2차전지가 -3.74% 하락하며 국내 주도 섹터의 충격이 컸습니다. 미 10년물 금리는 4.88%, VIX는 23.25, 원/달러 환율은 1,325원(-0.07%), WTI 유가는 배럴당 77.20달러(-5.75%)를 기록했습니다.",
+  "broker_takes": [],
+  "scenarios": [
+   {
+    "name": "단기 안도 랠리 및 국내 낙폭 과대 회복",
+    "likelihood": "중간",
+    "trigger": "미국 증시 훈풍 지속 및 국내 주력 업종(반도체 등)의 저가 매수세 유입",
+    "market": "코스피 5,000선 지지력 확보 및 반도체 섹터 반등 시도",
+    "portfolio": "국내 대형(10%) 유지, 추가 낙폭 시 비중 유지 관망"
+   },
+   {
+    "name": "글로벌 디커플링 심화 및 고금리 압박 지속",
+    "likelihood": "높음",
+    "trigger": "미 10년물 4.88% 수준 장기화 및 3월 예산 갈등 조기 부각",
+    "market": "미국 증시 상대적 견조세 유지 속 국내 증시 변동성 및 하방 압력 지속",
+    "portfolio": "미국 단기국채(35%) 및 국내 단기채(12%), 현금(5%) 등 안전·유동성 자산 방어력 활용"
+   },
+   {
+    "name": "재정 불확실성 재확산 및 유가 급변 충격",
+    "likelihood": "낮음",
+    "trigger": "3월 예산안 대립 격화 및 원자재 시장 급변에 따른 매크로 불안 심화",
+    "market": "VIX 지수 23선 이상 추가 급등 및 글로벌 위험자산 전반 동반 조정",
+    "portfolio": "장기채(10%) 및 주식 비중 축소, 단기채 및 현금 비중 확대 고려"
+   }
+  ],
+  "historical_analogs": [
+   "과거 미 의회의 단기 지출 결의안(CR) 통과 시 단기적 셧다운 리스크 완화 후 본예산 협상 기일까지 변동성 장세가 반복되었던 사례"
+  ],
+  "watch_next": [
+   "내년 3월 만료되는 임시예산안의 후속 본예산 협상 전개 과정",
+   "미 10년물 국채금리 4.88% 수준 유지 여부 및 단기국채(T-bill) 발행 흐름",
+   "코스피 5,000선 안착 및 반도체(KODEX 반도체) 낙폭 과대 진정 여부",
+   "WTI 77.20달러 수준에서의 추가 변동성"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채(35%), 국내 단기채·CD(12%), 현금(5%) 등 유동성·방어 자산 비중이 52%에 달해 국내 시장 급락 충격을 일정 부분 흡수할 수 있는 구조입니다. 국내 대형(10%) 및 미국 반도체(4%) 등 주식 자산의 변동성이 확대된 만큼, 섣부른 추격 매매보다는 고금리(미 10년물 4.88%) 환경에서의 안전자산 인컴을 유지하며 반등 신호를 확인하는 것이 바람직합니다.",
+  "bottom_line": "미 셧다운 모면으로 최악의 사태는 피했으나 국내 증시는 차별화된 급락 충격을 겪고 있습니다. 풍부한 단기채·현금 비중을 바탕으로 시장 안정화 여부를 확인하며 보수적으로 대응할 시점입니다.",
+  "key_sources": [
+   "트럼프, 임시예산안 서명…美 연방정부 셧다운 회피 (연합인포맥스)",
+   "셧다운 직전 美 임시예산안 극적 통과…내년 3월 재충돌 가능성 (중앙일보)",
+   "미, ‘이란전쟁 자금 제한’ 제외 임시예산안 통과…셧다운 모면·3월 갈등 예고 (JTBC)",
+   "Government Shutdown Averted as Senate Clears 'Skinny' Funding Bill 82-14 (Engineering News-Record)",
+   "Government shutdown averted after President Trump signs funding bill (FOX 10 Phoenix)"
+  ],
+  "usage": {
+   "in": 3019,
+   "out": 1428,
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "셧다운 직전 美 임시예산안 극적 통과…내년 3월 재충돌 가능성 - 중앙일보",
+    "desc": "셧다운 직전 美 임시예산안 극적 통과…내년 3월 재충돌 가능성 중앙일보",
+    "src": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04OHM1YXhTbnNMVWZmbDRRWnE1SlFxSHh2VjU4OHBaaC1YbjJLWVZJd3RLTkJGR1daalA2RXZQQmduOEpJX1czSlFWNU9aUDhPTDJ4NFdB?oc=5",
+    "pub": "Sun, 13 Dec 2026 03:32"
+   },
+   {
+    "title": "트럼프, 임시예산안 서명…美 연방정부 셧다운 회피 - 연합인포맥스",
+    "desc": "트럼프, 임시예산안 서명…美 연방정부 셧다운 회피 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IVXVPaDEzSXN0ODRGR2ZZTWFJdmViYUpuTjV3RVpuNGpUYzhuMlN0U1ByYmRRMC1UZk1PQmxDZDNhYjloVWJ5QnBZMFZzdXVIRm1NeDNVSFFXRWFXQWJwMWxlLWZwTUt5SkJHS3ZoMGQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 21:44"
+   },
+   {
+    "title": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아 - 경향신문",
+    "desc": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아 경향신문",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5",
+    "pub": "Sat, 12 Dec 2026 06:43"
+   },
+   {
+    "title": "美 '셧다운' 급한 불은 껐다…트럼프, 임시예산안에 서명 - SBS Biz",
+    "desc": "美 '셧다운' 급한 불은 껐다…트럼프, 임시예산안에 서명 SBS Biz",
+    "src": "SBS Biz",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BZUtmd0lSUm1sLVAtcGY3NFZ6R0V4YVFnV1gzSUtfcXFPb1lZa05FRGZXX3g4WEEwcFpDa1EyYm9PX0sxSUU1ZU5TQVNrWGZ3dVJN0gFYQVVfeXFMTkpLWF9DLVY4RTVSbHZ1MUpfQ3pIOENjSld3ZklUOThoMHNEMzJ5cjV4NUF6NE1uRVhQRnozdm92VHI4aUVkVGh5UXVXQUFsNTFHZE04UUdJYg?oc=5",
+    "pub": "Sun, 13 Dec 2026 21:02"
+   },
+   {
+    "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합) - 연합뉴스",
+    "desc": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zLTFCTjhuZnhHeEhhVExad2xfa19WYS15UUl4TGhFemNMOFR4ZkxuRkxCNkdQQVM4MVZFNlZhcE03bHRGRmxNWER4Nm1kSWVUZlh5cDBvZTN1MDDSAWBBVV95cUxPWElFczlOelRYT1NMZUNieHBobktzT1VkXzc2UExHd0pDRXoyWVJYWHBfTHhLT2FGWE5acHZYZWxINDVPRnRTRzZadDVEU2NpeUkxZ3RRaTFxbC1WOXF1cTU?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:03"
+   },
+   {
+    "title": "美정부 셧다운 위기 모면…임시예산안 막판 통과 - 연합뉴스TV",
+    "desc": "美정부 셧다운 위기 모면…임시예산안 막판 통과 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xMEdlQmt4WUFKZ01pdV8xOUxURmd6QnE4eHR3dXBfVVRERHMtRzJFcll3My1KYzdGX0NDcVZxTmlTTVhFdjVHV0gtbmg0eGw3RHFqWlhqemoxV3ZJWmNUc2FhM2E3YXM?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:44"
+   },
+   {
+    "title": "미, ‘이란전쟁 자금 제한’ 제외 임시예산안 통과…셧다운 모면·3월 갈등 예고 - JTBC",
+    "desc": "미, ‘이란전쟁 자금 제한’ 제외 임시예산안 통과…셧다운 모면·3월 갈등 예고 JTBC",
+    "src": "JTBC",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6SGVIUDRlSXJqeENKLWgyTVhEOGVRb0dIUnpRdkJSZTJHdFg0X2xlaVd2U0hMM1hHMkx1WGFIX0ZGQm1naXUwemlDT09Zek9YV1Z5ZQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 06:29"
+   },
+   {
+    "title": "트럼프, 임시예산안 서명…美 연방정부 셧다운 위기 모면 - 블루밍비트",
+    "desc": "트럼프, 임시예산안 서명…美 연방정부 셧다운 위기 모면 블루밍비트",
+    "src": "블루밍비트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pYjVwN3hFQVJwM2xMQVhJYW5vR3plWmlNM3F5dkxUY2dPVnFDaS1IWGhYbjl5QlNPaU1CT1dKS2cxMC1GLXNqSnVvajdNemNl?oc=5",
+    "pub": "Sun, 13 Dec 2026 01:28"
+   },
+   {
+    "title": "트럼프, 임시예산안 정식 서명…美 연방정부 셧다운 모면 - 뉴시스",
+    "desc": "트럼프, 임시예산안 정식 서명…美 연방정부 셧다운 모면 뉴시스",
+    "src": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCV1o0Vm8tSFg1TUUxVEJoVk9uN2JtQzE4RUozdzlPdkt4NjF0blFtdGtWLVBUdlV5V3RNMEltaTRTWEd6bXpab0lVMEFBcUlzcUtlcFlpU180dm15dUhsLdIBeEFVX3lxTFBKVTEzbVFlY0x5aHoxRElhMFRJc002eHUzTGlPUnp4SFctWEJTdExISGJjXzhsYS1LVDljd25kT1F1WFN2WFUwZldRLUdrU0wyRHN4Um5FSmFIVlh1OE1YUWZ3NjhLOUprWmpRcVA4aFhlX2hiWG9ySQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 01:33"
+   },
+   {
+    "title": "美셧다운 막을 임시 예산안 상원 통과‥트럼프 서명만 남아 - MBC 뉴스",
+    "desc": "美셧다운 막을 임시 예산안 상원 통과‥트럼프 서명만 남아 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZX3V4S1Z4a1VTenktM3RGa3BOUFJXektxblZPUFlwVUZxc3ktWGlGNlJENWJKbEx5d2Vnc1lzQU8xZmQ1ZlRxQ1psaG8zYUN0ck9ZbTlSWkY1dnlqTGhUZ0wwaHRtRFg0MjIzMmpyd0t6bXotQUHSAXZBVV95cUxOQXpYbzY4VUdqM2xUclo0dUZvOVR2OFAtdEFlcnJFZXpHaXl5NV9rSndmbVhYeTZ3N2hHZDUzckVJVERBaGpDLUpvTFZ0WEJiUjNiRnlxbEYyQW5oaEptX3JONWZSU2FpcV8wVDVIRmRyMEhaNmlR?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:11"
+   },
+   {
+    "title": "美 정부 셧다운 위기 모면…임시 예산안 통과 - 부산일보",
+    "desc": "美 정부 셧다운 위기 모면…임시 예산안 통과 부산일보",
+    "src": "부산일보",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3MW9uTXg3dExnYU5zUWdUY3ZzbzJqU1BhanRxc1ZHUERHQ2k5QjhhaDA1aWJ2ZU9mMUN4bXJ1ZG8yWGdnUlNpdXVpZkdQeHFMUkdUWW9mY3plME1CZTlZSG9aZm5NQUFQUXl2Qi1vRHdEM0JfR3VIdw?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:19"
+   },
+   {
+    "title": "미 정부 셧다운 위기 모면…임시예산안 막판 통과 - 연합뉴스 한민족센터",
+    "desc": "미 정부 셧다운 위기 모면…임시예산안 막판 통과 연합뉴스 한민족센터",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Bd0dwamtBeVBGWVpvR3o0SjkzMnd0LTR6bXNZMlA2X2RLRngxQm9FUGljLWRTX1pZU3dyVGJ3NVRRaXlEUnJmM0wzOWJPUk9ELVh0eC13NERTMG9yanBNVkM1VmFkdTg5dm1nY1c5ZVpDN1Vw?oc=5",
+    "pub": "Sat, 12 Dec 2026 06:18"
+   },
+   {
+    "title": "미국 셧다운 막을 임시 예산안 상원 통과...트럼프 곧 서명할 듯 - YTN",
+    "desc": "미국 셧다운 막을 임시 예산안 상원 통과...트럼프 곧 서명할 듯 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44ZHBOUS1BQktRVllKb3MzbHRqRjdMUnlYeDNVV2JZaE1FcXU3NnZMTWJNT3lTRzkyV3JOdURPZm4zejRHVFVwVDRuMFBtNmx1dndOUHhocmNrd2dSaU04OU43QXoyWHRoNmdKUkhFNFYxOUhfaEE?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:56"
+   },
+   {
+    "title": "트럼프, 임시예산안 서명으로 연말 셧다운 위기 해소 - 글로벌이코노믹",
+    "desc": "트럼프, 임시예산안 서명으로 연말 셧다운 위기 해소 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWpVZUF3NHRSeEk1NnJnRUpBMWJEc240QmVQaS1fZkhLYjU1ZVRaX2gzSmlOaTZjclR1eTRoal9pMlJkQWZYTnE3UDU1anpNcTdOLWlLTjlNQjJSdDVSSmJfd1BXWjhHNFhXYWJIWHFlM3ZZY1BnV2dRb001Mmx6Y09n?oc=5",
+    "pub": "Sat, 12 Dec 2026 16:00"
+   },
+   {
+    "title": "미 정부 셧다운 모면...임시예산안 상원 통과 - BBS",
+    "desc": "미 정부 셧다운 모면...임시예산안 상원 통과 BBS",
+    "src": "BBS",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZXV5VFZEeVRjZXFScFNLMFdPQzFicm1yMllYTTBJRVNBR1ZmUTZPcDZ6T1lBV25QemdUUlM1ek4zbXJLaUZYcXY3d1pldTljMVdvUEpyOHc2LTd3bXFrWXNUQjdsQ3d4dDF3?oc=5",
+    "pub": "Sat, 12 Dec 2026 07:16"
+   }
+  ],
+  "en": [
+   {
+    "title": "Government shutdown averted after President Trump signs funding bill - FOX 10 Phoenix",
+    "desc": "Government shutdown averted after President Trump signs funding bill FOX 10 Phoenix",
+    "src": "FOX 10 Phoenix",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12WkpRRHYyc25aVE9mak5kWGpVUmZ4SEJLakdQc1BZZWE1QlFNUHdtNWZCQlpFVF85dkdEZ0VRS0dmUld5QUpnaXRiNGVTcENOY2hfT24xbm9vYm85LWRoWHR0ZjZBd9IBa0FVX3lxTE9SanV4R0R0VzJsV3ZmaGhMeHpveGVGQ2g1SFVvclczYkl2ejJLdHlBZ1I4YmVOeHlJM1Z0YlFFNDhnYnF5LVlEVWFTOElXRXB5OXZ4ZGV2aW1GVjdFU3AyeE4zODNoVmZpV0lB?oc=5",
+    "pub": "Sun, 13 Dec 2026 04:37"
+   },
+   {
+    "title": "Government Shutdown Averted as Senate Clears 'Skinny' Funding Bill 82-14 - Engineering News-Record",
+    "desc": "Government Shutdown Averted as Senate Clears 'Skinny' Funding Bill 82-14 Engineering News-Record",
+    "src": "Engineering News-Record",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3VaR1BYdV9aUmRXXzlnR0Q3MGZVZFNlaDBtRGRlLU1GSzVaTlhBZUFRRG9xWk9JNm9yVEgzQTByMU5uOEVuNG5VUDlrbzhoam94UWJRTWNERzdPaGJyaHFnTlQ1aFhBV0VhY0xMU3BfMjNINW40c016LWV3R0ljTHdxOWZScEF0UzJ0ZjZwRFhqd09QdU1lbDhIYUJFVERmNWhXMElNZDU?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:16"
+   },
+   {
+    "title": "Shutdown averted for now: What the Senate's funding deal means for Americans - The National News Desk",
+    "desc": "Shutdown averted for now: What the Senate's funding deal means for Americans The National News Desk",
+    "src": "The National News Desk",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2hlYXg2LW1LLW1qbUtvdHRUZWRJZzNoRUNsaWdDamFJM3F1SVZ4OVA0ZWVaZVpCNlIzeEphSjN6UUxlSVczc3FOX2lmcU9MaXBFQU8yYjU1N0JtMkpQaXdqU1NFRHoxZEdtSnVTLVllb3JleWNldDROc0xRWmdIdnJSaVkwdzctbWpYTnVBclR3dlEzLU9CMllTbUI0WFlQNDRqQUpWTnBOcl83enh4TVhfTTZjX1JhVGFOT0lPSDQ1NXM?oc=5",
+    "pub": "Sat, 12 Dec 2026 03:22"
+   },
+   {
+    "title": "Stopgap spending bill frees up Gateway funding for other exploration programs - SpaceNews",
+    "desc": "Stopgap spending bill frees up Gateway funding for other exploration programs SpaceNews",
+    "src": "SpaceNews",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkVCUlFtLUlhQmd5SXl2RklYS2ZiZk9OOXctSWtIS3JhYzFmRTNhQXdGRDV2SHV4YWs3MWFKVVNOQ094RFNOSnlwYk1FLWQ0TjJqS2ZYeVZDNDNFc3JiS0hUZEg4ZHlsYWdtTUFqVzY2UHpLYTlvcV9tWkZNYjRNZG9tSnlDQmRtZUNDTDh1VnJKVVFLRjFOZzVZbWJyWDZ4d3c?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:43"
+   },
+   {
+    "title": "Government shutdown averted as Senate passes stopgap funding bill - The Baltimore Banner",
+    "desc": "Government shutdown averted as Senate passes stopgap funding bill The Baltimore Banner",
+    "src": "The Baltimore Banner",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlVHS2VvVzNUSEJvMUJuODNISUNMakhKaG5uNHdmZHlsQ3FRS3RMZlR3Q0t4N3FhbmFaMkFGYnJFVmNSTVkwQ1JpLUxDRWtzX05jMzZSMVJEOEFMOHRSM1dDZF90cmgxMjFWWGtrNWwyRS1Fb05DTW5CUUJ0aFpXR2JrcFhjMEdnUkpWbGNmUEcwODV6T0NoLUY1Tndta2wtMkFfQ3dDOV9KYU9LaEpxZzYtVQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:08"
+   },
+   {
+    "title": "Watch G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify - Bloomberg",
+    "desc": "Watch G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX3FhdUhwN2ctdmFvZGNFejlsdWIxbGpoNFNFMzlJREJzXzYzUVJsN0s2RXByUUI0YjZRQnFtWU5VRmNMYXpFSW9rdHhJbHRrUmhzVjROVHp3bnZ4a014cjhLX2pfRHdlWW5HM1NXSzBkZmxSUG0zZmQzMVRoRWNnVUlkMzlNU2R4V0dmMlFOM08zZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 17:44"
+   },
+   {
+    "title": "A government shutdown was averted. Here are the winners and losers - USA Today",
+    "desc": "A government shutdown was averted. Here are the winners and losers USA Today",
+    "src": "USA Today",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnU3STd0VVpqTk1vQTBzUWVNek9VX0JJTE0wSnd4UzA3RGNqUVhCbk1tQ2NqYkU3LTZhcjl4dTdjT2FhaW1QcUtXUXlRNVdta0hYcHN5YXRjem5xanZQS2pRNjVnU0RHQ19FMEZZZ2ptdVpYZFNmYVIwSTV4Mm1vV283N3I4a1ZfOGxSSnNwMEVhQWN3cTFERjRMa1hVdG41eDJLQzZ3?oc=5",
+    "pub": "Sun, 13 Dec 2026 15:05"
+   },
+   {
+    "title": "Shutdown Averted As Trump Heads To G-20 Summit - news8000.com",
+    "desc": "Shutdown Averted As Trump Heads To G-20 Summit news8000.com",
+    "src": "news8000.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhNQVZTSmdVc0NpOERwRDhWNzVLQWZiT3VxWVM4NGJUOEdWei13b3g4Tm16OURrSWZkT1F0TlNDc2hwb29HQ0I1STRRd2k0aFMtQmxEamMwbHJmR21LMUw5ZUxYTmRGcVR3TmY5U1RDQ2FVN3puc0RYS1VKV0N4a24xdE9tMXpVRGN5ZkU0R01VVUZ3dVYtSVk1SDFZeGpHcGM2QjZ3QjhySl81N3RaX2pMVU9FclBXSW1Kb0FYdTMwdw?oc=5",
+    "pub": "Sun, 13 Dec 2026 00:18"
+   },
+   {
+    "title": "Government Shutdown Averted With Senate Vote, But Film Incentive Likely Will Have To Wait Until Next Congress - Deadline",
+    "desc": "Government Shutdown Averted With Senate Vote, But Film Incentive Likely Will Have To Wait Until Next Congress Deadline",
+    "src": "Deadline",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHBVZ3lqb09RWU1Tejc3OF9mSE84d25Rb0lUdEZ0enJKb1REMVp2MWRiRkN5c0V4RGNDS1BQNTBCS1dvSGc2NTNydjRVZWp3SU1HelE4OFdTcHl0bHNLd1Z6T3lBVUJZbDI4RFFJdEdPSk50TG1KenYzQmRuS2NXNHlpLWJRWTgy?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:17"
+   },
+   {
+    "title": "Government shutdown averted after Senate clears funding stopgap - The Center Square",
+    "desc": "Government shutdown averted after Senate clears funding stopgap The Center Square",
+    "src": "The Center Square",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNem44YzNid0tySUJ0Y1V6RkNPNDZXaFdsdlZoZ2dnNjN0WkprQ3BPNjROWGNiUWxPbDE2bXhSNXRqTWZfNEN5bGN0X1VMeDdKNjM3N2VoZ1kzMGlSM093eUM1LWIzWV8ybnJQV2hlVDh2SFl4TGhWcnNiS1FfUWNoQ2p4eWJxX2s2NWlCVVljSElnQ1hY0gGaAUFVX3lxTE5STlhjdFM4SkFEWG9KcGRMQkw4U21taVlKR2ZKSFdUZVR6VlU2eGxyODBVdnZVejl0MHN4TFgxblVOZ21DYnhQV3lCYWd1WG80Y0oxdkZ5WlNhVUhuYkRselgtR3VVUzhuRFQ3WG45clRkT3NzX0VQN0R5NmRDWmJmTWhNR3NNanlQYUIyU0NRbzRmUURmX05NUFE?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:51"
+   },
+   {
+    "title": "The latest on a shooting at an Wisconsin Islamic center, government shutdown averted and more headli - CBS News",
+    "desc": "The latest on a shooting at an Wisconsin Islamic center, government shutdown averted and more headli CBS News",
+    "src": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLU53VGJaMnd5ZjRuQzNxei1fdDNUYmNOVjdiODZ5TFpVQ015N1NaUVZxRnlKdk1PeUQ1djJSVWVUWmZxcnZZWDRCRl9qLU1uRjFHTktQWmtxOWVrMWE1NmhYSl85Q01XRlp6Q1gwZTZfY1BXWDBIODZLOExyWkxCRzNxR0kzMTVmbzBpNUJ1Qk1JWVM0TW9adzhwclMwei03MjNlcDQ1aUNJc2twbld2Qm1qSG1ZY21LVGtNem5YRWxhX2IxREFGMEtQWWI4dkpJNkkxX0lhaw?oc=5",
+    "pub": "Sat, 12 Dec 2026 16:47"
+   },
+   {
+    "title": "Shutdown averted - LAist",
+    "desc": "Shutdown averted LAist",
+    "src": "LAist",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmc2WG5KaEhKTzZiaUJNdkpYTVUxZG9xXzhRYmVqX1JIRU5aeXAzQ21NOTdSQmFqajRadUVPRTYta0xpNmlGMzJUQU1BaGxHNzczLW1kbC14VFF1bFNtQ1RxSnJwWFJOcllQandhaGsyVjJpZmgtNHgyWVIydlVPOGh4MjFxeXZWZEc0bmNrZzdLQQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:37"
+   },
+   {
+    "title": "Government shutdown averted as Trump signs funding bill - USA Today",
+    "desc": "Government shutdown averted as Trump signs funding bill USA Today",
+    "src": "USA Today",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjVDV1BJMHJSOVpYOUpnYk1XX2J5QUUtc3FxSVl3LWpVOWU0TWdVeU5BbTJ4TVUtSTVBTUJrdXF2LXpOQWJmbC1WdjAzVnpIcXBvZUd1T3FGYkluTDhURWRlQXh4b3I4T1pqNlBUSGhKRGZFUTdHcVBLODlkNUxfSVBad3NaUUdFdm44aFlmbjhORXpUR0hyNjJSMVZyVnVfVzhnU19oMGYyMmRPZnhjQg?oc=5",
+    "pub": "Sat, 12 Dec 2026 18:15"
+   },
+   {
+    "title": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted - Fox Business",
+    "desc": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted Fox Business",
+    "src": "Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzVJVElDRFhuNlJHdmFvTGJEU3kyQWlMaG5kMGIyWWduX0Y0LThNUS1nV0FWRnVEOTdKakhTOVZsVU5rREh1cDRVVDJlOGEwZkhrWm1QNDRIY21nZmlRUlZFa19EMU5pRk05ZmJwUzhFUXZic1YzVFNnMV81dmRReW5CTW1FMUZIR2FlRUxVVjhoSi1TTW5NcEhCS0JMVThWZWpLZ2FRUDlkU0Jj0gGyAUFVX3lxTE5kY0pXQUtqWWpMMTVpcWZ5RERKNVhsaGM3MG1aejdjbW1TNHQzenM4QUtia2V1THhLU0xQUC1yVHVnZVUtZzZXLTJ1aDZDVllwaUVHcTJJWnRJMy1IaGoxUlV1aV8wV1RjRC1uaU4xNXpuQXdjQ3JEb3N5VWIzeGpJZlNMYU90SldzSTVVT2ZvUy1yeHpXa3g1Y2ZtT05FUXotMERfcHZPWDR5ZnhaWnVJWHc?oc=5",
+    "pub": "Sat, 12 Dec 2026 16:13"
+   },
+   {
+    "title": "Government shutdown averted before the holidays - fox5sandiego.com",
+    "desc": "Government shutdown averted before the holidays fox5sandiego.com",
+    "src": "fox5sandiego.com",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSW1oemVabldDVU5qYTRzRG1SUlN3UXRjNEdFcUpXTldDeUk1NnJmNDN1N1J1OEtoekc3bjlPN0hUeDMxVnVFV1NmNjBfTnpTS0NqbjJSOVNFNDZYV01nUHVJeF96WllhV25pNU5XVDlWSlhzQ2N3bVVyT3BPdEhYZXZlU0Rac3V1WHA0cU5SUWFMQQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 07:16"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 3019,
+  "out": 1428,
+  "model": "gemini-3.8-flash"
+ }
+}

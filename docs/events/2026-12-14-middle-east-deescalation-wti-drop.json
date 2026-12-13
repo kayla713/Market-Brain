@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-14-middle-east-deescalation-wti-drop",
+ "slug": "middle-east-deescalation-wti-drop",
+ "name": "중동 긴장 완화 및 미 하원 결의안 통과에 따른 국제유가 급락",
+ "created_at": "2026-12-14T08:53+09:00",
+ "updated_at": "2026-12-14T08:53+09:00",
+ "as_of": "2026-12-14 08:51 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,325원 (-0.06%)",
+  "S&P500 7,066 (+0.28%)",
+  "나스닥 23,588 (+1.09%)",
+  "VIX 23.25",
+  "미10년물 4.88%",
+  "WTI 77.26$ (+0.08%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 85,340 (-6.86%)",
+  "KODEX2차전지 12,740 (-3.74%)"
+ ],
+ "intraday": {},
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 20,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "중동 긴장 완화 및 유가 급락과 글로벌 시장 차별화 보고서",
+  "one_liner": "중동 정세 안정으로 유가 급락했으나 국내 증시는 대형주 중심 급락세",
+  "severity": "높음",
+  "what_happened": [
+   "12월 12일: 유가 폭락 영향으로 미국 뉴욕증시 나스닥 지수 1.09% 반등 및 환율 1,320원대 안착",
+   "12월 13일 07:12: 네타냐후 퇴진 및 신임 총리 가디 아이젠코트 체제 등장으로 중동 긴장 완화 기대감 확산, 유가 4개월 만에 최저 수준 도달 보도",
+   "12월 13일 16:00: 후티 반군의 사우디 송유관 공격 주장으로 유가 급락 후 새로운 변수 제기",
+   "12월 13일 23:16: 국제유가 급락에 따른 해외 반도체 반발 매수 속 삼성전자·SK하이닉스 프리마켓 3% 강세 보도",
+   "12월 14일 08:51 기준: 코스피 5,064(-5.36%), 코스닥 707.88(-3.53%) 급락세 기록"
+  ],
+  "why_it_matters": "이스라엘 총리 교체 등 중동 긴장 완화로 국제유가가 급락하며 미국 기술주에는 인플레이션 완화 기대감에 따른 반발 매수세가 유입되었습니다. 반면 국내 시장은 유가 안정 호재에도 불구하고 코스피와 주요 반도체 업종을 중심으로 낙폭이 크게 확대되는 탈동조화(디커플링)를 보이고 있습니다. 원/달러 환율은 달러 약세 영향으로 1,325원대에서 제한적인 하락을 보였으나 국내 주식시장의 자금 이탈 및 변동성 충격을 완전히 방어하지는 못하는 구조입니다.",
+  "market_reaction": "국내 증시는 코스피가 -5.36% 급락한 5,064, 코스닥이 -3.53% 내린 707.88을 기록하며 큰 충격을 받았습니다. 업종별로는 KODEX 반도체가 -6.86%, KODEX 2차전지가 -3.74% 하락하여 대형 기술주의 낙폭이 두드러졌습니다. 반면 미국 시장은 S&P500이 +0.28%, 나스닥이 +1.09% 상승 마감했으며, VIX는 23.25, 미 10년물 국채금리는 4.88%를 기록했습니다. 원/달러 환율은 1,325.0원(-0.06%)으로 보합권 약세를 나타냈고, WTI는 77.26달러(+0.08%), 금 ETF는 +0.78%를 나타냈습니다.",
+  "broker_takes": [
+   "iM증권: 유가 급락은 달러 강세에 제동을 걸 변수이며 원·달러 환율 전망 범위를 1,310~1,340원으로 제시"
+  ],
+  "scenarios": [
+   {
+    "name": "유가 안정 지속 및 기술주 반등 동조화",
+    "likelihood": "중간",
+    "trigger": "WTI 하향 안정 유지 및 미국 반도체 강세에 따른 국내 반도체 수급 개선 확인",
+    "market": "코스피 낙폭 축소 및 KODEX 반도체 등 낙폭 과대 대형주 중심 기술적 반등",
+    "portfolio": "현금 비중(5%) 유지하며 국내 대형(10%) 및 미국 반도체(4%) 저가 매수 여부 관망"
+   },
+   {
+    "name": "후티 공격 등 중동 지정학 리스크 재점화 및 변동성 지속",
+    "likelihood": "중간",
+    "trigger": "후티의 사우디 송유관 공격 현실화 및 유가 재반등",
+    "market": "인플레이션 우려 재발, VIX(23.25) 상승 지속, 국내외 증시 전반의 추가 하락 압력",
+    "portfolio": "미국 단기국채(35%) 및 국내 단기채·CD(12%) 등 방어 자산 비중 유지 및 현금 유동성 확보"
+   }
+  ],
+  "historical_analogs": [
+   "과거 중동 지도부 교체 및 지정학적 긴장 완화 국면에서 유가 급락 후 기술주로 저가 매수세가 유입되던 반등 국면 (단, 국내 시장은 개별 수급 요인에 따라 단기 차별화 발생)"
+  ],
+  "watch_next": [
+   "후티 반군의 사우디 송유관 공격 주장에 대한 사실 여부 확인 및 사우디 측 공식 반응",
+   "WTI 배럴당 77달러선 지지 및 70달러대 중반 안착 여부",
+   "원/달러 환율 1,310~1,340원 밴드 내 수급 안정 여부",
+   "미국 10년물 국채금리(현재 4.88%) 및 VIX 지수(현재 23.25) 추이"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채(35%)와 국내 단기채·CD(12%), 현금(5%) 등 유동성·안전자산 비중이 50% 이상으로 높아 코스피 -5.36% 급락에 따른 전체 자산 가치 훼손을 일정 부분 완충하고 있습니다. 다만 국내 대형(10%) 및 반도체 섹터의 변동성이 극대화된 상황이므로 위험자산 비중을 무리하게 확대하기보다는 보수적 관점을 유지해야 합니다.",
+  "bottom_line": "중동 긴장 완화로 유가가 급락하며 미국 증시는 반등했으나 국내 증시는 대형주를 중심으로 급락하는 차별화 장세가 나타났습니다. 후티 변수와 환율 밴드를 모니터링하며 높은 단기채 비중을 활용해 시장 변동성 진정을 확인하는 대응이 요구됩니다.",
+  "key_sources": [
+   "동아일보: 네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
+   "글로벌이코노믹: 후티, 사우디 송유관 공격 주장…유가 급락 뒤 새 변수",
+   "이투데이: iM증권 \"유가 급락, 달러 강세 제동 걸 변수…환율 1310~1340원 전망\"",
+   "이데일리: [마켓무버]뉴욕증시, 반도체 반발 매수·유가 급락에 혼조…나스닥 1.09%↑",
+   "뉴스1: 국제유가 급락에 삼성전자·SK하이닉스 프리마켓서 3% 강세"
+  ],
+  "usage": {
+   "in": 2366,
+   "out": 1543,
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세 - 조세일보",
+    "desc": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세 조세일보",
+    "src": "조세일보",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HZ2dQV1Z5SXhoY3pUa3d3YWlPV0tER01aMGloU0s0NklwdWpXeUNVcjRhRkFsR2FmXzJMdzdJalEzdTY3UGNYdHNVcDlkUGZCM3lxb1BCdXlJdnNDTnc0?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:57"
+   },
+   {
+    "title": "국제유가 급락에 삼성전자·SK하이닉스 프리마켓서 3% 강세 - 뉴스1",
+    "desc": "국제유가 급락에 삼성전자·SK하이닉스 프리마켓서 3% 강세 뉴스1",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wYzlaLUNPcVMweGQwTFRNWHoxaHRJV2NLdTJsa2VEV1lFQkxYZDdkcERMMloyeU41bHZRTlNhcTBaRmx3WXp0MkdYMDBfN205OElKQ2p6R08yZXM?oc=5",
+    "pub": "Sun, 13 Dec 2026 23:16"
+   },
+   {
+    "title": "후티, 사우디 송유관 공격 주장…유가 급락 뒤 새 변수 - 글로벌이코노믹",
+    "desc": "후티, 사우디 송유관 공격 주장…유가 급락 뒤 새 변수 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXRiRXJxeDU0TzNral9BRlBiTDlhUko0ZmpqeXhlRzA5eHlCTUJfSEFCLUxlRllMcTBYUWY1MzBBQjZ1VXcybnlNaVdhNERmVmJROEIyX2xWRmt3QW9Odzg1ZlhrWHpFX0FDMWRRVnJxNUM2NThkd3g1a3dYLW9TMQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 16:00"
+   },
+   {
+    "title": "유가 폭락에서 시작된 중동의 기술 투자, 위기와 기회 속 진출법 - 네이버 프리미엄콘텐츠",
+    "desc": "유가 폭락에서 시작된 중동의 기술 투자, 위기와 기회 속 진출법 네이버 프리미엄콘텐츠",
+    "src": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkVvbHlYU052Y2p4ZHBxenJ3SmowMkdhaUMyRGxJOEtlSlN2ejg0QWlhTldiOXJxeEp5cDg5ODF3VC1NRmtSaTFhdlBZcEVJbWU1YVU3VkNOVnR5aF9TZUc4WUt3d0JTZ1Z6M3N1cmNvcDVsellYM2FzbHNKa0R0ajlSWnZlNmR3?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:50"
+   },
+   {
+    "title": "iM증권 \"유가 급락, 달러 강세 제동 걸 변수…환율 1310~1340원 전망\" - 이투데이",
+    "desc": "iM증권 \"유가 급락, 달러 강세 제동 걸 변수…환율 1310~1340원 전망\" 이투데이",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ESTRGVkJxaF9mZkZvUDZOdGlFb3dONDc5TGxUcmFFWVh0QXRYZXBfRk1qQTd1aVo5eWVHS1J5dVRvSjFQTnBRSnBQV3l1QUZuZHBBcw?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:15"
+   },
+   {
+    "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감 - 동아일보",
+    "desc": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감 동아일보",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VQUhpSUZrdklhcWR0TklDUnVrSEtZS2w5M0t0NzJxVGpObmFpeWI1NkJ5MFhyRUtzdkYwNEs2X3N2dW9kN3E3Sk8wMmxBUGl4UXpPdDc4cWlLNWZ6Q1hXN3ZleE14T29DNkpvZEs4WVBuSmVGckHSAWZBVV95cUxPUHVHc29URnpaNGNkN1h6ZXNBZktEcXlVQ29RS0pTVkFUQlNfYjk2UmlBUndXS0ppOEZRODNPN1hVdkpSQU82TnMxaENVUlJ0UFZNSmhFcUYzdVBYNkc4ZFp1NndfbHc?oc=5",
+    "pub": "Sun, 13 Dec 2026 07:12"
+   },
+   {
+    "title": "[마켓무버]뉴욕증시, 반도체 반발 매수·유가 급락에 혼조…나스닥 1.09%↑ - 이데일리",
+    "desc": "[마켓무버]뉴욕증시, 반도체 반발 매수·유가 급락에 혼조…나스닥 1.09%↑ 이데일리",
+    "src": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGFsSVJtbDRiYkVYWm1sTDhFQ25XeXF5aFY4SlFqOGhJR21IOXQ0OEpJZ19ORTJFMXFQWEFJWklodEhHN3Z1d1l2dnVnRk1BbTBuelcwclYzT0s0RHFqS3lBaWVxbGZXYzJoUVJLcGpjMzlKem5JT2JrTGR1dGVXRQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 23:02"
+   },
+   {
+    "title": "유가 급락, 벼랑 끝 증시에 '동앗줄' … CNBC는 \"강세장 끝물\" 경고 - 뉴데일리 경제",
+    "desc": "유가 급락, 벼랑 끝 증시에 '동앗줄' … CNBC는 \"강세장 끝물\" 경고 뉴데일리 경제",
+    "src": "뉴데일리 경제",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GUkhYay0xRHpSTnRsYUtEUl9jSjZLUC0zYUhISlpaWEdIWGlsUFVOSWNZZjFJN29ZMjEtTE1lMngxTkFMQzdTdUM4al9tS1ItV3hxSE5ZQXQ2b2x5d3lRRDI0ZHphOWE1eGk1Tm02UTYtWmhJaHNVdWN5b9IBgAFBVV95cUxOZ281LVIyR2ZzSVFKdjhZQTZnU3JmU2xnWXBVMTYwWUFpN1ludGJndy1CdTF1YldoWUZIY1IxcEtUMHY3N2xSWVNKdnhuTG5lNG9QRlQxYUhFS0xiV2tka1J0b2RxRG9iRktlUXBVbXMzNW04MUVaSkdRV3hJNmNCYg?oc=5",
+    "pub": "Sun, 13 Dec 2026 01:23"
+   },
+   {
+    "title": "[이스라엘] 국제유가 급락 몰고 온 이스라엘 신임총리 가디 아이젠코트는 누구? - https://www.climatepol.com/",
+    "desc": "[이스라엘] 국제유가 급락 몰고 온 이스라엘 신임총리 가디 아이젠코트는 누구? https://www.climatepol.com/",
+    "src": "https://www.climatepol.com/",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LbVNRTmtoNUl4WlZtN0Y5RnRRV1QzYW1fa1AxRWRoSDU2enR2Q3FrRnNDRE92S1I1S2FHNnVLQVBhMDlUSkNZcU9uQmlTeW1qb3VzX05RZXBhR1VOOVhEdDBBTk1BQUFBcC1odw?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:56"
+   },
+   {
+    "title": "[마켓인사이트] 아이젠코트가 촉발시킨 국제유가 급락 - 뉴스투데이",
+    "desc": "[마켓인사이트] 아이젠코트가 촉발시킨 국제유가 급락 뉴스투데이",
+    "src": "뉴스투데이",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LOE1FNGFyNjdYNEo3NE5URXBDNFVfaHFCRkg2ZzI3dnNvTlo0enhXNDdrclg2YUlOTjNKcl82RzZtU2RTYWpjUXlkWjhlLU9VRXpuYVpnV3VJX29TMEE?oc=5",
+    "pub": "Sun, 13 Dec 2026 14:03"
+   },
+   {
+    "title": "국제유가 하락에도 경유값 강세⋯ 석유제품 시장 ‘온도차’ - 브릿지경제",
+    "desc": "국제유가 하락에도 경유값 강세⋯ 석유제품 시장 ‘온도차’ 브릿지경제",
+    "src": "브릿지경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Y0xDYTF2OFdzREJIT1EtMkV6X2ViRUhFaGdJWFpMYkNxeVpqdWxibUNtd3V3TFR5NmdaZGxPaU0ta1luTEhOQkdKTks1NXh5R2RtaDBBOV95UQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 07:12"
+   },
+   {
+    "title": "美 증시, 유가 급락 속 기술주 반발매수 유입-[글로벌 마감 시황] - 한국경제TV",
+    "desc": "美 증시, 유가 급락 속 기술주 반발매수 유입-[글로벌 마감 시황] 한국경제TV",
+    "src": "한국경제TV",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uTUMtcE9IVnpfbm5ob0hyM3NiOVFQVGxmOUtQaTlQeU1RcWh4Y0tPRlliUHhDVjVvNHVKNGdoZ3A1ZjVNajlkZ2VXZUN0QmNycUJHNVMzT1M2X0ZzSU1TdGo1V3V2cG5acVhQYnZHRTN1dW1ZUGhV?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:00"
+   },
+   {
+    "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우] - 한국경제",
+    "desc": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GWnd2eloyalVXUVFHVFJoMmxtdXB6cGFINEtUbVV0X09md1UwbHZnd0lJSUpVdktvNlBpTUpjVGUtanpEV0ZrMVhnVEh6NDc4UDFVVXlRTHMyZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:02"
+   },
+   {
+    "title": "국제유가 하락에 휘발유값 안정 기대 - 위클리코리아",
+    "desc": "국제유가 하락에 휘발유값 안정 기대 위클리코리아",
+    "src": "위클리코리아",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWjVuTU9fZjREeGNNU0N2VTkzZWdaTms0OFpJd0JXYVpsRUg5M1p2OVZTVUE5TWNQX0NocmZQSk52M2hnSGdhM1c2cVhnb3RYMWxjazZaTGc1TVpUc2FSMG14dEQ5c3B3WjE5c2ZZM1VOeERpTTA3SWY0M3lnMHlrSVEtRjlpMkJPOVM3U1NSaWlRNl84QVhGVmVJekdoM294WGtHX0hHTTBnLXF2enFSMkpBalFnU2N3cENnX0dxS3JyMGJNNkNYX09ZaENhYXBncHFoNEhaUWJXN094cWxhSkY1RG5CWl93Z0FkNTltVGdsR2dHUk5IcHFKOWhTQUtScXQxUg?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:12"
+   },
+   {
+    "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감 | - 연합인포맥스",
+    "desc": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감 | 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qQktmRy0tUWJBTmJkWTg5bWhmNmxyNy1IWURzRzZjc1dZaTlfemxTNEZlUkNJaHM5TTRHRlBrX2lHZWdyVUhQbUs3RVIyMFhtam5EMnNobUF3SnBLZGdmOUQ4UEU0bjlXY0FWTjZOb2tFYlh1?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:43"
+   }
+  ],
+  "en": [
+   {
+    "title": "Why Netanyahu's Exit Sent Oil Prices Tumbling, And How It Could Help Indian Markets On Monday - NDTV Profit",
+    "desc": "Why Netanyahu's Exit Sent Oil Prices Tumbling, And How It Could Help Indian Markets On Monday NDTV Profit",
+    "src": "NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVlmLUhkb1ZxeGZ2eTRYVm1zaTJrRVRoeWxNMWo0WlJXd1JQNWdyQmgyNEozN3puV1dSNXZvWGxaMWl4YjBjVWY1bU5PQzByMjBhR1pwM1BoaGF3Rzlya1pLNjYxUnVVOHJYNlBwODdnZlBmRzNGRk5pOU8wQkhaSElYNzZuUHQ4dm9NOGRocWhhTHZlM2RiYWN2RWlhWG5LTkJmSEJTbF9DNS14b2JWTmFiZmYzRHdRM21CTzFuTVU1UXd2X1UxbDRuckxBMDM10gHYAUFVX3lxTE91blJ6ZDJDTXRFSWE2azRndFhweGhHZXhwd1UwYTBWa2JVZDlIMVo2TGRkOEZ0UUkxaTJFbl9MT3dud283TjNvZHRfMmgwZHRLZ0FISXZUOU16Ml9GWjNYekl3N19YNF9XQzZXX05sVUdQeFZlamNoVzZGX2l2UXRHNEJpQjBrOFhCd3FPR2JGbmFpV3p5NFlhR09yQ21sOHIwNF9zeXQzd3AyTG1ZVWRESjk1WVNWZHE0YlVMbWtkcVYwNFNFR0ZWRTl4djZQMWZwZUdrWFEwTA?oc=5",
+    "pub": "Sat, 12 Dec 2026 10:04"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 2366,
+  "out": 1543,
+  "model": "gemini-3.8-flash"
+ }
+}

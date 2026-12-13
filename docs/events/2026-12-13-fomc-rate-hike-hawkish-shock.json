@@ -1,0 +1,318 @@
+{
+ "id": "2026-12-13-fomc-rate-hike-hawkish-shock",
+ "slug": "fomc-rate-hike-hawkish-shock",
+ "name": "FOMC 0.25%p 금리 인상 및 추가 긴축 예고 충격",
+ "created_at": "2026-12-13T17:05+09:00",
+ "updated_at": "2026-12-13T17:05+09:00",
+ "as_of": "2026-12-13 17:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,324원 (-0.17%)",
+  "S&P500 7,066 (+0.28%)",
+  "나스닥 23,588 (+1.09%)",
+  "VIX 23.25",
+  "미10년물 4.88%",
+  "WTI 77.20$ (-5.75%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 85,340 (-6.86%)",
+  "KODEX2차전지 12,740 (-3.74%)"
+ ],
+ "intraday": {},
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 중소형": 0,
+  "미국 대형": 20,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "FOMC 0.25%p 인상 및 G7 긴축 예고: 연준 정책 실수 우려와 국내 증시 충격",
+  "one_liner": "연준의 추가 긴축 시사와 G7 동반 금리 인상 전망에 코스피 5%대 급락",
+  "severity": "높음",
+  "what_happened": [
+   "12월 11일(금): FOMC 0.25%p 금리 인상 및 CPI 발표 후 은 선물 4.5% 급락, 뉴욕증시 추가 긴축 우려에 하락",
+   "12월 12일(토): 바킨·굴스비 등 연준 주요 인사들의 인플레 경계 및 매파적 발언 지속 보도",
+   "12월 12일(토) 21:00: 블룸버그 등 외신, ECB·BOE·BOJ 동시 금리 인상에 따른 'G7 동시 긴축' 가시화 보도",
+   "12월 13일(일) 02:59: 미 연준, 기준금리 0.25%p 인상에 이어 내년 2회 추가 금리 인상 시사 공식화 확인",
+   "12월 13일(일) 15:15: 유진투자증권, 이번 급락은 '연준의 정책 실수(성장 둔화 속 금리 인상)' 우려를 반영한 것이라 분석"
+  ],
+  "why_it_matters": "기준금리 0.25%p 인상과 함께 2027년 두 차례 추가 인상 가능성이 열리며 시장의 긴축 종료 기대가 완전히 무너졌습니다. 인플레이션 압력이 잔존한 상태에서 성장률 둔화가 겹치는 '정책 실수(Policy Mistake)' 리스크가 부각되고 있습니다. 나아가 ECB, BOE, BOJ 등 G7 중앙은행의 동반 긴축 가시화는 글로벌 유동성을 직접적으로 압박해 밸류에이션 부담이 높은 신흥국 및 기술주 자산 가격의 하향 조정을 촉발하고 있습니다.",
+  "market_reaction": "국내 증시는 코스피가 5,064선으로 -5.36% 폭락했고 코스닥 역시 -3.53% 하락 마감했습니다. 업종별로는 금리 및 유동성에 민감한 KODEX반도체가 -6.86%, KODEX2차전지가 -3.74% 밀리며 하락을 주도했습니다. 미국 10년물 국채금리는 4.88%, VIX는 23.25로 치솟았으나 WTI 유가는 -5.75% 급락한 77.20달러, 원/달러 환율은 1,324원(-0.17%)으로 마감했습니다.",
+  "broker_takes": [
+   "유진투자증권(허재환): 이번 폭락은 성장 둔화 국면에서 금리 인상이 경기를 무너뜨릴 수 있다는 '연준의 정책 실수' 우려를 반영한 것으로, 산타랠리가 실종됐던 2018년 12월 장세와 유사하다고 분석"
+  ],
+  "scenarios": [
+   {
+    "name": "글로벌 동반 긴축 장기화 및 밸류에이션 리셋",
+    "likelihood": "높음",
+    "trigger": "ECB·BOE·BOJ의 실제 금리 인상 단행 및 미 국채 10년물 5.0% 돌파",
+    "market": "코스피 5,000선 지지력 테스트, 반도체 및 고PER 성장주 추가 디레이팅",
+    "portfolio": "국내외 주식 비중 축소 고려, 미국 단기국채(35%) 및 국내 단기채·CD(12%) 등 유동성 자산 방어력 유지"
+   },
+   {
+    "name": "유가 급락發 인플레 진정 및 긴축 완화",
+    "likelihood": "중간",
+    "trigger": "WTI 70달러 초반 안착 및 연준 위원들의 경기 둔화 우려 인정 발언",
+    "market": "증시 급반등 시도, 낙폭과대 반도체 및 대형주 중심의 기술적 반등",
+    "portfolio": "현금(5%)을 활용한 낙폭 과대 대형주 분할 접근 준비, 단기채 포지션 유지"
+   }
+  ],
+  "historical_analogs": [
+   "2018년 12월: 연준의 매파적 금리 인상 및 양적 긴축 지속으로 경기 침체 우려가 확산되며 S&P500이 급락하고 산타랠리가 실종되었던 사례"
+  ],
+  "watch_next": [
+   "ECB, BOE, BOJ 통화정책회의 금리 결정 및 성명서 발표 (G7 동시 긴축 여부)",
+   "미국 국채 10년물 금리의 4.90%~5.00% 안착 여부",
+   "코스피 5,000포인트 지지선 방어 및 반도체 섹터 외국인 수급 변화",
+   "국제유가(WTI) 75달러 지지선 하회 여부"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채(35%), 국내 단기채(12%), 현금(5%) 등 안전·유동성 자산이 52%에 달해 급격한 시장 충격에 대한 방어력을 갖추고 있습니다. 다만 KODEX반도체(-6.86%) 등 위험자산 낙폭이 큰 만큼, 장기채(10%)와 주식 비중(국내 10%, 미국 28%)에 대한 무리한 저가 매수보다는 G7 중앙은행 회의 결과 확인 전까지 유동성을 유지하는 것이 적절합니다.",
+  "bottom_line": "연준의 추가 2회 인상 시사와 G7 동반 긴축 우려로 금융시장의 정책 실수 공포가 현실화된 국면입니다. 단기 안전자산 비중을 지키며 변동성 완화 신호를 확인하는 신중한 접근이 필요합니다.",
+  "key_sources": [
+   "美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사 (www.thedailyeconomy.kr)",
+   "금리 인상에도 끄떡없었는데…다시 시험대 오른 '오천피' [주간전망] (한국경제)",
+   "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 (Bloomberg.com)",
+   "\"뉴욕 강세장 끝물 조짐…연준, 성장 둔화기 금리인상 딜레마\" (뉴스1)",
+   "Silver futures fell 4.5% following FOMC rate hike and CPI data. (CME Group)"
+  ],
+  "usage": {
+   "in": 3637,
+   "out": 1670,
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "[주간금융이슈] 美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져 - 뉴스핌",
+    "desc": "[주간금융이슈] 美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjUHF3VG1rZ0NyeGt5WkdoWkI1OWNRUDhiQkZvczEzQ3NrVDRZam94bDJQdW53TW5UdThBS1hzYWkyOXdJRUQ3RG5YMjJULXp5MUFuanY2cFA1T0ty?oc=5",
+    "pub": "Sat, 12 Dec 2026 22:00"
+   },
+   {
+    "title": "[뉴욕증시 주간전망] 금리 인상·AI 투자 불안…산타 랠리 기대 꺾이나 - 산경투데이",
+    "desc": "[뉴욕증시 주간전망] 금리 인상·AI 투자 불안…산타 랠리 기대 꺾이나 산경투데이",
+    "src": "산경투데이",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81bmdpQ1pqT3NhMWpMLVZoV3lXczdkSGxzTU83SmtZVEp4eXBvRUZUOUxkVWFyZGZvN2pWZnk2TjhuRHVBNEVRSENwdlIzTVI1dW9oTkFraXMzaDNtMDhTekFacmdPMVIyMjN4SXRpTGHSAXRBVV95cUxNRk0yajQ2UE4xOEkzOU1WMDY4cG80dVB1SDhWOHN5d1laNkdVTGNPNVZxY000Y0Jtb2pBN19TZGg4dUJuS2hlSUxBam13U1VzQUkwODBra2c4Wlhid1piaHU2ZG1FTXRWMElvS2dtSlMyT01QNQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 02:24"
+   },
+   {
+    "title": "美 금리인상에 얼어붙은 집값…내년 더 춥다 - 아시아투데이",
+    "desc": "美 금리인상에 얼어붙은 집값…내년 더 춥다 아시아투데이",
+    "src": "아시아투데이",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nZUtUb0ZEdWJrTzVpelZBN3VrdDZTdWxLelpTSGdiSU1MYktCN2pVV1VSM09MaENYWk93NGJqN3hZektJci1XbU1UWkVCck8yWUotQ0xBVTl0RjlEaXF1RTdTeldQY0lPN19qS3lR?oc=5",
+    "pub": "Sun, 13 Dec 2026 01:43"
+   },
+   {
+    "title": "\"뉴욕 강세장 끝물 조짐…연준, 성장 둔화기 금리인상 딜레마\" - 뉴스1",
+    "desc": "\"뉴욕 강세장 끝물 조짐…연준, 성장 둔화기 금리인상 딜레마\" 뉴스1",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwd2hlejAzaHlmdmY3Y0xqX0NmV1VHV25UTFZ4WUV4cUJFaUc5dVRJaGxtZmUySE14ajUtUHJEZGVBRWp5andJWmQzOTBXQnpIMW1WSWQwSk4?oc=5",
+    "pub": "Sun, 13 Dec 2026 01:32"
+   },
+   {
+    "title": "영국·유럽·일본도 이번 주 금리 인상 전망…G7 통화긴축 기조 강화 - 블루밍비트",
+    "desc": "영국·유럽·일본도 이번 주 금리 인상 전망…G7 통화긴축 기조 강화 블루밍비트",
+    "src": "블루밍비트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OR1A5OUFIOENGZllRQ3lNdjl6M2ROdW1PWHRDNThQb0pkUzZTSFNfNTRILW1SbkNBQy1FaTdzTUMtMHNOZDZOWmpxYUFFRGF4?oc=5",
+    "pub": "Sun, 13 Dec 2026 00:42"
+   },
+   {
+    "title": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥금리 인상·주가 하락 도미노 오나 - MBC 뉴스",
+    "desc": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥금리 인상·주가 하락 도미노 오나 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZMXJtOFhmcTlqOEV6Y19vV2NaeU9ISmNFUm94Q2pEc3FMU2dEZ2xuOTdMQmpIV2htOTJrX2NYcC1kUWlpYUpYd3Q1WW03THhRczB3WjVHVEpURzB2eEVVbVBFcTA2ZjhFbGM4QUxyc21ybV83cFlpVG5R0gF6QVVfeXFMUDc3dy1MTnQ0VEpKUzhKOFppRXNia1E0Y1VDSl9qRXJocm1MQWJWdjBVcEVQTkE2ajl6TDhjbnJxdzlaTWNrYXVmWktfMnlDdkNpR2NkaDJqZ2FNcFZtU2pGU2FwVjdMUmJUY1FSWVV0QTJqTlZfUW5IZ1E?oc=5",
+    "pub": "Sat, 12 Dec 2026 11:11"
+   },
+   {
+    "title": "금리 인상에도 끄떡없었는데…다시 시험대 오른 '오천피' [주간전망] - 한국경제",
+    "desc": "금리 인상에도 끄떡없었는데…다시 시험대 오른 '오천피' [주간전망] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11RFhYQVJtelNoaXVjbzlmZ0RjdVhOT3RadkhaQzNvSV9VZlF3emM1ekRDV2dfMlBXUV9STks0WENaN0ptNFNHSnZWZFltODhhZGZyRDNMQzlfQQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 23:00"
+   },
+   {
+    "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴 수도 - 파이낸셜뉴스",
+    "desc": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴 수도 파이낸셜뉴스",
+    "src": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85N0xsV2FwbVFDX2ZBdG03TmQ5RHd6VmxDRjdqU0JLYVhBZkM1OTltUlo4MmowdnI2RVpWcGRqV2FnN2hXMXhaZGotNThHbG5iOHNteVVDa0FfQQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 19:00"
+   },
+   {
+    "title": "美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사 - www.thedailyeconomy.kr",
+    "desc": "美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사 www.thedailyeconomy.kr",
+    "src": "www.thedailyeconomy.kr",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jT1pXN3RSZ3dHcWQ3NlpuTWE3cHBUNnk3MXZRaUZnUEhBMHBlTUVfWEJaSWNuTVY3ZzZ6Um1Yb2luUWpuMXYtb0h5UVBHNlNsN3d2cXlGTVRGVjFwVHAyYWhzd2xLSldRSFNQU1I2NU4?oc=5",
+    "pub": "Sun, 13 Dec 2026 02:59"
+   },
+   {
+    "title": "G7 동시 긴축 가시화 속 한은 추가 금리 인상 여부 주목 - 데일리바이트(DAILY BYTE)",
+    "desc": "G7 동시 긴축 가시화 속 한은 추가 금리 인상 여부 주목 데일리바이트(DAILY BYTE)",
+    "src": "데일리바이트(DAILY BYTE)",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT3BJLW85TkZwWkEtc3ZPTFZ1a25kNThBWWZFMDRfNTFMOXVZa3dYYmhaZnFSNHE0THRZTW9vTEloam1fb0dpUlBQRFpEWlhjQlY3Q3Z2aFNGMjRvQnBEVUVpVXNIU1k3VjNNaXFKTDhwZ2tUQ2dYWVFqRWloeGlkc0w1U3Bja1I5MEdRVkhuMEJ1bkVlTDY0UQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 22:00"
+   },
+   {
+    "title": "데일리 파이낸셜 브렉퍼스트 2026년 12월 12일: 바킨, 물가 압력 지적… 굴스비는 12월 금리 인상 지지 - www.tmgm.com",
+    "desc": "데일리 파이낸셜 브렉퍼스트 2026년 12월 12일: 바킨, 물가 압력 지적… 굴스비는 12월 금리 인상 지지 www.tmgm.com",
+    "src": "www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FQ3ZuaTFORW44TllKSDNfN0RpSkcwb0gwLWlQbHJCUHloaTlEeTFGME14ZW4tazNDa1NmdTI4Z2d0Z2d2SEU3V1RrRHBGY3FGdmYtTFV0QXNJSjB1QUlkeGFfbUxUSmJkMTJCMzVCVEtZenFDT2IxdjIwdEw?oc=5",
+    "pub": "Sat, 12 Dec 2026 23:22"
+   },
+   {
+    "title": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓” - KBS 뉴스",
+    "desc": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HWENLMTdyZFM5SllVRnFvNU83UUp5VV81b2h4VDhVQ1FZX2ZaSVZOTUVnLUlJX2h2TDVqSVp3dlBzVGNpaTU4dmE4VW9qQ3BJODFHNGZ4aVFHb2c?oc=5",
+    "pub": "Fri, 11 Dec 2026 10:17"
+   },
+   {
+    "title": "투자자, 피델리티 비트코인 ETF에 7.69억 달러 유입…연준 금리 인상 - BeInCrypto",
+    "desc": "투자자, 피델리티 비트코인 ETF에 7.69억 달러 유입…연준 금리 인상 BeInCrypto",
+    "src": "BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUOHRfSmRsRG1uRkp6T1QxRUJPbnRoNHk1cUJOOEEwMzJZdk5hdE5zRHJIS3lnUjVJeFp1UkI0REdhMHQ1UmQ3X2tWU3hyOXlncmYzTTN4Vlp6MXF1WWRqdFJsMnE2RHlhUld2TnltTnBBa0E?oc=5",
+    "pub": "Sat, 12 Dec 2026 20:00"
+   },
+   {
+    "title": "슈카 \"2027년 생각보다 안 어려울 수도\"…금리 인상에도 긍정 전망 - 뉴시스",
+    "desc": "슈카 \"2027년 생각보다 안 어려울 수도\"…금리 인상에도 긍정 전망 뉴시스",
+    "src": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85RlRJeDM0bkdabnNlS0RMTU9Ndkw0U0NCc2xfdEQzM2VUNDJudmxrMTBBZVhIUFVGNDV3N0Vic3lnUTByVUVhRGNkRlktRVphWlRfUkNfZFpqenlZYXlaTtIBeEFVX3lxTE4yN01zZkIxZEkwajFTa1hRcHBQMzR0bnlFNXN4MnhQdlg3T3Jka2dHM3RfcnhfTng1WUptUGF6TnJqU284YUlfTkZCQTlhcTBnYUR6V2Y4ZldhV1B6clMtb0t3TmxyOUk3MTRyMk1oRXB1eFdQY1g1Rg?oc=5",
+    "pub": "Sat, 12 Dec 2026 05:49"
+   },
+   {
+    "title": "美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기 - Daum",
+    "desc": "美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기 Daum",
+    "src": "Daum",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QNm5JMlpMVmdickVjSUhnRHpYZVpfSkhXdTA4ZXVMcDdqQlA4Zm54Ni1sNjhpZUNBZk9YdERWSUJYb0FsWWxGUm9Zaw?oc=5",
+    "pub": "Sat, 12 Dec 2026 08:56"
+   }
+  ],
+  "en": [
+   {
+    "title": "Silver futures fell 4.5% following FOMC rate hike and CPI data. - CME Group",
+    "desc": "Silver futures fell 4.5% following FOMC rate hike and CPI data. CME Group",
+    "src": "CME Group",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEliZUxpMXpvdEZ1elR3bDl1MDlab2MtTDFKZ1Jra09tYXNYcmxwX1B5Y25jMDFEM1Rld295RUpwd3c1VXltaWtFb1R0b1VOWXByWXZCTndCN1lWYm9sSlViNktCbWZRN0d4UnhWYlR5cmVCazUtV3BxWEwwTkdsWEhWVm9TQXFsZlp2d1ZtSTlKQXZpVEdDMHZQUjFzMXIzSDBpYjZJN1J5OVVnTkRv?oc=5",
+    "pub": "Fri, 11 Dec 2026 08:27"
+   },
+   {
+    "title": "Keith McCullough: “The Mother Of All Bubbles” Meets A Fed Policy Mistake - Bitcoin Magazine",
+    "desc": "Keith McCullough: “The Mother Of All Bubbles” Meets A Fed Policy Mistake Bitcoin Magazine",
+    "src": "Bitcoin Magazine",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanBSZkFKUGtBU296ZFd2SVF5SkRDY0NQcVNmdlJBRkU0VFZhWDNfeEVlXzlCRDY2T3Y5OXJuWXdkSmdiRjc0bEhtUnFxdlU0X2ptaEhjYzNxWkpZeXcydzhNRTRrMTI0OWNKa3paSHVUSzRhZ0g5NlBYNTlLNlY4RENac0EwVm9oSzZlcmFzSHFmNjhnMFhsQW1TbEJ2dHdNWmh0S1lpcw?oc=5",
+    "pub": "Fri, 11 Dec 2026 21:19"
+   },
+   {
+    "title": "European Shares Tumble On AI Spending, Fed Policy Concerns - Nasdaq",
+    "desc": "European Shares Tumble On AI Spending, Fed Policy Concerns Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWNJVms0QjZ0YlpjY0k5a0Jra2lxM1lGVHd4NUdBZ0F4YW83ckhfRXE5a25McHoyX1B5cmYycWJfLVJFaGR3el9CUldxaFVZY0FZeUlJWks3NHF4d0x3Ty1pcC1wUWxaMUZvRzhTSlBiNm4tejBpWmFMSWx6WkRZbTV3WFNsZVJheVlaXzR6VQ?oc=5",
+    "pub": "Fri, 11 Dec 2026 09:18"
+   },
+   {
+    "title": "Fed Officials Signal Hawkish Stance as Chinese ADRs and Chip Stocks Rally Together - BigGo Finance",
+    "desc": "Fed Officials Signal Hawkish Stance as Chinese ADRs and Chip Stocks Rally Together BigGo Finance",
+    "src": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zTElTU0wtcF9zTFFDbzQzc3J5cGNzbVVDRFk5S3Z4VnRMeEFDN2F5RzFNbUhxRzFTcURuS1IzQzFqUk5VSnJib1k0b0tnZVk1dWpLeDhkaHlvM05XRDYxeEJ0M0dSWVUwYmtSZzVtY0hvWGNXWkE?oc=5",
+    "pub": "Sat, 12 Dec 2026 06:05"
+   },
+   {
+    "title": "Tom Lee Sees Stocks Making Investors ‘A Lot Of Money’ In 2027 — ‘This Setup Is A Lot Like 2019 And 2023’ - TradingView",
+    "desc": "Tom Lee Sees Stocks Making Investors ‘A Lot Of Money’ In 2027 — ‘This Setup Is A Lot Like 2019 And 2023’ TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcy1kQi1nbXBFanBBVkREZ2JNcWlWVGZOOFpBNlllZUZqMDJNTUkxUWlBRjhMZHhBYmRJdXNwb2NxQnlha1QtcDR2TmtVMHVNVV8wMElNc1l4cW5aTl9JMDlFTVpjc1lKSlF3YXQ4V21TaUpmY3NkTHV6eUJXeUNkdGpzNUhsSXZLS3J0VXY0V0x4WlBCX2l1T0hSY0N1cVQ4NXdjaW1KdWNqNGVPNHVlMF9PMXBEbW5jVEp0S3U1NGFmYUtzSlJVRDhSVWJJNUpqNFVOR0RmdzR5MkpyVW82el96WDFfNzA2WF8xSE9HYlY?oc=5",
+    "pub": "Sat, 12 Dec 2026 07:36"
+   },
+   {
+    "title": "US Fed's hawkish stance raises global risks; SBI Research sees rupee at 90-92, RBI rate pause through... - Moneycontrol.com",
+    "desc": "US Fed's hawkish stance raises global risks; SBI Research sees rupee at 90-92, RBI rate pause through... Moneycontrol.com",
+    "src": "Moneycontrol.com",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2hvb1IwMWJYNTJyNW55Wk1sNGwyY201T3JMemwyZVBmU2JHUmwycVdqTnVBN0ZqeXlCZVdWa2IwX1c2Y0o2eDNFUFg0b3NndDJKdWRsM1Q0bE05Y1ZReFVJUzlucEdFLWZWdnY1WVAwSUc0ajJuNjl1VVFWSmRscEVoUkJBNjJfNlBHaFNqb281b0JnZlpQMUVtajdUdXpvNVNJX0RHZGpfcVZoS3ZLdmh5VTJEQXdRUDNZc0g0dFhVZy16UGZvZWwzVjFFS05LeUhsTW1XbkxJbGdVTEhPY2lIRkRNZWM5dXFvVUpBMlR5RlHSAfgBQVVfeXFMTU9LSXRMRld4ZWwzRVBielNQTmpHNVZ0TkEzX09qcmdJMU05MHk0YXVUaFZ6QVhGUHhNUktmRVAzX1hMUzY2dUVyTU9aUFhldkNsV0liam1pVmgtWDUtM256OHFmSjlBeHMtRjNpQnR1eEE3TFgtVlQ2eEwyU3luMVlDYXdXbEp1eTdBYWl6cHc3UU1Ed0RDT0RTNkRycWRZXzVpTEpZZ2I5cWpjWW4ycG00enU5cmVJelBoYl9yNURTNFFIcDNkc2NtVDd3T1NPeHhtYTBFa1ZVNk83UDFDWnRKV2owcnpPaTBnLXN0QWNRRl8tN20wT2U?oc=5",
+    "pub": "Sat, 12 Dec 2026 12:35"
+   },
+   {
+    "title": "Bull Bear Report examines potential Fed policy mistake, Lance Roberts discusses - Traders Union",
+    "desc": "Bull Bear Report examines potential Fed policy mistake, Lance Roberts discusses Traders Union",
+    "src": "Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vZEhEbGZBZ2hfLWl4UTk4T1pYUG1NLWI5aklLcGpmZUJScm5MTXUwcTh0ekZMdkxueDlFOEZrZE9ETzMtZklCWmdQY3U0S0xJMjV3T19peWF6aUFfSlFGTGNRY0dkeUdnRjFVcE5NYWc5RnlsVXdQZHVMZG1Xa0k?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:35"
+   },
+   {
+    "title": "Fed's Hawkish Stance Fails to Deter Buyers as Gold Rebounds Sharply from One-Week Low, Still Down 1.7% for the Week - BigGo Finance",
+    "desc": "Fed's Hawkish Stance Fails to Deter Buyers as Gold Rebounds Sharply from One-Week Low, Still Down 1.7% for the Week BigGo Finance",
+    "src": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tTGdIRFhBQ0VkX2pjSF9jOFNkVzVWOXQxa0szZXJ5Ujk1dFJCcmV1RnZ6aTdpcEdNQWNrVjFsNE1CMGsxWmVHazE0QUpYNFNJcy1GOVp1aTh6RFdneUdIcWowbTdabTh3dVhrSUwta0FTUWFmbWc?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:25"
+   },
+   {
+    "title": "Gold price forecast 2027: How stronger dollar, US Fed rates, geopolitical risks and inflation could shape your returns - Livemint",
+    "desc": "Gold price forecast 2027: How stronger dollar, US Fed rates, geopolitical risks and inflation could shape your returns Livemint",
+    "src": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcVRIQ3c0Z3pabXVuVEtTLW10cHR2Q1dvV045Um9sZDREUVNXWHRUMFNLRDVodlVISFRBb0lROTY3bDN3ZkxYaXF1OU5hcm9zbGxZYW94Z3ZzOC1tZDNhMXNsLTdCajBidmRpVFh1eXZQVWJvX3ktMjlRWms2ZHlEWV84bnpzSWdrQjNnM2tFTHRXcUZJSjR0RldoaHkya190SnVxX1FOaVRSMWJJeWRWTDRBdWJXdkxYT2Y2T3ZHQUVOZXhnUzg2SjV1aDhPeUt2X2xscjdwUktRUlRBRlFUQkEwdlhkdzAyYTl4a1Zjb0JGeEdaY1p3dWl1SDA3ZTNjT3poWEprdVdlQmU5eEFNSdIBlgJBVV95cUxPZEgzOENpUGM3enUxVnIyaFBTbE9Yck5DYXRMdU1KN2t3d2lHRFhRUDdJdGVFV2hCSFBLTnN4OThLUzhrZ0JLU2NLTWpqTzFoWlRHYnZpakV2Mjl1WjhDMmhkMkJERnRyTEs2UUw0YW95STRpRWVjY2xwc25NQk1pVG43TElmX2dVRG5xUzBiamsyTTBocnJieHl3TnJQV0JuRExBZFZUMERTYm1qZHlEZVM0dkpsakh4dkc5UW5nUnpMWXNuTGpVbEdoWlBDaGpFTkpsM0wxZHNhNm1mZlcwZzhGLW9lUl90dkY2VXlPVWFkaHFFM3VDeWJaZlpGbHJXQXBFUDlmRlNnb2VTRm96QjNrS1phdw?oc=5",
+    "pub": "Sat, 12 Dec 2026 08:01"
+   },
+   {
+    "title": "US Fed Policy Concerns and AI Stock Sell-Off Trigger Weekly Losses Across American and European Markets - Hindusthan Samachar English",
+    "desc": "US Fed Policy Concerns and AI Stock Sell-Off Trigger Weekly Losses Across American and European Markets Hindusthan Samachar English",
+    "src": "Hindusthan Samachar English",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZTlGZDZuMTlNM0hkcnd5dW5VQlIxUW5Nd0Z2aThia1FndjVRcHdKblZlSnMtbHliRmR1YjhSbFV5NnlGUmdMQk9jM0p6bUtUYXRCMklRZXAyaFZZWUZoSGFoanlieEliVTh6d0RIMUR3NFFnektCaDlZcGxSbEFXQWtxWHRLY2h6MkFMSWJWaWE?oc=5",
+    "pub": "Sat, 12 Dec 2026 10:12"
+   },
+   {
+    "title": "Bitcoin fell below $46,000 amid tighter Fed pol... - Pluang",
+    "desc": "Bitcoin fell below $46,000 amid tighter Fed pol... Pluang",
+    "src": "Pluang",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGxjVVhYOHNPUm5MV3ZmYktESGFWQTQzWm9UUUlDZXVwSENqVXVESnVwWkhQeUU5cGswamlPcmtqUjVrcGhldElaMFVSd2RBZTNPQktVZVdOcV9xb1RwbW1NRGtKUUxnMm94UkZUbDJPTHJLX0c5eXVxUlFvMXNsWl92NWFRNG5fV3I3dTR5bkRvYWtYQnpKYlJuNkMtcUhIMl9laWxvbjVnelprTVE?oc=5",
+    "pub": "Fri, 11 Dec 2026 18:06"
+   },
+   {
+    "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg.com",
+    "desc": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
+    "pub": "Sat, 12 Dec 2026 21:00"
+   },
+   {
+    "title": "Fed policymakers express concerns about inflation path - Durham Herald Sun",
+    "desc": "Fed policymakers express concerns about inflation path Durham Herald Sun",
+    "src": "Durham Herald Sun",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWMtaGt4ak4xZU5iUkt6YXRqVFBSTmFWQWpwTlZfSDlVcXlEa0xTQ2sxYXRMXzAxMWRmYjVRTU5iMXFfNG1fZUFkODhlbXBGR2Q5RDZkZ1htTk9WVHc3WXlSd1dmR1ZjeE9XcVp3?oc=5",
+    "pub": "Fri, 11 Dec 2026 18:04"
+   },
+   {
+    "title": "'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom - MoneyWise.com",
+    "desc": "'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom MoneyWise.com",
+    "src": "MoneyWise.com",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBucHNuVUNMVkp0b2lLc0tTMGVkTVhYUGRNVUVJUVB2WHBqNWZQdU9yWWZKakhjZ0dyWTNCYVRGWGhXNTZLOFQzMlFOR21leWZLSXNEel9EUzJmeWVROGFoZW96NFlQUWJxVTlTNjBVS25XUTJZMTJnX1ZhR1dBc0tqdUhnVWs?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:35"
+   },
+   {
+    "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says - The Mighty 790 KFGO",
+    "desc": "Fed may need to get more aggressive if inflation worsens, Goolsbee says The Mighty 790 KFGO",
+    "src": "The Mighty 790 KFGO",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXl5bUpwRDdtWl9wa0x2dnBJRmludXVjOUVja3phWDkxTFh0N1ViUkJlVldiLWxBdkdaUGd2eUtpTUFJdFZJRERkLV9fUnlpd0hFb0dTTl81a2lrLXpObHh0enZDYkw3cjR2MUtndmtyUUhnVUwwZk5hZElza3Zxa2h6b2h6SURmVm1yLWphYnZINGVFTGU4MnJiVlNmNHpE?oc=5",
+    "pub": "Fri, 11 Dec 2026 17:25"
+   }
+  ],
+  "telegram": [
+   "[유진 전략(허재환) 12-13 15:15] 안녕하십니까\n유진투자증권 허재환입니다\n=산타 찾기=\n* 지난주 후반 주가 폭락은 '연준의 정책 실수' 우려를 반영한 것입니다. 계속되는 금리인상이 경기마저 무너뜨릴 것이라는 우려 때문에 방어주조차 버티지 못했습니다.\n* 다행히 지난주 후반 이스라엘 정권 교체와 미 하원의 이란전 제한 결의로 국제유가가 5~6% 급락했습니다. 미국 증시의 하락세도 진정되긴 했습니다.\n* 그럼에도 미국 중간선거 이후의 일반적인 주가 회복 패턴과는 너무 다릅니다. 산타랠리가 없었던 2018년 12월(당시 S&P500 한…"
+  ]
+ },
+ "usage": {
+  "in": 3637,
+  "out": 1670,
+  "model": "gemini-3.8-flash"
+ }
+}

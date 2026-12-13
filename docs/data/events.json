@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-13-fomc-rate-hike-hawkish-shock",
+  "slug": "fomc-rate-hike-hawkish-shock",
+  "name": "FOMC 0.25%p 금리 인상 및 추가 긴축 예고 충격",
+  "title": "FOMC 0.25%p 인상 및 G7 긴축 예고: 연준 정책 실수 우려와 국내 증시 충격",
+  "one_liner": "연준의 추가 긴축 시사와 G7 동반 금리 인상 전망에 코스피 5%대 급락",
+  "severity": "높음",
+  "created_at": "2026-12-13T17:05+09:00",
+  "updated_at": "2026-12-13T17:05+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-13-fomc-rate-hike-and-hawkish-path",
   "slug": "fomc-rate-hike-and-hawkish-path",
   "name": "연준 12월 0.25%p 추가 금리인상 및 연속 긴축 예고",

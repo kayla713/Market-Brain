@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-15-ai-funding-concern-fed-hawkish",
+  "slug": "ai-funding-concern-fed-hawkish",
+  "name": "AI 인프라 자금조달 우려 및 연준 매파적 발언",
+  "title": "AI 인프라 자금조달 우려 및 연준 매파적 발언에 따른 시장 급락",
+  "one_liner": "AI 투자 회의론과 연준의 추가 금리 인상 시사로 글로벌 위험회피 심리 확산",
+  "severity": "높음",
+  "created_at": "2026-12-15T08:04+09:00",
+  "updated_at": "2026-12-15T08:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-14-crude-oil-drop-and-us-shutdown-avoidance",
   "slug": "crude-oil-drop-and-us-shutdown-avoidance",
   "name": "미국 임시예산안 서명 및 유가 급락에 따른 글로벌 증시 기술적 반등",

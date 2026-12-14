@@ -1,0 +1,500 @@
+{
+ "id": "2026-12-15-ai-funding-concern-fed-hawkish",
+ "slug": "ai-funding-concern-fed-hawkish",
+ "name": "AI 인프라 자금조달 우려 및 연준 매파적 발언",
+ "created_at": "2026-12-15T08:04+09:00",
+ "updated_at": "2026-12-15T08:04+09:00",
+ "as_of": "2026-12-15 08:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,324원 (-0.14%)",
+  "S&P500 6,985 (-1.15%)",
+  "나스닥 23,309 (-1.18%)",
+  "VIX 24.61",
+  "미10년물 4.86%",
+  "WTI 77.31$ (+0.14%)",
+  "금ETF 335.36 (-1.59%)",
+  "KODEX반도체 87,025 (+1.97%)",
+  "KODEX2차전지 13,310 (+4.47%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": 0.15
+    },
+    {
+     "t": "12:45",
+     "p": 0.28
+    },
+    {
+     "t": "13:00",
+     "p": 0.27
+    },
+    {
+     "t": "13:15",
+     "p": 0.09
+    },
+    {
+     "t": "13:30",
+     "p": -0.08
+    },
+    {
+     "t": "13:45",
+     "p": -0.1
+    },
+    {
+     "t": "14:00",
+     "p": -0.27
+    },
+    {
+     "t": "14:15",
+     "p": -0.48
+    },
+    {
+     "t": "14:30",
+     "p": -0.46
+    },
+    {
+     "t": "14:45",
+     "p": -0.49
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -0.49
+   },
+   "high": {
+    "t": "12:45",
+    "p": 0.28
+   },
+   "last": {
+    "t": "14:45",
+    "p": -0.49
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": 0.29
+    },
+    {
+     "t": "12:45",
+     "p": 0.48
+    },
+    {
+     "t": "13:00",
+     "p": 0.61
+    },
+    {
+     "t": "13:15",
+     "p": 0.39
+    },
+    {
+     "t": "13:30",
+     "p": 0.14
+    },
+    {
+     "t": "13:45",
+     "p": 0.07
+    },
+    {
+     "t": "14:00",
+     "p": -0.03
+    },
+    {
+     "t": "14:15",
+     "p": -0.03
+    },
+    {
+     "t": "14:30",
+     "p": -0.27
+    },
+    {
+     "t": "14:45",
+     "p": -0.28
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -0.28
+   },
+   "high": {
+    "t": "13:00",
+    "p": 0.61
+   },
+   "last": {
+    "t": "14:45",
+    "p": -0.28
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": -0.04
+    },
+    {
+     "t": "14:45",
+     "p": -0.02
+    },
+    {
+     "t": "16:00",
+     "p": 0.38
+    },
+    {
+     "t": "17:15",
+     "p": 0.23
+    },
+    {
+     "t": "18:30",
+     "p": 0.1
+    },
+    {
+     "t": "19:45",
+     "p": -0.31
+    },
+    {
+     "t": "21:00",
+     "p": -0.26
+    },
+    {
+     "t": "22:15",
+     "p": -0.31
+    },
+    {
+     "t": "23:30",
+     "p": 0.95
+    },
+    {
+     "t": "00:45",
+     "p": 0.48
+    },
+    {
+     "t": "02:00",
+     "p": 0.39
+    },
+    {
+     "t": "03:15",
+     "p": 0.27
+    },
+    {
+     "t": "04:30",
+     "p": 0.38
+    },
+    {
+     "t": "05:45",
+     "p": -0.6
+    },
+    {
+     "t": "06:45",
+     "p": -0.12
+    }
+   ],
+   "low": {
+    "t": "05:45",
+    "p": -0.6
+   },
+   "high": {
+    "t": "01:30",
+    "p": 0.99
+   },
+   "last": {
+    "t": "06:45",
+    "p": -0.12
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": -0.01
+    },
+    {
+     "t": "14:45",
+     "p": -0.03
+    },
+    {
+     "t": "16:00",
+     "p": 0.24
+    },
+    {
+     "t": "17:15",
+     "p": 0.09
+    },
+    {
+     "t": "18:30",
+     "p": 0.04
+    },
+    {
+     "t": "19:45",
+     "p": 0.6
+    },
+    {
+     "t": "21:00",
+     "p": 0.55
+    },
+    {
+     "t": "22:15",
+     "p": 0.51
+    },
+    {
+     "t": "23:30",
+     "p": 1.07
+    },
+    {
+     "t": "00:45",
+     "p": 0.76
+    },
+    {
+     "t": "02:00",
+     "p": -0.05
+    },
+    {
+     "t": "03:15",
+     "p": -0.17
+    },
+    {
+     "t": "04:30",
+     "p": -0.07
+    },
+    {
+     "t": "05:45",
+     "p": -0.79
+    },
+    {
+     "t": "06:45",
+     "p": -0.41
+    }
+   ],
+   "low": {
+    "t": "05:45",
+    "p": -0.79
+   },
+   "high": {
+    "t": "23:30",
+    "p": 1.07
+   },
+   "last": {
+    "t": "06:45",
+    "p": -0.41
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 17,
+  "미국 반도체": 0,
+  "AI 응용·보안": 0,
+  "미국 단기국채": 32,
+  "국내 단기채·CD": 23,
+  "장기채": 13,
+  "현금": 5
+ },
+ "report": {
+  "title": "AI 인프라 자금조달 우려 및 연준 매파적 발언에 따른 시장 급락",
+  "one_liner": "AI 투자 회의론과 연준의 추가 금리 인상 시사로 글로벌 위험회피 심리 확산",
+  "severity": "높음",
+  "what_happened": [
+   "12/14 12:03 S&P Global 등 주요 외신, 연준의 매파적 기조와 AI 칩 주도권 논란 보도",
+   "12/14 14:35 AI 인프라 관련 기업(NXP 등)의 자금조달 우려 및 섹터 전반의 투자 심리 위축 확인",
+   "12/14 17:37 NXP 반도체 등 관련주 하락세 가속화",
+   "12/15 05:45 나스닥 및 S&P500 선물, 매파적 발언 영향으로 당일 저점 기록",
+   "12/15 07:59 무살렘 연은 총재, 추가 금리 인상 필요성 언급"
+  ],
+  "why_it_matters": "AI 인프라 구축에 필요한 막대한 자금조달 비용이 고금리 환경과 맞물려 기업 수익성 우려를 자극하고 있습니다. 연준의 추가 금리 인상 시사는 시장의 완화 기대감을 꺾으며 자산 가격의 밸류에이션 조정을 유발했습니다. 이는 AI 주도 장세에 대한 신뢰를 흔들며 전반적인 위험자산 회피(Risk-off) 현상을 심화시키고 있습니다.",
+  "market_reaction": "코스피는 5.36%, 코스닥은 3.53% 급락하며 위험회피 심리가 극대화되었습니다. 미국 증시 역시 나스닥 -1.18%, S&P500 -1.15%로 하락 마감했습니다. 반면 미 국채 금리는 증시 급락에 따른 안전자산 선호로 10년물 기준 4.86% 수준에서 하락세를 보였습니다. 변동성 지수(VIX)는 24.61로 상승하며 시장 불안을 반영했습니다.",
+  "broker_takes": [
+   "한화 투자전략: 미 국채 시장은 증시 급락 영향으로 강세 마감했으나, 무살렘 총재의 매파적 발언이 시장의 추가 금리 인상 경계감을 높임"
+  ],
+  "scenarios": [
+   {
+    "name": "AI 거품론 확산 및 긴축 장기화",
+    "likelihood": "중간",
+    "trigger": "AI 관련 기업의 실적 가이던스 하향 및 연준의 금리 인상 단행",
+    "market": "기술주 중심의 추가 조정 및 안전자산(국채, 금) 선호 강화",
+    "portfolio": "현금 비중 확대 및 장기채 비중 유지"
+   },
+   {
+    "name": "일시적 조정 후 기술적 반등",
+    "likelihood": "높음",
+    "trigger": "AI 인프라 투자 지속 확인 및 연준 위원들의 비둘기파적 발언 전환",
+    "market": "낙폭 과대주 중심의 기술적 반등",
+    "portfolio": "현재 포트폴리오 유지 및 대형주 저가 매수 기회 모색"
+   }
+  ],
+  "historical_analogs": [
+   "2022년 금리 인상기 당시 기술주 밸류에이션 조정 사례"
+  ],
+  "watch_next": [
+   "1월 금리 결정 관련 연준 위원들의 추가 발언",
+   "AI 인프라 관련 기업들의 자금조달 계획 수정 여부",
+   "미국 10년물 국채 금리의 4.8% 지지선 이탈 여부",
+   "변동성 지수(VIX)의 25포인트 상회 여부"
+  ],
+  "portfolio_note": "현재 미국 단기국채(32%)와 국내 단기채(23%) 등 안전자산 비중이 높아 급락장에서 방어력을 확보하고 있습니다. AI 응용·보안 등 고위험 섹터 비중이 0%인 점은 긍정적이나, 시장 변동성 확대 시 장기채(13%)의 평가손익 변동에 유의해야 합니다.",
+  "bottom_line": "AI 투자 회의론과 고금리 장기화 우려가 결합된 국면으로, 당분간 시장 변동성 확대에 대비한 보수적 대응이 필요합니다.",
+  "key_sources": [
+   "The Fed’s Hawkish Tilt; India’s Electricity Demand Rises; and Who Controls the AI Chips",
+   "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom",
+   "NXP Semiconductors Falls as Investors Weigh New JV Guarantee and Sector Risk-Off Mood",
+   "Fed's Hawkish Stance Takes Shape as November CPI Is Unlikely to Change January Rate-Hike Outlook"
+  ],
+  "usage": {
+   "in": 3602,
+   "out": 1196,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "(검색 실패 HTTPError)",
+    "desc": "",
+    "src": "",
+    "link": "",
+    "pub": ""
+   }
+  ],
+  "en": [
+   {
+    "title": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - Nasdaq",
+    "desc": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWU04LURZODJrSlR4Q21taUlMczNlcjV1MXJsS2pEMEt2TmszbnNadFhWZW9SaTN0VU0tSGZEd2pVOFk3czVYMWdyTUNlaE53ZG52V2xaYlVoTmVyNF9wTWZOcUZhQ2pOQnllYTcxemNBbnpfTDYxZ3k3ZWFRUWd0VGwxRkhtYXBmaXA3MjhoT0xOdHE1UkE?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:42"
+   },
+   {
+    "title": "Risk Off Sentiment Returns to Markets. Stocks Reverse Gains And Fall Again. - International Business Times",
+    "desc": "Risk Off Sentiment Returns to Markets. Stocks Reverse Gains And Fall Again. International Business Times",
+    "src": "International Business Times",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90U1VESEp2S3hGaFVGcnBKVGdqUVdjR3BQdlpXbVpDT0tUZlAwZ3NmZHRaaUplZnFvcG9LdTlWb1A4Y1dGTU9MWDZ1S0txY0dYY2llODh1UUxhVXlwcVEwRzVCS2Y0WHBycTlyQ196TjlSOVNBbjRSYjE0Ui1VZw?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:05"
+   },
+   {
+    "title": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - The Motley Fool",
+    "desc": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails The Motley Fool",
+    "src": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlZKcGNRV2hvWUExYlV6MWNkb1VIeUZDamVwdDh3VWFoS2xFdlZBQzdPeDNJZ2cwVGFfelJnQjdkNFRwbk1lSGJhWU13dXl3X0FoRXNQRWlaY3Fob2p6N0R2TzVxNXV5cEJtYWZVU0FwQUE1SGM2dm9XaFRUclRCYUk1TU54bXR4S0R5UHpxQlRoZlFWS0M3ZG5QYTROM2hLV1pSU04wTWNEYVVsVUdRcWh5TmZqd2dodnZ1U2hrbmlrNUVBS2c?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:32"
+   },
+   {
+    "title": "The Fed’s Hawkish Tilt; India’s Electricity Demand Rises; and Who Controls the AI Chips - S&P Global",
+    "desc": "The Fed’s Hawkish Tilt; India’s Electricity Demand Rises; and Who Controls the AI Chips S&P Global",
+    "src": "S&P Global",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSnhSQmpsdHJMcWJEaHFTTTRJaWY3bDY3V1g5MElManRuRGxPRUo2YV9EWk5uazhfOE5NMGlNWk1VeXFHdTMxWnJBMXNTMEhyNHNsM0VtZV9YUHFNdmFUSkxOZERqZEFsOTdJTFBJdUtfRE9CS29VenJabE5jemJMcVBkNEFrWngwMkl3Q0RISQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 12:03"
+   },
+   {
+    "title": "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom - Barchart.com",
+    "desc": "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom Barchart.com",
+    "src": "Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3ZFNk12ank1SmVNOHBOZWVIc3Q1blA1dzNxR2Q0ZHlobXRfeW84bzdMU3p1eUIweUJRZzdiZUlYY1RTTU5zQ0I1LVJfR2pidHBYV0tqSkhXSGlwU3JneFdTb2pRdFB2SlZZSHdIVkt4SWRMcU1HVjdUMDl5V3FnZm5kOXlmcmpuczB0czV6MS1HOGYwLURTdy1XVW51MFJfWFhIM2pGUDA?oc=5",
+    "pub": "Mon, 14 Dec 2026 14:26"
+   },
+   {
+    "title": "Fed's Hawkish Signals Weigh on Gold; Analysts Split on Near-Term Outlook but Still Bullish Long-Term - BigGo Finance",
+    "desc": "Fed's Hawkish Signals Weigh on Gold; Analysts Split on Near-Term Outlook but Still Bullish Long-Term BigGo Finance",
+    "src": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ZDBWeWpMbWs1ZXpYejFaUkU5SDg1bzZqNHpyUkNuLU9UcWtDdkFIZ2JmbUp5V0VucEVmOHg1SkJTOFFDX2xCMHhRYUtSbUE4X25vWUt0MDRFVUtuSzJZUm9LLW93N0I2aUFBb1VMT2V6WDNZY3c?oc=5",
+    "pub": "Mon, 14 Dec 2026 18:17"
+   },
+   {
+    "title": "How to Identify and Position for the Market Regime for TVC:NDQ by QuantitativeAlpha - TradingView",
+    "desc": "How to Identify and Position for the Market Regime for TVC:NDQ by QuantitativeAlpha TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXNSRWVZUFcxRks3dWdLTXp1TkdLbnh1eC1zeU1JU2JONzYydUdDNlZ2cU1tc3I4OUJWcHI2QXpPNGZJOUNHdkp0OGJROUVBSS10YnNVWWlTNTRWdzlwYWJZOUpJTWhZVWJRSld3UkV0X0dQWURqZmdGOWJoTG9YeURadXA1ZFp2cE8wblVnc3J0cmVkbjJmMjhRS2RtZjg?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:03"
+   },
+   {
+    "title": "Australian Dollar softens to near 0.6500 on Fed hawkish stance, Trump–Xi meeting in focus - FXStreet",
+    "desc": "Australian Dollar softens to near 0.6500 on Fed hawkish stance, Trump–Xi meeting in focus FXStreet",
+    "src": "FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1U3WGZiaVN6NkFWNkx0ZnNYWXB1VTJDM3BLMm03TDJyemViNHNKZWN5ZnhCUWZScjViVUU5VFZyd2VDQjFsdkVnNmtBdW5KUVEtYWc0UkdQSkw5UmFXcnpQckN4UzhCaG9xRVRDaTRzeHkyelE5WEJOVHpQaUVRTU9COExqMXNXNXhRdVY2RGthdGJ0RXg4UWYtajN0LUp1RkZHV25vcjVlSzJkY0UwdDNWMFpnckFsSVp5VmJld3EydkIyb0l2MGJR?oc=5",
+    "pub": "Mon, 14 Dec 2026 06:58"
+   },
+   {
+    "title": "NXP Semiconductors Falls as Investors Weigh New JV Guarantee and Sector Risk-Off Mood - Quiver Quantitative",
+    "desc": "NXP Semiconductors Falls as Investors Weigh New JV Guarantee and Sector Risk-Off Mood Quiver Quantitative",
+    "src": "Quiver Quantitative",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXZEWGstcEhLbDBJcXlSV2JYT0duXzRPS3dBb3VHOW9XeE5aV0M5cTV3Zzd2bGNvT09qQnVaZk5UdGlLcUlWaWpPcHgxQUJGTTF3YjhxbnB1QVJrTXJCY3lQVlJJNXlqUjlLOWxxSjJCcXRZQUxpdVZRWDZSOEloQjdtMXFMNGFBX3cyeFQ1c2ZrY3poZWJVaGtHMnNJSWdWWklIODBUaWhscmg5a3hwdHpfaDlFcGpEY3c?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:37"
+   },
+   {
+    "title": "Gold-Mining Execution Meets a Broader Risk-Off Tape: Barrick Mining Corporation (TSX:ABX) in Focus as the S&P/TSX Composite Sets the Tone on",
+    "desc": "Gold-Mining Execution Meets a Broader Risk-Off Tape: Barrick Mining Corporation (TSX:ABX) in Focus as the S&P/TSX Composite Sets the Tone on 14 December 2026 kalkine.ca",
+    "src": "kalkine.ca",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQajlaRGs0YWVFUHdKa0hPa0J2cVl0SngxeVdmTlFmbnpnbmhPd2NkcTROTjdEUWd0cDc4em5YQjA2elRyR0VJQ1JsMVM3elpaT3oydTVRTGZUMGhfMU9WRm1za0ZLMDhaYnJJd3AtTnU3cVIzbGlreFVwc01DQ0U1MWp6MHZCNnFPZm9vUEpUZUVjNmZsd1lMdTFoOEhvZDRDNWQ4RFhFNDg1bWhsWnFNRXY5azV3cEk1RHl1elZ2alhaOHBmZGFGblVfcWFrOHNzNnRNMXZhOEwyc0hvTTQ5UHZtdVQ4R21zakJQclZXdWNuNjdJT05mUjhBV1ljWnItQ3lQdWR0LVE5M3ZJakxz?oc=5",
+    "pub": "Mon, 14 Dec 2026 14:35"
+   },
+   {
+    "title": "Fed's Hawkish Stance Takes Shape as November CPI Is Unlikely to Change January Rate-Hike Outlook - KuCoin",
+    "desc": "Fed's Hawkish Stance Takes Shape as November CPI Is Unlikely to Change January Rate-Hike Outlook KuCoin",
+    "src": "KuCoin",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUS1MUGxYT3I1Yjh3SVgzZnhxajlmSk9iUGhrNkRoaUxiZWE4dlFWeE4zQ3U3VU9FUDQzclIzTVJ6aW9acmFhQUE3WXJ5UW16R01zWnFIOXV1VWVadHpmZGxlcWdzand3d3hQR3RXelhNS05LZ0NUUnJFOTUybDd0LWhPQQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 12:33"
+   },
+   {
+    "title": "Gold, Silver Outlook: Dollar Breaks Ranks as AI Trade Unravels - FOREX.com",
+    "desc": "Gold, Silver Outlook: Dollar Breaks Ranks as AI Trade Unravels FOREX.com",
+    "src": "FOREX.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkJyV1RxTzFadTNQalFnR2NHcklna2xqakJpUDFzS2RMbE9URjZPb0R6TXk0NGp6Vjg0aWNpcTBBV3JhOVRCTk9iTlI0b3ktVFVmeEQ5NmNtT2xWVUxkZF9aT3Y5b3NUc3U3N1RKcGJXUmtsTms1WlRWT05mTk5mWGtsaHBHNGN3dmZIVWNXSzlnUmtvT3JnV0RIcnd5a25OeDBTZE5YVTAwbFk?oc=5",
+    "pub": "Mon, 14 Dec 2026 02:48"
+   },
+   {
+    "title": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg.com",
+    "desc": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+    "pub": "Sun, 13 Dec 2026 08:00"
+   },
+   {
+    "title": "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog",
+    "desc": "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance ForkLog",
+    "src": "ForkLog",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1gtNElnazU3MDd0RnM4M3dwMloxZDMwdVlHSWNrYmk3MThLRWFwQS1rZDVVZWVMV0dPOHlfWW5UWEhjZHcyMWNmTjhETlFNOW1hZS1fWVd3S0c5c1lwLVdTcExZSVMxcER1eGJjS2FnZTgyYzhFSmY2d2pxRGZtOVFrNGhSMUZPTmtIMzdPOA?oc=5",
+    "pub": "Sun, 13 Dec 2026 14:23"
+   },
+   {
+    "title": "Australian Dollar softens to near 0.6500 on Fed hawkish stance, Trump–Xi meeting in focus | FXStreet - شبكة تواصل الإخبارية",
+    "desc": "Australian Dollar softens to near 0.6500 on Fed hawkish stance, Trump–Xi meeting in focus | FXStreet شبكة تواصل الإخبارية",
+    "src": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wQmVxV0p2amdJRWV3a3U4RWY2UEpYUDdUSGNFY2s4bEx1WUhYU3c5ZDhqVi1vVTl5RXJVb3pCV2tKMzhISkRoLWFMbTdxZVVCV0VV?oc=5",
+    "pub": "Mon, 14 Dec 2026 07:54"
+   }
+  ],
+  "telegram": [
+   "[한화 투자전략 12-15 07:59] ★ 채권 아침 시황 (12/15)\n- 미 국채 2년물 4.711% -4.9bp\n  미 국채 10년물 4.843% -5.0bp\n- 미 국채 시장은 증시 급락 영향으로 강세 마감. 장 초반 미 증시가 상승하며 국고채 시장 강세 압력. 하지만 이후 증시 하락 전환으로 위험회피 심리 확대되며 금리 하락. 한편 무살렘 연은 총재는 몇 차례 추가 금리 인상이 필요하다고 발언했으나, 시장 영향은 제한적"
+  ]
+ },
+ "usage": {
+  "in": 3602,
+  "out": 1196,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "id": "2026-12-14-kospi-crash-fed-t-bill-purchase",
+ "slug": "kospi-crash-fed-t-bill-purchase",
+ "name": "코스피 -5.36% 급락 및 미국 단기국채 100억 달러 유동성 공급",
+ "created_at": "2026-12-14T09:04+09:00",
+ "updated_at": "2026-12-14T09:04+09:00",
+ "as_of": "2026-12-14 09:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,325원 (-0.04%)",
+  "S&P500 7,066 (+0.28%)",
+  "나스닥 23,588 (+1.09%)",
+  "VIX 23.25",
+  "미10년물 4.88%",
+  "WTI 77.23$ (+0.04%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 85,340 (-6.86%)",
+  "KODEX2차전지 12,740 (-3.74%)"
+ ],
+ "intraday": {
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.2
+    },
+    {
+     "t": "08:30",
+     "p": 0.05
+    },
+    {
+     "t": "08:45",
+     "p": -0.09
+    }
+   ],
+   "low": {
+    "t": "08:45",
+    "p": -0.09
+   },
+   "high": {
+    "t": "08:15",
+    "p": 0.2
+   },
+   "last": {
+    "t": "08:45",
+    "p": -0.09
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.1
+    },
+    {
+     "t": "08:30",
+     "p": 0.05
+    },
+    {
+     "t": "08:45",
+     "p": -0.04
+    }
+   ],
+   "low": {
+    "t": "08:45",
+    "p": -0.04
+   },
+   "high": {
+    "t": "08:15",
+    "p": 0.1
+   },
+   "last": {
+    "t": "08:45",
+    "p": -0.04
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 20,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "코스피 5.36% 급락과 AI 자금난 우려 속 美 반도체 반등",
+  "one_liner": "AI 신용 우려로 코스피 급락 후 미 반도체 반등 속 5,000선 시험대",
+  "severity": "높음",
+  "what_happened": [
+   "연준 금리 인상 및 미국 'AI 자금난·신용위기' 우려가 부각되며 외국인 대규모 매도세 발생",
+   "외국인의 7조 원 규모 순매도 속에 코스피 지수가 장중 5,100선을 내주며 5,064(-5.36%)로 급락 마감",
+   "개인 투자자는 폭락장에서 2조 3,000억 원 이상 순매수하며 물량 소화",
+   "이후 마감한 뉴욕 증시에서 미 반도체 지수가 4%대 급등하고 나스닥(+1.09%), S&P500(+0.28%) 반등",
+   "08:15 나스닥선물 +0.20%, S&P선물 +0.10%까지 상승했으나 08:45 각각 -0.09%, -0.04%로 반락"
+  ],
+  "why_it_matters": "금리 인상 기조와 AI 기업들의 자금 조달 및 신용위기 우려가 겹치며 글로벌 기술주 밸류에이션에 즉각적인 할인 압력으로 작용했습니다. 특히 국내 증시는 반도체 등 하드웨어 공급망 비중이 높아 외국인 자금 이탈 충격을 집중적으로 받았습니다. 단기적으로는 AI 실적과 자금 조달에 대한 신뢰 회복 여부가 자산가격 방어의 핵심 변수가 되고 있습니다.",
+  "market_reaction": "코스피가 5,064로 -5.36%, 코스닥이 707.88로 -3.53% 급락했으며, 특히 KODEX반도체(-6.86%)와 삼성전기(-8.21%)의 하락세가 두드러졌습니다. 미국 증시는 나스닥이 +1.09%, S&P500이 +0.28% 상승했으나 미 10년물 금리는 4.88%, VIX는 23.25로 여전히 높은 변동성을 가리키고 있습니다. 원/달러 환율은 1,325원(-0.04%) 수준을 기록 중이며 아침 선물 시장은 08:15 고점 형성 후 08:45 마이너스로 전환했습니다.",
+  "broker_takes": [],
+  "scenarios": [
+   {
+    "name": "낙폭 과대 반등 및 5,000선 안착",
+    "likelihood": "중간",
+    "trigger": "미국 반도체 급등 훈풍 지속 및 외국인 매도세 진정",
+    "market": "코스피 5,100선 회복 시도 및 반도체 업종 중심의 기술적 반등",
+    "portfolio": "국내 대형주(10%) 유지 및 단기 국채·현금 비중을 보수적으로 유지하며 관망"
+   },
+   {
+    "name": "5,000선 붕괴 및 2차 변동성 확대",
+    "likelihood": "중간",
+    "trigger": "외국인 추가 대규모 순매도 및 AI 자금난 우려 현실화",
+    "market": "코스피 5,000선 하회 및 KODEX반도체 등 기술주 추가 조정",
+    "portfolio": "국내 대형 비중 축소 검토 및 단기채·현금 비중 유지로 방어력 확보"
+   }
+  ],
+  "historical_analogs": [],
+  "watch_next": [
+   "코스피 5,000선 지지 여부 및 외국인 수급 방향성",
+   "마이크론 실적 발표 및 SK하이닉스 수급 동향",
+   "미국 생산자물가지수(PPI) 발표",
+   "미국 10년물 국채금리 4.88% 선 안착 여부",
+   "원/달러 환율 1,330원대 돌파 여부"
+  ],
+  "portfolio_note": "전체 포트폴리오의 47%(미국 단기국채 35% + 국내 단기채 12%) 및 현금 5%가 배분되어 있어 코스피 급락 충격을 상당 부분 완충했습니다. 국내 대형(10%)과 미국 반도체(4%) 부문의 변동성이 높은 만큼 단기 국채 유동성을 유지하며 신용 우려 완화 신호를 확인해야 합니다.",
+  "bottom_line": "AI 신용 우려로 코스피가 급락했으나 미 반도체 반등으로 하방 지지 시험대가 마련되었습니다. 5,000선 수급 안착 여부를 확인할 때까지 단기 유동성 중심의 방어 기조 유지가 필요합니다.",
+  "key_sources": [
+   "코스피, 급락분 만회 시도 전망⋯마이크론 실적ㆍSK하이닉스 수급 주목 (이투데이)",
+   "[마켓프리뷰] 美 반도체지수 4%대 급등…코스피, 급락 딛고 반등 나서나 (아주경제)",
+   "외국인 7조 매도에도 개미는 '사자'…코스피 5000선 버틸까 (더팩트)",
+   "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락",
+   "서울경제, 코스피 5.36% 급락과 AI 신용위기 우려 조명 (재경일보)"
+  ],
+  "usage": {
+   "in": 2979,
+   "out": 1411,
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "[오늘의 투자전략] 코스피, 급락분 만회 시도 전망⋯마이크론 실적ㆍSK하이닉스 수급 주목 - 이투데이",
+    "desc": "[오늘의 투자전략] 코스피, 급락분 만회 시도 전망⋯마이크론 실적ㆍSK하이닉스 수급 주목 이투데이",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TQk9GYmt1cGs3c1VpWWlsUjlhRVNjYzRIMVZPOXMxZUIyb20xNzB4LVRZeTJDUk5GXzRDSndBeTdsZ0NWbHlMN0hRMU1JNDNEVXdrLQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:55"
+   },
+   {
+    "title": "[마켓프리뷰] 美 반도체지수 4%대 급등…코스피, 급락 딛고 반등 나서나 - 아주경제",
+    "desc": "[마켓프리뷰] 美 반도체지수 4%대 급등…코스피, 급락 딛고 반등 나서나 아주경제",
+    "src": "아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93bTdCU29mb2ZfUGJqdFNjeGZfaktrNkJUdjU5Y0FkdkRtaWpDNHdJQU03SnhhNDlDX1pOYWYzTUxrZHQ5MGI5MENBeVJjRjlVejBsNHFKQUZKQdIBWEFVX3lxTE5ZRHZyT2hXYnlnUzMxUmJZbnE4UFh1ZENUVkZieUtMLXhOczRZYzRMRWJQX2dtNjJVbktBQmFsRkxWSW1Zbl92aUk0T0NoNnFVMUkydElHUzc?oc=5",
+    "pub": "Sun, 13 Dec 2026 23:26"
+   },
+   {
+    "title": "[주간투자전략] “오천선 방어 시험대, AI 실적과 자금조달 신뢰 회복“ , 12/14(월)~12/18(금) - 네이버 프리미엄콘텐츠",
+    "desc": "[주간투자전략] “오천선 방어 시험대, AI 실적과 자금조달 신뢰 회복“ , 12/14(월)~12/18(금) 네이버 프리미엄콘텐츠",
+    "src": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XbVRYQ29NbEVSdzRRZWFRcFdQSGVNWFZGRUMzSHpoVEZjOHlndTRMV08telVNSXNFbU9lNGtKYUJrNXlaOFZTOVhudDE1MDFXZy05bkNRUHFLamRRcXRVQ3dtcEJObDFoTy1vZmNQbllNbnJpQVpEODlXSVk3QQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 23:07"
+   },
+   {
+    "title": "삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가 - CBC뉴스",
+    "desc": "삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가 CBC뉴스",
+    "src": "CBC뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSGFGaEo1ZFQ3LXhlNnZfZk82TXdwbWZ2azYzcVB0TkRobVBMMVhWTDJtZFRXSjU4QVhDZ01ZaUNOakxfSnRPY3E0dElTZ2lJR3MwLTVJTGk1Zlp1N2ZkNEJDS1MtNGJW?oc=5",
+    "pub": "Sun, 13 Dec 2026 08:38"
+   },
+   {
+    "title": "코스피 급락에 환산주가 1000만원 ‘황제주’ 반토막…반도체 밀리고 코스맥스 약진 - 이투데이",
+    "desc": "코스피 급락에 환산주가 1000만원 ‘황제주’ 반토막…반도체 밀리고 코스맥스 약진 이투데이",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MREVndWFVNUR1bDA5ZkE3VDIySk90a2lYb04yUTlRbl94aTY0c2V0X2ZMMGdCWnhxalhOUTY3WDFtOHRXR2ZVT29KblFXNU1XbGgzRg?oc=5",
+    "pub": "Sun, 13 Dec 2026 21:00"
+   },
+   {
+    "title": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 - https://www.theconnectmoney.com/",
+    "desc": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 https://www.theconnectmoney.com/",
+    "src": "https://www.theconnectmoney.com/",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1LTdSVXRUZWk5Tl8xUWZ4dzAwY2ZIWTQ1N3VpODExR1JVNk92bG5Cd2tvQVNwUHhnbEN5S3Q0MTdYRjNzNUFqZmQ2UXBTcXRWeFJPT0phNmxRQktBRDdCVA?oc=5",
+    "pub": "Sat, 12 Dec 2026 21:50"
+   },
+   {
+    "title": "외국인 7조 매도에도 개미는 '사자'…코스피 5000선 버틸까 - 더팩트",
+    "desc": "외국인 7조 매도에도 개미는 '사자'…코스피 5000선 버틸까 더팩트",
+    "src": "더팩트",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Rm9HZURVLS1OcUp3WXVQNGlMRlBMM0dobFNfVjI1dkFhems3VTVPVE1mUkFPbExPN2dnMjFQSk55dlc2TEZWeXQzcS1NRFpmY1NLaVFxY1NRUdIBVEFVX3lxTE10Q2d6RkxmdXV6a3YwU25oQ2taZklRVXo2UkhFbnZ2bnh4eGxyTGlndi1GenBpT2xKRUtGTzg0SzV6Z3lQRWwxbFJlLTNDMXBISGw2NA?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:05"
+   },
+   {
+    "title": "[위클리 PICK 3] 코레일 파업 극적 철회부터 美 'AI 자금난' 영향 코스피 급락까지 - 오피니언뉴스",
+    "desc": "[위클리 PICK 3] 코레일 파업 극적 철회부터 美 'AI 자금난' 영향 코스피 급락까지 오피니언뉴스",
+    "src": "오피니언뉴스",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QS2ZfSzYwc3RGUTJzUlZTdUY3S0tsdnB1TnlyVTFoV3FQaGJ4YnlpbE9uTzFWVkVHdmFFcG5TMk4tSzlXYWZQdC1jYjRHazRsMGFoWGNKbDBfTTJMOWNjOXhMT3JFbnZxRHZIT0xrOW8xUQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 00:20"
+   },
+   {
+    "title": "코스피, 외국인 매도에 장중 5100선 붕괴 - 기독일보",
+    "desc": "코스피, 외국인 매도에 장중 5100선 붕괴 기독일보",
+    "src": "기독일보",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZ2k4bklFZW5GN3hjX1dPTUJjVW9iMDdub1ZYSXNTX2JyZzl6bm1SZWZEMEJzUXFrUm1fTFFNUnlYUWMydmVTYVhMRjJMNzlrR2hkTF91VHA4VnVk0gFcQVVfeXFMUFBnaThuSUVlbkY3eGNfV09NQmNVb2IwN25vVlhJc1NfYnJnOXpubVJlZkQwQnNRcWtSbV9MUU1SeVhRYzJ2ZVNhWExGMkw3OWtHaGRMX3VUcDhWdWQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 01:25"
+   },
+   {
+    "title": "한국전력·두산에너빌리티 등 원전 관련주 9종목 희비…코스피 급락 속 3종목 주간 상승 - CBC뉴스",
+    "desc": "한국전력·두산에너빌리티 등 원전 관련주 9종목 희비…코스피 급락 속 3종목 주간 상승 CBC뉴스",
+    "src": "CBC뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aM1Eza0dnVlZuU0tHZG9sQWFTb0lPT3hZZDJWd1ViUWZOR3lfMVVMMVczNGRFRXZ6cHZiWGVxT2JPMEQxczNLM0V3QWNTSDVlV0JoM3FmelpSSG9ZUEM3NXJoSjN6cjdS?oc=5",
+    "pub": "Sun, 13 Dec 2026 06:49"
+   },
+   {
+    "title": "SK하이닉스 ‘20조 매수’ 끝난다…글로벌 IB도 韓 반도체 ‘신중론’ - 메트로신문",
+    "desc": "SK하이닉스 ‘20조 매수’ 끝난다…글로벌 IB도 韓 반도체 ‘신중론’ 메트로신문",
+    "src": "메트로신문",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wWi1qQkd0UkxNUWxucDBHU0VJUl9kdHVEeWRHNUE2ZXlrSmhCYk1uaDZnZjl3bUNzRlhDTWRjQ0xfYnFRcWJqTUpfM1Bmc0ljejR6LVFIeGp2bWZkdW1MSQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 21:56"
+   },
+   {
+    "title": "아서 헤이즈, 유니스왑·하이퍼리퀴드 등 대량 매수…\"유동성 확대 기대\" - 블루밍비트",
+    "desc": "아서 헤이즈, 유니스왑·하이퍼리퀴드 등 대량 매수…\"유동성 확대 기대\" 블루밍비트",
+    "src": "블루밍비트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wamxlWkpKdnJHOFBydktVZzl4QTh6S2xiTFNtLTJNUm5scC1kUWVkVU9TUWZIS3lCRzM4SXNaM3V4OFRnd3pObjdNemNQRGM3?oc=5",
+    "pub": "Sat, 12 Dec 2026 09:32"
+   },
+   {
+    "title": "[증시 프리즘] 美 생산자물가·주요국 통화정책 빅위크 개막…1330원대 원·달러 환율과 외국인 수급 향방은 - 더페어",
+    "desc": "[증시 프리즘] 美 생산자물가·주요국 통화정책 빅위크 개막…1330원대 원·달러 환율과 외국인 수급 향방은 더페어",
+    "src": "더페어",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0YnBGRTM2WHphWUlLUUtzcDhJLS1sbGxTLU1uNkFFRVpZVW0wc0ZEN25mZzdaZ0pYVUVUNWJGb3lYOXhJdlRoT3Brd2Jva20yZVpoOHZpNTFVLVp6MEVGaWNHN0s0UGZjZ1FUUHBvaWLSAXRBVV95cUxQTy1tQXNQM1pOUjFYNmI0ckFOUUNaYWhEemNsWi1fUXdaNHd2MG1uTE95Wng2RG5qTFNUQkQ5dUFFRHRxanJYZmU1SXB1SG5wRVg0clZBeERSWldJM0JLSUQ1THJIOXEtU2R4ODN1ZnJWSjlwSA?oc=5",
+    "pub": "Sun, 13 Dec 2026 15:00"
+   },
+   {
+    "title": "[분석]코스피 5% 폭락 개미 2조3천억 받아낸 '검은 금요일' 대출이자까지 허덕 - 뉴스클레임",
+    "desc": "[분석]코스피 5% 폭락 개미 2조3천억 받아낸 '검은 금요일' 대출이자까지 허덕 뉴스클레임",
+    "src": "뉴스클레임",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzazNsTGdRd1NQWXpoc1dkUXBVSUlPcVlBQmE5ZkU5QWg0eVhud2pLX25RbnAtcnhDYTBqT2hBS3FtV3BTTkJia3pvekhBbS0yU2MzdHZQWlR6dy1RdGlkYXdsX2ZMd081ZnpNRlpHTnjSAXRBVV95cUxNcGtVdEFGWUpQXzZKVUFIWVpRLWxocGVZMEk2dzg0VFJ5azd6UnpkRW9BaG5YZENhTUtQaGFDRV9ZdnNUVlZqaW5hN0NzN3BLeUl4VkM0bmY2eEFhOEJHcVdzbGEzcnZmT0dKb2c4dWMzd0l1LQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 05:48"
+   },
+   {
+    "title": "서울경제, 코스피 5.36% 급락과 AI 신용위기 우려 조명 - 재경일보",
+    "desc": "서울경제, 코스피 5.36% 급락과 AI 신용위기 우려 조명 재경일보",
+    "src": "재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbzNCeVpFV0txR3ZVMDcwMDlOYjhESlpMLXYxTXR6MnVuc2hmcC1uZVpTS3VNRXh0Z0JabXpYMXhNTzl0MnplWkxtZw?oc=5",
+    "pub": "Sat, 12 Dec 2026 23:33"
+   }
+  ],
+  "en": [
+   {
+    "title": "Seoul Economic Daily highlights 5.36% KOSPI plunge and AI credit crisis concerns - 재경일보",
+    "desc": "Seoul Economic Daily highlights 5.36% KOSPI plunge and AI credit crisis concerns 재경일보",
+    "src": "재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVVhNRnNuUFpYUkx6bGxTaE1tbG14YS1hZk80d1lnTkd6SjNsRk1tUGFYUjBKSTNHVFdxTDY0S0VxSWlxR192WG50bHlTdWpaaDJPVlZYVHBuU1N2UkFLMzBn?oc=5",
+    "pub": "Sun, 13 Dec 2026 07:30"
+   },
+   {
+    "title": "[Morning Economic Briefing] December 12th…KOSPI plunge, foreign stock sell-off, US tariff pressure, and more - 재경일보",
+    "desc": "[Morning Economic Briefing] December 12th…KOSPI plunge, foreign stock sell-off, US tariff pressure, and more 재경일보",
+    "src": "재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWGswSjJNUk1PMmFGY2RNckhCMnRZcllINzBaNDQ4LWI0aWVqTDFMRTNKaS1TMU5DMncyT0wwaWhLYnRtenpzY21Jcm41N014X3czQU9mVEhndlpOdy1pckJB?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:00"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 2979,
+  "out": 1411,
+  "model": "gemini-3.8-flash"
+ }
+}

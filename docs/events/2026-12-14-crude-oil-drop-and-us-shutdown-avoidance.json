@@ -1,0 +1,443 @@
+{
+ "id": "2026-12-14-crude-oil-drop-and-us-shutdown-avoidance",
+ "slug": "crude-oil-drop-and-us-shutdown-avoidance",
+ "name": "미국 임시예산안 서명 및 유가 급락에 따른 글로벌 증시 기술적 반등",
+ "created_at": "2026-12-14T10:04+09:00",
+ "updated_at": "2026-12-14T10:04+09:00",
+ "as_of": "2026-12-14 10:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI +2.11%",
+  "KOSDAQ +3.50%"
+ ],
+ "key_figures": [
+  "코스피 5,171 (+2.11%)",
+  "코스닥 732.66 (+3.5%)",
+  "원달러 1,319원 (-0.51%)",
+  "S&P500 7,066 (+0.28%)",
+  "나스닥 23,588 (+1.09%)",
+  "VIX 23.25",
+  "미10년물 4.88%",
+  "WTI 77.74$ (+0.7%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 87,805 (+2.89%)",
+  "KODEX2차전지 13,240 (+3.92%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.23
+    },
+    {
+     "t": "09:30",
+     "p": 0.17
+    },
+    {
+     "t": "09:45",
+     "p": 0.24
+    }
+   ],
+   "low": {
+    "t": "09:15",
+    "p": -0.23
+   },
+   "high": {
+    "t": "09:45",
+    "p": 0.24
+   },
+   "last": {
+    "t": "09:45",
+    "p": 0.24
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.81
+    },
+    {
+     "t": "09:30",
+     "p": 1.34
+    },
+    {
+     "t": "09:45",
+     "p": 1.4
+    }
+   ],
+   "low": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "high": {
+    "t": "09:45",
+    "p": 1.4
+   },
+   "last": {
+    "t": "09:45",
+    "p": 1.4
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.2
+    },
+    {
+     "t": "08:30",
+     "p": 0.05
+    },
+    {
+     "t": "08:45",
+     "p": -0.14
+    },
+    {
+     "t": "09:00",
+     "p": 0.07
+    },
+    {
+     "t": "09:15",
+     "p": 0.03
+    },
+    {
+     "t": "09:30",
+     "p": 0.18
+    },
+    {
+     "t": "09:45",
+     "p": 0.11
+    }
+   ],
+   "low": {
+    "t": "08:45",
+    "p": -0.14
+   },
+   "high": {
+    "t": "08:15",
+    "p": 0.2
+   },
+   "last": {
+    "t": "09:45",
+    "p": 0.11
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.1
+    },
+    {
+     "t": "08:30",
+     "p": 0.05
+    },
+    {
+     "t": "08:45",
+     "p": -0.05
+    },
+    {
+     "t": "09:00",
+     "p": 0.12
+    },
+    {
+     "t": "09:15",
+     "p": 0.14
+    },
+    {
+     "t": "09:30",
+     "p": 0.21
+    },
+    {
+     "t": "09:45",
+     "p": 0.21
+    }
+   ],
+   "low": {
+    "t": "08:45",
+    "p": -0.05
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.21
+   },
+   "last": {
+    "t": "09:45",
+    "p": 0.21
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 20,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 35,
+  "국내 단기채·CD": 12,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국 임시예산안 타결과 유가 급락에 따른 글로벌 증시 안도 랠리",
+  "one_liner": "셧다운 우려 해소 및 유가 급락에 힘입어 기술주 중심의 반등세 전개",
+  "severity": "중간",
+  "what_happened": [
+   "12월 12일: 미국 의회, 크리스마스 전 정부 셧다운을 방지하기 위한 임시예산안 통과",
+   "12월 13일 16:00: 예멘 후티 반군, 사우디 송유관 공격 주장 보도 (유가 급락 뒤 새 변수로 부각)",
+   "12월 13일: 유가 급락으로 인플레이션 우려 완화 및 국채금리·달러 하락세 연출",
+   "12월 14일 09:00: 코스피 5,100선 및 5,140선 회복하며 2%대 갭상승 출발",
+   "12월 14일 09:15: 코스피 장초반 저점(-0.23%) 기록 후 09:45에 고점(+0.24%) 형성하며 반등 폭 확대"
+  ],
+  "why_it_matters": "미국 정부 셧다운 리스크가 임시예산안 가결로 소멸되면서 정책적 불확실성이 일단 걷혔습니다. 동시에 중동 긴장 완화 기대 등으로 유가가 급락하며 인플레이션 압력이 낮아졌고, 이는 미국 국채금리와 달러 약세로 연결되었습니다. 완화된 거시환경은 위험자산 선호 심리를 자극해 글로벌 AI 반도체 및 성장 기술주의 강한 밸류에이션 반등을 이끌어내고 있습니다.",
+  "market_reaction": "국내 증시는 코스피가 +2.11%(5,171), 코스닥이 +3.50%(732.66) 급등했고, 분봉상 코스피는 09:15 저점(-0.23%)을 딛고 09:45에 +0.24%까지 올라서며 상승 탄력을 키웠습니다. 업종별로는 KODEX 2차전지가 +3.92%, KODEX 반도체가 +2.89% 상승했고 유가 급락에 따라 제주항공, 진에어 등 항공주가 10~14%대 급등세를 보였습니다. 외환·채권 시장에서는 원/달러 환율이 1,319원으로 -0.51% 하락하고 미 10년물 국채금리는 4.88%, VIX는 23.25, WTI는 77.74달러를 기록했습니다.",
+  "broker_takes": [
+   "iM증권: 유가 급락은 달러 강세에 제동을 걸 변수이며, 원/달러 환율은 1,310~1,340원 범위에서 등락할 것으로 전망"
+  ],
+  "scenarios": [
+   {
+    "name": "인플레 완화 및 골디락스 지속 반등",
+    "likelihood": "중간",
+    "trigger": "WTI 70달러대 안정 유지 및 미 10년물 금리 추가 하락",
+    "market": "기술주 및 성장주 중심의 추가 반등, 원/달러 환율 1,310원대 안착 추정",
+    "portfolio": "현 주식 비중(국내외 주식 38%)을 유지하며 반등 흐름 추종"
+   },
+   {
+    "name": "중동 지정학 불안 재확산 및 기술적 반등 일단락",
+    "likelihood": "중간",
+    "trigger": "후티 반군의 사우디 송유관 공격 공식 확인 및 원유 공급 차질 현실화",
+    "market": "유가 재급등 및 국채금리 반등으로 기술주 변동성 확대(VIX 상승) 추정",
+    "portfolio": "단기국채 및 채권 비중(57%)을 유지해 방어력 확보"
+   }
+  ],
+  "historical_analogs": [
+   "미국 연방정부 임시예산안(CR) 통과 직후 단기 안도 랠리 전개 사례",
+   "유가 급락에 따른 인플레이션 피크아웃 기대감으로 성장주·IT 섹터 반발 매수세 유입 국면"
+  ],
+  "watch_next": [
+   "후티 반군의 사우디 송유관 공격 영향 확인 및 WTI 77달러선 지지 여부",
+   "미국 10년물 국채금리 4.88% 기준 추가 하향 이탈 여부",
+   "원/달러 환율 1,310원대 유지 및 외국인 수급 지속성",
+   "VIX 지수 23.25선의 추가 하향 안정화 흐름"
+  ],
+  "portfolio_note": "전체 포트폴리오 중 채권 및 현금성 자산 비중이 52%(미국 단기 35%, 국내 단기 12%, 현금 5%)로 높아 유가 변동성 등 돌발 리스크에 대한 방어력이 충분합니다. 미국 반도체(4%)와 AI 응용·보안(4%), 국내 대형(10%) 등 기존 주식 비중에서 반등 수익을 흡수하되, 중동 관련 변수가 남아있으므로 무리한 비중 확대는 유보하는 것이 바람직합니다.",
+  "bottom_line": "임시예산안 서명과 유가 하락이 단기 안도 랠리를 유발했으나, 후티 반군 변수와 금리 레벨(4.88%)을 고려해 현 채권 중심 방어 기조를 유지하며 대응할 시점입니다.",
+  "key_sources": [
+   "유가 급락에 美 AI반도체 반등…코스피 2% 상승, 5100선 회복[개장시황] (뉴스1)",
+   "U.S. Senate passes stopgap budget to prevent shutdown (WKRN News 2 / Yahoo)",
+   "후티, 사우디 송유관 공격 주장…유가 급락 뒤 새 변수 (글로벌이코노믹)",
+   "iM증권 \"유가 급락, 달러 강세 제동 걸 변수…환율 1310~1340원 전망\" (이투데이)",
+   "국제유가 급락에 항공주 날았다…제주항공·진에어 10%대 급등 (파이낸셜뉴스)"
+  ],
+  "usage": {
+   "in": 3561,
+   "out": 1586,
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "유가 급락에 美 AI반도체 반등…코스피 2% 상승, 5100선 회복[개장시황] - 뉴스1",
+    "desc": "유가 급락에 美 AI반도체 반등…코스피 2% 상승, 5100선 회복[개장시황] 뉴스1",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HX0FsaWt4OHl6Q0FEMnJKNnpCa1ZwUFlRSG9GSTVnVlBKcksxZGlMYWp5Q3lscmdtMUZ2bzd6dTlXcUNlWWExYjBHVU83ODhGSW5lU1l2RC1DZGs?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:21"
+   },
+   {
+    "title": "국제유가 급락에…장 초반 항공주 오르고, 정유주 내려 - 한국경제",
+    "desc": "국제유가 급락에…장 초반 항공주 오르고, 정유주 내려 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQb0dkU2NTeDRSRlhUZUVuckJlRVJ3cWxfMVdfb0hzM2tGa29XbWRWRGlONGdVUWpXdnhPckNvRjBrZlN6N3Uyd1NFY2tGdW5NZDBJNnlJTm5CUQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:22"
+   },
+   {
+    "title": "日 닛케이, 美 기술주 훈풍·유가 하락에 2%대 상승 - KB Think",
+    "desc": "日 닛케이, 美 기술주 훈풍·유가 하락에 2%대 상승 KB Think",
+    "src": "KB Think",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZcUhqZHB3OWFXcFNnMHBmS0xuZEdJLVFCclUwSFdfT0I0UDMwQkJ5Sng2cWprSmVPeGRnWHpfanJBSXZ0WTNHcTJVYm5weVRpTWNIZ2hQRl82U3NtVjY3RUhpdDFTSVVjT2NVb2gwQTB4UQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:23"
+   },
+   {
+    "title": "[특징주] 항공주, 국제 유가 하락에 강세 - 연합뉴스",
+    "desc": "[특징주] 항공주, 국제 유가 하락에 강세 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TTE1UFl2NndvY09XSTlSQmV6T0ZmdVFRM1dlVHJtaEgyazhQMFNadkVfbzd3ZWtPbnpNekVpR0ozd3lVNFZkazZnZmZuZHNvRnZ2UktpLWVhRlHSAWBBVV95cUxPS25SMlJiX0pJemgtN1Zxb1lEWDN1TldrcHdEcFFuVnhMbWFSN3BxWnlGZW1TLUdsXy1JU1prdzFDbk9Pa3BySDdTM01GX05HcndRVkpVX3drSG9ibUNGQTY?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:10"
+   },
+   {
+    "title": "[특징주] 국제유가 급락에 항공株 강세…제주항공 14%↑ - 뉴스핌",
+    "desc": "[특징주] 국제유가 급락에 항공株 강세…제주항공 14%↑ 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02NnFVTi1HV0RkRHdvWXUyczJPQzRDWkh0bjVyWk9BT2pscHd4R3FFWVdkWFJibmhtYkcwYkE5V0F1NXkyWFMzMU9Db040cktEVFg4X3hSeVdtLUls?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:37"
+   },
+   {
+    "title": "코스피, 美 기술주 반등·유가 급락에 5140선 회복…항공주 강세 - 산경투데이",
+    "desc": "코스피, 美 기술주 반등·유가 급락에 5140선 회복…항공주 강세 산경투데이",
+    "src": "산경투데이",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtaVRNNzIwM01aVXZDckd2RUJORmNrcDdvQWNBT0dfUmhzTl94WTktZ2xJUVBPdWVEbVpVOUV6WUNfYzU3MDJ0X3NWVjhGQjFtU1pDT0lZd1cwbUlnQUgtcXVoa2RWVUlLRnZXcEJYVWLSAXRBVV95cUxPdVZJUEpQRV9iYi1iVzc1WHRNSDhkUlNibERhS0E3VnA2NXhEd2VxMHJKWWN3TDE3VXFmdXQ5X3FrR1oxVEJSbUxFQnJZTWN4a2l4d0hIdXluaThMZ1kzUjhtQ2IxUF9LZ2V6WGRxYnZtS0tlcA?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:40"
+   },
+   {
+    "title": "[특징주] 중동 긴장 완화에 국제 유가 급락… 항공株 장 초반 강세 - Chosunbiz",
+    "desc": "[특징주] 중동 긴장 완화에 국제 유가 급락… 항공株 장 초반 강세 Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGxPV1YxeVdIb0l6ZWVmU0Q2Q0JBRUYtRC05ZkhPNkNRaG9SQ2Z3bVMxYlBqdGZEd3ZvVTJGeFFyUWMwR21Fa0pvVlhZR3JUWC0xSmEydXFsTVVTQVNfSVB2OHRTSHVPWjlqRnlZUkl4c01hQ0xuQ3FCaU1jM2tYTEswTHRHcWxv0gGcAUFVX3lxTE1KQWY1QUlxRWdyc3ZEbVFYODVEZDBuSUg3dzJROExqaWRPbWN2bURlaUNWZGhNb1BUd3NPUS1zRGd4MlJQQzVybThYM2JXdW4yYzEtcjFmZ29VYU1nTVd2TXFsQXJHSFV6UVV1TWlocHlfQnN6SWIxSzZhMzZoblFzS1FKb2J5YzdJTnpoWGhNdkcta2lNcEZLTmNuWQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:44"
+   },
+   {
+    "title": "항공주, 국제유가 급락에 급등.. 대한항공, 52주 신고가 - 스마트투데이",
+    "desc": "항공주, 국제유가 급락에 급등.. 대한항공, 52주 신고가 스마트투데이",
+    "src": "스마트투데이",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3T2Y0NjBWOTdoRmlSaW1JQ1hQb3lkRmlyWTlJaGtITFY4WWxOdHlDR3VMSElCcWRfcjBmZXpjZjFpcmVYRkVxTGVac044aEZJNFZ6c0oxdE15Y1VtT2pz?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:41"
+   },
+   {
+    "title": "환율, 1320원대 후반으로 소폭 하락…국제유가 급락에 달러 숨고르기 - 뉴스투데이",
+    "desc": "환율, 1320원대 후반으로 소폭 하락…국제유가 급락에 달러 숨고르기 뉴스투데이",
+    "src": "뉴스투데이",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XV0tpNUQ4VW0yMFRmQXRWM29jR1p3WFJDU3JaRlVyVjlRMTFNcTJQNDQ2MGp0d3JjSEJVT0NWVTNkRVdpM0RjYVlJdjdQSHFzSGd4b0puRVpOejUweXc?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:57"
+   },
+   {
+    "title": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세 - 조세일보",
+    "desc": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세 조세일보",
+    "src": "조세일보",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HZ2dQV1Z5SXhoY3pUa3d3YWlPV0tER01aMGloU0s0NklwdWpXeUNVcjRhRkFsR2FmXzJMdzdJalEzdTY3UGNYdHNVcDlkUGZCM3lxb1BCdXlJdnNDTnc0?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:57"
+   },
+   {
+    "title": "iM증권 \"유가 급락, 달러 강세 제동 걸 변수…환율 1310~1340원 전망\" - 이투데이",
+    "desc": "iM증권 \"유가 급락, 달러 강세 제동 걸 변수…환율 1310~1340원 전망\" 이투데이",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ESTRGVkJxaF9mZkZvUDZOdGlFb3dONDc5TGxUcmFFWVh0QXRYZXBfRk1qQTd1aVo5eWVHS1J5dVRvSjFQTnBRSnBQV3l1QUZuZHBBcw?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:15"
+   },
+   {
+    "title": "후티, 사우디 송유관 공격 주장…유가 급락 뒤 새 변수 - 글로벌이코노믹",
+    "desc": "후티, 사우디 송유관 공격 주장…유가 급락 뒤 새 변수 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXRiRXJxeDU0TzNral9BRlBiTDlhUko0ZmpqeXhlRzA5eHlCTUJfSEFCLUxlRllMcTBYUWY1MzBBQjZ1VXcybnlNaVdhNERmVmJROEIyX2xWRmt3QW9Odzg1ZlhrWHpFX0FDMWRRVnJxNUM2NThkd3g1a3dYLW9TMQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 16:00"
+   },
+   {
+    "title": "국제유가 급락에 항공주 날았다…제주항공·진에어 10%대 급등[종목NOW] - 파이낸셜뉴스",
+    "desc": "국제유가 급락에 항공주 날았다…제주항공·진에어 10%대 급등[종목NOW] 파이낸셜뉴스",
+    "src": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zT1hkQWJENGlyMXJIQ3hnNFBOaG9RZl8xbzB1MlpsRWpHVVV5R0RDdmVqSmZnZWJnXzZKcGpjdXdwYkhSU0gyeDNGU25adFd4X0JHeTIyN2x5Zw?oc=5",
+    "pub": "Mon, 14 Dec 2026 01:02"
+   },
+   {
+    "title": "환율, 1320원대 등락…국제유가 급락에 달러 약세 - 아주경제",
+    "desc": "환율, 1320원대 등락…국제유가 급락에 달러 약세 아주경제",
+    "src": "아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EN2stWGVyMXI3U1hlQWoxNmVQOU9wdkFNTjlMWFR4OVAxeFJ1T0otNU9lc1dtSkpCWUppUHlZYXRlV3pDbUotYXVCYjlVeC0zY3BqZXhQUFZNQdIBWEFVX3lxTE1ONVFfZUNfSzRRbDBBQVd5X3JQdVUtTTh4VHYwMEEzRmJKVlh5b0pRQncwd0dFbkVNdDVrSmo1Xy13ZjBuWWpkMldvLTZiWGp1MmgzT29QT2U?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:25"
+   },
+   {
+    "title": "[마켓무버]뉴욕증시, 반도체 반발 매수·유가 급락에 혼조…나스닥 1.09%↑ - 이데일리",
+    "desc": "[마켓무버]뉴욕증시, 반도체 반발 매수·유가 급락에 혼조…나스닥 1.09%↑ 이데일리",
+    "src": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGFsSVJtbDRiYkVYWm1sTDhFQ25XeXF5aFY4SlFqOGhJR21IOXQ0OEpJZ19ORTJFMXFQWEFJWklodEhHN3Z1d1l2dnVnRk1BbTBuelcwclYzT0s0RHFqS3lBaWVxbGZXYzJoUVJLcGpjMzlKem5JT2JrTGR1dGVXRQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 23:02"
+   }
+  ],
+  "en": [
+   {
+    "title": "Dollar Fades As T-note Yields Drop on Oil Plunge - Nasdaq",
+    "desc": "Dollar Fades As T-note Yields Drop on Oil Plunge Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkRBQjRZbXpNdHhoZ0ZWSGwzd2Y4MVJneHZFdThPWlMxLTdQZ0R6YmdDcDluQ0Iwd3B2VnlqbHJOczNOT3Bmd0NaekRXMG1LaGpkdVQzMVp1cXc1Z2MySFgzZGNEcWkzZzhsYkl5SVJHZkcyczhMbTV6dEc2V0cyWnR3?oc=5",
+    "pub": "Sun, 13 Dec 2026 01:41"
+   },
+   {
+    "title": "U.S. Senate passes stopgap budget to prevent shutdown - WKRN News 2",
+    "desc": "U.S. Senate passes stopgap budget to prevent shutdown WKRN News 2",
+    "src": "WKRN News 2",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelNremxPTnV0SmI5V2k0UlRhT1ptRE16ZzVOazFVZW14NGcwVWRRUDNxeEwxNHZucEMwVEhwOXdYNXR4U21iNXhMOG5EU2pUd2RUWnYwYXNOdXdJRXdMWEsySmVCX0ZuUGdKSFF0NEYxRTI3SFV2ZldHRThrMGpjcmFMZlhaVjloV2RxTTBtQkdkZ3c?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:19"
+   },
+   {
+    "title": "U.S. Senate passes stopgap budget to prevent shutdown - Yahoo",
+    "desc": "U.S. Senate passes stopgap budget to prevent shutdown Yahoo",
+    "src": "Yahoo",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUdLd2ZJUDlXaFllR2RkZDRhR2liLUVwSjZZalU2anluNEtrQXU5bGlBZklvYlhtUnFOYlI0MEp6YTlDejh2MVJLVFY0Q29IZFNhR1B0LV9mN3o3aGFmLXluZGxVaE5rZi1PZ0VuOWxUcmt2VWJLSFlGQzQ3dDVVeU5jcTEwQQ?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:19"
+   },
+   {
+    "title": "Gold Rebounds As Oil Plunge Sends Bond Yields, Dollar Lower - NDTV Profit",
+    "desc": "Gold Rebounds As Oil Plunge Sends Bond Yields, Dollar Lower NDTV Profit",
+    "src": "NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczNObkpBa1NXcVNlOFdrUGtwblJVY3VOcy1uS1pzcFhGUjFON0ttX1A5T0pxY1M0dFZNNTNfUTZoUmpaSnFNUDhwOWt4c2lZaG1ldmxGdF9uSGl5V2V4V2NrODdhX1FxOU9haTZ4OGFjakhkcXlUTWhHVnZVbzVFMWlidEgxYW5EMjVlWHM1WURsNzhiaTdBMEItZVBVTHBHUnpxQ9IBrAFBVV95cUxQRnBGOHpiMWV1ek05ckRTRXVoM3NMQXE1a0VJcjhBRnJpanNFc2JwVi1lMVlZMnBMS19ncW1QcVVQUXhDMFlMZTJhNlA3YV82UGw5dFpNb3o4UVFfdVdJYzlqZXB1OWlhSW1kXzZkZEJVak40U1pxVWtSSWlOaTRWUF85S2VDTkduaElWWVF6NWVjb2MwM1g0LWlDb3pPd0xaYmtuaWdqM3B6RjBI?oc=5",
+    "pub": "Sat, 12 Dec 2026 01:25"
+   },
+   {
+    "title": "U.S. Senate Passes Stopgap Budget as Trump Warns Shutdown Would Hit South Korea - 매일경제",
+    "desc": "U.S. Senate Passes Stopgap Budget as Trump Warns Shutdown Would Hit South Korea 매일경제",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1NDBxNXBwX2YwSG1Gall2aGMtRHk2OVZSVnV3YzRoTmFZZEpjQTc5UVFyeWRnYWlYZGN6QVc5YkxXT0hYWmk5OUJHYXgwdEk?oc=5",
+    "pub": "Sat, 12 Dec 2026 04:52"
+   },
+   {
+    "title": "Stock Picks: Matrix Concepts And Malayan Cement - BusinessToday Malaysia",
+    "desc": "Stock Picks: Matrix Concepts And Malayan Cement BusinessToday Malaysia",
+    "src": "BusinessToday Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGphcHVFYlZQRXc3N1psblJHVlVJMElzYWlhcmEyOTBUYmQ3UmJjTzRHeDNaeDBiSXpwb3UtVGdyU0hmUVcwVWtOdFZoUzhtVkMxUllLamxVMDFFbnlUT2NEZkZ3NmtQa2pMN1BPa3RhcWg5d2pIa1hIcWYwVkp3MDJlY0g5QkpiOTU5UjY4bkQ5NWlYdXc?oc=5",
+    "pub": "Mon, 14 Dec 2026 00:13"
+   },
+   {
+    "title": "US Congress averts looming shutdown with stopgap budget - Periskopi",
+    "desc": "US Congress averts looming shutdown with stopgap budget Periskopi",
+    "src": "Periskopi",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdG1aempTb2t5VEs3NG1ZRnd1REh2RjdUU0Z1YkZDR2RNVThtSzRGT20tWUNUTm1KSEI0UzJCcUlKbDJsU0pMTXJJdzg2ZUE2eTVPX0Z5MU5LZHAteTZfTzFxeUJRYXAxbXBFUXlaUy1jVDVhNG9jV0lzQjdGcExfS2NJalFLTEJxUWthMC1GRmY?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:32"
+   },
+   {
+    "title": "US Congress Passes Stopgap Budget to Avert Shutdown Before Christmas - upday News",
+    "desc": "US Congress Passes Stopgap Budget to Avert Shutdown Before Christmas upday News",
+    "src": "upday News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTlhaFhZalpqS1d0d0c2MDl5c0VGZ3hxZGNyTEVtSUlkUVpVSDZkaWRmY0lCV2ZjTHdIVElGbS1faktnczNiWm1NSXozMHljekdsZ2pTdHpmZzBDX0lES2FFNFgwRnM5VE4tejBvaGFPMGdCZUQzX2k5d01mUGt3NTU2ZkRNNlkzeDYwakxtdGpQRlpuRDNYTU51TDF1WGtaVUcw?oc=5",
+    "pub": "Sat, 12 Dec 2026 02:39"
+   },
+   {
+    "title": "Budget Brawl Exposed Deep Divides Among Republicans - Political Wire",
+    "desc": "Budget Brawl Exposed Deep Divides Among Republicans Political Wire",
+    "src": "Political Wire",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWV9laFBsamxVOUdQVHRfRHZqSm9iNHpiYndwSmw1TUFqU0w1M0lkUjUwRVMzV1BueFVpR3VCOWNsUVQzMDdOS3E1bVN0TC1UdURTbU12WEtVM2pmR3RDbmdSeGxtaW5Gb0FIZFRycHdXUE85Y0JibENQOHZhVUVJYTFZUFdqc19JRnFQZFpOck9TQnc?oc=5",
+    "pub": "Sat, 12 Dec 2026 18:44"
+   },
+   {
+    "title": "Gold and Silver Rebound as Oil Plunge Eases Inflation Fears, Despite Hawkish Fed Outlook - SSBCrack",
+    "desc": "Gold and Silver Rebound as Oil Plunge Eases Inflation Fears, Despite Hawkish Fed Outlook SSBCrack",
+    "src": "SSBCrack",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeExadTBValZXMWl6Z1VvSGR0MlE2M0NQU2pMN1RtckQ2bFlFcmpPWTFSaTFLU2hYYWRCeUZ3eVNiV3NYcmpZMXhpdVJuV09pbV9pWnFhdEhPYmxNcU5iX1k4d2RmM2pqcm03dTFSeVJoeXpSSFJkMWs3WXZEM0JRY2M4NGU4T242WG5IVzdxanlJZE15dkFBMFM5VVMxb0htcy1Ib19KVmxhLVlZLUdWcGl0alY?oc=5",
+    "pub": "Sat, 12 Dec 2026 11:20"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 3561,
+  "out": 1586,
+  "model": "gemini-3.8-flash"
+ }
+}

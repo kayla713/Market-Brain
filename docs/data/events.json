@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-14-crude-oil-drop-and-us-shutdown-avoidance",
+  "slug": "crude-oil-drop-and-us-shutdown-avoidance",
+  "name": "미국 임시예산안 서명 및 유가 급락에 따른 글로벌 증시 기술적 반등",
+  "title": "미국 임시예산안 타결과 유가 급락에 따른 글로벌 증시 안도 랠리",
+  "one_liner": "셧다운 우려 해소 및 유가 급락에 힘입어 기술주 중심의 반등세 전개",
+  "severity": "중간",
+  "created_at": "2026-12-14T10:04+09:00",
+  "updated_at": "2026-12-14T10:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-14-kospi-crash-fed-t-bill-purchase",
   "slug": "kospi-crash-fed-t-bill-purchase",
   "name": "코스피 -5.36% 급락 및 미국 단기국채 100억 달러 유동성 공급",

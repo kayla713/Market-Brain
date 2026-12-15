@@ -372,6 +372,18 @@ jobs:
               bv = out.get("broker_view") if isinstance(out.get("broker_view"), dict) else {}
               bc = [c for c in (bv.get("by_channel") or []) if isinstance(c, dict)]
               prev_st = payload.get("previous_broker_stances") or {}
+              def canon(name):   # AI가 쓴 채널명을 우리 채널 목록 이름으로 통일 ("키움" → "키움 전략(한지영)")
+                  n = re.sub(r"\s+|증권|투자증권", "", str(name or ""))
+                  for lab in TG_CHANNELS.values():
+                      l = re.sub(r"\s+|\(.*?\)", "", lab)
+                      if n and (n in l or l in n or n[:2] == l[:2] and len(n) >= 2): return lab
+                  return str(name or "").strip()
+              seen = set(); dedup = []
+              for c in bc:
+                  c["channel"] = canon(c.get("channel"))
+                  if c["channel"] in seen: continue
+                  seen.add(c["channel"]); dedup.append(c)
+              bc = dedup
               for c in bc:   # 묘사만 있는 채널은 이전 톤 유지(코드로도 강제)
                   if c.get("basis") not in ("전망", "묘사"): c["basis"] = "전망"
                   p = (prev_st.get(c.get("channel")) or {}).get("stance")

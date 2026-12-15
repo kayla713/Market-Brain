@@ -1,0 +1,567 @@
+{
+ "id": "2026-12-15-ai-funding-crunch-fed-hawkish",
+ "slug": "ai-funding-crunch-fed-hawkish",
+ "name": "AI 인프라 자금조달 우려 및 연준 매파적 발언",
+ "created_at": "2026-12-15T10:04+09:00",
+ "updated_at": "2026-12-15T10:04+09:00",
+ "as_of": "2026-12-15 10:03 KST",
+ "versions": 1,
+ "shock": [
+  "KOSDAQ +3.82%"
+ ],
+ "key_figures": [
+  "코스피 5,053 (-0.22%)",
+  "코스닥 734.95 (+3.82%)",
+  "원달러 1,329원 (+0.41%)",
+  "S&P500 6,985 (-1.15%)",
+  "나스닥 23,309 (-1.18%)",
+  "VIX 24.61",
+  "미10년물 4.86%",
+  "WTI 77.29$ (+0.12%)",
+  "금ETF 340.79 (+0.78%)",
+  "KODEX반도체 86,935 (-0.1%)",
+  "KODEX2차전지 13,015 (-2.22%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "14:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": 0.02
+    },
+    {
+     "t": "14:45",
+     "p": -0.0
+    },
+    {
+     "t": "09:00",
+     "p": -1.11
+    },
+    {
+     "t": "09:15",
+     "p": -1.1
+    },
+    {
+     "t": "09:30",
+     "p": -1.4
+    }
+   ],
+   "low": {
+    "t": "09:30",
+    "p": -1.4
+   },
+   "high": {
+    "t": "14:30",
+    "p": 0.02
+   },
+   "last": {
+    "t": "09:30",
+    "p": -1.4
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "14:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": -0.23
+    },
+    {
+     "t": "14:45",
+     "p": -0.24
+    },
+    {
+     "t": "09:00",
+     "p": 0.04
+    },
+    {
+     "t": "09:15",
+     "p": 0.17
+    },
+    {
+     "t": "09:30",
+     "p": 0.45
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -0.24
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.45
+   },
+   "last": {
+    "t": "09:30",
+    "p": 0.45
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "14:15",
+     "p": 0.0
+    },
+    {
+     "t": "15:30",
+     "p": 0.26
+    },
+    {
+     "t": "16:45",
+     "p": 0.44
+    },
+    {
+     "t": "18:00",
+     "p": 0.2
+    },
+    {
+     "t": "19:15",
+     "p": -0.54
+    },
+    {
+     "t": "20:30",
+     "p": -0.04
+    },
+    {
+     "t": "21:45",
+     "p": -0.16
+    },
+    {
+     "t": "23:00",
+     "p": -0.07
+    },
+    {
+     "t": "00:15",
+     "p": 0.83
+    },
+    {
+     "t": "01:30",
+     "p": 0.97
+    },
+    {
+     "t": "02:45",
+     "p": 0.03
+    },
+    {
+     "t": "04:00",
+     "p": 0.33
+    },
+    {
+     "t": "05:15",
+     "p": 0.08
+    },
+    {
+     "t": "06:30",
+     "p": -0.15
+    },
+    {
+     "t": "08:45",
+     "p": -0.07
+    },
+    {
+     "t": "09:45",
+     "p": -0.24
+    }
+   ],
+   "low": {
+    "t": "05:45",
+    "p": -0.62
+   },
+   "high": {
+    "t": "01:30",
+    "p": 0.97
+   },
+   "last": {
+    "t": "09:45",
+    "p": -0.24
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "14:15",
+     "p": 0.0
+    },
+    {
+     "t": "15:30",
+     "p": 0.15
+    },
+    {
+     "t": "16:45",
+     "p": 0.3
+    },
+    {
+     "t": "18:00",
+     "p": 0.14
+    },
+    {
+     "t": "19:15",
+     "p": -0.42
+    },
+    {
+     "t": "20:30",
+     "p": 0.82
+    },
+    {
+     "t": "21:45",
+     "p": 0.62
+    },
+    {
+     "t": "23:00",
+     "p": 0.71
+    },
+    {
+     "t": "00:15",
+     "p": 1.05
+    },
+    {
+     "t": "01:30",
+     "p": 0.37
+    },
+    {
+     "t": "02:45",
+     "p": -0.34
+    },
+    {
+     "t": "04:00",
+     "p": -0.07
+    },
+    {
+     "t": "05:15",
+     "p": -0.3
+    },
+    {
+     "t": "06:30",
+     "p": -0.39
+    },
+    {
+     "t": "08:45",
+     "p": -0.36
+    },
+    {
+     "t": "09:45",
+     "p": -0.43
+    }
+   ],
+   "low": {
+    "t": "05:45",
+    "p": -0.78
+   },
+   "high": {
+    "t": "23:30",
+    "p": 1.08
+   },
+   "last": {
+    "t": "09:45",
+    "p": -0.43
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 37,
+  "국내 단기채·CD": 18,
+  "장기채": 5,
+  "현금": 0
+ },
+ "report": {
+  "title": "AI 인프라 자금조달 우려와 연준의 매파적 긴축 충돌",
+  "one_liner": "AI 인프라 자금난과 연준의 추가 금리 인상 시사로 글로벌 증시 변동성 확대",
+  "severity": "높음",
+  "what_happened": [
+   "12/14 16:50 세인트루이스 연은 총재, 추가 금리 인상 필요성 언급",
+   "12/14 21:11 오라클 실적 발표, 매출 급증에도 현금 유출 4.5배 증가 확인",
+   "12/14 23:23 비트코인 등 위험자산, 연준 매파적 발언에 하락",
+   "12/15 00:16 글로벌 재긴축 도미노 우려(미·일·영·유로존) 확산",
+   "12/15 08:25 유진투자증권, AI 기업의 회사채 금리 역전 현상 및 자금조달 스트레스 경고"
+  ],
+  "why_it_matters": "AI 인프라 구축을 위한 막대한 자본 지출이 고금리 환경과 충돌하며 기업의 신용 위험을 높이고 있습니다. 연준의 추가 금리 인상 기조는 자금 조달 비용을 가중시켜 AI 관련주 및 성장주의 밸류에이션 부담을 키우는 메커니즘으로 작용합니다. 이는 시장 전반의 유동성 경색 우려로 이어져 위험자산 회피 심리를 자극하고 있습니다.",
+  "market_reaction": "뉴욕 증시는 AI 자금조달 우려와 매파적 발언으로 S&P500(-1.15%), 나스닥(-1.18%)이 하락 마감했습니다. 코스피는 5,053선에서 약세를 보였으나 코스닥은 3.82% 급등하며 차별화된 흐름을 보였습니다. 달러 인덱스는 21개월 만에 최고치를 기록하며 강세를 보였고, 금리는 4.86% 수준에서 고착화되었습니다.",
+  "broker_takes": [
+   "유진투자증권: AI 기업의 회사채 금리 역전 현상은 단기 자금조달 스트레스가 극심함을 의미함.",
+   "한화투자증권: 엔비디아 등 반도체주가 고객사의 신용보증 한도 축소 소식에 하락하며 기술주 전반의 매도세 확대.",
+   "미래에셋증권: G20 AI 규제 논의와 옵션 수급이 겹치며 주요 지지선 이탈에 따른 낙폭 확대.",
+   "메리츠증권: 정치적 혼란과 통화 긴축이 맞물려 달러 외 자산 투자 환경이 매우 어려워짐."
+  ],
+  "scenarios": [
+   {
+    "name": "연준 금리 동결 및 AI 실적 개선",
+    "likelihood": "낮음",
+    "trigger": "인플레이션 지표 둔화 및 AI 기업 현금흐름 개선",
+    "market": "기술주 중심의 강한 반등 및 위험자산 선호 회복",
+    "portfolio": "미국 대형 및 반도체 비중 유지 또는 확대"
+   },
+   {
+    "name": "고금리 장기화 및 AI 신용위기 현실화",
+    "likelihood": "높음",
+    "trigger": "AI 관련 기업의 회사채 금리 추가 상승 및 부도 우려",
+    "market": "시장 전반의 유동성 경색 및 변동성 지수(VIX) 급등",
+    "portfolio": "단기국채 및 현금 비중 확대, 위험자산 축소"
+   }
+  ],
+  "historical_analogs": [
+   "2000년 닷컴버블 붕괴 당시의 자금조달 경색 및 고금리 환경"
+  ],
+  "watch_next": [
+   "미국 10년물 국채 금리 4.9% 돌파 여부",
+   "주요 AI 관련 기업의 회사채 스프레드 추이",
+   "연준 위원들의 추가 발언 및 금리 인상 확률 변화",
+   "코스피 5,000선 지지력 테스트"
+  ],
+  "portfolio_note": "현재 미국 단기국채(37%)와 국내 단기채(18%) 비중이 높아 방어적 포지션은 확보된 상태입니다. 다만 AI 관련 자산의 신용 위험이 커지고 있으므로, 미국 반도체 및 AI 응용 비중(총 8%)에 대한 리스크 관리가 필요합니다.",
+  "bottom_line": "AI 인프라의 자금조달 리스크가 고금리 환경과 결합하며 시장의 변동성을 키우고 있습니다. 보수적인 자산 배분을 유지하며 신용 위험 지표를 면밀히 관찰해야 합니다.",
+  "key_sources": [
+   "미 달러화 21개월 만에 최고치…연준 추가 금리 인상 전망·AI 불안 영향",
+   "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로",
+   "글로벌 재긴축 도미노… 美 이어 日·英·유로존 금리 인상 전망",
+   "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\"",
+   "막힌 회사채, 치솟는 CP금리...자금조달 '이중고'"
+  ],
+  "usage": {
+   "in": 5730,
+   "out": 1317,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "미 달러화 21개월 만에 최고치…연준 추가 금리 인상 전망·AI 불안 영향 - 강원도민일보",
+    "desc": "미 달러화 21개월 만에 최고치…연준 추가 금리 인상 전망·AI 불안 영향 강원도민일보",
+    "src": "강원도민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55UUhEMmNSWW5ReHNob2JSdzFtV2Qtc1VWWE8tdGloOURLZWFrSWtnTDlmc21pTlFCOG95SGp5Zm9WQjl6eG9sbUpfb1hJRUdPSGZSUFF1V25yM3h1OG5Vc2cyZzFRME0?oc=5",
+    "pub": "Tue, 15 Dec 2026 00:11"
+   },
+   {
+    "title": "日 제조업 체감경기, 35년 만에 최고… AI 인프라 투자 호황이 상승 견인 - 글로벌이코노믹",
+    "desc": "日 제조업 체감경기, 35년 만에 최고… AI 인프라 투자 호황이 상승 견인 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbFdKUWpKYlNvREZ0emEtVnVYdVA1cWlDQXR3cG5ickk0WncwNkJyeUstMFFzTXR6WGJaZ052WXp2WFBHQU5GdFZmWHRfcVdXYlBXNWRxN213QWZaUTBKV1Q2V0h1SjNLZlpFMXJqcENiRkpUMjdHYVNjeWw1bzl3SUV3?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:15"
+   },
+   {
+    "title": "글로벌 재긴축 도미노… 美 이어 日·英·유로존 금리 인상 전망 - 조선일보",
+    "desc": "글로벌 재긴축 도미노… 美 이어 日·英·유로존 금리 인상 전망 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSkU0VGR3RUxMSm95RzhicXJoZjdydXVBanRxMDRzOXFRb2VNYzl5ZGhlVnRuZXYxNjlSSjJYcWdoaUUtRWttRWwzMGdfZVBwZ21QdmdfLWJJVnZoRnBDY0pzSnhMeHY5MXhfTE8zSGx3SC1jMUdCbU14amtUVGt4MkZ0aENaVS14Z2twaU1n?oc=5",
+    "pub": "Tue, 15 Dec 2026 00:16"
+   },
+   {
+    "title": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\" - 연합인포맥스",
+    "desc": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\" 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdUtlWTZ6ZFV4SnZNUk11N1Z5U1ZzWkxRaTd0cDJQUmJuWTFsLXIwb0NWNkQ2RHdfRTllSmVyTVpuSHJCWVVrWlJSVngxZndjRm5Rdk42MUF6VmJaRm5DekVwcjZlWGItRnRfSUZsZmw?oc=5",
+    "pub": "Mon, 14 Dec 2026 16:50"
+   },
+   {
+    "title": "美 연준 긴축에 AI 자금조달 부담까지…금융시장 유동성 경고 - 조세일보",
+    "desc": "美 연준 긴축에 AI 자금조달 부담까지…금융시장 유동성 경고 조세일보",
+    "src": "조세일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tcUtpYjQ1MmtnWU54MERaT3EzcHNuMmE3WmdoVnVXQ3k0bXA4aXd1dmdUd2gyMXJKZzQ5c0RJVGRMVG9FeUR0cFRxMUZFdTVBYTNNdWN0c0ZaOGNsN2xfRVVsV0tKZVFnQlVsNTBtcw?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:00"
+   },
+   {
+    "title": "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로 - 한국경제",
+    "desc": "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpNGtPTEZIRHI1WElfRTJDRDRzcmNxYVR4MU01VmxvTVg4cGhsSGhRdlQ1Sm9wVnd3TmhDNDcycnhURkJ6N0ZVT0Yyc0pqRHhPc0tFNzVZcG5Sdw?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:11"
+   },
+   {
+    "title": "월가, 내년 S&P500 20%↑ 전망…\"금리인상 종료·기업실적 견인\" - 연합뉴스",
+    "desc": "월가, 내년 S&P500 20%↑ 전망…\"금리인상 종료·기업실적 견인\" 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WeVV2ZVVyZEdqb0tMaUFyM2J1akdra0lVeGFQZVF3bTBUWUxBOVprNnJYalltWjVtUXMxTk1oc0VqTHFfbFdiSUpUYVAwLVl0eXBMUGd6RE9wZzTSAWBBVV95cUxOOEtuOGhwRFI3TmZ1aHE2OHk4eFZFQ0hGZ0d1dEFTSmdzT09MeXhCWkltV0VJYWgybkgwbzZHQUhod2pOOU1JQlpac2VaTHAyNFpFS0RCOTd4RV8wWG5jZkM?oc=5",
+    "pub": "Mon, 14 Dec 2026 07:38"
+   },
+   {
+    "title": "[특징주] 한미 금리 인상에도 은행株 약세…신한지주 5%↓ - 뉴스핌",
+    "desc": "[특징주] 한미 금리 인상에도 은행株 약세…신한지주 5%↓ 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rUGNHWmhWTmhJbndhUFBQd1NrYmoycXhSbnhscjV0cDRkVmV1MGNNcW85Rm92MFRTQ1pYVUhrNXJfZXh1Z2N3M1Rlb19INDN3M2wxSWZNWVk3dHhj?oc=5",
+    "pub": "Tue, 15 Dec 2026 01:01"
+   },
+   {
+    "title": "오라클, AI 인프라 타고 매출 38% 급증…투자금 회수는 과제 - 대한데일리",
+    "desc": "오라클, AI 인프라 타고 매출 38% 급증…투자금 회수는 과제 대한데일리",
+    "src": "대한데일리",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pOUlIT1VZWDhlUlM5bzhLTW1tbHFxVUdWa09vSFRYOEJnODZBSFR2N1RzWkZvZno5cXdyVkRqdzRVRmtscjlNNThqbWhrOEtCLUNvS1dfRWJybllCMDVTcTdqc0NfVE5IN1gw?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:27"
+   },
+   {
+    "title": "막힌 회사채, 치솟는 CP금리...자금조달 '이중고' - 이데일리",
+    "desc": "막힌 회사채, 치솟는 CP금리...자금조달 '이중고' 이데일리",
+    "src": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWm04bGtQWkt3WUZZb1dQbWRQazZia3ZWdXdqbUpxb2F3VUF5YnZjMGQwYUc1d3RyY3EwQVR5QzN6U2lJZ2EyTHllb1ZCcVdjZlBseHRQQVc0MVpOT205TVhENWg3NUFzampwajBzNC1rVWdJN2x6X052dnRsSmYtRA?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:31"
+   },
+   {
+    "title": "금리 올라가면 신한·하나銀 이자이익 확 줄어든다…무슨 일이 - KB Think",
+    "desc": "금리 올라가면 신한·하나銀 이자이익 확 줄어든다…무슨 일이 KB Think",
+    "src": "KB Think",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DdGZiSE50RHdNLW9XOXZJeEdrRkJER0RuWUtJYVNvRm9CSTV4QjRRZFVvN0hxaU1UN09EakQ2UGhnVTJJWS05bkp4YUNIRVY0WmFUSzZVN3dTMmM5NDU5MVVDcFRiLVMzSmR6dnM2WU1BQQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 00:15"
+   },
+   {
+    "title": "코스피, 장 초반 5000선 사수 안간힘…AI 불안·금리인상 여파 - 한국경제",
+    "desc": "코스피, 장 초반 5000선 사수 안간힘…AI 불안·금리인상 여파 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EVzVfS1doZG5QSUpUcnJkYXh3amdGY2R2bWtjcTBEdUFoYXJEQ00xM1l3a25VRFBKeDEyTFZ2cFNRSEVLZ2hRZllTS0RIRGRGNEUwLTNfQ08tUQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 00:09"
+   },
+   {
+    "title": "비트코인, 美 추가 금리 인상 가능성에 4만5000달러대로 ‘뚝’ - Chosunbiz",
+    "desc": "비트코인, 美 추가 금리 인상 가능성에 4만5000달러대로 ‘뚝’ Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVZiV0U2LS15MjBkVjFOZ3AzTVhLYkF3b19DcDJLSFlGclVxdW1SVlYtWWlfUEk4cGU1S1Q0aFF1eXhTLXgxVGZoUk9YQXRPcE9WVFJYX1pTUnN5UVRvRUZQblZEZl9VUVNGbTFrOUEydkdXUGtnVWlicHJwWTZBU9IBlAFBVV95cUxNZjlWTWhHQ1c2M2RXTXNobk1sM29YdWYzTXV1eFhsRUJETDd2aXczd3BaTXIyODRWRWhqTVhKYWFYVnprd3FnVEE2MzdfM1NKdDhvN0VZWjN3NWk3U0ZTczZHRl9ad2lDX2N4YnBUTUk2Z3lnU195dGVFVkl4ak85dGNhOVZjSFFnd25pUEhzUVhDcHdw?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:23"
+   },
+   {
+    "title": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합) - 연합뉴스",
+    "desc": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01VGZuT2VHLVJyN1dtUnJqYU0wZU5vZm41Z1NsSFhZNXVoSHlXeFgxU05NVmpJU0EwVXhacnJJckotZzE2TkhjWGgzVm9TUl9ic2p0aG5wZkcxbjDSAWBBVV95cUxOWGxNOEJVSG96UFpIemRoS0dONldlV1U2c3o0WTkzU3N5eUxCSktRblhURVAwQ1QzSV93bXhDOURYUzUwM0JXTTVhTW83QWZ6TnNsOEcxTFBEMzluMWhkbE0?oc=5",
+    "pub": "Mon, 14 Dec 2026 06:57"
+   },
+   {
+    "title": "[금/유가] 달러 강세·금리 인상 전망에 금값 2% 급락…유가 소폭 반등 - 뉴스핌",
+    "desc": "[금/유가] 달러 강세·금리 인상 전망에 금값 2% 급락…유가 소폭 반등 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MWU1PSEVoSUNBUkRiMzl6c1poZ0pweUd6d3ZDVzhWNXBJbEgtT0RMYkRwcFhNeE5jM0hyRElnVGt6cExXNnRYZ3htOFVtSXBLS0dNQktzZW8wUHdJ?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:14"
+   }
+  ],
+  "en": [
+   {
+    "title": "Hawkish Hike, AI Funding Worry - Penn Mutual Asset Management",
+    "desc": "Hawkish Hike, AI Funding Worry Penn Mutual Asset Management",
+    "src": "Penn Mutual Asset Management",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemcxeGpsbkN0M2xyTUx5ZjVoTU1CLWtXUFFqMURhT09yNkVQejQ1R2R2Um1fV1p5M3gySDVEeHFOTmlPVFUtVkpCN3d4V1UtZ2pLdEVCdFV4M09fTl96MUNOeC11Y2JkVEo0eWYtcVpOSFpqdXhPQVl2Y2FvVktYNkJmR0VWaTk2TkZVVktDYjRVb1VOakY4ZkdfdjFaUER0aGppUVJwaEZQSFBZS2lOaEtuT25vZE1Fck9n?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:24"
+   },
+   {
+    "title": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates - Bloomberg.com",
+    "desc": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnNLRUxqN1NUQ3dORFZ3TmZoWFlRaFMwWF9uc28tcUg1T1ZqTDR1Mnh1T3N1ODdOOTFuaG1HNm5BUVp1aFN3OWNmS2o2a0hvdnIxMFY5YkxNbmt5bVFuZUp0S3p4eXMxRVhYNXk5c2FydWxJTVhtM1N0V19Ub3Y4UHc5Ty1oalQ0cENpdkVIQmhaY25QREpzTGdOaDV5ZjZLOGYxc3VEc3U3YkZQNHA4?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:16"
+   },
+   {
+    "title": "Applied Digital Stock Drops Amid AI Funding Worries and Delays - Benzinga",
+    "desc": "Applied Digital Stock Drops Amid AI Funding Worries and Delays Benzinga",
+    "src": "Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjlKUVVMUDh1Nm9rNy1qUDJyOVRhZmVtX3g1WkVpZWQ2U3llcUZJdllVM0owaUlkVng0SEZsSi1hRWU2VnBkbEhmZmVXOVJFdTMwektpZHJ0M1RSSkl0TEdQdy11UllDbEdDeVliWEY4S05EQ0pfWjByNU5aRFlLNXFVLXVkY2tDTi13UmtGV2JEc3JuMlhXVTNVSjBEY0o1RUlSYXdpSlkzZUFsbk1EdWJWamZ6YVVXbWlMdU1Ma00?oc=5",
+    "pub": "Mon, 14 Dec 2026 19:18"
+   },
+   {
+    "title": "SoftBank (TSE:9984) Stock May Be 27% Undervalued As Credit Risk Climbs - Yahoo Finance",
+    "desc": "SoftBank (TSE:9984) Stock May Be 27% Undervalued As Credit Risk Climbs Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcl9NNjR3ZThyUGN4bGlTU3hyRHpKWWU5Qlh2WkVsMzhwbzlFYWg4UVIyWFNFTmFmM3VjTGpNcjhzV0xVdlF2VGE0ODhCcVIwc1A1dFEwei1CQnhkS21rcU80VnhJVm9aYlBIZzBZNVQ3WFlPd25jeldjX2xxUk5yWlBtLXJSQk9GV2p6aHNhcFV6bEVEd09J?oc=5",
+    "pub": "Mon, 14 Dec 2026 19:10"
+   },
+   {
+    "title": "Applied Digital Stock Drops Amid AI Funding Worries and Delays - TradingView",
+    "desc": "Applied Digital Stock Drops Amid AI Funding Worries and Delays TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWJXc0Jnc3YxSGl2NS1UT3gwOEhMS2J5UTQ1UDc2cWFVdXBlc2Nzc2FaaXcwWlcxWWJ2MFBBcUNoYW9mdllGMmZpdElHM1VFUVh3ekRXVW1SamdoZnBwU0NTNnVhVlZ3VkpGczBiQzBDc1EwZ0pjZ3Jad2R2QUFnZDRLYUxiT3RKZk5GdWlWVG9kTEJQZmFvUDlfY1dmTlhSQnFVczIybEo5dWhXTHJ6QTlJeFRCZ0R1ZmdEdWxB?oc=5",
+    "pub": "Mon, 14 Dec 2026 19:18"
+   },
+   {
+    "title": "The Fed’s Hawkish Tilt; India’s Electricity Demand Rises; and Who Controls the AI Chips - S&P Global",
+    "desc": "The Fed’s Hawkish Tilt; India’s Electricity Demand Rises; and Who Controls the AI Chips S&P Global",
+    "src": "S&P Global",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSnhSQmpsdHJMcWJEaHFTTTRJaWY3bDY3V1g5MElManRuRGxPRUo2YV9EWk5uazhfOE5NMGlNWk1VeXFHdTMxWnJBMXNTMEhyNHNsM0VtZV9YUHFNdmFUSkxOZERqZEFsOTdJTFBJdUtfRE9CS29VenJabE5jemJMcVBkNEFrWngwMkl3Q0RISQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 12:03"
+   },
+   {
+    "title": "Dealmakers Stay Busy, From AI Funding To Energy Assets - Finimize",
+    "desc": "Dealmakers Stay Busy, From AI Funding To Energy Assets Finimize",
+    "src": "Finimize",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDRIVWQ0OGlRX3lnZEJfeGtYOHVSWmU3Vm00N3BaSmJkQXVrTUpfTmVESlRLTUV0ekxZLXVraWR6UC1DV1ZEeE4xcFFiUEV1ZzVxanAxd3Ftbk5Gb2Yzb1VlNWRTTWdMNm11YzdBaGJnenBwN2VmUVhuMzRFWWlJVmJUcmlSZXJNbGc?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:04"
+   },
+   {
+    "title": "Credit risk is dynamic, so why are some banks still treating it as static? - Retail Banker International",
+    "desc": "Credit risk is dynamic, so why are some banks still treating it as static? Retail Banker International",
+    "src": "Retail Banker International",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON180OHNUNWZ5d09SZ2t2WlFnMGFidjM2a0tUV1g1c093MnB3LTN3TTgyY3dYV1J5SVZ1dnJybDloYUNwZzZsdnp5ZTlENGZhM1JYOF9qNmFJNzMxS0RMb2draHpBWGVKWDlRRlpIV2hCMnNNVXoyTzY4QVQ1OTJRTFRpYk5GdmtfSHlZQ1NUV096OXFKRTU0T285ZE9ZXzFYMWNv?oc=5",
+    "pub": "Mon, 14 Dec 2026 12:18"
+   },
+   {
+    "title": "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom - Barchart.com",
+    "desc": "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom Barchart.com",
+    "src": "Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3ZFNk12ank1SmVNOHBOZWVIc3Q1blA1dzNxR2Q0ZHlobXRfeW84bzdMU3p1eUIweUJRZzdiZUlYY1RTTU5zQ0I1LVJfR2pidHBYV0tqSkhXSGlwU3JneFdTb2pRdFB2SlZZSHdIVkt4SWRMcU1HVjdUMDl5V3FnZm5kOXlmcmpuczB0czV6MS1HOGYwLURTdy1XVW51MFJfWFhIM2pGUDA?oc=5",
+    "pub": "Mon, 14 Dec 2026 14:26"
+   },
+   {
+    "title": "U.S. Stocks Close Lower on AI Funding, Further Fed Tightening Fears; Nasdaq Drops 1.18% - bloomingbit",
+    "desc": "U.S. Stocks Close Lower on AI Funding, Further Fed Tightening Fears; Nasdaq Drops 1.18% bloomingbit",
+    "src": "bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90cmJ6bU1FdWNYbG8yTC1qcTNFY0JXSURIQUFqMTVGNTYtZmZ0cFhrWm1tUnNXdlprX2N2N2Y3cy1oVHJKRGtnanlYanhBYmlLS19qSA?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:18"
+   },
+   {
+    "title": "Oracle (ORCL) Backs OpenAI Cloud Ties Amid AI Funding Worries - GuruFocus",
+    "desc": "Oracle (ORCL) Backs OpenAI Cloud Ties Amid AI Funding Worries GuruFocus",
+    "src": "GuruFocus",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlFicG1fbC0xUjZWWnUycUxwbWV0X3FiNlItaHd0Vm12aFlWUDNZTEREcTlXMzJhZXJPX2szdTBTTUZFbEhRUXJQemR1a002T0xPX3RVcUI2Q0tzOE5NdldyVUhYc0J4Z0o0MC04ZkJrSzZObUl1cGdwNTN2X2k0LWtIMklqcWlaMjkyd2RzZnZaUkVELXBBUnh3S21tU1k?oc=5",
+    "pub": "Tue, 15 Dec 2026 00:02"
+   },
+   {
+    "title": "Fed's Hawkish Signals Weigh on Gold; Analysts Split on Near-Term Outlook but Still Bullish Long-Term - BigGo Finance",
+    "desc": "Fed's Hawkish Signals Weigh on Gold; Analysts Split on Near-Term Outlook but Still Bullish Long-Term BigGo Finance",
+    "src": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ZDBWeWpMbWs1ZXpYejFaUkU5SDg1bzZqNHpyUkNuLU9UcWtDdkFIZ2JmbUp5V0VucEVmOHg1SkJTOFFDX2xCMHhRYUtSbUE4X25vWUt0MDRFVUtuSzJZUm9LLW93N0I2aUFBb1VMT2V6WDNZY3c?oc=5",
+    "pub": "Mon, 14 Dec 2026 18:17"
+   },
+   {
+    "title": "New York stocks open higher as AI funding concerns unsettle tech shares - Chosunbiz",
+    "desc": "New York stocks open higher as AI funding concerns unsettle tech shares Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDE1VUNJZGNPbWlFbWxmdG1ET2FHRkxDdThRZUNCY2R6M1Y2bW9kNjhGT1dLSTc4WnQxZmMzTFEwODFxS0dHYy1EVnpZN0lVcEdpd21HUHNaQUpBNlZCYXRDeFV4Y1hZVHl6LUY4VjRqdy1VWVBQRnFsbnRINzBGZVZiakhHMFha0gGcAUFVX3lxTE0wZXl0RFAwZzR6RUR4SGVjMWs3dU84UFllOE9ENThPT09yN1hSMFFWQlF5WWtGRXVOa0w5VzViNU1JVUIzbkY1cHotd2dLWENSWkEwOHEta1IwSV9wejUtWmJHc08tSUxWeEMtSHY1ajdUcUw2ZjBSeEJQN2YtYWxDZ00wOUdGejEwcTg3VVQ1aVJQQWFTRGF5bGFvSg?oc=5",
+    "pub": "Mon, 14 Dec 2026 14:46"
+   },
+   {
+    "title": "Australian Dollar softens to near 0.6500 on Fed hawkish stance, Trump–Xi meeting in focus - FXStreet",
+    "desc": "Australian Dollar softens to near 0.6500 on Fed hawkish stance, Trump–Xi meeting in focus FXStreet",
+    "src": "FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1U3WGZiaVN6NkFWNkx0ZnNYWXB1VTJDM3BLMm03TDJyemViNHNKZWN5ZnhCUWZScjViVUU5VFZyd2VDQjFsdkVnNmtBdW5KUVEtYWc0UkdQSkw5UmFXcnpQckN4UzhCaG9xRVRDaTRzeHkyelE5WEJOVHpQaUVRTU9COExqMXNXNXhRdVY2RGthdGJ0RXg4UWYtajN0LUp1RkZHV25vcjVlSzJkY0UwdDNWMFpnckFsSVp5VmJld3EydkIyb0l2MGJR?oc=5",
+    "pub": "Mon, 14 Dec 2026 06:58"
+   },
+   {
+    "title": "Hubbis Macro Corner: Higher Rates and AI Funding Strains Test Portfolio Resilience - Hubbis",
+    "desc": "Hubbis Macro Corner: Higher Rates and AI Funding Strains Test Portfolio Resilience Hubbis",
+    "src": "Hubbis",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2h4OGNHY1AtSHE0S3M4Ty04NzdPc09NSkh3Z0R2b2ZyUzBvZDUtNlZkTTFIbTNqVExNQlo0d2FqQnBONGRWYy1pdjRHTVBuMWFaRG5YRnRzZG1FMEY4LWM4d1N0M1d6RXRpY2dSZWlpRm11Qm53eHQ1WWhmbHBURjNwaGYyRTRJYjl6X285ZFhZc2liQi1sQ3l2ZFhfTk80OGtpa3kyNTNGcVpiaFE?oc=5",
+    "pub": "Sun, 13 Dec 2026 16:02"
+   }
+  ],
+  "telegram": [
+   "[유진 전략(허재환) 12-15 08:25] [Web발신]\n안녕하십니까 \n유진투자증권 허재환입니다 \n \n=AI 신용위험= \n \n* 오늘 새벽 실적을 공개한 오라클만해도 지난 10월말 동사가 발행한 10년 회사채 금리와 30년 회사채 금리가 거의 비슷했습니다(7.9~8.0%). \n \n* 국채 금리에서 장단기 금리가 역전되는 현상이 불길한 것과 마찬가지로 동일한 회사에 대한 회사채 금리가 역전된다는 것은 단기 자금조달 스트레스가 엄청나다는 의미입니다. \n \n* 그러나 12월 이후 개선 중입니다. 일단 소폭이지만 오라클 30년 만기 회사채 금리가…",
+   "[한화 투자전략 12-15 07:59] ★ 주식 아침 시황 (12/15)\n- 다우지수 48,499.55pt -1.01%\n  S&P500지수 6,984.58pt -1.15%\n  나스닥지수 23,308.75pt -1.18%\n- 뉴욕 증시는 AI 자금조달 우려 재확산되며 하락 마감. 엔비디아(-3.07%) 중국 고객사의 신용보증 한도 축소 계획 소식에 자금조달 우려 재확산됨에 따라 인텔(-5.11%) 등 반도체 업종 하락. 연준의 추가 인상 경계감 더해지며 매도세 확대. 한편, 금융시스템 사이버공격 지속으로 JP모건(-2.91%) 등 대형 …",
+   "[유진 전략(허재환) 12-15 07:57] 안녕하세요, 유진투자증권 시황 담당 이준영입니다. 자세한 내용은 자료 참고 부탁드립니다. 감사합니다!\n[매도 소강이 만든 조용한 반등(12/15) - 유진 시황 이준영]\n📍간밤 해외 증시: 엔비디아 시총 3조 달러 하회 & 3대 지수 -1%대 하락\n- 뉴욕증시 3대 지수는 AI 인프라 자금조달 불안 & 은행주 약세에 하락(다우 -1.0%·S&P500 -1.2%·나스닥 -1.2%), 필 반도체(-3.1%)도 전일 반등 이후 재차 약세. 장 초반 반등세를 지키지 못하고 하락 반전.\n- 글로벌 금융망 …",
+   "[키움 전략(한지영) 12-15 07:46] [12/15, 장 시작 전 생각: AI 불안 & 수급 불안, 키움 한지영]\n- 다우 -1.0%, S&P500 -1.2%, 나스닥 -1.2%\n- 마이크론 -2.3%, 엔비디아 -3.0%, 오라클 +1.5%(시간외 강보합)\n- 미 10년물 금리 4.83%, WTI 76.6달러, 달러 인덱스 105.6pt\n1.\n미국 증시는 전강후약 장세로 아쉽게 종료됐네요.\n장 초반에는 마이크론(-2.3%), 브로드컴(-0.8%) 등 AI, 반도체주를 중심으로 강세를 보이기도 했으나, \n이후 “몇차례 추가 금리인상이 …",
+   "[메리츠 투자전략 12-15 07:39] 📮[MERITZ Strategy Daily 전략공감2.0] 2026.12.15(화)\n[채권전략 윤여삼] Strategy Idea: 연준의 긴축과 현금의 소중함\n- 유가를 잡지 못해 인플레 부담 금리인상까지 단행한 연준과 글로벌 중앙은행\n- 정치 혼란 속 주요국 재정정책 손발이 묶이는 상황에서 통화정책 긴축까지 가세. 글로벌 유동성 여건 제한되며, 2026년 하반기 달러 이외에 대부분 자산 투자 어려움 겪어\n- 유가 하락 기반 금융시장 안정근거 확인. 1)디젤 가격 갤론당 5달러와 2)미국채10년과…",
+   "[미래에셋 시황(서상영) 12-15 06:27] 12/14 미 증시, G20 AI 규제 논의와 옵션 수급에 하락, 주요 지지선 이탈로 낙폭 확대\n미 증시는 지난주 하락에 따른 반발 매수세가 유입된 가운데 오라클과 마이크론의 실적 개선 기대에 힘입어 기술주 중심으로 상승 출발. 장 초반 엔스케일과 엔비디아의 금융보증 논의 소식에 필라델피아 반도체지수가 2% 넘게 상승하기도 했으나, AI 인프라 자금조달 불확실성과 무살렘 연은 총재의 매파적인 발언에 상승폭 축소. 특히 G20 정상회의에서 트럼프가 시진핑과 AI 규제 방안을 논의할 것이라고 언급한 …",
+   "[하나 매크로 12-14 18:04] [Global ETF] ETF 트렌드 & 포트폴리오: AI 자금조달 부담 가운데 제한적 반등 기대\n▶ 하나 Global ETF 박승진(T.3771-7761)\n▶ 자료: https://buly.kr/4blKX0h\n▶ 텔레그램: https://t.me/globaletfi\n- 이번 주는 Oracle·Micron 실적과 AI 투자 지속성, 유가 하락에 따른 투자 기회에 주목. 지난 11일에도 유가 급락과 낙폭과대 기술주 매수세 유입으로 필라델피아 반도체지수는 반등했으나 CoreWeave와 Nebius 등…"
+  ]
+ },
+ "usage": {
+  "in": 5730,
+  "out": 1317,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "id": "2026-12-15-ai-funding-stress-fed-hawkish",
+ "slug": "ai-funding-stress-fed-hawkish",
+ "name": "AI 인프라 자금조달 우려 및 연준 매파 발언",
+ "created_at": "2026-12-15T09:04+09:00",
+ "updated_at": "2026-12-15T09:04+09:00",
+ "as_of": "2026-12-15 09:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -5.36%",
+  "KOSDAQ -3.53%"
+ ],
+ "key_figures": [
+  "코스피 5,064 (-5.36%)",
+  "코스닥 707.88 (-3.53%)",
+  "원달러 1,324원 (+0.03%)",
+  "S&P500 6,985 (-1.15%)",
+  "나스닥 23,309 (-1.18%)",
+  "VIX 24.61",
+  "미10년물 4.86%",
+  "WTI 77.25$ (+0.06%)",
+  "금ETF 335.36 (-1.59%)",
+  "KODEX반도체 87,025 (+1.97%)",
+  "KODEX2차전지 13,310 (+4.47%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": -0.17
+    },
+    {
+     "t": "13:45",
+     "p": -0.2
+    },
+    {
+     "t": "14:00",
+     "p": -0.36
+    },
+    {
+     "t": "14:15",
+     "p": -0.58
+    },
+    {
+     "t": "14:30",
+     "p": -0.55
+    },
+    {
+     "t": "14:45",
+     "p": -0.58
+    }
+   ],
+   "low": {
+    "t": "14:15",
+    "p": -0.58
+   },
+   "high": {
+    "t": "13:15",
+    "p": 0.0
+   },
+   "last": {
+    "t": "14:45",
+    "p": -0.58
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": -0.25
+    },
+    {
+     "t": "13:45",
+     "p": -0.31
+    },
+    {
+     "t": "14:00",
+     "p": -0.42
+    },
+    {
+     "t": "14:15",
+     "p": -0.42
+    },
+    {
+     "t": "14:30",
+     "p": -0.65
+    },
+    {
+     "t": "14:45",
+     "p": -0.66
+    }
+   ],
+   "low": {
+    "t": "14:45",
+    "p": -0.66
+   },
+   "high": {
+    "t": "13:15",
+    "p": 0.0
+   },
+   "last": {
+    "t": "14:45",
+    "p": -0.66
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": -0.17
+    },
+    {
+     "t": "15:45",
+     "p": 0.17
+    },
+    {
+     "t": "17:00",
+     "p": 0.45
+    },
+    {
+     "t": "18:15",
+     "p": 0.11
+    },
+    {
+     "t": "19:30",
+     "p": -0.46
+    },
+    {
+     "t": "20:45",
+     "p": -0.18
+    },
+    {
+     "t": "22:00",
+     "p": -0.34
+    },
+    {
+     "t": "23:15",
+     "p": -0.21
+    },
+    {
+     "t": "00:30",
+     "p": 0.67
+    },
+    {
+     "t": "01:45",
+     "p": 0.55
+    },
+    {
+     "t": "03:00",
+     "p": 0.14
+    },
+    {
+     "t": "04:15",
+     "p": 0.14
+    },
+    {
+     "t": "05:30",
+     "p": -0.1
+    },
+    {
+     "t": "06:45",
+     "p": -0.18
+    },
+    {
+     "t": "08:45",
+     "p": -0.06
+    }
+   ],
+   "low": {
+    "t": "05:45",
+    "p": -0.67
+   },
+   "high": {
+    "t": "01:30",
+    "p": 0.92
+   },
+   "last": {
+    "t": "08:45",
+    "p": -0.06
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": -0.11
+    },
+    {
+     "t": "15:45",
+     "p": 0.08
+    },
+    {
+     "t": "17:00",
+     "p": 0.25
+    },
+    {
+     "t": "18:15",
+     "p": 0.02
+    },
+    {
+     "t": "19:30",
+     "p": 0.47
+    },
+    {
+     "t": "20:45",
+     "p": 0.65
+    },
+    {
+     "t": "22:00",
+     "p": 0.48
+    },
+    {
+     "t": "23:15",
+     "p": 0.58
+    },
+    {
+     "t": "00:30",
+     "p": 0.85
+    },
+    {
+     "t": "01:45",
+     "p": -0.02
+    },
+    {
+     "t": "03:00",
+     "p": -0.28
+    },
+    {
+     "t": "04:15",
+     "p": -0.25
+    },
+    {
+     "t": "05:30",
+     "p": -0.47
+    },
+    {
+     "t": "06:45",
+     "p": -0.49
+    },
+    {
+     "t": "08:45",
+     "p": -0.42
+    }
+   ],
+   "low": {
+    "t": "05:45",
+    "p": -0.86
+   },
+   "high": {
+    "t": "23:30",
+    "p": 0.99
+   },
+   "last": {
+    "t": "08:45",
+    "p": -0.42
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 37,
+  "국내 단기채·CD": 18,
+  "장기채": 8,
+  "현금": 0
+ },
+ "report": {
+  "title": "AI 인프라 자금조달 리스크와 연준 긴축 공포의 재점화",
+  "one_liner": "AI 인프라 투자 지속성에 대한 의구심과 연준의 매파적 기조가 겹치며 글로벌 증시 동반 하락",
+  "severity": "높음",
+  "what_happened": [
+   "14:46(전일) 뉴욕증시, AI 자금조달 우려로 기술주 중심 하락 출발",
+   "16:02(전일) 엔비디아, 인도 L&T AI 자회사 투자 발표에도 자금조달 불안 지속",
+   "21:00(전일) 무살렘 연은 총재의 매파적 발언으로 긴축 경계감 확산",
+   "23:00(전일) AI 인프라 자금조달 부담 및 금융 유동성 경고 보도 확산",
+   "07:59(금일) 엔비디아 중국 고객사 신용보증 한도 축소 소식에 반도체주 낙폭 확대"
+  ],
+  "why_it_matters": "AI 인프라 구축을 위한 막대한 자금 수요가 고금리 환경과 맞물려 기업의 신용 위험을 자극하고 있습니다. 특히 오라클 등 주요 기업의 회사채 금리 역전 현상은 단기 자금조달 스트레스를 방증하며, 이는 AI 투자 사이클의 정점 논란과 결합해 시장의 밸류에이션을 압박하고 있습니다. 연준의 매파적 기조는 유동성 축소 우려를 심화시켜 위험자산 전반의 투자 심리를 위축시키는 메커니즘으로 작용 중입니다.",
+  "market_reaction": "뉴욕증시는 AI 자금조달 불안으로 다우 -1.01%, S&P500 -1.15%, 나스닥 -1.18% 하락 마감했습니다. 국내 증시는 코스피 -5.36%, 코스닥 -3.53%로 급락하며 장중 저점 부근에서 마감했습니다. 반도체 업종은 엔비디아(-3.07%)와 인텔(-5.11%)의 약세로 타격을 입었으며, VIX 지수는 24.61로 상승해 시장 변동성이 확대되었습니다.",
+  "broker_takes": [
+   "유진투자증권(허재환): 오라클 회사채 금리 역전은 단기 자금조달 스트레스가 심각함을 의미하나, 12월 이후 소폭 개선 중임.",
+   "한화투자증권: 엔비디아의 중국 고객사 신용보증 한도 축소 소식이 반도체 업종 전반의 자금조달 우려를 재확산시킴.",
+   "미래에셋증권(서상영): 무살렘 연은 총재의 매파적 발언과 G20 AI 규제 논의가 시장의 지지선을 이탈시키는 트리거로 작용함."
+  ],
+  "scenarios": [
+   {
+    "name": "자금조달 경색 심화",
+    "likelihood": "중간",
+    "trigger": "주요 AI 기업의 회사채 스프레드 급등",
+    "market": "기술주 중심의 추가 조정 및 신용 위험 확산",
+    "portfolio": "미국 단기국채 및 현금 비중 확대"
+   },
+   {
+    "name": "투자 사이클 연착륙",
+    "likelihood": "높음",
+    "trigger": "AI 인프라 기업의 실적 가시화 및 금리 안정",
+    "market": "반도체 및 기술주 중심의 반등",
+    "portfolio": "현재 비중 유지 및 낙폭 과대주 선별적 접근"
+   }
+  ],
+  "historical_analogs": [
+   "2000년 닷컴버블 당시 인프라 투자 과잉 및 자금조달 비용 상승에 따른 기술주 조정"
+  ],
+  "watch_next": [
+   "주요 AI 기업의 회사채 발행 금리 및 스프레드 추이",
+   "연준 위원들의 추가 발언 및 금리 인상 기대치 변화",
+   "엔비디아 등 핵심 반도체 기업의 신용보증 관련 뉴스",
+   "코스피 5,000선 지지 여부",
+   "미 10년물 국채 금리 4.8%대 안착 여부"
+  ],
+  "portfolio_note": "현재 미국 단기국채(37%)와 국내 단기채(18%) 등 안전자산 비중이 높아 하락장에서 방어력을 확보하고 있습니다. AI 관련 비중(미국 반도체 4%, AI 응용 4%)은 전체의 8% 수준으로, 추가적인 변동성 확대 시 리스크 관리를 위해 비중을 점검할 필요가 있습니다.",
+  "bottom_line": "AI 인프라 자금조달 우려와 연준의 긴축 기조가 맞물린 복합 악재로 시장 변동성이 커졌습니다. 당분간 신용 위험 지표와 금리 추이를 확인하며 보수적인 대응이 필요합니다.",
+  "key_sources": [
+   "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로",
+   "美 연준 긴축에 AI 자금조달 부담까지…금융시장 유동성 경고",
+   "AI 인프라 자금난·통화 긴축 공포···뉴욕증시 1%대 동반 하락",
+   "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "Yardeni Research: AI Infrastructure Buildout Might Slow But Won’t Stop, Flags Debt Financing Risks"
+  ],
+  "usage": {
+   "in": 5382,
+   "out": 1360,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "日 제조업 체감경기, 35년 만에 최고… AI 인프라 투자 호황이 상승 견인 - 글로벌이코노믹",
+    "desc": "日 제조업 체감경기, 35년 만에 최고… AI 인프라 투자 호황이 상승 견인 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbFdKUWpKYlNvREZ0emEtVnVYdVA1cWlDQXR3cG5ickk0WncwNkJyeUstMFFzTXR6WGJaZ052WXp2WFBHQU5GdFZmWHRfcVdXYlBXNWRxN213QWZaUTBKV1Q2V0h1SjNLZlpFMXJqcENiRkpUMjdHYVNjeWw1bzl3SUV3?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:15"
+   },
+   {
+    "title": "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로 - 한국경제",
+    "desc": "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpNGtPTEZIRHI1WElfRTJDRDRzcmNxYVR4MU01VmxvTVg4cGhsSGhRdlQ1Sm9wVnd3TmhDNDcycnhURkJ6N0ZVT0Yyc0pqRHhPc0tFNzVZcG5Sdw?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:11"
+   },
+   {
+    "title": "美 연준 긴축에 AI 자금조달 부담까지…금융시장 유동성 경고 - 조세일보",
+    "desc": "美 연준 긴축에 AI 자금조달 부담까지…금융시장 유동성 경고 조세일보",
+    "src": "조세일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tcUtpYjQ1MmtnWU54MERaT3EzcHNuMmE3WmdoVnVXQ3k0bXA4aXd1dmdUd2gyMXJKZzQ5c0RJVGRMVG9FeUR0cFRxMUZFdTVBYTNNdWN0c0ZaOGNsN2xfRVVsV0tKZVFnQlVsNTBtcw?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:00"
+   },
+   {
+    "title": "오라클, AI 인프라 타고 매출 38% 급증…투자금 회수는 과제 - 대한데일리",
+    "desc": "오라클, AI 인프라 타고 매출 38% 급증…투자금 회수는 과제 대한데일리",
+    "src": "대한데일리",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pOUlIT1VZWDhlUlM5bzhLTW1tbHFxVUdWa09vSFRYOEJnODZBSFR2N1RzWkZvZno5cXdyVkRqdzRVRmtscjlNNThqbWhrOEtCLUNvS1dfRWJybllCMDVTcTdqc0NfVE5IN1gw?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:27"
+   },
+   {
+    "title": "기업 3곳 중 1곳 \"추가 자금조달 없인 경영난\" - 아시아경제",
+    "desc": "기업 3곳 중 1곳 \"추가 자금조달 없인 경영난\" 아시아경제",
+    "src": "아시아경제",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CMjhwczlOd3UwSGZxOFVrWXk5RTlHMGIxTGp2cUxzVHhQNGs5YXVlWFIxRWFZUFpycTlRaHc5b3B5VUhKei1CR0ZVckZLV0NXalZmSnZEeU9ERjRRdkpTaw?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:00"
+   },
+   {
+    "title": "[2027 경제전망 포럼] \"내년 증시 가를 AI 투자, 관건은 자금 조달\" : 네이버 블로그 - Naver Blog",
+    "desc": "[2027 경제전망 포럼] \"내년 증시 가를 AI 투자, 관건은 자금 조달\" : 네이버 블로그 Naver Blog",
+    "src": "Naver Blog",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZm5zbWtBVm9yXzRUcDJPczNtdjZhTjA4eHpKWWNEd2JjLWtJNkRneWZXSjlzbjZiV2p4Tld3NTdaaEdhUjdHMDEyZnhXVU1ZUkNxcmdIcWFLSkR0OFllVy1JTTJqWkJTUno1RTZIMFNEeW9tOVFWWWxFazFoNGpDcjlKeUdjMENJbmpZNG50VQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:29"
+   },
+   {
+    "title": "JP모건 \"AI 인프라 투자 내년 정점…이후 3~4년 정체\" - 파이낸셜뉴스",
+    "desc": "JP모건 \"AI 인프라 투자 내년 정점…이후 3~4년 정체\" 파이낸셜뉴스",
+    "src": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZVk3Z0xBUDJPaGFSWVIyV2pUQ2Jjam1QVkRSY3Aycm1ha2tIQ3lnejZ4bU8xNllfYm81dDNVMlV4MW5sMWE4RDhMRHNITlBsbEZxX2YxcjdoZw?oc=5",
+    "pub": "Mon, 14 Dec 2026 15:37"
+   },
+   {
+    "title": "Cloudflare, 86억 달러 규모 AI 인프라 계약에 주가 4% 상승 - Investing.com 한국어",
+    "desc": "Cloudflare, 86억 달러 규모 AI 인프라 계약에 주가 4% 상승 Investing.com 한국어",
+    "src": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jSzdCdjk3aU9WMzR2eFFCNGhrVG1JTEd3V285SWVrcEVhVWpzSXBBX2VNZ2ZJVk80WUZZQTFFekozQWFrUVFoMjB4VC1LSkhkZC01UnhSMHZDX2Etc1ZPZEtTNURHMnY2X0lNb2Q0OWo?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:31"
+   },
+   {
+    "title": "막힌 회사채, 치솟는 CP금리...자금조달 '이중고' - 이데일리",
+    "desc": "막힌 회사채, 치솟는 CP금리...자금조달 '이중고' 이데일리",
+    "src": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWm04bGtQWkt3WUZZb1dQbWRQazZia3ZWdXdqbUpxb2F3VUF5YnZjMGQwYUc1d3RyY3EwQVR5QzN6U2lJZ2EyTHllb1ZCcVdjZlBseHRQQVc0MVpOT205TVhENWg3NUFzampwajBzNC1rVWdJN2x6X052dnRsSmYtRA?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:31"
+   },
+   {
+    "title": "뉴욕증시, 자금 조달 우려발 AI 관련주 등락에도 소폭 상승 출발 - Chosunbiz",
+    "desc": "뉴욕증시, 자금 조달 우려발 AI 관련주 등락에도 소폭 상승 출발 Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcHN4OU1hd21qSUUwdVIzM3ItMG9mUktJVHRLbDNHNml5Mlo0M29uSndwUUJYSXA1bG1qX0tVeXdseWgyOFhqSkU2N0R2anNsYUh5UmJMUEpueWlubV9CbmFmTVN6TTItUkFmQUlhUkFrbWVtTmJwck1PMWZLY3dvX0ZIa3lHOWZrUUsyczcxOS1PN1dKem9FVVFkYU5OQdIBsgFBVV95cUxPUW45d0NzWXIxUHRvandidjRiZU5tZi1vMk8zMmpiWHFoT20zX01TelBZY1gzYW9xTmk2ME8tTjNqTFhOcDJXcTNSbFl3S1F3ejRTTlVOc1hoUnVPb2tfSm1ici03MW1FMk9SSjBGeXNCSklmT09vY2NBdVlXQXA5aDVKdnNBVWJ5TGdyV3FpYktwRmpEVzdKc3dRZE9FRkxxeHVWUHctZnMyMWd0enJ2NDRn?oc=5",
+    "pub": "Mon, 14 Dec 2026 14:46"
+   },
+   {
+    "title": "[굿모닝! 글로벌 뉴욕증시] 인공지능(AI) 자금 조달 우려 및 주요 기업 실적 경계감에 하락 마감 - 뉴스퀘스트",
+    "desc": "[굿모닝! 글로벌 뉴욕증시] 인공지능(AI) 자금 조달 우려 및 주요 기업 실적 경계감에 하락 마감 뉴스퀘스트",
+    "src": "뉴스퀘스트",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hVDM4WU53eWJfTzE4SUNxT0ZxYkgxRlhybi1sSmRrT3MxUUhwWUJfQlh4WXRUZFlnRFRrZ0NZQ0lpODVCeVd4MlZ5RTFYTkcyOE5qYlRScFpFeWpvOVVreUJBeExKd29XYnlOZUxJdw?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:20"
+   },
+   {
+    "title": "오라클, 클라우드 매출 80%↑…AI 인프라 수요에 실적 예상 상회 - 디지털데일리",
+    "desc": "오라클, 클라우드 매출 80%↑…AI 인프라 수요에 실적 예상 상회 디지털데일리",
+    "src": "디지털데일리",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubVJGWTNFaV9PV0dwaWNzODRvUV9ESmRUVk9TVS1rSVpqdWFsV0IyVVduZXExNGVZNEJuRXRMVmVEcEttT3cwLWJWRDdrMC1iSDJhRElmQldVSGtkaXdjenZJcjE?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:33"
+   },
+   {
+    "title": "AI 인프라 자금난·통화 긴축 공포···뉴욕증시 1%대 동반 하락 - 직썰",
+    "desc": "AI 인프라 자금난·통화 긴축 공포···뉴욕증시 1%대 동반 하락 직썰",
+    "src": "직썰",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wMjVFWVc1UnI5a21NdXMtOXBrWTE3SHFjN2J4VG1ZWEFCVE5aTE15YjhXTFZoR1lkSTliemIyejZiaEZfSWdjU2QyamhSRUFEWmRqRFkxQktPM2pxVXRIT3NxUkFsMnd00gFsQVVfeXFMTzJrRTVXSHdORDhXOS1rMkJxTU5oMTNkRGhDaXQ2ZnpQcnJUb0ViZGVTbzllbmJJY1JSbmpyVGZzdEJnTEpGZmpOazVxTGNNeFdhTzVCZ1VIeFU1UTZ6a0tQRUhINFdWb2pjZlU2?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:24"
+   },
+   {
+    "title": "엔비디아, 인도 L&T의 AI 인프라 자회사에 2,400만 달러 투자 - TradingView",
+    "desc": "엔비디아, 인도 L&T의 AI 인프라 자회사에 2,400만 달러 투자 TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnTFlYSDk1WDI3TTQ3MTBKc25hdmdrbm0zRmJ0WEtQYXZqYTQ3eVBrWkpCdnZMZnF4LUNSb0RFS0tNYWZqVl9HYXNoaTVVRkxaUlhtODRtS0ZnVVBfVDh0SDY4ZnRiTC02a2RCUXNYRkdQQ1JLVGY0?oc=5",
+    "pub": "Mon, 14 Dec 2026 15:55"
+   },
+   {
+    "title": "AI 투자 불안에 반도체·은행주 동반 약세…나스닥 1.18%↓[뉴욕마감] - MTN 머니투데이방송",
+    "desc": "AI 투자 불안에 반도체·은행주 동반 약세…나스닥 1.18%↓[뉴욕마감] MTN 머니투데이방송",
+    "src": "MTN 머니투데이방송",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ORmlaZW5rOFRlNHVmcFJ5TUp1WnVTbWFBVkljYzNIalNiYnpuSjdUTjA5SmFXLTE5dEFLZWhDVGkwUW5LOG5YRi10SFZUUm52cDhnRUs0LWxhV251SWVV?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:32"
+   }
+  ],
+  "en": [
+   {
+    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says - CNBC",
+    "desc": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUThDamlweWNHNG5TNFkzb2RLNHBPT0dzU1BoMXhEbzEyWGEybkNDYW1CZU5MNVQ5cXNYMFI5MC0zeFpXNG9RRjRxU1VWcWs5SkcxRDVCeHk2dklrSmFTRnJxV1U5MXM4aE9uUVlINTNUcFVkcWptOHc0NHhrbFVIVXMyZzUwV03SAYwBQVVfeXFMUEI2TmpDTnk2RjRVbjhXTl93MWoxQ080Zy00bVBDaTJqUHF4YUdWOE5CUzluTEwxekFSTm82aEZCWWNxdTJaMlU4VEVPdkRTU2dIcUkzQTJLU05jQWNsWnR2cUQta2tEVXc2MUdjc21xMldhM0RHRVBILTlmbV84aHdMb3FCN1hMTlBvRHE?oc=5",
+    "pub": "Mon, 14 Dec 2026 14:15"
+   },
+   {
+    "title": "Thermal boundaries in AI infrastructure - Data Center Dynamics",
+    "desc": "Thermal boundaries in AI infrastructure Data Center Dynamics",
+    "src": "Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWszRXIzRFpxSkRiZHVrWURtN0V3RmRSdVNaUXNRMVljYjdhdE5saU1iN2tRNmF0dFRydmd1YkV0RGhiRXNnT2JEekwzWGw0TFFSY1BVYjNMdWdzR0xaNWV5WmVzTDNZQ2FXNWRTc3BrdUM1TkFhQnVLT0xMSkN6cGQtWHJEZm4teGRtbjAzTXg?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:28"
+   },
+   {
+    "title": "The AI Infrastructure Build Isn’t Slowing Down - Brownstone Research",
+    "desc": "The AI Infrastructure Build Isn’t Slowing Down Brownstone Research",
+    "src": "Brownstone Research",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHZ2ajhhUE5vQXNKaE5sTnEtcWY2THlJNnc1LWJlVUpNS3h5dy1RcHBEdDZIYUNhNmEtQnYxNXB5RnNYQUQydkpPYUFXekE3T243NlRFLTVfM05lUUlVTlF4N2t1elRBS2dBTE9rczhyNTEzSGJSaUt2bkZnUFJzQ25sdFNmRU4zd0VHSDY5OUxrTENsbDRXdW5WVQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:22"
+   },
+   {
+    "title": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal - Yahoo Finance",
+    "desc": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3h0RS1ic1JKbzRieVNvWjhjV09DUXJpb1UtODUwdUNaMzc0UlNWbDEtVEczVy14WVpmZ1NkTWtQWDE5VV9INWxwOVpJWU9LRnZXRFBzbnpDMFVGNDg2bHZxeERqa0RPMVhEclB0Rk96NWx2eXQxdXVpa0dzZU1MOWk2cVNYR0x1UTRlaVBVNG0zTS1B?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:01"
+   },
+   {
+    "title": "Bitwise, Janus Henderson Launch AI Infrastructure Credit ETF - Markets Media",
+    "desc": "Bitwise, Janus Henderson Launch AI Infrastructure Credit ETF Markets Media",
+    "src": "Markets Media",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmtrWXpNLWNDaldhMHc1STd4V0l3YklzMm5Jb05HUk1WcEZ6RnJtYUNKcmxzUWpYeWJMSzFDWGYxUDlINEZtb3BTbHdmbDM3TUtrS1ZFZ1ZjSDRSenh3Mk5NLVdTbWxySldpRVkxYlczbDlhc00tVTEtMmJOR3ZmeElRcFNBS2d1b1dzeG45UlRINms?oc=5",
+    "pub": "Mon, 14 Dec 2026 13:13"
+   },
+   {
+    "title": "Oracle (NYSE:ORCL) Posts Strong Cloud Growth and EPS Beat as AI Infrastructure Spending Weighs on Shares - ChartMill",
+    "desc": "Oracle (NYSE:ORCL) Posts Strong Cloud Growth and EPS Beat as AI Infrastructure Spending Weighs on Shares ChartMill",
+    "src": "ChartMill",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ2tGRDQ0T0lnMXdVUVhEbzVwcHpaUUZ4ZlhBMHM5UG9TWUVROG9aTmVuVVltNGJkRW5mbEctTWtNektaclpJQ05YVWZqTFVNc2h3dUtKXzF3bGlTV2FGY1N6V2pvNFZSOE5Zei1IbFlneE1FT3VMU1NpTU1SNHlBOXRzbkpCcE00eEJjUVFLazNmZU96dVl2dVpmeUMtQnVpNEVnbm96ZU84WUxZSWFJQnRIdXA1MUl4cDJ1NWtTQkRyMGNEWV9kSTZBYWxpTXUwT3pna2I3N2JHNE1nSmFhb2Z2STc5cE43?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:00"
+   },
+   {
+    "title": "Nvidia invests $24 million in AI infrastructure unit of India's L&T - Reuters",
+    "desc": "Nvidia invests $24 million in AI infrastructure unit of India's L&T Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFlta2JKSm1wRDFGOU8yTE9SMTZpVE5EZzI4Q0FjSjNiWTBiTzJ2MUt0X3hLajRMd1Vua1JScG56M1Nxc0xvQlUwNFk4YWoxVkxBM0NDbG5ZdWRncFZFbGljNUpxQkdTTjJjR2RjMXNINjF4alJ0NWp0UHVFbW5GS3BIOVBCaGw2UWQ3aXdWcEU3Vmw5clVhcE9TZ3RTQXMxVWlkWXBwYw?oc=5",
+    "pub": "Mon, 14 Dec 2026 16:02"
+   },
+   {
+    "title": "Why Shares in GE Vernova Popped Today (Hint: The AI Infrastructure Market Is Far From in Decline) - The Motley Fool",
+    "desc": "Why Shares in GE Vernova Popped Today (Hint: The AI Infrastructure Market Is Far From in Decline) The Motley Fool",
+    "src": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaU1HYkU5N21HLXJFSTFxazhPakFiWTZITER3RERxSldwUGZjZGJEWjh0emFHQThVZkJkaUQ4ZTk3bWNQVEhyTVBTUER1azNKREpRNkFnRGhaMThGcGljRE5HLU9TOGFiTzVCX0tvWGlFbHBDRTBFRzkwbWphQk1pOGxkMF8wX2Vvd1BLVFdUNnM2Ynk2LUNhRk80N09BRFdwczYxakx0U09MMnVWbnMxU1g1UUt2Rlk3X08xa3poZzhsWmRrX2RKZW92VWg0MFkzUnFr?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:00"
+   },
+   {
+    "title": "CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure - Unite.AI",
+    "desc": "CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure Unite.AI",
+    "src": "Unite.AI",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObXUxZEpnV20zeXZpeVFLWFdrQWVCaGc2VkhKTXBRMEN3VjhueUduenUzN3JKUlhwMVNaRE5abExEZk1peG9SZ0FEYVZ3RzdRWnRsWHVUZjFiUzZ3aGVkZTZyYWdsUXJCRmNWV2t6MVpmajRSV0hOLUFENmRRREt1OHdISWdhNVltVHNCcjV5WFdLZzVpVmtUaXBR?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:54"
+   },
+   {
+    "title": "NET: More than $8.6B in AI infrastructure and platform commitments, with deployment starting in 2027 - TradingView",
+    "desc": "NET: More than $8.6B in AI infrastructure and platform commitments, with deployment starting in 2027 TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOY3BYcF9tbi1mMklEb0ZVMlhtUXc5ZnAtNHlVQ1JPdS1OeWRlYVlid21CVEVGRXdsNG5qSXppVTc4SUtFY1ZuQ00tZDFIQkg5V1AzYi1aTktLTURMd0Z3bjQzNXZ5djJfeGJOaG01V1NKX1JZXzZ1Q0dFNG9aZXlWY2d0Tm9HMHNzTl9pekFNeVhVd2VlVjVPNGJha1M4VE5yR0xlVlV3VUgtYmtUT09EWTFUWV8tOVpLWUFoODgyOHVMU190YnlVakRXOEh2WVA3RmdNRDhVNHJRLVFYaHhDd3lRTC1zdUxQVjlzYmpVTG5YZUFVVUpaUXRqc25NeVB1WnZYMFlRNmc0RE9VWWpZUkpB?oc=5",
+    "pub": "Mon, 14 Dec 2026 23:46"
+   },
+   {
+    "title": "DigitalOcean climbs 8% alongside AI-infrastructure and software peers (DOCN) - Seeking Alpha",
+    "desc": "DigitalOcean climbs 8% alongside AI-infrastructure and software peers (DOCN) Seeking Alpha",
+    "src": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHl3ZjZURnFneUR5SE5rdW1QdmowQ19wV21CQWRCZXdISVJwNi1waWF1aFBEYUR5QlhfUFZnZE03d21tV2JqSjBFb2lRcXdkclBIWl91bTYxTXV6U3lrdHIwWV9IRDR2eWg1NmcxcGcydGFmek5fa0lleTRoMkZMeGpaMVJEZ0FESGU3bm1zVmNheHUyQlBkTTZkSTFoeU1FS0hfYlctWmViVEVQXzhHSEhwUzE?oc=5",
+    "pub": "Mon, 14 Dec 2026 15:48"
+   },
+   {
+    "title": "AI Infrastructure Owners Are the New Patent Defendants. Is Your Legal Team Ready? - Law.com",
+    "desc": "AI Infrastructure Owners Are the New Patent Defendants. Is Your Legal Team Ready? Law.com",
+    "src": "Law.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUDFwM2FvWHBfVGlNZ01RenpKRk9qVXFkUHBxMWt2UTAtbHlpNjVOLUlLbFpuT0piUzBGOGpMdVVIU2RIUmc0YmNqOWdCMndGcDBoOWtzMDBGNnMzS3c3bjE2VVNnT0Rvdy1kRURvT1lxRk01MFlXSHlzVzdYNjNlU0ZzcmxXLUVvTkJkeUJtdUFtUU83cnI4TWpYc2QzNkNYV1hrcEMxWGhzbzZIOFRUbUswR3BzZEFocG8zRTRzb20?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:36"
+   },
+   {
+    "title": "AI Infrastructure Buildout Might Slow But Won’t Stop, Yardeni Research Says — Flags Debt Financing Risks - Stocktwits",
+    "desc": "AI Infrastructure Buildout Might Slow But Won’t Stop, Yardeni Research Says — Flags Debt Financing Risks Stocktwits",
+    "src": "Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPX1JYMS1wWnBNVGtGZHFtdm5nREVfeVR5RzhiaGE5OUluZGZXRmNaOUpZMWNONFlhRGllckxOeWpIaXFZLTdvTi1TT3FDWUJSQndVSHNzVmg3NG92TTN1d3pDWEFMdndHUDhUZDZSeFlYOEpNZ0U1NV9vWlN2X1d1NnRRRnZ6RkgtUUxMTklpdVpUYzFmMkdneVgxRGJfYThHYTBCWllJZEhuejBhelhYWnQxdERrTEVGckFRMy1yMFdlWWVybGtXTXBHZzlNR1NUUGVjR2t5RWIzVVJzTEswUVlXMjVZZDZBTHpMSXVvYVBzalMtR3pUMg?oc=5",
+    "pub": "Mon, 14 Dec 2026 18:21"
+   },
+   {
+    "title": "Bitwise and Janus Henderson Launch JBAI: The First AI Infrastructure Credit ETF - FF News",
+    "desc": "Bitwise and Janus Henderson Launch JBAI: The First AI Infrastructure Credit ETF FF News",
+    "src": "FF News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUlkSGpmQ2dDZG5IT2RMNXRRUEFBRkJqVEhrOVZOVHQwX1l4MzFJQWNmNVFBNUw0dE1WT0R4QWtQSEtxZjNjV3E3b3FKZV9nOWxmenFrRHB0VEgxelJ1dzN2eUhkakVLaG9XaDhGdEFhZXNLUDF5WEhKN0JVQ3hYaE1wT1VPNVg1NVJMWGJ3NWt6ZG5RN2MxWl9lX3d0R3lBdTdN?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:20"
+   },
+   {
+    "title": "Why Shares in GE Vernova Popped Today (Hint: The AI Infrastructure Market Is Far From in Decline) - The Globe and Mail",
+    "desc": "Why Shares in GE Vernova Popped Today (Hint: The AI Infrastructure Market Is Far From in Decline) The Globe and Mail",
+    "src": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOXzNyUXFxLTlyMFdBdWk0eWhYdjJHX2JUTEZNTW5SZWZqSkVqaTZpXzFLdlVlcVVwTS1KZTNoLTZFV0ZUT3lCRWVzZmdKMTVURHJ1Y2VwcHdDM0YwRU9POWpXaWxlSkE2ZWJMNkREeG56MzA4T0tLMDlJdWZJVDlqcE56clpBeFZzaXVHYWI3SUFrRzFQa2g4cHFwZG1mNVRCaHBzajk3SHpOdVQ2YmNhWi1Kc2ZtbTlpdTFNbE9ZbklWZHp4M2s3MV9GZFFBWGl4Ri1uZTY2d0V0Y3F4cFZMTFZNZk85T0N6MTJBQUxJZGhqQTdsVUhGRU9uS1U4T1NwM3BzMkpMQXltcEx4YVE?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:56"
+   }
+  ],
+  "telegram": [
+   "[유진 전략(허재환) 12-15 08:25] [Web발신]\n안녕하십니까 \n유진투자증권 허재환입니다 \n \n=AI 신용위험= \n \n* 오늘 새벽 실적을 공개한 오라클만해도 지난 10월말 동사가 발행한 10년 회사채 금리와 30년 회사채 금리가 거의 비슷했습니다(7.9~8.0%). \n \n* 국채 금리에서 장단기 금리가 역전되는 현상이 불길한 것과 마찬가지로 동일한 회사에 대한 회사채 금리가 역전된다는 것은 단기 자금조달 스트레스가 엄청나다는 의미입니다. \n \n* 그러나 12월 이후 개선 중입니다. 일단 소폭이지만 오라클 30년 만기 회사채 금리가…",
+   "[한화 투자전략 12-15 07:59] ★ 주식 아침 시황 (12/15)\n- 다우지수 48,499.55pt -1.01%\n  S&P500지수 6,984.58pt -1.15%\n  나스닥지수 23,308.75pt -1.18%\n- 뉴욕 증시는 AI 자금조달 우려 재확산되며 하락 마감. 엔비디아(-3.07%) 중국 고객사의 신용보증 한도 축소 계획 소식에 자금조달 우려 재확산됨에 따라 인텔(-5.11%) 등 반도체 업종 하락. 연준의 추가 인상 경계감 더해지며 매도세 확대. 한편, 금융시스템 사이버공격 지속으로 JP모건(-2.91%) 등 대형 …",
+   "[유진 전략(허재환) 12-15 07:57] 안녕하세요, 유진투자증권 시황 담당 이준영입니다. 자세한 내용은 자료 참고 부탁드립니다. 감사합니다!\n[매도 소강이 만든 조용한 반등(12/15) - 유진 시황 이준영]\n📍간밤 해외 증시: 엔비디아 시총 3조 달러 하회 & 3대 지수 -1%대 하락\n- 뉴욕증시 3대 지수는 AI 인프라 자금조달 불안 & 은행주 약세에 하락(다우 -1.0%·S&P500 -1.2%·나스닥 -1.2%), 필 반도체(-3.1%)도 전일 반등 이후 재차 약세. 장 초반 반등세를 지키지 못하고 하락 반전.\n- 글로벌 금융망 …",
+   "[미래에셋 시황(서상영) 12-15 06:27] 12/14 미 증시, G20 AI 규제 논의와 옵션 수급에 하락, 주요 지지선 이탈로 낙폭 확대\n미 증시는 지난주 하락에 따른 반발 매수세가 유입된 가운데 오라클과 마이크론의 실적 개선 기대에 힘입어 기술주 중심으로 상승 출발. 장 초반 엔스케일과 엔비디아의 금융보증 논의 소식에 필라델피아 반도체지수가 2% 넘게 상승하기도 했으나, AI 인프라 자금조달 불확실성과 무살렘 연은 총재의 매파적인 발언에 상승폭 축소. 특히 G20 정상회의에서 트럼프가 시진핑과 AI 규제 방안을 논의할 것이라고 언급한 …",
+   "[하나 매크로 12-14 18:04] [Global ETF] ETF 트렌드 & 포트폴리오: AI 자금조달 부담 가운데 제한적 반등 기대\n▶ 하나 Global ETF 박승진(T.3771-7761)\n▶ 자료: https://buly.kr/4blKX0h\n▶ 텔레그램: https://t.me/globaletfi\n- 이번 주는 Oracle·Micron 실적과 AI 투자 지속성, 유가 하락에 따른 투자 기회에 주목. 지난 11일에도 유가 급락과 낙폭과대 기술주 매수세 유입으로 필라델피아 반도체지수는 반등했으나 CoreWeave와 Nebius 등…"
+  ]
+ },
+ "usage": {
+  "in": 5382,
+  "out": 1360,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

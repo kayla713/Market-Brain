@@ -1,0 +1,723 @@
+{
+ "id": "2026-12-16-g20-fed-tightening",
+ "slug": "g20-fed-tightening",
+ "name": "G20 회의 및 연준 추가 긴축 경계",
+ "created_at": "2026-12-16T04:28+09:00",
+ "updated_at": "2026-12-16T04:28+09:00",
+ "as_of": "2026-12-16 04:27 KST",
+ "versions": 1,
+ "shock": [
+  "KOSDAQ +3.71%",
+  "원달러 +1.26%"
+ ],
+ "key_figures": [
+  "코스피 5,131 (+1.32%)",
+  "코스닥 734.17 (+3.71%)",
+  "원달러 1,340원 (+1.26%)",
+  "S&P500 6,948 (-0.53%)",
+  "나스닥 23,328 (+0.08%)",
+  "VIX 24.78",
+  "미10년물 4.84%",
+  "WTI 76.17$ (-1.74%)",
+  "금ETF 340.23 (+1.45%)",
+  "KODEX반도체 86,400 (-0.72%)",
+  "KODEX2차전지 13,155 (-1.16%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.01
+    },
+    {
+     "t": "09:30",
+     "p": -0.3
+    },
+    {
+     "t": "09:45",
+     "p": -0.84
+    },
+    {
+     "t": "10:00",
+     "p": -1.39
+    },
+    {
+     "t": "10:15",
+     "p": -1.67
+    },
+    {
+     "t": "10:30",
+     "p": -1.84
+    },
+    {
+     "t": "10:45",
+     "p": -2.24
+    },
+    {
+     "t": "11:00",
+     "p": -2.23
+    },
+    {
+     "t": "11:15",
+     "p": -1.69
+    },
+    {
+     "t": "11:30",
+     "p": -2.0
+    },
+    {
+     "t": "11:45",
+     "p": -2.36
+    },
+    {
+     "t": "12:00",
+     "p": -2.21
+    },
+    {
+     "t": "12:15",
+     "p": -2.25
+    },
+    {
+     "t": "12:30",
+     "p": -2.4
+    },
+    {
+     "t": "12:45",
+     "p": -2.5
+    },
+    {
+     "t": "13:00",
+     "p": -2.96
+    },
+    {
+     "t": "13:15",
+     "p": -3.22
+    },
+    {
+     "t": "13:30",
+     "p": -2.9
+    },
+    {
+     "t": "13:45",
+     "p": -2.79
+    },
+    {
+     "t": "14:00",
+     "p": -2.21
+    },
+    {
+     "t": "14:15",
+     "p": -1.99
+    },
+    {
+     "t": "14:30",
+     "p": -2.15
+    },
+    {
+     "t": "14:45",
+     "p": -1.49
+    }
+   ],
+   "low": {
+    "t": "13:15",
+    "p": -3.22
+   },
+   "high": {
+    "t": "09:15",
+    "p": 0.01
+   },
+   "last": {
+    "t": "14:45",
+    "p": -1.49
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.14
+    },
+    {
+     "t": "09:30",
+     "p": 0.41
+    },
+    {
+     "t": "09:45",
+     "p": -0.11
+    },
+    {
+     "t": "10:00",
+     "p": -0.66
+    },
+    {
+     "t": "10:15",
+     "p": -0.94
+    },
+    {
+     "t": "10:30",
+     "p": -1.11
+    },
+    {
+     "t": "10:45",
+     "p": -1.4
+    },
+    {
+     "t": "11:00",
+     "p": -1.3
+    },
+    {
+     "t": "11:15",
+     "p": -0.79
+    },
+    {
+     "t": "11:30",
+     "p": -1.07
+    },
+    {
+     "t": "11:45",
+     "p": -1.25
+    },
+    {
+     "t": "12:00",
+     "p": -1.03
+    },
+    {
+     "t": "12:15",
+     "p": -1.0
+    },
+    {
+     "t": "12:30",
+     "p": -1.07
+    },
+    {
+     "t": "12:45",
+     "p": -1.09
+    },
+    {
+     "t": "13:00",
+     "p": -1.65
+    },
+    {
+     "t": "13:15",
+     "p": -2.17
+    },
+    {
+     "t": "13:30",
+     "p": -1.18
+    },
+    {
+     "t": "13:45",
+     "p": -1.04
+    },
+    {
+     "t": "14:00",
+     "p": -0.29
+    },
+    {
+     "t": "14:15",
+     "p": 0.15
+    },
+    {
+     "t": "14:30",
+     "p": 0.14
+    },
+    {
+     "t": "14:45",
+     "p": 0.82
+    }
+   ],
+   "low": {
+    "t": "13:15",
+    "p": -2.17
+   },
+   "high": {
+    "t": "14:45",
+    "p": 0.82
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.82
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "08:30",
+     "p": 0.0
+    },
+    {
+     "t": "09:45",
+     "p": -0.09
+    },
+    {
+     "t": "11:00",
+     "p": -0.43
+    },
+    {
+     "t": "12:15",
+     "p": 0.1
+    },
+    {
+     "t": "13:30",
+     "p": 0.07
+    },
+    {
+     "t": "14:45",
+     "p": 0.33
+    },
+    {
+     "t": "16:00",
+     "p": 0.4
+    },
+    {
+     "t": "17:15",
+     "p": 0.24
+    },
+    {
+     "t": "18:30",
+     "p": 0.07
+    },
+    {
+     "t": "19:45",
+     "p": 0.02
+    },
+    {
+     "t": "21:00",
+     "p": 0.23
+    },
+    {
+     "t": "22:15",
+     "p": 0.69
+    },
+    {
+     "t": "23:30",
+     "p": 0.41
+    },
+    {
+     "t": "00:45",
+     "p": -0.61
+    },
+    {
+     "t": "02:00",
+     "p": -0.33
+    },
+    {
+     "t": "03:15",
+     "p": -0.47
+    },
+    {
+     "t": "04:15",
+     "p": -0.35
+    }
+   ],
+   "low": {
+    "t": "03:30",
+    "p": -0.81
+   },
+   "high": {
+    "t": "22:00",
+    "p": 0.72
+   },
+   "last": {
+    "t": "04:15",
+    "p": -0.35
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "08:30",
+     "p": 0.0
+    },
+    {
+     "t": "09:45",
+     "p": 0.0
+    },
+    {
+     "t": "11:00",
+     "p": -0.19
+    },
+    {
+     "t": "12:15",
+     "p": 0.3
+    },
+    {
+     "t": "13:30",
+     "p": 0.37
+    },
+    {
+     "t": "14:45",
+     "p": 0.49
+    },
+    {
+     "t": "16:00",
+     "p": 0.56
+    },
+    {
+     "t": "17:15",
+     "p": 0.33
+    },
+    {
+     "t": "18:30",
+     "p": 0.2
+    },
+    {
+     "t": "19:45",
+     "p": 0.12
+    },
+    {
+     "t": "21:00",
+     "p": 0.26
+    },
+    {
+     "t": "22:15",
+     "p": 0.5
+    },
+    {
+     "t": "23:30",
+     "p": 0.06
+    },
+    {
+     "t": "00:45",
+     "p": -0.96
+    },
+    {
+     "t": "02:00",
+     "p": -0.97
+    },
+    {
+     "t": "03:15",
+     "p": -1.07
+    },
+    {
+     "t": "04:15",
+     "p": -0.92
+    }
+   ],
+   "low": {
+    "t": "03:30",
+    "p": -1.26
+   },
+   "high": {
+    "t": "16:15",
+    "p": 0.65
+   },
+   "last": {
+    "t": "04:15",
+    "p": -0.92
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 18,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "G20 정상회의의 지정학적 균열과 연준의 매파적 긴축 경계",
+  "one_liner": "G20 내 갈등 심화와 연준의 추가 금리 인상 우려로 시장 변동성 확대",
+  "severity": "높음",
+  "what_happened": [
+   "12/15 G20 정상회의에서 미국 주도 무역 정책이 중국·브라질 등 개발도상국의 반대로 초안에서 제외됨",
+   "12/15 브라질·캐나다·멕시코가 미국을 배제한 3각 협력체를 출범하며 동맹 균열 노출",
+   "12/15 뉴욕 연은 총재가 AI 인프라 투자 불확실성 속 추가 금리 인상 필요성 시사",
+   "12/15 유럽 등 주요국이 푸틴의 G20 참여를 비판하며 지정학적 긴장 고조",
+   "12/15 국내 증시는 AI 규제 논의와 수급 공백 우려로 장중 코스피 -3.22%까지 급락 후 반등"
+  ],
+  "why_it_matters": "G20 정상회의가 자국 우선주의와 동맹 균열을 드러내며 글로벌 정책 공조가 사실상 마비되었습니다. 동시에 연준의 매파적 기조가 재확인되면서 유동성 축소와 고금리 장기화 우려가 커졌습니다. 이는 AI 인프라 투자 심리를 위축시키고, 위험 자산 회피 심리를 자극하여 자산 가격 전반의 하방 압력으로 작용하고 있습니다.",
+  "market_reaction": "국내 증시는 장중 코스피가 -3.22%, 코스닥이 -2.17%까지 급락했으나 오후 들어 낙폭을 줄였습니다. 원/달러 환율은 1.26% 상승하며 안전자산 선호 현상을 반영했습니다. 미국 시장은 S&P500이 -0.53% 하락하고 VIX 지수가 24.78로 상승하며 변동성이 확대되었습니다.",
+  "broker_takes": [
+   "대신증권: AI 규제 불확실성과 외국인 수급 공백이 겹치며 시장 하방 압력 가중",
+   "유안타증권: 반복되는 AI 악재와 연준의 매파적 기조가 기술주 중심의 매물을 유도",
+   "신한투자증권: 실적 우려와 금융 경색이 결합된 2018년 말과 유사한 국면으로 연준의 정책 방향이 관건",
+   "한화투자증권: 엔비디아 등 반도체 업종의 자금 조달 우려 재확산으로 매도세 확대"
+  ],
+  "scenarios": [
+   {
+    "name": "연준의 금리 인상 강행",
+    "likelihood": "높음",
+    "trigger": "추가 물가 지표 상승 및 연준 위원들의 매파적 발언 지속",
+    "market": "기술주 중심의 추가 조정 및 달러 강세",
+    "portfolio": "현금 비중 확대 및 단기 국채 비중 유지"
+   },
+   {
+    "name": "글로벌 정책 공조 회복",
+    "likelihood": "낮음",
+    "trigger": "G20 후속 회담에서 무역 및 AI 규제 관련 합의 도출",
+    "market": "위험 자산 반등 및 변동성 지수 하락",
+    "portfolio": "반도체 및 대형 기술주 비중 점진적 회복"
+   }
+  ],
+  "historical_analogs": [
+   "2018년 4분기: 실적 우려, 금융 경색, 긴축 정책이 맞물리며 글로벌 증시 급락"
+  ],
+  "watch_next": [
+   "연준 위원들의 추가 금리 인상 관련 발언",
+   "AI 인프라 관련 기업의 자금 조달 상황",
+   "원/달러 환율 1,350원 돌파 여부",
+   "G20 후속 공동 성명 및 무역 협정 세부 사항"
+  ],
+  "portfolio_note": "현재 미국 단기국채(27%)와 국내 단기채(18%) 비중은 시장 변동성 대응에 적절합니다. 다만 AI 관련주와 반도체 비중이 축소된 상황에서 추가적인 매도보다는 연준의 정책 변화를 확인하며 관망하는 전략이 유효합니다.",
+  "bottom_line": "지정학적 리스크와 통화 긴축이 동시에 시장을 짓누르고 있습니다. 당분간 현금성 자산 비중을 유지하며 시장의 방향성을 확인해야 합니다.",
+  "key_sources": [
+   "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+   "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "AI 규제 논의와 수급 부담으로 하락(미래에셋 시황)"
+  ],
+  "usage": {
+   "in": 7489,
+   "out": 1210,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범 - 연합뉴스",
+    "desc": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSjhRMWd4NFhERjd5VWFCS0o3d040RGkxT2dWWnUtck1INUwzMFlPaS1EajhYZHFXSW91Y05xcTd2Ynp0a0JLR1lvUko0VURERWlVS1kycExhM3fSAWBBVV95cUxORVFIM1VIS2ZVclRwdkhPMGk3UmFtN0lqR3EybDdCT2pkQUZMSWpBUXM1ZFB3LWV0UDFOMDN4Y1BsSUp6Qm41SFpvQ2dyZUstalNtSndYSkR1Z3dQLU5FRmU?oc=5",
+    "pub": "Tue, 15 Dec 2026 17:54"
+   },
+   {
+    "title": "G20 취재진에 ’트럼프 생수’ 1병 3달러…’장삿속’ 논란 - 연합뉴스TV",
+    "desc": "G20 취재진에 ’트럼프 생수’ 1병 3달러…’장삿속’ 논란 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0JYT0F6VF9USUxPYkFMSktLbXU3R2ZwTmxiaHgta1ZpeU5SUzBjNlNqajIzVXh6SG0yRExrbkJITkJCVm1YV0xVUjRrVUh2SWd4bkZDYnlqNTlhdUpwSkxUYkJfUVU?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:23"
+   },
+   {
+    "title": "G20 정상회의 이틀째 일정 돌입…트럼프 “에너지 풍요·혁신 촉진” 강조 - VOA 한국어 홈페이지",
+    "desc": "G20 정상회의 이틀째 일정 돌입…트럼프 “에너지 풍요·혁신 촉진” 강조 VOA 한국어 홈페이지",
+    "src": "VOA 한국어 홈페이지",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQRERGWW00dnpUMnJtWGpFNzBESDQ0U2p3WVl5eW1acW9NQnlRUXRTSy1sbTJHZWZ3bXhHNHh2dXNfcUNxUC14dld3Ry1DcFZ60gFTQVVfeXFMUFA0ak1vdm9iSE9LcU1tblhjak1vMk9BT3hBWTBsTTVoSWx4SXVzMHZfdHo2YllBb3ZpUTRHNmEtOUJCeExxWHhJbWxpQTdUV29jUFk?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:58"
+   },
+   {
+    "title": "트럼프 대통령 주최 G20 정상회의 만찬 참석 - 대한민국 청와대",
+    "desc": "트럼프 대통령 주최 G20 정상회의 만찬 참석 대한민국 청와대",
+    "src": "대한민국 청와대",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtSXBod0pGa283WjByc0pGOVdzVHFDeFVxNmI3UjA5OTQ5OTc4R1VMZHhkTURteFhJbHlGQmtTc2xyTmZ5eTJzZ3V3SnVNSTRpbTluVXkxTGEwVWFhTXBmbVFxcw?oc=5",
+    "pub": "Tue, 15 Dec 2026 13:16"
+   },
+   {
+    "title": "미, G20서 잇따라 무역협정‥베트남 관세 0%·튀르키예 F-35 승인 - MBC 뉴스",
+    "desc": "미, G20서 잇따라 무역협정‥베트남 관세 0%·튀르키예 F-35 승인 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMeTZSZkxhRVczRmZzVHkzRmlxNHVWSDFpYjFrejVZbjdJT093eF84WXZtOW9nWjl3dWZKNkxEc05zcTdPR0NWc3hVVWE4OVVfaExWaGVKYnFSeXcyRm52QUZXSXJYMkwxQmVJQlFEUEdJeVcwTWfSAXZBVV95cUxQcVozTS1neFUyRzhWV25GSXpWSkVyNllyR1BnS0hnUWxTeE51SnpFZ184VUdwcUVmTTFMNkl0U1dvN0JwTm15aDNtbVM1T3J4dUNGTmpXQWh5b21Kd1RWNTZCNk1pMEw3bWdVcVg4ekhYRzlzMGtR?oc=5",
+    "pub": "Tue, 15 Dec 2026 14:25"
+   },
+   {
+    "title": "[view] 전쟁부터 AI까지, 자국만 챙긴 G20…‘봉숭아 학당’ 됐다 - 중앙일보",
+    "desc": "[view] 전쟁부터 AI까지, 자국만 챙긴 G20…‘봉숭아 학당’ 됐다 중앙일보",
+    "src": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tVjJzbW9kdHd2ZTZ0dFl1VnAzYWdxTjhNcG1IVTVkRkVkWVdCREpnS0tVVEhueUhGWUVNNE5GXzdTVTdvakJCbzdoYjl5WFRoTlpMZTVR?oc=5",
+    "pub": "Tue, 15 Dec 2026 15:08"
+   },
+   {
+    "title": "브라질·캐나다·멕시코 ‘3각 협력체’ 출범…G20서 미국 배제 - KBS 뉴스",
+    "desc": "브라질·캐나다·멕시코 ‘3각 협력체’ 출범…G20서 미국 배제 KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LclhYdDJ6Qjd0d3BRNWVaTmpqZElhc1h6aGZqUU1oWlZfcHdhZHRjZVJlMC1DRlo0WGJDSXNDWkhjQlFrVVdleFZXVDZ6Vndsb0RCRWNWNTBWSk0?oc=5",
+    "pub": "Tue, 15 Dec 2026 19:01"
+   },
+   {
+    "title": "\"혁신과 성장의 선순환을 만드는 데 G20과 함께할 것\" - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+    "desc": "\"혁신과 성장의 선순환을 만드는 데 G20과 함께할 것\" - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
+    "src": "대한민국 정책브리핑",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOazg3dElla0RwYy05bElKTzJuR21Dc1ZCVlpXWFNUbzJTQU12Q01qNUg4dmlQZnA3VlpHcDdVUEM3SzVsSHk2STZ2RGhvU1ZEVDY5d0tNcURCMG5OTnptLTNtQklTTHJVck1zT21mVnRWWjRvQ2ZNd3YtMUlrZ0tSWU9hMmRLY3hyN2I4?oc=5",
+    "pub": "Tue, 15 Dec 2026 06:53"
+   },
+   {
+    "title": "트럼프 G20 의전 파괴 vs 동맹 균열 파고든 시진핑 - YTN",
+    "desc": "트럼프 G20 의전 파괴 vs 동맹 균열 파고든 시진핑 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oaGZxc3pqS2JXa2FIRXVtb2lDY3ZrTWZWVEk1N3JqUk9xV1ZYQmZyVGpJaWFjYlhaSEJwaXVWNmRsalplcmczMVdqMk5KOEVyV1I3NXJUVDZ3YUtiMnhxN0lSUUk5MXA4RHppUGM1Wm5fS2xibnc?oc=5",
+    "pub": "Tue, 15 Dec 2026 14:18"
+   },
+   {
+    "title": "[김대호 진단] PPI 물가 너 마저... 또 FOMC 금리인상? - 글로벌이코노믹",
+    "desc": "[김대호 진단] PPI 물가 너 마저... 또 FOMC 금리인상? 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2VjRnRnbkw3Y1FTazY2OE93Y1BqVkJMbGEwb2lXQ193Ynlpd0paLV92S0FndF9oWWprell2eWhJUEdRd1hCVlI2Skk1c2NmeFdROGpsdElXTDVJR0dqS0wzMWFkTW5zMk51LU02aW5Xc19OUEI0SExQME9lN2JJVHBybw?oc=5",
+    "pub": "Tue, 15 Dec 2026 19:16"
+   },
+   {
+    "title": "트럼프가 열어준 G20 무대 돌아온 푸틴…유럽엔 귀닫았다 - 연합뉴스 한민족센터",
+    "desc": "트럼프가 열어준 G20 무대 돌아온 푸틴…유럽엔 귀닫았다 연합뉴스 한민족센터",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pd1hWdm1JV3UyQWQyS2IyS2htYlF4bjY0OE9GR2tobWJWNVhPd1o3TTM3RFlQTFB0cy0tZWp3UWZkS1c1YVNOVmtKSFRjcWQwLWNrc2pWa1dNV0dlYnpJMk4zSGM3cEJGRkhJUVNpMWtYV2Jm?oc=5",
+    "pub": "Tue, 15 Dec 2026 15:48"
+   },
+   {
+    "title": "G20 취재진에 '트럼프 생수' 1병 3달러…'지나친 장삿속' 논란 - 연합뉴스",
+    "desc": "G20 취재진에 '트럼프 생수' 1병 3달러…'지나친 장삿속' 논란 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZmp2TS1TTFRoUVpwdmNpUGh0NHZKSllrWWVsQjZnOTdUVGlUZHJHcEhrSEx0UlJVYW82SHF2YlppLTROWXpVcGx6OUcycE5lczJDaUJ1OU9aazTSAWBBVV95cUxQVEY1RnJHRVE5WWZ4UElOLWtXZUhTcGdtZHpzdFE2OGoySnlkdDg1YURNRnBPbDZnZkZ5Z1pvV0JiWndhRTZ4QUJpc25pMUxlNXhtNVJndWYzVWZBTk9jMEc?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:13"
+   },
+   {
+    "title": "전문가들 \"G20 핵심은 미중 회담…무역 휴전 연장돼도 불안정\" - VOA 한국어 홈페이지",
+    "desc": "전문가들 \"G20 핵심은 미중 회담…무역 휴전 연장돼도 불안정\" VOA 한국어 홈페이지",
+    "src": "VOA 한국어 홈페이지",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OOUNwa3JJeG16cjRlMHNtVmhyZTZUN2xUdld3UWRsTEYtUFRCVjkyNlFwUGF2V3Y3UlNIXzB4MTVKdkJva3VfQjB5dHh3bW5W0gFTQVVfeXFMTkY4Z3RGNUpOS29nRzRmQU8yYUVGb1FNUS1FbnotRVBwVjRlOTVJd2Z5MGcwdUhVUExrRmJVeExiQUt5dmhOcFFwY0NsVXIzQlZxeWs?oc=5",
+    "pub": "Tue, 15 Dec 2026 15:48"
+   },
+   {
+    "title": "G20 정상회의 1세션 - 대한민국 청와대",
+    "desc": "G20 정상회의 1세션 대한민국 청와대",
+    "src": "대한민국 청와대",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NaUhFWUlqQktnT1Vhc1U5cFdLdFNKSXBJTk1zeDVWSmFSYWJzdDVKVGdCVzN6S3B4T0d6WU1jaU14Si1FU1hWMEdkZ0RiV1p1QVFjNVhoTTM4d1Q5T1BYMmRRTQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 09:49"
+   },
+   {
+    "title": "갈등·분열 그대로 생중계‥흔들리는 G20 - MBC 뉴스",
+    "desc": "갈등·분열 그대로 생중계‥흔들리는 G20 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aak44ZTZIbGFNMDV6QVc1cy1rdjNBYjFqR2dNRDhrSHNiSVoyUW1BQ3JKQ01iUzVZb3hhWXJJTjR5VGtqWUFCTF91VzJoem1qYWpvQnNfS2JWWEl3NTNHTTlSVzh5b2hZaFQxdkMxN2QzZV9kNUlYTUFB0gF6QVVfeXFMUERBMG1tNlQ2MFE1Qm9LYld6cWxudVZJQXhZQnpBUEgxcXpLenpqdlJyYV9LMldBTWFrb0pabXhkbV9Nam8weUdmeDFqYWpGUU1PdS1zSGdza2VMcTZsb2xQWV9JS2ZuNGRqMy11dVdsYTdUbUdYMXlYNEE?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:20"
+   }
+  ],
+  "en": [
+   {
+    "title": "Trump puts himself at the center of G20 in Miami - NPR",
+    "desc": "Trump puts himself at the center of G20 in Miami NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44ZHBPV3hXR044Y0NjMTZhS09fT3NKMlJCZ0JNRzh4R3lxb0JvVmI5bmZkWlFYR211TzdmYjRIY2VBbWptOTlybXZvTEMybHV6RzVQNHc2bEJJaFppeVBheXpzUGJPVGtwa3JuMzJjcXZRd2dGMElhcEd3?oc=5",
+    "pub": "Tue, 15 Dec 2026 17:01"
+   },
+   {
+    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC",
+    "desc": "New York Fed President Williams points to more rate hikes, cites AI's impact CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 18:15"
+   },
+   {
+    "title": "World leaders chart independent course at Trump's G20 summit - Reuters",
+    "desc": "World leaders chart independent course at Trump's G20 summit Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+    "pub": "Tue, 15 Dec 2026 18:46"
+   },
+   {
+    "title": "WATCH: Trump pushes world leaders for more energy production, AI advancement at G20 - PBS",
+    "desc": "WATCH: Trump pushes world leaders for more energy production, AI advancement at G20 PBS",
+    "src": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWg5SUpKYkRZSG4zSVZaS0xiZU5BdW5wNjVRd3ZmVFFWNS04Z3BIOGR0VXBCWlB4c0hQbGpVRFFXVFhzRm5NeC14YmZhSTc0QUt2M0d5MjZ6SnBnY0Z2czFYYWdvMk1uNGRkYWk4dWs5X3FEVFYwUl9wQ01uZXR0blBORFdnQXZiakRkajRkbE1HdGlWejRmVXlPd0pPSkhGdlVFYXlnNW1IYVpnRkVwSDFRZlV1T0ZyREdaSVdQaTJXa1V1aENkUnZ3Zw?oc=5",
+    "pub": "Tue, 15 Dec 2026 15:21"
+   },
+   {
+    "title": "Bruised at home, a Trump-branded G20 keeps the president front and centre on the world stage - The Guardian",
+    "desc": "Bruised at home, a Trump-branded G20 keeps the president front and centre on the world stage The Guardian",
+    "src": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMklKTjZGSzBwTGlDMjhDcmVXMjNiNnZEU2kyaDBBQ2lGdS1QaHJHd3I1ZHhybWNuZFFkUGY2MVhDcFRqZ1JRREhfazdubmhlR1UxZnV6QVBMaUJYTWFsMWxHTXh6X2Z5LWl3YzdSeHFIdWhmUzJVTHI0ZVZrUk8xVVRMNTdQVU83ODQxVTZ1SQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 18:11"
+   },
+   {
+    "title": "‘Give them free rooms’: Trump hosting G20 at his commercial property draws new scrutiny - MS NOW",
+    "desc": "‘Give them free rooms’: Trump hosting G20 at his commercial property draws new scrutiny MS NOW",
+    "src": "MS NOW",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU9rTm5TTUVjVV8zd1V5MEFISlgxZWZCcjBrVHNva3EzN0JWeFdQQk82Mk5VQVpRRVdBZE1rbERvd3hNWW40QXNjRnpfSkRKVnJoZ1dkZHQ4MTcwdkhLWUhNT2txNEc2QV9uSkJST2tpRnJFTVU2TkEyQWZMQzNjczVQUmJ5ZnBMd3RvVVFQLU4?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:39"
+   },
+   {
+    "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine - NPR",
+    "desc": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LUUd2dEY5Y2VTR3lLN0FZMW84LUl0SzVDY1VYVE1kZF9YZEFoQUdkVHdabWhEUmtIR2JCYzVPZGwzaFNDaUFiVC1ub0RCejZwZ1dKR3JCcjVmNVZBUGZqTkYyNVRjSHlHbVBjYmxEMA?oc=5",
+    "pub": "Tue, 15 Dec 2026 10:16"
+   },
+   {
+    "title": "What to know about the G20 summit at Trump's Doral, Florida, resort - CBS News",
+    "desc": "What to know about the G20 summit at Trump's Doral, Florida, resort CBS News",
+    "src": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGlZNG5OMlFyalV6QU5rb3kzcDlFVVVQcTBscmx2WDNJS2VFT1g0LTRSNkEtYjQxa3c1WEFCMnVwSURDLWp5X2ZjT1U5Zlczbk56UDFkaFR1TmZiXzNHN0o3UHlpT25WWkJVR0JYQ1RRUHJRVXVMakdBb3BFcGpQRk80OXo?oc=5",
+    "pub": "Tue, 15 Dec 2026 12:37"
+   },
+   {
+    "title": "Kremlin rejects Europe's criticism of Putin at G20 over Ukraine - Reuters",
+    "desc": "Kremlin rejects Europe's criticism of Putin at G20 over Ukraine Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1BucHhqV0RXVGhiZERPN0tiWkJxWFFTVXk2NGx2N0lQVXY3aTMxNUZzZ2hpZEdkbHVKazJQaV9scTNfNXBYZ3dEMjZzcmZHcm1veWVPV2o3RURuOEt6SmpIOGJYVS1XOUVyd1Rjenp4V1VXNk9RNl96d09MZzRnb09jSi0yUzR2NGt6dnZUZ3AzSm1CREhrYktGWGlwVFNwRHRISElqTkFCeE1qT1kxV1ZuczFFLXprRE1POGxFZzhjdw?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:06"
+   },
+   {
+    "title": "Trump tells G20 leaders he doesn’t respect some of them ‘even in the slightest’ - The Hill",
+    "desc": "Trump tells G20 leaders he doesn’t respect some of them ‘even in the slightest’ The Hill",
+    "src": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM3B4amtqaFdXaXdhV3MwYnRVclZJZlFWRktlWjM0eDF3Rl9yYVkyQ2VCTlBFalZXYzA3SzlSblk0eXRTUjVFXzZfQ3hDcGlTdGl2TzhVZWRfUzlpYTNRMzBZSm5xUzBKczY1NkxJbzJHbEs0dDhvemhLOTN1V0VjQ3NDVk04MFNPWVJJOEpxVGh5UFFZbjI4VmpETdIBoAFBVV95cUxOTzJZOUFuTU13R1BhU3JXLWxGd2tRcHJFRTljSXJTUVJNZlhrNVhKeHVoZk0xTzA4Ums2R09seHQ2bXZWdmtPM3duc0tsWkwzVUlwWDdoMHc4N3dLdTdmcnJobzNtck93aFk5U3B6SDZzV0cxT0lXVzdKbXN5RUJGX3ROTF9sSGlsYzRXbkIzOHlmUWZVazY3VWFza01tSkxX?oc=5",
+    "pub": "Tue, 15 Dec 2026 12:40"
+   },
+   {
+    "title": "A Delicate Question for G20 Leaders: Where to Stay in Florida? - The New York Times",
+    "desc": "A Delicate Question for G20 Leaders: Where to Stay in Florida? The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDdWcnloTUszMTU4Qm9CSDZoSk1lNWVMazFqcElPcGNsYTVNamJIdEc1R1RESE1ONC1aU3BoQ0hoOTNod0pRWWJoa0ZoTVhXUW91SkhnMGJ5ZVEwR3lfNURGdlZPMVJXTzl1RTZKdGU1MHFlQVIwb1gtWVhqem02Z1YxaVN1V2hDaFltV1ZibXY?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:49"
+   },
+   {
+    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit - CNBC",
+    "desc": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjd1UXB6ZHVGMk54c0FXN0tFY1RyaWdaSHlfQVZSUlU4ODJ3NWVlbG1tLXFnWWNhWnNLQTRicmlnOGpYMlphU1M4d0FmNEEtY3lQUzJoTk42NjJWT19SVTNxYW1rUzFRY2Fzb3Q5MFBNSGNkSnNmN21LNnFUb20xNDFRel_SAYoBQVVfeXFMTkRzdHNGeEp5dEYwN0pvR0ZGSktMZUx1dFFTOWV3SkJSOE0yUnJvTnVRZFo4UVVmbHQ4ak1RbnJzLW96UnRBTlhRRGs0aDJ2V095c0JORmdLZW9ObHMtOHQyeTIxU2VFT29LLVY5QmVOXzBHMkdiYzdnazRKY2VkVEF5UllMcDVyRGV3?oc=5",
+    "pub": "Tue, 15 Dec 2026 09:33"
+   },
+   {
+    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing - NPR",
+    "desc": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnR0d1BJS09DSTR0MmcwTFdnYmQ2ZVN0eHU4NHpKeHp0bWNuLWhtRWk4clhESTEyeHRmXy0tZWVBRTFucWpRcHZldWxhWHVxbndxTFlnWHJaRV9KZGMzQnFHdnU0UVA5ZzNucmtYT0xqZ3d0ODNKMzIwUVNhS2VDN3FQM1J0S2dUbndUa2N6Nnk1d0dKeE53dE1oMXA4bUJUanhUb1htYXNiTnJx?oc=5",
+    "pub": "Tue, 15 Dec 2026 12:31"
+   },
+   {
+    "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks - Reuters",
+    "desc": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+    "pub": "Tue, 15 Dec 2026 17:22"
+   },
+   {
+    "title": "Exclusive | Draft G20 text drops US trade push opposed by China, Brazil, developing nations - South China Morning Post",
+    "desc": "Exclusive | Draft G20 text drops US trade push opposed by China, Brazil, developing nations South China Morning Post",
+    "src": "South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2pzeUtDSWpBbm1hX3lnWHUxa3BRVlEtZGNfOHZjUFZTekVCTnZhNG9EYU5xZXdKYl83S25yU05kU2wwWXNsYVd5SHlLSlJ2UFhod3Rrb1BVLVFiUlBzbHhNclRQRXFqWkFBaUN2bVUxa1ZvYTh1bzA3MHhac0tjbFQ1V1A4Zmh5SERGSVNmdDlGdkFVVHdNbGl2dVJWdHdCb05nQjk0N01GZEJVRGdJSERXMmRhcHdpeFl3c2I2SlpsYVlGV29XNtIByAFBVV95cUxNbi02NFVkZl9QRVlPVGJhQ2JCaE84d2dCYnBiWEVWVmtmNUNtTWJQZWFCaXdQV3pNNFVsQUZ6Mm52bmQwc1lUVTBZVkVNamJHbEFwYmtVenc1ekFYRk9CXzFvMnBwMjkyQlQ2bmJKOGg1VzhSTnk0azZ2aUxYNkdFMklhbGpCblFSUnR3b3MzSS02bXZVb2hwNkNsUDJNanhNQXIwWWFzN1hXcnhvd0RKRmlWWURBYlY1R3RVVFlxODZwa0VrcTRMaQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 15:15"
+   }
+  ],
+  "telegram": [
+   "[대신 전략 12-15 17:31] [퀀틴전시 플랜] AI 불확실성과 추가 긴축 우려, 수급 부담까지 중첩\n[대신증권 이경민]\n#이경민 #SK하이닉스\nAI 규제 우려\nAI 국제 규제 논의 확대, 규제 도입 불확실성, 투자 심리 부담 가중\n#수급 #SK하이닉스\nSK하이닉스 수급 공백\n자사주 매입 종료, 외국인 순매도 지속, 수급 공백 우려 증폭\n#금리 #긴축\n금리 인상 우려\n연준 추가 긴축 가능성, 장단기 금리차 축소, 은행주 투자 심리 위축\n📎PDF | ➡️보고서원문| 🔴AI요약/해설",
+   "[유안타 투자전략 12-15 16:56] [국내주식 마감시황] AI도 연준도 무섭다 (12/15)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,010pt(-2.4%), KOSDAQ 741pt(+0.9%)\n① 해외 시황 : 반복되는 AI 악재, 이번에는 글로벌 AI 규제 논의\n-간밤 미국 주식시장은 다우 -1%, S&P500 -1.2%, 나스닥 -1.2%로 동반 하락(필라델피아 반도체지수 -3.1%). AI 인프라 자금조달 불확실성 지속되는 가운데 무살렘 세인트루이스 연은 총재는 내년 봄까지 수차례 추가 금리 인상이 …",
+   "[미래에셋 시황(서상영) 12-15 14:09] 12/15 아시아 증시: AI 규제 논의와 수급 부담으로 하락\n한국 증시를 비롯한 아시아 증시는 전일 G20 정상회의에서 주요국 정상들의 AI 규제 강화 발언 여파로 반도체 중심으로 하락. 특히 미국과 중국의 AI 관련 규제 언급에 이어 차기 G20 의장국인 영국이 2027년까지 국제적인 AI 규제 협약 체결을 추진하겠다고 발표. 더불어 프랑스는 최첨단 AI 모델에 대한 감사와 중대한 사고 보고체계 마련을 제안. 여기에 핀란드가 향후 6개월 이내 통제되지 않는 AI로 인한 재앙 발생 가능성을 경고…",
+   "[유안타 투자전략 12-15 13:47] [장중 긴급시황] AI만 빠지는 것이 아니다 (12/15) \n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 4,915pt(-4.2%), KOSDAQ 723pt(-1.6%) (오후 1시 45분 기준)\n① 해외 시황 : 반복되는 AI 악재, 여전히 매파적인 연준\n-간밤 미국 주식시장은 다우 -1.0%, S&P500 -1.2%, 나스닥 -1.2%로 동반 하락(필라델피아 반도체지수 -3.1%). 코어위브의 43억달러 규모 신규 대출 계약 체결 공식 발표에도 AI 인프라 투자 관련 불확실성…",
+   "[한투 매크로 12-15 13:31] [한투증권 안재균] 채권 Note_장단기 스프레드 축소에 대한 시각(261215)\n미국 장단기 스프레드 축소세가 빠르게 전개되면서 2024년 12월 수준과 같아졌습니다. 당시에는 연준의 기준금리 인하를 앞둔 단계였지만, 지금은 추가 금리인상을 예고한다는 차이점이 있습니다. 그럼에도 장단기 스프레드가 역전을 눈앞에 두는 것은 추가 금리인상에 의한 부정적 영향을 우려하기 때문입니다. \n다만 유가 하락에 의한 소비의 긍정적 효과를 고려하면 장단기 스프레드가 역전될 정도의 장기 국채 금리 하락 전망은 과…",
+   "[유안타 투자전략 12-15 08:37] 🧿 유안타 AI 미국 주식시장 마감시황(12/15)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n오라클의 호실적에도 엔비디아 네오클라우드 자금난 경고와 연준의 매파적 기조가 AI 성장주를 다시 끌어내린 하루였습니다. 기술주(나스닥 -1.18%)가 낙폭을 주도한 가운데 금·비트코인 같은 대체자산마저 동반 하락했고, 방어주 유틸리티(+0.81%)만 홀로 버텼습니다.\n━━━━━━━━━━━━━━━\n🔥 [1] 오늘의 핵심…",
+   "[유안타 투자전략 12-15 08:21] 🧿유안타 [Economist 김호정(02-3770-3630)]\n[12월 2주차] 경제의 판도를 움직이는 변수들: 착시가 걷히면\n■ 핵심 요약\n1. 정제제품 가격의 전가 효과가 약화되면서 ’27년 한·미 근원물가 둔화 전망.\n2. 연준은 1월 동결 후 3월과 6월 각각 25bp 인상, 최종금리 상단 4.75% 전망 유지.\n3. ’27년 2분기 달러 약세 전환을 예상하며, 원/달러 환율은 완만한 하락세를 이어갈 전망.\n■ 1) 한·미 물가: 정제제품 가격의 전가 효과 약화\n• 미국은 임금과 단위노동비…",
+   "[신한 전략 12-15 07:59] ★ Daily Market Digest - 2026년 12월 15일\n시황 강진혁 ☎02-3772-2329\n▶ Daily Review Summary\n- 미국 시장은 Oracle 실적 경계 속 기술주·금융주 중심 매물 출회되며 위험 회피 심화. S&P500 -1.2%, NASDAQ -1.2%, Dow -1.0%, VIX 24p↑\n- G20 정상회의 중 AI 개발 규제 촉구. 美中 양국 정상회담서 무역휴전 연장 등 논의\n- 사이버공격 우려+장단기 금리차 축소 등에 은행(JPM -2.9%, BAC -2.…",
+   "[한화 투자전략 12-15 07:59] ★ 주식 아침 시황 (12/15)\n- 다우지수 48,499.55pt -1.01%\n  S&P500지수 6,984.58pt -1.15%\n  나스닥지수 23,308.75pt -1.18%\n- 뉴욕 증시는 AI 자금조달 우려 재확산되며 하락 마감. 엔비디아(-3.07%) 중국 고객사의 신용보증 한도 축소 계획 소식에 자금조달 우려 재확산됨에 따라 인텔(-5.11%) 등 반도체 업종 하락. 연준의 추가 인상 경계감 더해지며 매도세 확대. 한편, 금융시스템 사이버공격 지속으로 JP모건(-2.91%) 등 대형 …",
+   "[신한 전략 12-15 07:54] 『글로벌 주식전략; 2018년말을 닮은 시장, 공은 연준에게로』\n글로벌전략 김성환 ☎️ 02-3772-2637\n \n- 최근 급락 장세, 실적 우려/금융경색/긴축 조합됐던 2018년 4분기와 유사\n- 신용경색 국면에서 긴축이 조합되면서 추후 반등의 키는 연준에게로 이동\n※ 원문 확인: http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355521\n위 내용은 2026년 12월 15일 07시 39분 현재 조사분석자료 공표 승인이 이뤄진…",
+   "[키움 전략(한지영) 12-15 07:46] [12/15, 장 시작 전 생각: AI 불안 & 수급 불안, 키움 한지영]\n- 다우 -1.0%, S&P500 -1.2%, 나스닥 -1.2%\n- 마이크론 -2.3%, 엔비디아 -3.0%, 오라클 +1.5%(시간외 강보합)\n- 미 10년물 금리 4.83%, WTI 76.6달러, 달러 인덱스 105.6pt\n1.\n미국 증시는 전강후약 장세로 아쉽게 종료됐네요.\n장 초반에는 마이크론(-2.3%), 브로드컴(-0.8%) 등 AI, 반도체주를 중심으로 강세를 보이기도 했으나, \n이후 “몇차례 추가 금리인상이 …",
+   "[메리츠 투자전략 12-15 07:39] 📮[MERITZ Strategy Daily 전략공감2.0] 2026.12.15(화)\n[채권전략 윤여삼] Strategy Idea: 연준의 긴축과 현금의 소중함\n- 유가를 잡지 못해 인플레 부담 금리인상까지 단행한 연준과 글로벌 중앙은행\n- 정치 혼란 속 주요국 재정정책 손발이 묶이는 상황에서 통화정책 긴축까지 가세. 글로벌 유동성 여건 제한되며, 2026년 하반기 달러 이외에 대부분 자산 투자 어려움 겪어\n- 유가 하락 기반 금융시장 안정근거 확인. 1)디젤 가격 갤론당 5달러와 2)미국채10년과…"
+  ]
+ },
+ "usage": {
+  "in": 7489,
+  "out": 1210,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

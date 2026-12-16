@@ -1,9 +1,9 @@
 # 🧠 시황두뇌
 
-## 🟢 유지 — 오늘은 유지, 코스피 5,000선 안착 여부와 외국인 수급을 확인하십시오.
+## 🟢 유지 — 오늘은 유지, 미국 증시의 변동성 진정 여부와 외국인 수급을 확인하십시오.
 
-**2026-12-16 17:04 KST** · 마감 후 · 레짐 🔴 위험회피  
-코스피 5,040 (-1.78%) · 원달러 1,350원 (+2.0%) · S&P500 6,985 (-1.15%) · 나스닥 23,309 (-1.18%) · VIX 24.61 · 미10년물 4.86%
+**2026-12-16 19:11 KST** · 야간 · 레짐 🔴 위험회피  
+코스피 5,040 (-1.78%) · 코스닥 732.52 (-0.22%) · 원달러 1,357원 (+2.54%) · S&P500 6,985 (-1.15%) · 나스닥 23,309 (-1.18%) · VIX 24.43
 
 > 🔎 **이벤트 심층 분석 (높음)** — [엔비디아 대중국 수출 통제 강화 및 재무 리스크 부각](https://kayla713.github.io/Market-Brain/events/?id=2026-12-16-nvidia-china-export-control) · 엔비디아의 대중국 저사양 칩 공급 중단과 재무적 불확실성이 겹치며 기술주 투자 심리가 급랭했습니다. _(2026-12-16 09:05, 1차)_
 
@@ -11,32 +11,32 @@
 
 > 🔎 **이벤트 심층 분석 (높음)** — [G20 정상회의의 지정학적 균열과 연준의 매파적 긴축 경계](https://kayla713.github.io/Market-Brain/events/?id=2026-12-16-g20-fed-tightening) · G20 내 갈등 심화와 연준의 추가 금리 인상 우려로 시장 변동성 확대 _(2026-12-16 04:28, 1차)_
 
-### 코스피 5,000선 사수, 반도체 반등이 이끈 혼조 마감
+### AI 인프라 노이즈와 긴축 경계감 속 시장 관망
 
-**🇺🇸 미국·글로벌** — 밤사이 미국 증시는 11월 근원 생산자물가(PPI)가 전월 대비 0.4% 상승하며 예상치를 상회하고, 윌리엄스 뉴욕 연은 총재가 추가 긴축 필요성을 언급하며 다우 -1.6%, S&P500 -1.3% 하락했습니다. 엔비디아는 대중국 AI칩 공급 중단 및 수출 통제 우려로 -3.56% 하락하며 연중 최저치를 기록했습니다.
+**🇺🇸 미국·글로벌** — 밤사이 미국 증시는 11월 근원 생산자물가(PPI)가 예상치를 상회하고, 존 윌리엄스 뉴욕 연은 총재가 추가 긴축 가능성을 시사하며 다우 -1.6%, S&P500 -1.3%, 나스닥 -0.9% 하락했습니다. 엔비디아는 중국향 반도체 공급 중단 및 재무 보고 조사 우려로 연중 최저치를 기록하며 기술주 전반의 투자심리를 위축시켰습니다.
 
-**🇰🇷 국내** — 국내 증시는 장 초반 급락했으나, 미·중 정상회담에서 반도체 수출 확대 의향이 확인되며 코스피가 5,039.69(+0.59%)로 반등 마감했습니다. 외국인은 9거래일 연속 순매도를 지속했으나, 반도체 대형주 중심의 저가 매수세가 유입되며 지수 하단을 지지했습니다.
+**🇰🇷 국내** — 국내 증시는 미-중 긴장 완화 기대와 반도체 대형주 반등에 힘입어 코스피가 5,040선(+0.59%)으로 반등했으나, 외국인은 9거래일 연속 순매도를 지속하며 수급 부담이 여전합니다. 코스닥은 시총 상위주 매물 출회로 1%대 약세를 보이며 차별화된 흐름을 나타냈습니다.
 
-미국발 AI 인프라 투자 의구심과 추가 긴축 우려가 시장을 짓눌렀으나, 국내 증시는 미·중 정상회담의 반도체 협력 기대감으로 5,000선을 회복했습니다. 증권사 채널에 따르면, 외국인의 연속 매도세가 지속되는 가운데 반도체 ETF로의 자금 유입이 관찰되는 등 수급 차별화가 뚜렷합니다. 국제금융센터는 미국 근원 PPI 오름세 지속과 연준의 매파적 기조가 시장 변동성을 키우고 있다고 분석했습니다.
+미국은 AI 인프라 투자 수익성 의구심과 물가 상승에 따른 추가 긴축 경계감이 겹치며 기술주 중심의 조정이 이어지고 있습니다. 국제금융센터에 따르면 윌리엄스 총재는 인플레이션 억제를 위해 내년 추가 금리 인상이 적절할 수 있다고 언급하며 시장의 금리 인하 기대를 낮췄습니다. 증권사 채널에 따르면 엔비디아의 급락은 AI 밸류체인 전반의 자본지출(Capex) 위축 우려를 자극하고 있으나, 오라클 등 일부 기업의 실적 호조가 하단을 지지하는 모습입니다. 국내 증시는 외국인의 지속적인 매도세 속에서도 반도체 중심의 저가 매수세가 유입되며 5,000선 방어력을 테스트하고 있습니다.
 
-## 증권사 뷰 종합 — 강세 0 · 중립 0 · 약세 5
+## 증권사 뷰 종합 — 강세 0 · 중립 1 · 약세 4
 
-- **공통 시각:** 미국발 긴축 우려와 AI 인프라 투자 수익성 논란으로 단기 변동성 확대가 불가피하다는 시각이 지배적입니다.
-- **갈리는 지점:** 반도체 대형주에 대해서는 수급 공백을 우려하는 시각과 저가 매수 기회라는 시각이 팽팽하게 맞서고 있습니다.
+- **공통 시각:** 대외 불확실성과 긴축 경계감이 잔존하여 보수적 대응이 필요하다는 의견이 지배적입니다.
+- **갈리는 지점:** 반도체 업종의 경우, 엔비디아발 악재와 대중국 수출 확대 기대가 충돌하며 증권사별로 해석이 엇갈리고 있습니다.
 
-톤 지수(강세−약세 비율, -1~+1) 최근 추이: 12-12 +0.50 → 12-13 -0.33 → 12-14 +0.40 → 12-15 -0.57 → 12-16 -1.00
+톤 지수(강세−약세 비율, -1~+1) 최근 추이: 12-12 +0.50 → 12-13 -0.33 → 12-14 +0.40 → 12-15 -0.57 → 12-16 -0.80
 
 | 채널 | 톤 | 5일 추이 | 핵심 포인트 |
 |---|:-:|:-:|---|
-| 신한 전략 | 🔴 약세 | 🟡🔴🟡🔴🔴 | AI Capex 의구심과 추가 긴축 경계로 인한 고변동성 장세 지속 예상 |
-| 대신 전략 | 🔴 약세 | 🟢🔴🟢🟡🔴 | 수급 부담과 AI 불확실성이 중첩되어 지수 되돌림은 제한적일 것 |
-| 유진 전략(허재환) | 🔴 약세 | 🔴🔴🟡🔴🔴 | 경기 둔화가 가시화되는 상황에서 연준의 긴축은 시장에 가장 큰 위협 |
-| 키움 전략(한지영) | 🔴 약세 | 🟢🔴🟢🔴🔴 | 알려진 악재의 반복이나 외국인 매도세가 진정되기 전까지는 신중한 접근 필요 |
-| 한화 투자전략 | 🔴 약세 | 🟡🔴🟢🔴🔴 | 미국발 긴축 경계감이 여전하여 반등 시마다 비중 축소 권고 |
+| 대신 전략 | 🔴 약세 | 🟢🔴🟢🟡🔴 | 긴축 우려 지속 및 외국인 수급 부담으로 변동성 장세 지속 예상 |
+| 유안타 투자전략 | 🔴 약세 | 🟢🔴🟢🔴🔴 | 반복되는 AI 악재와 글로벌 규제 논의가 시장 전반을 짓누르는 상황 |
+| 유진 전략(허재환) | 🔴 약세 | 🔴🔴🟡🔴🔴 | 경기 둔화 우려 속 연준의 긴축 기조가 주식시장에 가장 취약한 환경 조성 |
+| 키움 전략(한지영) | 🔴 약세 | 🟢🔴🟢🔴🔴 | 알려진 악재의 익숙함에도 불구하고 외국인 매도세가 진정되지 않아 신중한 접근 필요 |
+| 메리츠 투자전략 | 🟡 중립 | 🟢🟡🟡🟡🟡 | 시장 변동성 확대에 따른 방어적 포트폴리오 유지 권고 _(묘사만, 이전 톤 유지)_ |
 
 ## 포트폴리오
 
-> 시장 불확실성이 높은 상황에서 코어 자산의 비중을 유지하여 하방 경직성을 확보했습니다. 반도체 관련 노이즈가 크지만, 미·중 협력 기대감을 반영해 반도체 및 보안 관련 새틀라이트 비중을 유지하며 대응합니다.
+> 시장 변동성이 확대되는 구간으로, 코어 자산(미국 대형·단기채)을 통해 하방 경직성을 확보하고 새틀라이트는 AI 인프라 내 실적주 위주로 선별하여 대응합니다. 현재 포트폴리오는 위험회피 국면을 반영하여 주식 비중을 40% 수준으로 관리하고 있습니다.
 
 | 구분 | 종목 | 이전 | 이번 |
 |---|---|---:|---:|
@@ -56,8 +56,8 @@ _이전 = 2026-12-16 04:27 KST · 새틀라이트 종목 배분 기준 2026-12-1
 
 <details><summary>새틀라이트 종목별 이유</summary>
 
-- **브로드컴 (AVGO)** 4% — AI 맞춤형 칩 수요 지속 및 20일 수익률 방어력 고려.
-- **팔로알토 (PANW)** 4% — 사이버 보안 수요 증가 및 20일 수익률 강세 반영.
+- **브로드컴 (AVGO)** 4% — AI 맞춤형 칩 수요 지속 및 20일 수익률 방어력 고려
+- **팔로알토 (PANW)** 4% — 사이버 보안 수요 증가 및 20일 수익률 강세 반영
 
 </details>
 
@@ -76,15 +76,15 @@ _이전 = 2026-12-16 04:27 KST · 새틀라이트 종목 배분 기준 2026-12-1
 
 <details><summary>자산군별 비중 근거</summary>
 
-- **국내 대형** 10%: 5,000선 지지력 확인 및 반도체 반등에 따른 최소 보유 유지
-- **국내 테마** 0%: 대형주 중심의 수급 쏠림으로 인해 개별 테마 접근은 보수적 유지
-- **미국 대형** 22%: 핵심 자산으로서 변동성 구간에서도 기본 비중 유지
-- **미국 반도체** 4%: 엔비디아 악재가 있으나 반도체 사이클 회복 기대감으로 비중 유지
-- **AI 응용·보안** 4%: 사이버 보안 수요 등 AI 인프라 외 성장 동력 확보
+- **국내 대형** 10%: 외국인 매도 지속 및 5,000선 안착 확인 필요로 기존 비중 유지
+- **국내 테마** 0%: 대형주 중심의 수급 쏠림으로 개별 테마 접근은 보류
+- **미국 대형** 22%: 시장 변동성 확대에 따른 핵심 자산으로서의 방어력 유지
+- **미국 반도체** 4%: 엔비디아 노이즈 지속으로 추가 확대보다는 기존 비중 유지
+- **AI 응용·보안** 4%: 사이버 보안 등 실적 기반의 AI 응용 분야는 보유
 - **미국 단기국채** 27%: 원화 약세 국면의 완충 역할 및 이자 수익 확보
-- **국내 단기채·CD** 18%: 안정적인 원화 대기 자금 확보
+- **국내 단기채·CD** 18%: 시장 불확실성 대비 유동성 확보
 - **장기채** 10%: 금리 하락 기대가 뚜렷하지 않아 전술적 비중 유지
-- **현금** 5%: 시장 급변 대비 최소 유동성 유지
+- **현금** 5%: 최소 유동성 유지
 
 </details>
 
@@ -209,33 +209,33 @@ _이전 = 2026-12-16 04:27 KST · 새틀라이트 종목 배분 기준 2026-12-1
 
 ## 핵심 이슈
 
-- 🔴 **미국 11월 근원 PPI 상승** — 전월 대비 0.4% 상승하며 예상치(0.2%)를 상회, 인플레이션 압력 지속 확인
-- 🟢 **미·중 반도체 협력 기대** — 트럼프 대통령이 시진핑 주석과의 회담에서 대중국 반도체 수출 확대 의향 표명
-- 🔴 **외국인 수급 공백** — 외국인이 9거래일 연속 코스피 순매도를 이어가며 지수 상단을 제약
+- 🔴 **미국 11월 근원 PPI 상승** — 전월 대비 0.4% 상승하며 예상치(0.2%)를 상회, 인플레이션 둔화 지연 우려 확대
+- 🔴 **엔비디아 대중국 공급 중단** — 중국향 AI 반도체 4종 공급 중단 및 재무 보고 조사 보도로 연중 최저치 기록
+- 🟢 **미-중 정상회담 긍정적 기류** — 트럼프 대통령이 중국에 대한 반도체 수출 확대 의향을 표명하며 국내 반도체주 반등 견인
 
 ## 앞으로 지켜볼 것
 
-- 코스피 5,000선 지지 여부
-- 외국인 코스피 순매도 규모
-- 미국 12월 FOMC 관련 연준 위원 발언
+- 미국 10년물 국채 금리 4.8%대 안착 여부
+- 외국인 코스피 순매도 강도 변화
+- 엔비디아 주가 변동성 및 AI Capex 관련 뉴스
 
 ## 증권사 채널에서만 포착된 포인트 (검증되지 않은 정보)
 
-- 반도체 ETF로의 외국인 자금 유입 포착
-- 사이버 보안 관련주 강세 지속
-- AI 에이전트 시장 경쟁 심화
+- 엔비디아의 재무 보고 조사 및 대중국 수출 제한 이슈가 AI 밸류체인 전반의 투자심리를 악화시킴
+- 미-중 정상회담에서 트럼프의 대중 반도체 수출 확대 의향 표명은 국내 반도체주에 단기 호재로 작용
 
 ## 주요 지표
 
 | 지표 | 현재 | 1일 | 5일 | 20일 |
 |---|---:|---:|---:|---:|
 | KOSPI | 5039.69 | -1.78% | -5.42% | +1.43% |
-| USD/KRW | 1349.66 | +2.0% | +2.46% | +1.25% |
+| KOSDAQ | 732.52 | -0.22% | +0.41% | +12.68% |
+| USD/KRW | 1356.82 | +2.54% | +3.0% | +1.79% |
 | S&P 500 | 6984.58 | -1.15% | -3.29% | -7.63% |
 | NASDAQ | 23308.75 | -1.18% | -2.17% | -7.27% |
-| VIX | 24.61 | +5.85% | +5.8% | +7.42% |
+| VIX | 24.43 | -0.73% | +11.91% | -4.05% |
 | US 10Y | 4.86 | -0.49% | -2.9% | -5.72% |
-| WTI 유가 | 76.55 | +0.62% | -6.66% | -11.0% |
+| WTI 유가 | 76.54 | +0.6% | -6.67% | -11.01% |
 | 금 | 335.36 | -1.59% | -3.18% | -5.65% |
 | 미국 장기채 | 82.34 | +0.68% | +2.12% | +4.14% |
 | 미국 단기국채 | 100.56 | +0.01% | +0.09% | +0.32% |
@@ -254,8 +254,12 @@ _이전 = 2026-12-16 04:27 KST · 새틀라이트 종목 배분 기준 2026-12-1
 - NASDAQ 하락추세(20/60일선 아래)
 - KOSPI 하락추세(20/60일선 아래)
 
-## 텔레그램 최근 메시지 (38건)
+## 텔레그램 최근 메시지 (39건)
 
+- **[대신 전략 12-16 19:09]** [퀀틴전시 플랜] 대외 불확실성 잔존, 수급 부담 완화 가능성 모색 [↗](https://t.me/daishinstrategy/6494)
+- **[글로벌마켓인사이트 12-16 17:28]** 한국&중국 마켓 클로징(12월 16일) [↗](https://t.me/globalmktinsight/8123)
+- **[유안타 투자전략 12-16 17:19]** [국내주식 마감시황] 5천피 절대사수 이후: 마이크론 실적, 자사주 매입 종료 (12/16) [↗](https://t.me/yuantais/14150)
+- **[유진 전략(허재환) 12-16 17:06]** Tesla’s Future Hangs on Self-Driving. Europe Is About to Test That Bet. (12/15) [↗](https://t.me/huhjae/4816)
 - **[신한 전략 12-16 16:51]** 국내 주식 마감 시황 - 12월 16일 [↗](https://t.me/shStrategy/7278)
 - **[한화 투자전략 12-16 15:59]** ★ 주식 마감 시황 (12/16) [↗](https://t.me/hanwhastrategy/29503)
 - **[한화 투자전략 12-16 15:58]** ★ 채권 마감 시황 (12/16) [↗](https://t.me/hanwhastrategy/29502)
@@ -270,7 +274,6 @@ _이전 = 2026-12-16 04:27 KST · 새틀라이트 종목 배분 기준 2026-12-1
 - **[유진 전략(허재환) 12-16 09:01]** • Check : 사이버보안 +1.7%, 금(GLD) +1%  [↗](https://t.me/huhjae/4815)
 - **[유진 전략(허재환) 12-16 08:58]** [Web발신] [↗](https://t.me/huhjae/4813)
 - **[글로벌마켓인사이트 12-16 08:56]** 국제금융센터 2027년 전망 세미나 지난 12월 3일 은행연합회관에서 열린 <국제금융센터 2027년 전망 세미나>를 공유합니다. https://www.youtube.com/live [↗](https://t.me/globalmktinsight/8119)
-- **[글로벌마켓인사이트 12-16 08:56]** 국제금융센터 2027년 전망 세미나 [↗](https://t.me/globalmktinsight/8118)
 - **[신한 전략 12-16 08:39]** ★ Daily Market Digest - 2026년 12월 16일 [↗](https://t.me/shStrategy/7275)
 - **[유안타 투자전략 12-16 08:34]** 🧿 유안타 AI 미국 주식시장 마감시황(12/16) [↗](https://t.me/yuantais/14149)
 - **[한화 투자전략 12-16 08:12]** ★ 환율 아침 시황 (12/16) [↗](https://t.me/hanwhastrategy/29500)
@@ -278,45 +281,42 @@ _이전 = 2026-12-16 04:27 KST · 새틀라이트 종목 배분 기준 2026-12-1
 - **[한화 투자전략 12-16 08:11]** ★ 채권 아침 시황 (12/16) [↗](https://t.me/hanwhastrategy/29498)
 - **[유진 전략(허재환) 12-16 08:05]** 안녕하세요, 유진투자증권 시황 담당 이준영입니다. 자세한 내용은 자료 참고 부탁드립니다. 감사합니다! [↗](https://t.me/huhjae/4812)
 - **[신한 전략 12-16 07:58]** 『[국내주식전략] 변동성의 시대, 누가 한국을 살 것인가』 [↗](https://t.me/shStrategy/7274)
-- **[신한 전략 12-16 07:55]** 『디지털 자산; 보안 패러다임 시프트(PPT)』 [↗](https://t.me/shStrategy/7273)
-- **[미래에셋 채권 12-16 07:49]** <존 윌리엄스 뉴욕 연은총재 연설(투표권O, 26/12/15)> [↗](https://t.me/miraebond/3665)
-- **[미래에셋 채권 12-16 07:49]** 일일 상품시장 동향 및 경제지표 발표(26/12/16, 블룸버그 데이터 기준, 미래에셋 정형기) [↗](https://t.me/miraebond/3664)
 
-## 참고한 뉴스 (57건)
+## 참고한 뉴스 (49건)
 
 - [[12.16] 미국 11월 근원 생산자물가, 오름세 지속. 뉴욕 연은 총재는 추가 긴축 가능성 언급 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37804&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.15] G20 회의, 의미 있는 성과는 기대난. 세인트루이스 연은 총재 금리인상 예상 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37801&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.14] 미국 트럼프, 임시예산안 서명으로 셧다운 회피. 연준은 단기 국채 100억달러 매입 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37797&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.12] 美 임시예산안 처리 지연으로 일시적 셧다운 우려되나, 상원 최종 통과 전망 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37795&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
-- [[12.16] 미국 11월 근원 생산자물가, 오름세 지속. 뉴욕 연은 총재는 추가 긴축 가능성 언급 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37804&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.15] G20 회의, 의미 있는 성과는 기대난. 세인트루이스 연은 총재 금리인상 예상 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37801&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[은행] 글로벌 은행산업 트렌드(12.14)](https://www.kcif.or.kr/annual/reportView?rpt_no=37798&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.14] 미국 트럼프, 임시예산안 서명으로 셧다운 회피. 연준은 단기 국채 100억달러 매입 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37797&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.16] 미국 11월 근원 생산자물가, 오름세 지속. 뉴욕 연은 총재는 추가 긴축 가능성 언급 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37804&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
-- [[12.15] G20 회의, 의미 있는 성과는 기대난. 세인트루이스 연은 총재 금리인상 예상 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37801&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
-- [[은행] 글로벌 은행산업 트렌드(12.14)](https://www.kcif.or.kr/annual/reportView?rpt_no=37798&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
-- [[12.14] 미국 트럼프, 임시예산안 서명으로 셧다운 회피. 연준은 단기 국채 100억달러 매입 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37797&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
-- [증시 반등에 국고채 금리 혼조세…3년물 연 3.475%(종합)](https://www.yna.co.kr/view/AKR20261216153051008) · 연합뉴스 경제
-- [국고채 금리 혼조세…3년물 연 3.475%](https://www.yna.co.kr/view/AKR20261216153000008) · 연합뉴스 경제
-- [관세청, 가족·지인 명의로 숨긴 체납자 가상자산도 추적](https://www.yna.co.kr/view/AKR20261216150900002) · 연합뉴스 경제
-- [강광석 전남광주시의원 "앰코 반도체 증설에 지역 노동자 배제"](https://www.yna.co.kr/view/AKR20261216146700054) · 연합뉴스 경제
-- [코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)](https://www.yna.co.kr/view/AKR20261216139551008) · 연합뉴스 경제
-- [[마감시황] '삼전닉스' 반등에 코스피 5030선 마감…보안·로봇주는 급락](https://www.hankyung.com/article/202612164127i) · 한국경제 증권
-- ['해킹 무서워'…반도체 대신 돈 몰리더니 21% 날았다](https://www.hankyung.com/article/202612163907i) · 한국경제 증권
-- [코스피, AI반도체 저가매수 유입에 5000선 회복 마감](https://www.hankyung.com/article/2026121640796) · 한국경제 증권
+- [이소영 중기장관 "中企도 호남 반도체 산단 추진 준비 시작해야"](https://www.yna.co.kr/view/AKR20261216144200030) · 연합뉴스 경제
+- [금융위원장 "양극화·고금리 대응…포용·생산적 금융 강화"](https://www.yna.co.kr/view/AKR20261216158100002) · 연합뉴스 경제
+- [아슬아슬 코스피…올 상승분 모두 반납한 나스닥](https://www.hankyung.com/article/2026121646121) · 한국경제 증권
+- [한국 증시 흔드는 MSCI ETF 분배금](https://www.hankyung.com/article/2026121646111) · 한국경제 증권
+- [AI 불안에 더해진 'R의 공포'…이번주가 마지막 고비 될까](https://www.hankyung.com/article/202612164100i) · 한국경제 증권
+- [하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]](https://www.mk.co.kr/news/stock/12235951) · 매일경제 증권
 - [이틀간 ‘삼전닉스’ 2.5조 던진 외국인, 오히려 반도체 ETF는 샀다…왜?](https://www.mk.co.kr/news/stock/12235744) · 매일경제 증권
-- [‘반등 성공’ 코스피, 5000선 되찾고 마감…코스닥은 1%대 내려](https://www.mk.co.kr/news/stock/12235651) · 매일경제 증권
-- [코스피보단 코스닥, 대형주보단 중소형주?…증시 판도 바뀌나](https://www.mk.co.kr/news/stock/12235548) · 매일경제 증권
-- [“내년에도 반도체가 증시 주도”…토스증권, 2027년 전망 보고서 ‘QnA 2027’ 발간](https://www.mk.co.kr/news/stock/12235513) · 매일경제 증권
-- [강달러에 주가 하락 겹치며 원화값 ‘뚝’…이틀새 27.7원 내려](https://www.mk.co.kr/news/economy/12235673) · 매일경제 경제
-- [Woolworths online services to stay down until 2027 after cyberattack](https://www.investing.com/news/stock-market-news/woolworths-online-services-to-stay-down-until-2027-after-cyberattack-93CH-5089097) · Investing.com
-- [Indonesia central bank hikes rates again to defend rupiah](https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095) · Investing.com
-- [UK inflation unexpectedly holds at 3.6% in November](https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075) · Investing.com
-- [Gold prices slip as dollar strengthens on Fed hike expectations](https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837) · Investing.com
-- [Asia stocks dip as AI concerns, hawkish Fed outlook weigh](https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818) · Investing.com
+- [[표] 외국환율고시표](https://www.mk.co.kr/news/economy/12235848) · 매일경제 경제
+- [U.S. stock futures rise as tech finds footing after bruising losses](https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692) · Investing.com
+- [Why is TKMS stock sliding today?](https://www.investing.com/news/stock-market-news/why-is-tkms-stock-sliding-today-93CH-5089362) · Investing.com
+- [Qualys CEO Sumedh Thakar sells $755,204 in company stock](https://www.investing.com/news/insider-trading-news/qualys-ceo-sumedh-thakar-sells-755204-in-company-stock-93CH-5089360) · Investing.com
+- [General Dynamics stock rating cut to Underweight by Morgan Stanley on growth outlook](https://www.investing.com/news/analyst-ratings/general-dynamics-stock-rating-cut-to-underweight-by-morgan-stanley-on-growth-outlook-93CH-5089357) · Investing.com
+- [Mizuho initiates Trade Desk stock with Underperform, $12 price target](https://www.investing.com/news/analyst-ratings/mizuho-initiates-trade-desk-stock-with-underperform-12-price-target-93CH-5089358) · Investing.com
+- [TKMS stock drops as Citi downgrades on valuation concerns](https://www.investing.com/news/analyst-ratings/tkms-stock-drops-as-citi-downgrades-on-valuation-concerns-5089351) · Investing.com
+- [AppLovin stock gets Outperform rating, $550 target from Mizuho](https://www.investing.com/news/analyst-ratings/applovin-stock-gets-outperform-rating-550-target-from-mizuho-93CH-5089350) · Investing.com
+- [India’s retail inflation jumps to 6.17% in November, undershooting forecasts](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html) · CNBC Markets
+- [Fed's Warsh may not be able to avoid the Cook case much longer](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html) · CNBC Markets
+- [Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey](https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html) · CNBC Markets
+- [U.S. consumer prices dip in November, but annual rate still 3.7%](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) · CNBC Markets
+- [Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.](https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories) · MarketWatch
+- [Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories) · MarketWatch
+- [정부, 23일 공공기관 2차 지방이전 계획 발표](https://www.yna.co.kr/view/AKR20261216176200003) · 연합뉴스 경제
+- [경북도·포항시, 영일만대교 노선 국토부 안에 합의](https://www.yna.co.kr/view/AKR20261216175800053) · 연합뉴스 경제
+- ["성적에 얽매이지 말자"…서울대 공대, 창업인재 투자 본격화](https://www.yna.co.kr/view/AKR20261216173600004) · 연합뉴스 경제
+- [농식품부, 내년 농식품 벤처·창업기업 육성에 257억원 편성](https://www.yna.co.kr/view/AKR20261216119500030) · 연합뉴스 경제
+- [스텔라, 이타닉가든서 미슐랭 1스타 식당 셰프들과 연말 행사](https://www.yna.co.kr/view/AKR20261216161700030) · 연합뉴스 경제
 
 ---
-_텔레그램 상태: 글로벌마켓인사이트 5, 미래에셋 ETF(윤재홍) 3, 유진 전략(허재환) 5, 미래에셋 투자전략 1, 미래에셋 시황(서상영) 4, 미래에셋 채권 4, 미래에셋 반도체 0, 키움 전략(한지영) 2, 대신 전략 3, 하나 매크로 0, 하나 주식전략 0, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 5, KB 시황(하인환) 0, 한화 투자전략 5, 유안타 투자전략 1, 현대차 투자전략 0_
-_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 4건(본문 0)_
+_텔레그램 상태: 글로벌마켓인사이트 5, 미래에셋 ETF(윤재홍) 3, 유진 전략(허재환) 5, 미래에셋 투자전략 1, 미래에셋 시황(서상영) 4, 미래에셋 채권 4, 미래에셋 반도체 0, 키움 전략(한지영) 2, 대신 전략 3, 하나 매크로 0, 하나 주식전략 0, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 5, KB 시황(하인환) 0, 한화 투자전략 5, 유안타 투자전략 2, 현대차 투자전략 0_
+_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 실패 URLError, KCIF 분석보고서 실패 URLError_
 _이벤트 분석: 일일 한도_
-_평일 08~17시(KST) 매시 자동 갱신 · 작성 gemini-3.1-flash-lite · AI 호출 (새 뉴스 34건, Gemini gemini-3.1-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_평일 08~17시(KST) 매시 자동 갱신 · 작성 gemini-3.1-flash-lite · AI 호출 (시간대 전환(야간), Gemini gemini-3.1-flash-lite) · 투자 권유가 아닌 참고 정보입니다._

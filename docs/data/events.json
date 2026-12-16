@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-17-us-china-semiconductor-deal",
+  "slug": "us-china-semiconductor-deal",
+  "name": "미·중 정상회담 반도체 협력 합의",
+  "title": "미·중 반도체 협력 합의와 시장의 이중적 반응",
+  "one_liner": "미·중 정상회담 반도체 수출 확대 합의로 미국 증시는 반등했으나, 한국은 환율 급등과 기술자 구속 이슈로 하락함.",
+  "severity": "높음",
+  "created_at": "2026-12-17T08:04+09:00",
+  "updated_at": "2026-12-17T08:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-16-nvidia-china-export-control",
   "slug": "nvidia-china-export-control",
   "name": "엔비디아 대중국 수출 통제 및 공급 중단 이슈",

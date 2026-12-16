@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-16-nvidia-china-export-control",
+  "slug": "nvidia-china-export-control",
+  "name": "엔비디아 대중국 수출 통제 및 공급 중단 이슈",
+  "title": "엔비디아 대중국 수출 통제 강화 및 재무 리스크 부각",
+  "one_liner": "엔비디아의 대중국 저사양 칩 공급 중단과 재무적 불확실성이 겹치며 기술주 투자 심리가 급랭했습니다.",
+  "severity": "높음",
+  "created_at": "2026-12-16T09:05+09:00",
+  "updated_at": "2026-12-16T09:05+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-16-ai-infrastructure-funding-risk",
   "slug": "ai-infrastructure-funding-risk",
   "name": "AI 인프라 자금조달 우려 및 엔비디아 리스크",

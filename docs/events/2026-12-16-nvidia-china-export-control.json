@@ -1,0 +1,582 @@
+{
+ "id": "2026-12-16-nvidia-china-export-control",
+ "slug": "nvidia-china-export-control",
+ "name": "엔비디아 대중국 수출 통제 및 공급 중단 이슈",
+ "created_at": "2026-12-16T09:05+09:00",
+ "updated_at": "2026-12-16T09:05+09:00",
+ "as_of": "2026-12-16 09:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSDAQ +3.71%",
+  "VIX 25.4 (+3.2%)",
+  "원달러 +1.58%"
+ ],
+ "key_figures": [
+  "코스피 5,131 (+1.32%)",
+  "코스닥 734.17 (+3.71%)",
+  "원달러 1,344원 (+1.58%)",
+  "S&P500 6,893 (-1.3%)",
+  "나스닥 23,106 (-0.87%)",
+  "VIX 25.40",
+  "미10년물 4.84%",
+  "WTI 75.86$ (-2.14%)",
+  "금ETF 339.13 (+1.12%)",
+  "KODEX반도체 86,400 (-0.72%)",
+  "KODEX2차전지 13,155 (-1.16%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.33
+    },
+    {
+     "t": "13:45",
+     "p": 0.45
+    },
+    {
+     "t": "14:00",
+     "p": 1.05
+    },
+    {
+     "t": "14:15",
+     "p": 1.28
+    },
+    {
+     "t": "14:30",
+     "p": 1.11
+    },
+    {
+     "t": "14:45",
+     "p": 1.79
+    }
+   ],
+   "low": {
+    "t": "13:15",
+    "p": 0.0
+   },
+   "high": {
+    "t": "14:45",
+    "p": 1.79
+   },
+   "last": {
+    "t": "14:45",
+    "p": 1.79
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 1.01
+    },
+    {
+     "t": "13:45",
+     "p": 1.16
+    },
+    {
+     "t": "14:00",
+     "p": 1.92
+    },
+    {
+     "t": "14:15",
+     "p": 2.37
+    },
+    {
+     "t": "14:30",
+     "p": 2.37
+    },
+    {
+     "t": "14:45",
+     "p": 3.06
+    }
+   ],
+   "low": {
+    "t": "13:15",
+    "p": 0.0
+   },
+   "high": {
+    "t": "14:45",
+    "p": 3.06
+   },
+   "last": {
+    "t": "14:45",
+    "p": 3.06
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": 0.24
+    },
+    {
+     "t": "15:45",
+     "p": 0.25
+    },
+    {
+     "t": "17:00",
+     "p": 0.32
+    },
+    {
+     "t": "18:15",
+     "p": 0.19
+    },
+    {
+     "t": "19:30",
+     "p": -0.04
+    },
+    {
+     "t": "20:45",
+     "p": 0.09
+    },
+    {
+     "t": "22:00",
+     "p": 0.77
+    },
+    {
+     "t": "23:15",
+     "p": 0.39
+    },
+    {
+     "t": "00:30",
+     "p": -0.35
+    },
+    {
+     "t": "01:45",
+     "p": -0.09
+    },
+    {
+     "t": "03:00",
+     "p": -0.19
+    },
+    {
+     "t": "04:15",
+     "p": -0.32
+    },
+    {
+     "t": "05:30",
+     "p": -0.55
+    },
+    {
+     "t": "06:45",
+     "p": -1.15
+    },
+    {
+     "t": "08:45",
+     "p": -1.55
+    }
+   ],
+   "low": {
+    "t": "08:45",
+    "p": -1.55
+   },
+   "high": {
+    "t": "22:00",
+    "p": 0.77
+   },
+   "last": {
+    "t": "08:45",
+    "p": -1.55
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": 0.18
+    },
+    {
+     "t": "15:45",
+     "p": 0.12
+    },
+    {
+     "t": "17:00",
+     "p": 0.08
+    },
+    {
+     "t": "18:15",
+     "p": -0.01
+    },
+    {
+     "t": "19:30",
+     "p": -0.23
+    },
+    {
+     "t": "20:45",
+     "p": -0.18
+    },
+    {
+     "t": "22:00",
+     "p": 0.27
+    },
+    {
+     "t": "23:15",
+     "p": -0.15
+    },
+    {
+     "t": "00:30",
+     "p": -0.98
+    },
+    {
+     "t": "01:45",
+     "p": -1.08
+    },
+    {
+     "t": "03:00",
+     "p": -1.16
+    },
+    {
+     "t": "04:15",
+     "p": -1.21
+    },
+    {
+     "t": "05:30",
+     "p": -1.4
+    },
+    {
+     "t": "06:45",
+     "p": -1.87
+    },
+    {
+     "t": "08:45",
+     "p": -2.11
+    }
+   ],
+   "low": {
+    "t": "08:45",
+    "p": -2.11
+   },
+   "high": {
+    "t": "16:15",
+    "p": 0.37
+   },
+   "last": {
+    "t": "08:45",
+    "p": -2.11
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 18,
+  "장기채": 10,
+  "현금": 5
+ },
+ "report": {
+  "title": "엔비디아 대중국 수출 통제 강화 및 재무 리스크 부각",
+  "one_liner": "엔비디아의 대중국 저사양 칩 공급 중단과 재무적 불확실성이 겹치며 기술주 투자 심리가 급랭했습니다.",
+  "severity": "높음",
+  "what_happened": [
+   "12/15 21:09: 엔비디아, 중국향 저성능 AI 칩 4종에 대한 공급 중단 통보",
+   "12/15 21:11: 엔비디아 주가 사상 최고가 대비 50% 하락하며 52주 신저가 기록",
+   "12/15 21:36: 엔비디아의 고객사 대상 장기 금융지원(할부 등) 확대 보도",
+   "12/15 22:43: BOA, 엔비디아 목표주가를 280달러에서 180달러로 하향 조정",
+   "12/16 08:45: 나스닥 및 S&P500 선물, 추가 하락세 지속"
+  ],
+  "why_it_matters": "엔비디아의 대중국 매출 타격은 반도체 섹터 전반의 밸류에이션을 낮추는 요인입니다. 고객사에 대한 금융지원 확대는 AI 인프라 구축의 자금 조달 불확실성을 시사하며, 이는 AI 생태계 전반의 자본지출(CapEx) 위축 우려로 이어집니다. 결과적으로 AI 주도 상승장의 핵심 동력이었던 엔비디아의 펀더멘털 의구심이 시장의 위험 회피 심리를 자극하고 있습니다.",
+  "market_reaction": "미국 증시는 오라클의 호실적에도 불구하고 엔비디아 급락과 연준의 추가 긴축 발언으로 전강후약 패턴을 보였습니다. 한국 증시는 반도체 대형주 약세에도 불구하고 로봇·의료 AI 등 테마주 중심으로 코스닥이 3.71% 상승하는 차별화 양상을 보였습니다. 원달러 환율은 1.58% 급등하며 안전자산 선호 심리를 반영했습니다.",
+  "broker_takes": [
+   "미래에셋: AI 인프라 자금조달 불확실성과 G20의 AI 규제 논의가 시장의 수급 부담을 가중시킴",
+   "유안타: 엔비디아의 50% 급락이 시장 전반을 짓누르며 다우지수의 연중 상승분을 반납시킴",
+   "키움: 엔비디아의 악재가 알려진 사실임에도 불구하고 시장의 익숙한 공포를 자극하며 매물 출회를 유도",
+   "하나: 엔스케일 등 프로젝트 금융 확보 실패 사례가 AI 인프라 전반의 자금경색 신호는 아니라고 평가"
+  ],
+  "scenarios": [
+   {
+    "name": "AI 거품론 확산 및 조정 심화",
+    "likelihood": "높음",
+    "trigger": "엔비디아의 추가적인 실적 가이던스 하향 및 주요 빅테크의 CapEx 축소 발표",
+    "market": "기술주 중심의 추가 하락 및 변동성 확대",
+    "portfolio": "미국 대형주 비중 축소 및 단기국채/현금 비중 확대"
+   },
+   {
+    "name": "기술적 반등 및 펀더멘털 재확인",
+    "likelihood": "낮음",
+    "trigger": "1월 CES 기조연설에서 젠슨 황의 신규 수주 및 기술적 돌파구 제시",
+    "market": "반도체 섹터 중심의 기술적 반등",
+    "portfolio": "반도체 비중 유지 및 분할 매수 고려"
+   }
+  ],
+  "historical_analogs": [
+   "2022년 기술주 조정기: 금리 인상과 성장주 밸류에이션 재평가로 인한 엔비디아 등 대형 기술주 급락 사례"
+  ],
+  "watch_next": [
+   "엔비디아의 추가적인 고객사 결제 지연 및 재무 보고서 조사 결과",
+   "미 10년물 국채 금리 4.8%대 안착 여부",
+   "1월 CES 젠슨 황 기조연설 내용",
+   "외국인의 국내 반도체 대형주 순매도 지속 여부"
+  ],
+  "portfolio_note": "현재 미국 반도체(4%) 및 대형주(22%) 비중은 변동성 확대 구간에서 리스크 관리가 필요합니다. 단기국채(27%)와 현금(5%)을 활용해 시장 안정화 시점까지 방어적 포지션을 유지하는 것이 적절해 보입니다.",
+  "bottom_line": "엔비디아발 악재가 AI 섹터 전반의 밸류에이션을 흔들고 있습니다. 당분간은 공격적 매수보다는 시장의 변동성 진정 여부를 확인하는 보수적 접근이 필요합니다.",
+  "key_sources": [
+   "엔비디아, 중국행 저성능 AI칩 4종까지 공급 중단 통보",
+   "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak",
+   "Nvidia sweetens terms for US buyers to cushion export control blow",
+   "반도체로 버틴 한국인데…'60조 악재' 등장에 섬뜩한 경고",
+   "Nvidia’s stock has officially shed 50% in less than 50 trading days"
+  ],
+  "usage": {
+   "in": 6930,
+   "out": 1338,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다 - 머니투데이",
+    "desc": "695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMzBlak5JYzl5MTRFbnFVaktSYVdNcEZoMlZkMVFsdDJkdVRkckU1Z2pvdmpBaDkxZ1FpX1hTSHUzME45bTlQak1oeDVZMTg3MVh4VllKVTU0M0xiby0tWm82bHV5NWVFa2tpVtIBckFVX3lxTE1mRUhyY09VTnFqZU1neFhkQ0JQd2RHUlN3U3FKMExHUzh2UG1oNmYyQnFZX3pDZGtFYkEyQzlvLWFUYTJJYmNVdjk5YUtXM0xqTy1CaXZaLWNnVVlPRnRiYnlTdmxTWk9GUlZzZlJRR0x3UQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:46"
+   },
+   {
+    "title": "엔비디아, 중국행 저성능 AI칩 4종까지 공급 중단 통보 - 전남일보|진일보",
+    "desc": "엔비디아, 중국행 저성능 AI칩 4종까지 공급 중단 통보 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UbUhCd0VrempEU21BbjhWX2JSUmlmWWFDZm4yQTZGNFBFcDYtbkJ2aV9YVVZ5Wk5FRm9zdDN6VjRVbnVMTVE3TDAzWldVYnhiN3FHb0htaFJSUnZIRzF5Q3RmcGxHUTR2SUFUWFEzbw?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:09"
+   },
+   {
+    "title": "실적·수주 확인된 AI주 급등…엔비디아는 올해 최저권 - 연합뉴스",
+    "desc": "실적·수주 확인된 AI주 급등…엔비디아는 올해 최저권 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fOF9GZUpiMG1oZWpoRXpwNGVRc1o2NkRDb1BsbFdFQVBsYlZvYjBMM3VYMHdVUEh4NzJIMzRlUWNybFZWelhkd05tbkFQTktGdjJLWTdsVTVSX3fSAWBBVV95cUxQcHdIRE9FMkxNS2pJRUc3cEtSaV9lRGlBT0dfWnBQWFpyRTNPV1d4QVp6aHdXYUQwTE1sU2dwLWN5aFQwTE9WRmRzeTRwWkl0UWRuLW0wUGkwcmFRU2xuWkk?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:39"
+   },
+   {
+    "title": "엔비디아 젠슨 황, 대외활동 재개...1월 CES 기조연설 - 조선일보",
+    "desc": "엔비디아 젠슨 황, 대외활동 재개...1월 CES 기조연설 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTVIxSHJjVDN0b3h2VnpYbFFfd1liVWpwNnkxYXotZ2F4MndVc25wUVk4Z3I2REd3UGRDNHM5SmVyVVZqUHYtWHNkUzhqZXRWX0JrZXR6UkMwZWVydkp4b05sOUdrb294a1U4ZXZkWXhQTElwMUwxNDhVSFdSRG0ydk5FYw?oc=5",
+    "pub": "Tue, 15 Dec 2026 22:54"
+   },
+   {
+    "title": "엔비디아 반토막에…\"싸다\" vs \"악재 더 있다\" 팽팽 - 매일경제 마켓",
+    "desc": "엔비디아 반토막에…\"싸다\" vs \"악재 더 있다\" 팽팽 매일경제 마켓",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54N0MxN0FSbDBoVF9DMWpMZUdDOWpIbzNVTWVIOHNIME5DSU9aZE9NN2R4emlCZDZxVUU2c3luR1VtaERGRENGQjZkS1J5SHhsLXc?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:32"
+   },
+   {
+    "title": "합법이던 저사양 AI 칩마저 멈췄다…엔비디아, 美 수출규제 충족 AI 칩 4종 中 출하 중단 - 디지털데일리",
+    "desc": "합법이던 저사양 AI 칩마저 멈췄다…엔비디아, 美 수출규제 충족 AI 칩 4종 中 출하 중단 디지털데일리",
+    "src": "디지털데일리",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITUcwLVhtTVE0bHZlUmNscVExX2dBZVRrbmZmVWU0Mlc0cm83dHE4aUxpS1JHb0gybVllSG1scmZBOGxRZjJqMmNzZmljQjNCem1Qd3drRV9iX3lDTm5HTl8wcG8?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:53"
+   },
+   {
+    "title": "엔비디아, 중국용 저사양 AI 반도체도 출하 중단 - 글로벌이코노믹",
+    "desc": "엔비디아, 중국용 저사양 AI 반도체도 출하 중단 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcmxscGJ4cVVobVAxSGNQRkZqQWVVNHBRb1FrU3FZaTV4eWptLWItTkJrR3hzZklSOUVmaGNsNWpOZUwwTkhhRUkxU194RWtrcV90VE04b0JiNDRZZ1o4OXBBOVRuYVgxTjFmZEVzZmEzVWRHN2VhajlzaVRuQUhNcWlR?oc=5",
+    "pub": "Tue, 15 Dec 2026 18:00"
+   },
+   {
+    "title": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\" - 연합뉴스TV",
+    "desc": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hQklrbmYyZjEwd2swbE9xZGlZaVFyVzlZTmk3X2RJaGp5SXZpSXB3cmEwRXU0UnpCelJMNWg1MmdabVBIZnAxcF9uLWdQejJjVmsyT2M5OEhvczMxSTd4R00wWmxSTzg?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:56"
+   },
+   {
+    "title": "긴축 우려에 흔들린 뉴욕 증시···엔비디아 고점 대비 반토막 - 경향신문",
+    "desc": "긴축 우려에 흔들린 뉴욕 증시···엔비디아 고점 대비 반토막 경향신문",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tSDBUU2I3TUYtS2lnbU9yZHhpUzNneGNZUy1sc2RnMVFBaUNrejRlbGdsVlB5T0hFQmJNaVBSVFRWMmhxYk9peGRyaG9GWUk4dUNaemZhZHp3QdIBX0FVX3lxTE5VeWFrODhnOFRmeXc3cklfS0F3eEdJb1FzWGZQcW01YlRTaVA3cS01M3ktcHUxaUlPT3NPRDhLT1FIeFktQ0NKUUFPSHF2cmZSWktEYUtCTWlhZkZkeWlB?oc=5",
+    "pub": "Tue, 15 Dec 2026 22:22"
+   },
+   {
+    "title": "반도체로 버틴 한국인데…'60조 악재' 등장에 섬뜩한 경고 [테크로그] - 한국경제",
+    "desc": "반도체로 버틴 한국인데…'60조 악재' 등장에 섬뜩한 경고 [테크로그] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcU9nRlNBNXYtZEFDYjVBWHpSektqTThsT0dlZVRRUlVaQUhsQmZjTE9GejRUZG5NckM0NGh4NXhfLXprNDZBVnpUYWpBWGZmWng3dHpZd1FJUQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 22:43"
+   },
+   {
+    "title": "[특징주] 美 엔비디아 급락에 '삼전닉스' 프리마켓 동반 약세 - 뉴스핌",
+    "desc": "[특징주] 美 엔비디아 급락에 '삼전닉스' 프리마켓 동반 약세 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mWHRZTzJsZUZSY0lNWXRJS2V1TlpFSmpsMG9CSnlMcmJBRnJabUhQR3dQWi04WndIcldINlRuaEdORFZRSFdNUURPd3I5eHMtSmF2VDJMaE1fdGlD?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:44"
+   },
+   {
+    "title": "뉴욕증시, 추가 긴축 우려에 약세‥엔비디아 52주 최저 - MBC 뉴스",
+    "desc": "뉴욕증시, 추가 긴축 우려에 약세‥엔비디아 52주 최저 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRmV0TldPZjgzc0VRcXpnV2dnVEdDSl9ZeDRIN3dTZnRjemZJS3VWV3ZzR1F6WXZhWXFsOV9pWU1yaWctbGlTYWx5MF9uWEtIMDNyaDMtdTNkYXVWWmJBdWloaWpBd3FVNXA2Q1Q5VmVueFU5NUHSAXZBVV95cUxQQ25ReVdjbUhLUXg2U1BaUUJ6Y3ZmbmJlTDNadnJzTUZpSHNKVWhRUTdESXBUUE1TRENvdTRjeEVJSHBCQzJ3RUZkamNYTWtJNk9US2JoOFJ0X1ZWRnJFOUQ5akwxQ3pSOF9pWWZ5emlVMDA5aEVR?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:39"
+   },
+   {
+    "title": "엔비디아 하루 −3.6%, 같은 날 AMD는 +1.8%… 혼자 빠진 이유 두 갈래와 마이크론 실적 이틀 전 저의 판단 - 네이버 프리미엄콘텐츠",
+    "desc": "엔비디아 하루 −3.6%, 같은 날 AMD는 +1.8%… 혼자 빠진 이유 두 갈래와 마이크론 실적 이틀 전 저의 판단 네이버 프리미엄콘텐츠",
+    "src": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRms0VEdLN2R4UzNJVWlrdktReVZMVmlDX3V0bTlEbTI1VVNpWkpnSENCaVRSQl9EejNHaVdGcS1qczhpYVJ2ZVRvaEplem5EWGFweVBJOVY4WlF0UGNic1RpRllOUDA0bU9KMXl0OFRTbkpva2E0Tk01VFFFTUtjM2FaM3RvXzIzVVVMNkJwY0VTa0lR?oc=5",
+    "pub": "Tue, 15 Dec 2026 22:50"
+   },
+   {
+    "title": "강원TP, ETRI서 의료기기용 반도체 핵심 공정기술 확보 - 전자신문",
+    "desc": "강원TP, ETRI서 의료기기용 반도체 핵심 공정기술 확보 전자신문",
+    "src": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WWkdyWHRfdHVQTTFjc1g5ZUpDbjVZUGsxZ1FYdHc5R2lSSjQ5SDVFLUhKYWxqVW9LZ3J6YTN0WElZTkYwbWMzbjRiTWNCdw?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:42"
+   },
+   {
+    "title": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저 - 연합뉴스",
+    "desc": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MbmhuenJiMm9xbkdFTGZ0X0tmNWQ0STRGMnFEaXdjNVBYek1xeldzTFNnY3hpM3pnNDlFaFRzb0lSVUZWY0ROY1Y4OFdrMWowTVVIRXl4UjBGMm_SAWBBVV95cUxPLVM0b0w4Wm1wWTBVMUtmdUdaZWxhQ0ZDOG9tdmZlMmQ2QTliWTVUejRmNEZQNGFsaDF0T20tcTh2TjdiclYtbENfQnFITm1fVGVycFlUbXJPZ05GQUpJLUQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:16"
+   }
+  ],
+  "en": [
+   {
+    "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing - Investor's Business Daily",
+    "desc": "Nvidia Stock Hits New Low On Relaxed Chip Financing Investor's Business Daily",
+    "src": "Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1BxSmc3NUFXS1R2eXEybG9TUVl5MjlRNkdVZXBDdUpObGRyUWRNMmlzRUVtTGRISlJCNEozM1VmNlZab3BoUTh3cUxBQVF3ZXlScFJfUlhXZmFkVV90THdna2ZYY3FxLUpYVE5uR0hMY3lPd3BXcVVCTE9LMHlNY3dVQ3Ntb0hIbmlabHhmbw?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:16"
+   },
+   {
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog - NVIDIA Developer",
+    "desc": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog NVIDIA Developer",
+    "src": "NVIDIA Developer",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1yRklYNUhyT2ExMDkwUVdUY3U3UlY3Q01XMW5idlFwNjd3U1JoOEROZHJUN25mYklFYTRWZ2Exb0k3LTh1b2xaQkFpUnNtanhqMWVYaGlhNXJtTmVNZXc4cFhCVVlWajhFMnNoMU1xZWlKcms0SjB2djl5U1ZWc0ZEajJMaElLTnFzOU1pV1E0SFRvb25GTGcxcFh2SjBjTDFhSUptd2pVWTg?oc=5",
+    "pub": "Tue, 15 Dec 2026 16:03"
+   },
+   {
+    "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
+    "desc": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:11"
+   },
+   {
+    "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports - Reuters",
+    "desc": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlRcDc1aXNlVk93SVdWeGFJZkxpSmg1ZXBOYzgtN0VUTlZ1cEpmcTB0OUZvSXBpcGVXWkxiV1lVcGhMMWh1NEFyaXVyS2pac2JYZ3ZpVkprMHFHeW04dTI2TGY4TC1vOTFUZXpvWTk1YTRRM1cwX1pkTVpfclM5QlE3OW85a2UzTlhKdGs5TTFzOFlDMUMxc1NUQkk0RDhBQjhfVm1Va2YwbG1EWDdseVV4Y3hUZktfTmdlR3RIWmJNZ2Zib0g5Q2kyR0Y?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:36"
+   },
+   {
+    "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ - MarketWatch",
+    "desc": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ MarketWatch",
+    "src": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:07"
+   },
+   {
+    "title": "Exclusive / Nvidia sweetens terms for US buyers to cushion export control blow - Semafor",
+    "desc": "Exclusive / Nvidia sweetens terms for US buyers to cushion export control blow Semafor",
+    "src": "Semafor",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY1kxRFAxbDQteXBER0htY0xwMWR0ZGF6S0pnajRqN3d6SHNYZWg1Z29EaXJJYWdjVEVQcTdlclVRRzNBOEFKTTVTQTJndmxjVHlPanQ1SUJHSWNQRTNEcmZTX2N2NW9QN25HQ21VcGlTUVljTHlVTWpSck84WmhGY1c4SW5fVGJOaTIyNmNIQVhORnN0VzMwSUktbjNEVnQtNjY0b1g5VUZXT3h6SUE?oc=5",
+    "pub": "Tue, 15 Dec 2026 20:50"
+   },
+   {
+    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny - NPR",
+    "desc": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSlBJdVNPMXR2MGtPUmxyNUIwT1NfeEpyT2FVZW1XcmV4ZzQ0OTF5cGItLUptNUR3R0Z4MFdNdFp0ZWtVLTRtM3d2cmhSQUJzQUdTYzdrc0FVTmhuRWN3NGJfSllDdl9wenlFUkJVRnRaUGw4eHZfNHhHS2hNOXFNNlkzMl9uQ1VsMXlCdWJyYi12YlpQYW9kMFVtS2ZWX1pNWTAyOEduUHV0UURuS3FZX2RPTngyOFp2T1E?oc=5",
+    "pub": "Tue, 15 Dec 2026 11:11"
+   },
+   {
+    "title": "Nvidia Stock Faces A New Risk As Customers Take Longer To Pay - Forbes",
+    "desc": "Nvidia Stock Faces A New Risk As Customers Take Longer To Pay Forbes",
+    "src": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTm9FSk9SbGIyQXZOLUU2ZVVkMzhHbW9IVzJhQjNwQWM0UEdMdzl1OFZRMjFVMlgwbEE0ZllwZ3BpakxNOEpaYkFNd2h0a0o4VHJYTVRYSXFCcTIyTTRuQkNXaHBqa2Y0dExBWGZjWEFNd2hnWHJqdV9WU2FuSTRHRlN3c0VIS1ZtdlNQNFRwNTBPc2U3VEgwd3hXZVczdlZMaGRJVmdPbUhleVhCLVYxbg?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:25"
+   },
+   {
+    "title": "As Nvidia chips grew in strength, China's military emerged as an eager buyer, records show - CBS News",
+    "desc": "As Nvidia chips grew in strength, China's military emerged as an eager buyer, records show CBS News",
+    "src": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRER6UnFaVVpKTnNyeXhvcjJLcG9GN0Nmek5NVHFLSE5aN0xDM0xTck9TVE9nNlE2MW1abGtiejQtUURsMktMSjl6NTVmM2xSZzRhQ1cwNlVsWWRoSURmRjQyRTJXX3FZZ3BXdw?oc=5",
+    "pub": "Tue, 15 Dec 2026 11:00"
+   },
+   {
+    "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge - Nasdaq",
+    "desc": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2RucHJYRmI4OE5lSXEwOVhiNkhHMDJBb3pHNWQ0ZzY5Z3VkMDhaaWFpcVBvaFQ2ZjZSMEZxOHUyWjNtX0NraWg1UEFVNkY2LTU4ODhDZU42TF9ZY1U5LS1HUnJja28xVFlSdF9SbmJYQWRyaDJQZGI1UDExX3VjcnpRX280VVBKa2pMOW1PUGxVajB0?oc=5",
+    "pub": "Tue, 15 Dec 2026 20:53"
+   },
+   {
+    "title": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski - CNBC",
+    "desc": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUtVV3JDNm1XTVpxZm5NM054eWdzUXkyMXV6Qnc1TnU3NEktVUZ3aVhsbV9ZTHJwVWFnQ29PSWMzVGpQZENfTGMyMmhxa1ZOMmxnUlRqSkxLY1oyTjAzbmdfTUlIckZYQ05qYWpobVFQRXdkbkxQU3paNEo4aU00LXNwcXhuaUdhb3FyT1hodmljSk1jODg4Y0ZvNW52N2FKeVFaaTRnT1Jic191TEhDNnNiSFlHaVFCSFJGZXh6ZHpISXM2dXN2UWFuVVZXcThLMVhB?oc=5",
+    "pub": "Tue, 15 Dec 2026 19:11"
+   },
+   {
+    "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool",
+    "desc": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off The Motley Fool",
+    "src": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:51"
+   },
+   {
+    "title": "$200 million in reported stolen Nvidia chips recovered in Inland Empire - San Bernardino Sun",
+    "desc": "$200 million in reported stolen Nvidia chips recovered in Inland Empire San Bernardino Sun",
+    "src": "San Bernardino Sun",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjRyVjFEeFNSUEtlMGpuTmZiRVFBWUFGMjRjeWZxY1lwX3VPQVRtQnhzclJiaFdHcFZ5TjNXXzlldDFhRXNvc3dxTUhaUGtlNWNNQXl1S181dFVzc25wZWgzWmFBSHFuV3phcUxhNllXSFRkS1I4UGpQVXI4XzZSclZVZWJ1VDdmMFF1SVN6aW44QXVBZUlPZjlnRm9OX2p6NkttUFR2dw?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:48"
+   },
+   {
+    "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. - Barron's",
+    "desc": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. Barron's",
+    "src": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5",
+    "pub": "Tue, 15 Dec 2026 18:19"
+   },
+   {
+    "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
+    "desc": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It Just Security",
+    "src": "Just Security",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
+    "pub": "Tue, 15 Dec 2026 14:17"
+   }
+  ],
+  "telegram": [
+   "[글로벌마켓인사이트 12-16 09:02] [미래에셋증권] 2027 리서치 포럼\n(12/14) 2027년 글로벌 테크\n- 글로벌 AI: 기업·소비자 AI 수요가 빠르게 늘며 데이터센터 수익성이 확인되고 있으며, 최선호주로 알파벳이 제시\n- 반도체: 빅테크 설비투자와 수주잔고 확대, 메모리·HBM 가격 강세 속에 삼성전자와 SK하이닉스가 유망\n- 중국 반도체: 자국산 정책과 AI 수요가 추론에서 훈련으로 넓어지며 메모리 병목 및 증설 수혜주로 CXMT와 NAUR에 주목\nhttps://youtu.be/CyQyCfYQJa0?si=9DEm3-uI…",
+   "[유안타 투자전략 12-16 08:34] 🧿 유안타 AI 미국 주식시장 마감시황(12/16)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n오라클(+9.86%)과 클라우드플레어의 대형 AI 계약 호재에도 엔비디아가 사상 최고가 대비 50% 급락하며 시장 전반을 짓눌렀고, 윌리엄스 뉴욕 연은 총재의 추가 긴축 발언까지 겹치며 다우가 2026년 상승분을 모두 반납한 하루였습니다.\n━━━━━━━━━━━━━━━\n🔥 [1] 오늘의 핵심 이슈 5가지\n1️⃣ 다우·나…",
+   "[한화 투자전략 12-16 08:11] ★ 주식 아침 시황 (12/16)\n- 다우지수 47,713.51pt -1.62%\n  S&P500지수 6,893.46pt -1.30%\n  나스닥지수 23,106.43pt -0.87%\n- 뉴욕 증시는 추가 긴축 경계와 반도체 약세에 하락 마감. 예상치를 상회한 11월 PPI와 뉴욕 연은 총재의 추가 긴축 필요성 언급에 장 초반 지수 상승분 모두 반납. 엔비디아(-3.56%)는 대중 AI칩 출하 중단 및 수출통제 의혹 여파로 연중 최저치 기록. 일부 반도체 업종도 장 마감 직전 매물 출회. 반면, 오라…",
+   "[키움 전략(한지영) 12-16 07:44] [12/16, 장 시작 전 생각: 알려진 악재의 익숙함, 키움 한지영]\n- 다우 -1.6%, S&P500 -1.3%, 나스닥 -0.9%\n- 엔비디아 -3.6%, 오라클 +9.9%, 앤트로픽 +4.9%\n- 미 10년물 금리 4.83%, WTI 75.7달러, 달러 인덱스 105.5pt\n1. \n미국 증시는 어제도 전강후약 패턴이 나왔네요.\n오라클(+9.9%)의 호실적에 따른 주가 급등, 양호했던 11월 PPI 결과 등으로 장 초반 강세를 보였지만, \n이후 엔비디아(-3.6%)의 중국향 반도체 출하 중단…",
+   "[미래에셋 시황(서상영) 12-16 06:25] *한국 증시 관련 수치: 종목 차별화 속 외국인 수급 주목\nMSCI 한국 증시 ETF는 3.30% 하락. MSCI 신흥지수 ETF도 1.60% 하락. 필라델피아 반도체지수는 0.52% 하락. 러셀2000지수는 1.34% 하락, 다우 운송지수는 2.28% 하락. KOSPI 야간선물은 1.59% 하락. 전일 서울 환시에서 달러/원 환율은 1,344.40원을 기록. NDF 달러/원 환율 1개월물은 1,339.00원을 기록\n미 증시가 AI 규제 및 자금조달 불안에 따른 자본지출 위축 우려에 이어 소비 둔…",
+   "[미래에셋 시황(서상영) 12-16 06:25] *특징 종목: 마이크론, 테슬라, 오라클, AMD, 브로드컴 상승 Vs. 엔비디아, 머크, 화이자 등 하락\n반도체: 엔비디아 규제, 현금흐름 불안 Vs. 주문형 반도체 수요 확대\n엔비디아(-3.56%)는 중국향 AI 반도체 4종의 공급 중단과 아마존 및 메타에 대한 GPU 구매 대금 결제 유예 보도에 하락. 여기에 BOA가 경영진 및 재무보고에 대한 조사, 주문형 반도체와의 경쟁 심화, 네오클라우드 기업들의 자금조달 위험 등을 이유로 목표주가를 280달러에서 180달러로 하향한 점도 부담. 반면 …",
+   "[미래에셋 시황(서상영) 12-16 06:24] 12/15 미 증시, AI 투자 및 소비 둔화 우려 속 반도체 중심 차별화와 장 마감 직전 매물\n미 증시는 오라클(+9.86%)의 실적 호조와 클라우드플레어(+10.27%)의 대규모 AI 인프라 계약 발표에 힘입어 기술주 중심으로 상승 출발. 그러나 엔비디아(-3.56%)의 대중국 AI 반도체 공급 중단과 고객사 금융지원 확대 소식에 상승폭 축소. 특히 G20에서의 AI 규제 논의에 이어 BOA의 펀드매니저 설문조사 결과가 AI 자본지출 위축 우려를 자극한 가운데 연말 쇼핑시즌 판매량 감소 소식에…",
+   "[유안타 투자전략 12-15 16:56] [국내주식 마감시황] AI도 연준도 무섭다 (12/15)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,010pt(-2.4%), KOSDAQ 741pt(+0.9%)\n① 해외 시황 : 반복되는 AI 악재, 이번에는 글로벌 AI 규제 논의\n-간밤 미국 주식시장은 다우 -1%, S&P500 -1.2%, 나스닥 -1.2%로 동반 하락(필라델피아 반도체지수 -3.1%). AI 인프라 자금조달 불확실성 지속되는 가운데 무살렘 세인트루이스 연은 총재는 내년 봄까지 수차례 추가 금리 인상이 …",
+   "[한화 투자전략 12-15 15:58] ★ 주식 마감 시황 (12/15)\n- KOSPI 5,010.04pt -2.36%\n  KOSDAQ 740.52pt +0.86%\n- 국내 증시는 외국인 매도세 확대되며 혼조 마감. AI 자금 조달 불확실성과 뉴욕 증시 기술주 약세에 연동되어 SK하이닉스(-3.02%) 등 반도체 대형주 약세. 코스피는 외국인 대규모 순매도까지 더해지며 하락 압력. 다만 코스닥은 레인보우로보틱스(+7.98%) 등 로봇 업종 강세에 힘입어 상승 전환. 루닛(+10.2%)의 유방암 AI 임상 참여 보도에 의료 AI 관련주도…",
+   "[미래에셋 시황(서상영) 12-15 14:09] 12/15 아시아 증시: AI 규제 논의와 수급 부담으로 하락\n한국 증시를 비롯한 아시아 증시는 전일 G20 정상회의에서 주요국 정상들의 AI 규제 강화 발언 여파로 반도체 중심으로 하락. 특히 미국과 중국의 AI 관련 규제 언급에 이어 차기 G20 의장국인 영국이 2027년까지 국제적인 AI 규제 협약 체결을 추진하겠다고 발표. 더불어 프랑스는 최첨단 AI 모델에 대한 감사와 중대한 사고 보고체계 마련을 제안. 여기에 핀란드가 향후 6개월 이내 통제되지 않는 AI로 인한 재앙 발생 가능성을 경고…",
+   "[유안타 투자전략 12-15 13:47] [장중 긴급시황] AI만 빠지는 것이 아니다 (12/15) \n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 4,915pt(-4.2%), KOSDAQ 723pt(-1.6%) (오후 1시 45분 기준)\n① 해외 시황 : 반복되는 AI 악재, 여전히 매파적인 연준\n-간밤 미국 주식시장은 다우 -1.0%, S&P500 -1.2%, 나스닥 -1.2%로 동반 하락(필라델피아 반도체지수 -3.1%). 코어위브의 43억달러 규모 신규 대출 계약 체결 공식 발표에도 AI 인프라 투자 관련 불확실성…",
+   "[하나 매크로 12-15 10:00] [자산배분의 창(窓)] 엔스케일 건설 중단, 예상된 결과이나 자금경색 신호는 아냐..\n하나 자산배분/해외크레딧 이영주(T.3771-7788)\n▶ 자료: https://buly.kr/CsOFbE\n▶ 채널: https://t.me/hanaallocation\nQ. 엔스케일 Monarch 공사는 왜 중단됐나?\nAnthropic과 최대 446억달러 규모의 GPU 연산용량 공급계약을 맺었지만, 이를 이행할 프로젝트 금융은 확보하지 못했음. IPO는 지연됐고, Anyscale 인수는 철회됐으며, NVIDIA …"
+  ]
+ },
+ "usage": {
+  "in": 6930,
+  "out": 1338,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

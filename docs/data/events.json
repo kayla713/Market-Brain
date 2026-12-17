@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-17-micron-apple-deal-us-china-semiconductor",
+  "slug": "micron-apple-deal-us-china-semiconductor",
+  "name": "마이크론-애플 공급 계약 및 미·중 반도체 협력 강화",
+  "title": "마이크론-애플 공급 계약 및 미·중 반도체 협력 완화에 따른 시장 반등",
+  "one_liner": "마이크론의 애플향 대규모 공급 계약과 미·중 반도체 협력 기조가 반도체 섹터 랠리를 견인함.",
+  "severity": "중간",
+  "created_at": "2026-12-17T09:05+09:00",
+  "updated_at": "2026-12-17T09:05+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-17-us-china-semiconductor-deal",
   "slug": "us-china-semiconductor-deal",
   "name": "미·중 정상회담 반도체 협력 합의",

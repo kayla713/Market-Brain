@@ -1,0 +1,610 @@
+{
+ "id": "2026-12-18-micron-earnings-disappointment",
+ "slug": "micron-earnings-disappointment",
+ "name": "마이크론 실적 가이던스 실망",
+ "created_at": "2026-12-18T08:04+09:00",
+ "updated_at": "2026-12-18T08:04+09:00",
+ "as_of": "2026-12-18 08:03 KST",
+ "versions": 1,
+ "shock": [
+  "S&P 500 +3.19%"
+ ],
+ "key_figures": [
+  "코스피 5,040 (+0.59%)",
+  "코스닥 732.52 (-1.08%)",
+  "원달러 1,340원 (-0.08%)",
+  "S&P500 7,197 (+3.19%)",
+  "VIX 20.38",
+  "미10년물 4.97%",
+  "WTI 80.64$ (+2.94%)",
+  "금ETF 339.19 (+1.22%)",
+  "KODEX반도체 92,800 (+4.08%)",
+  "KODEX2차전지 13,250 (-1.05%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": -0.21
+    },
+    {
+     "t": "12:45",
+     "p": 0.23
+    },
+    {
+     "t": "13:00",
+     "p": 0.02
+    },
+    {
+     "t": "13:15",
+     "p": 0.21
+    },
+    {
+     "t": "13:30",
+     "p": 0.06
+    },
+    {
+     "t": "13:45",
+     "p": -0.04
+    },
+    {
+     "t": "14:00",
+     "p": -0.03
+    },
+    {
+     "t": "14:15",
+     "p": 0.19
+    },
+    {
+     "t": "14:30",
+     "p": 0.29
+    },
+    {
+     "t": "14:45",
+     "p": 0.43
+    }
+   ],
+   "low": {
+    "t": "12:30",
+    "p": -0.21
+   },
+   "high": {
+    "t": "14:45",
+    "p": 0.43
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.43
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": -0.08
+    },
+    {
+     "t": "12:45",
+     "p": 0.04
+    },
+    {
+     "t": "13:00",
+     "p": -0.06
+    },
+    {
+     "t": "13:15",
+     "p": -0.05
+    },
+    {
+     "t": "13:30",
+     "p": 0.05
+    },
+    {
+     "t": "13:45",
+     "p": -0.14
+    },
+    {
+     "t": "14:00",
+     "p": -0.04
+    },
+    {
+     "t": "14:15",
+     "p": 0.23
+    },
+    {
+     "t": "14:30",
+     "p": 0.3
+    },
+    {
+     "t": "14:45",
+     "p": 0.46
+    }
+   ],
+   "low": {
+    "t": "13:45",
+    "p": -0.14
+   },
+   "high": {
+    "t": "14:45",
+    "p": 0.46
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.46
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.11
+    },
+    {
+     "t": "14:45",
+     "p": 0.29
+    },
+    {
+     "t": "16:00",
+     "p": 0.24
+    },
+    {
+     "t": "17:15",
+     "p": 0.48
+    },
+    {
+     "t": "18:30",
+     "p": 0.98
+    },
+    {
+     "t": "19:45",
+     "p": 1.04
+    },
+    {
+     "t": "21:00",
+     "p": 1.04
+    },
+    {
+     "t": "22:15",
+     "p": 0.83
+    },
+    {
+     "t": "23:30",
+     "p": 1.58
+    },
+    {
+     "t": "00:45",
+     "p": 2.25
+    },
+    {
+     "t": "02:00",
+     "p": 2.84
+    },
+    {
+     "t": "03:15",
+     "p": 3.23
+    },
+    {
+     "t": "04:30",
+     "p": 3.19
+    },
+    {
+     "t": "05:45",
+     "p": 3.53
+    },
+    {
+     "t": "06:45",
+     "p": 2.96
+    }
+   ],
+   "low": {
+    "t": "12:30",
+    "p": -0.07
+   },
+   "high": {
+    "t": "05:45",
+    "p": 3.53
+   },
+   "last": {
+    "t": "06:45",
+    "p": 2.96
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.05
+    },
+    {
+     "t": "14:45",
+     "p": 0.12
+    },
+    {
+     "t": "16:00",
+     "p": 0.13
+    },
+    {
+     "t": "17:15",
+     "p": 0.35
+    },
+    {
+     "t": "18:30",
+     "p": 0.69
+    },
+    {
+     "t": "19:45",
+     "p": 0.77
+    },
+    {
+     "t": "21:00",
+     "p": 0.75
+    },
+    {
+     "t": "22:15",
+     "p": 0.67
+    },
+    {
+     "t": "23:30",
+     "p": 1.23
+    },
+    {
+     "t": "00:45",
+     "p": 1.8
+    },
+    {
+     "t": "02:00",
+     "p": 2.25
+    },
+    {
+     "t": "03:15",
+     "p": 2.6
+    },
+    {
+     "t": "04:30",
+     "p": 2.55
+    },
+    {
+     "t": "05:45",
+     "p": 2.82
+    },
+    {
+     "t": "06:45",
+     "p": 2.53
+    }
+   ],
+   "low": {
+    "t": "12:30",
+    "p": -0.07
+   },
+   "high": {
+    "t": "05:45",
+    "p": 2.82
+   },
+   "last": {
+    "t": "06:45",
+    "p": 2.53
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 30,
+  "미국 반도체": 22,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 17,
+  "국내 단기채·CD": 8,
+  "장기채": 0,
+  "현금": 0
+ },
+ "report": {
+  "title": "마이크론 실적 발표: 역대급 성과에도 가이던스 실망에 따른 변동성 확대",
+  "one_liner": "마이크론이 역대 최대 실적을 발표했으나, 시장의 높은 기대치를 충족하지 못한 가이던스로 시간외 주가가 하락했습니다.",
+  "severity": "중간",
+  "what_happened": [
+   "17일(현지시간) 마이크론이 회계연도 1분기 매출 636억 1천만 달러(전년 대비 366% 증가)를 발표하며 시장 예상치를 상회함.",
+   "회사는 내년 2월까지인 2분기 매출 가이던스를 약 680억 달러로 제시함.",
+   "일부 시장 기대치가 700억 달러를 상회함에 따라, 가이던스가 기대에 미치지 못했다는 평가가 지배적임.",
+   "실적 발표 직후 마이크론 주가는 시간외 거래에서 4~5%대 하락세를 보임."
+  ],
+  "why_it_matters": "마이크론은 AI 메모리(HBM) 수요의 바로미터로, 이번 가이던스 미달은 메모리 슈퍼사이클의 지속성에 대한 투자자들의 의구심을 자극했습니다. 올해 주가가 3배 이상 급등한 상황에서 시장은 완벽한 실적을 요구했으나, 기대치에 못 미치는 전망이 제시되면서 고점 논란이 재점화되었습니다. 이는 반도체 섹터 전반의 밸류에이션 재평가 압력으로 작용할 수 있습니다.",
+  "market_reaction": "미국 증시는 엔비디아 급등(+11.8%) 등에 힘입어 S&P500이 3.19% 상승하며 마감했습니다. 그러나 마이크론은 정규장 상승분을 반납하고 시간외에서 5% 내외 하락했습니다. 필라델피아 반도체 지수는 8.65% 급등했으나, 마이크론의 시간외 약세가 향후 국내 반도체 관련주(KODEX 반도체 등)의 차익 실현 매물을 유발할 가능성이 있습니다.",
+  "broker_takes": [
+   "유진투자증권: 올해 주가가 세 배 뛴 만큼 시장의 기대치가 매우 높아, 가이던스가 투자자들의 눈높이를 맞추지 못했음.",
+   "이투데이: 호실적에도 불구하고 시간외 주가가 하락하며 메모리 고점론이 다시 고개를 들고 있음.",
+   "미래에셋: 마이크론의 실적 발표 전후로 AI 인프라 투자 지속 기대감은 여전하나, 단기적인 수급 변동성에 유의할 필요가 있음."
+  ],
+  "scenarios": [
+   {
+    "name": "메모리 사이클 지속 확인",
+    "likelihood": "높음",
+    "trigger": "삼성전자 및 SK하이닉스의 차기 가이던스 상향",
+    "market": "반도체 섹터 반등 및 주도주 지위 유지",
+    "portfolio": "반도체 비중 유지 및 조정 시 분할 매수"
+   },
+   {
+    "name": "고점론 확산 및 조정",
+    "likelihood": "중간",
+    "trigger": "마이크론의 추가 가이던스 하향 또는 경쟁사 점유율 확대",
+    "market": "반도체 섹터 중심의 차익 실현 매물 출회",
+    "portfolio": "반도체 비중 축소 및 방어적 자산(단기채) 비중 확대"
+   }
+  ],
+  "historical_analogs": [
+   "2024년 중반 AI 반도체 기업들의 실적 발표 후 기대치 미달 시 나타났던 단기 변동성 확대 사례"
+  ],
+  "watch_next": [
+   "마이크론의 시간외 주가 회복 여부",
+   "국내 반도체 관련주(삼성전자, SK하이닉스)의 장 초반 외국인 수급",
+   "미국 10년물 국채 금리 5% 돌파 여부",
+   "AI 인프라 관련 기업들의 추가적인 투자 계획 발표"
+  ],
+  "portfolio_note": "현재 미국 반도체 비중이 22%로 높은 편입니다. 마이크론의 가이던스 실망이 섹터 전반의 조정으로 이어질 경우, 포트폴리오 내 반도체 비중을 점검하고 단기채(17%) 및 현금성 자산과의 밸런스를 조정할 필요가 있습니다.",
+  "bottom_line": "마이크론의 실적은 견조했으나 시장의 높은 눈높이를 맞추지 못했습니다. 반도체 섹터의 단기 변동성 확대에 대비한 리스크 관리가 필요한 시점입니다.",
+  "key_sources": [
+   "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(연합인포맥스)",
+   "Micron Outlook Underwhelms Investors After AI-Fueled Rally(Bloomberg)",
+   "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback(Yahoo Finance)"
+  ],
+  "usage": {
+   "in": 7585,
+   "out": 1225,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) - 연합인포맥스",
+    "desc": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:39"
+   },
+   {
+    "title": "마이크론 테크놀로지 Q1 실적, 수익 예상치를 넘어 - Investing.com 한국어",
+    "desc": "마이크론 테크놀로지 Q1 실적, 수익 예상치를 넘어 Investing.com 한국어",
+    "src": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWjNRQUFzczBidlVRYm1PLTBFeUtHbDhWcWRvMUIyTVNNUmFZRWg4dHNSZkNJOE56VDZZblZtbl9kLWQ1QzhzaXBQS2QtQjEyYmowRjVqNTltTm5qWERjbTAyNUM?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:07"
+   },
+   {
+    "title": "마이크론 366%↑ 역대 최대 실적 발표…\"내년 HBM 완판\" - 연합뉴스TV",
+    "desc": "마이크론 366%↑ 역대 최대 실적 발표…\"내년 HBM 완판\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qYU1JSEdpaDJITU1wcTRDZ3pGb2lJalJxcVZPLTh4UVp0UHBZWHphbGgxMVc5Qzl0dnlaWjBmZzJ0RjFFUXFZWlBQdi12ZW1YQzA5ZlRNaWR1V1hWX05oeC1HQm1hZms?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:22"
+   },
+   {
+    "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\" - 연합뉴스",
+    "desc": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\" 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOXdrWmpmcW1LMU9BNUltbkVkcTBpdDlYeVlrbXhLS1kwdkE4bkJEOEJSQnlnZzhWaW4zV290V0traGhoMjZEbWdreFdNQl9MOHN0THNtSUh2SEXSAWBBVV95cUxPN2NuY2lsZzlLRGs3QW50Q2NQOWt0WUlyOFZndENzbFlwb1lhdC1WU2x6RlliSDVCV0toUl9rOHJPQzNEaTJaVmw2bWtLZEstVV92VUJVemRNRDBtTlFaUlI?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:06"
+   },
+   {
+    "title": "마이크론 실적 앞두고 삼성·하이닉스 상승 - 전남일보|진일보",
+    "desc": "마이크론 실적 앞두고 삼성·하이닉스 상승 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RZEJMSHhpZndINW16LXNLMXdFdDZubjVPR1RqWEVDa3lYQUs1VlZMcUFGOE8zNVJ6MWZCZVUtYTBfMmFfRG12dnlMZ09FSm95VWtIM1NxYXFSX19XNkRnc3U3Y1E2dm5FNTR2Nl9ubw?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:41"
+   },
+   {
+    "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' - MBC 뉴스",
+    "desc": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:13"
+   },
+   {
+    "title": "마이크론, 한달새 주가 35%↑…메모리 슈퍼사이클 증명할까[오미주] - 머니투데이",
+    "desc": "마이크론, 한달새 주가 35%↑…메모리 슈퍼사이클 증명할까[오미주] 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKOHNZTF8yWFNpOWw4TjFLcWFMMmlfeUMwRTJVYmxxbDRCQ1FNWjdiQjhza0RfTTJDeUhmTGFKZEdLMTh5MHVsYk9hbl8wVDl4ZUIwUTJIVV9LbVJnOWNiejMtbFgySEhu0gFuQVVfeXFMTThVQTJ2cXM5U0NsRDRZTWs5TVlGWkhtN2dpeW5IdFVxYUNsOTQ1aC1PZjV6OTdmdlpUaVJMd3d6ZUtxWHZFckROb1pKUTFfZm9RaUFHWmgxNkF5NU96OFFQSnA5djVDekhObnpvM3c?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:31"
+   },
+   {
+    "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락 - 한국경제",
+    "desc": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iXzdkd2NENWVacS1oakxqbVlNTE55ejAyMzVkbndpak1waTNSVGRsWWlaSzVvUFM1eXZ5aVl6dGswU2sxQ1hXbFVZV29vbmpWM1RCNnE1OGRwZw?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:41"
+   },
+   {
+    "title": "마이크론, 호실적에도 시간외 4%↓…고개 드는 메모리 고점론[마켓핫] - 이투데이",
+    "desc": "마이크론, 호실적에도 시간외 4%↓…고개 드는 메모리 고점론[마켓핫] 이투데이",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPbm1pNl83emh2emlxa2dEVURpY3hWM3doTXZLaTFQR3I1QldsLTRpSEpfblMwR3oxNVlSX2RpRjhibFZCdXFUNkItWUt2NS13UUkxcQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:21"
+   },
+   {
+    "title": "마이크론 실적 오늘 밤, 닷새 먼저 +8.5% 올랐습니다… 먼저 오른 6번 중 다음 날 오른 건 2번, 내일 새벽 볼 다섯 줄 - 네이버 프리미엄콘텐츠",
+    "desc": "마이크론 실적 오늘 밤, 닷새 먼저 +8.5% 올랐습니다… 먼저 오른 6번 중 다음 날 오른 건 2번, 내일 새벽 볼 다섯 줄 네이버 프리미엄콘텐츠",
+    "src": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWltc3NzYm1lckpjTGhaT0pWekFIVV9PVG45Slp1V3ZuWDFJY1VNblhmbXFaZWxWUGlQdXJ5bHZ6dm5nRkRiOTc2TDNVdXo5OEs1ZnFPZDhNYWVBN1dVb2M4TXRBcmU1aVFPQWhVRVRpLUlWdk1OelFRcFFia0lEVmFJSXFpVWE1WldnbExWUE5hSHFL?oc=5",
+    "pub": "Thu, 17 Dec 2026 08:10"
+   },
+   {
+    "title": "마이크론, 美 HBM 생산에 250억달러 추가 투자…AI 수요 대응 - KB Think",
+    "desc": "마이크론, 美 HBM 생산에 250억달러 추가 투자…AI 수요 대응 KB Think",
+    "src": "KB Think",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsc2xJelN5UEc0MHhUWWNWb3pjOHJNaFhKSmE1S1lTNlNCQTE2bVdtV2pHc3pyTkJ3WXFtVXNORnZHalAxT0djeWtfV1BXS0l3a1hKQjUzSjh1YlRHNHVMdkpDYUJPZ1dHbVZpQ0Y5V09fQQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:32"
+   },
+   {
+    "title": "[미국 특징주] 마이크론, 매출 4배 급증에도 시간외 급반락…AI 메모리 호황 지속성 시험대 - 뉴스핌",
+    "desc": "[미국 특징주] 마이크론, 매출 4배 급증에도 시간외 급반락…AI 메모리 호황 지속성 시험대 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80aVpFU1dPT3k1SGVRSnc2X2VmcFBrRzVoUEhfLU9qNjY2V2p1RWUtOTNWYjBraE5XOUVod1NQTGVNaG1Wbzd2ZU1WTjlFajRFS0JwNEVZWGVRYlda?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:43"
+   },
+   {
+    "title": "美반도체 훈풍에 기관 매수세까지…코스피 5100선 회복 [마켓 프리뷰] - SBS Biz",
+    "desc": "美반도체 훈풍에 기관 매수세까지…코스피 5100선 회복 [마켓 프리뷰] SBS Biz",
+    "src": "SBS Biz",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42OHBYc0ktbHVtUTd3NVkwZzMya3drTDU5ZGhzd19lZjVNVlQxbU5lODk3ZGx3Y3JKR1pubmotUWJxMExpenRiOG16VDhzSWxRY2VB0gFYQVVfeXFMT2M1RWp6M210ekZDUXFROEFYVkZkRUtaT1V6c0szUTBBdXJMZkxrMWRQUHBrWkdwbW1IN1FqdU9LNV9XV3NuSVY1NXlaRjFBbUJNeUNsYU1WZg?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:57"
+   },
+   {
+    "title": "美 증시 일제↑, 엔비디아 12% 폭등에 나스닥 4.1% 급등 … 마이크론은 실적 발표 후 시간 외 급락 - 뉴데일리 경제",
+    "desc": "美 증시 일제↑, 엔비디아 12% 폭등에 나스닥 4.1% 급등 … 마이크론은 실적 발표 후 시간 외 급락 뉴데일리 경제",
+    "src": "뉴데일리 경제",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBITG1ua2NjQUI3bm5NMFhUeFZ4MkJVU2ROaDVXa0tQVDNvUG5ZUVVHUklfVEN6Z3ZRN1dEZEMybTJjWXJKSWJDeVNyM1pSSUdmMklFV1hfOVhDYldVOU8wU0VwN3RhNllfZzQzQUxJRmRNbTJacUFxN25FTdIBgAFBVV95cUxORk1kTVBxUTJQQ3pyVzRyVUJmNjZHalh4cGl6VjFGZjlwZXp4d2x0SkhCZ0VPaGtRMDlOMy02dWVjZVM1Z1U1Sy1MVjVRTmJCNXIzMXJnZERFV3hvX2RLT2E2VnVUNWRDRk9sY0xpY1loZjFGOGU3V0JmRk53dFBrRQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:39"
+   },
+   {
+    "title": "마이크론, 매출 4배 '깜짝 실적'에도 시간외 5%↓ - 이데일리",
+    "desc": "마이크론, 매출 4배 '깜짝 실적'에도 시간외 5%↓ 이데일리",
+    "src": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWVI0VDhVTmZSdW04cXExRm02Mk5IcGprZkN2bUNxbjhFUmU5dFpndWRvaF93UXZKZ1Y5UExLLVpHT1d5UEs4Z2Zva1RFZkVPcW43MDVSNG84cmFscmVibnRhVGdaUHJVMTY1MGo4dTFVcDVPTzBVYk0xLXQ1eTk0UA?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:36"
+   }
+  ],
+  "en": [
+   {
+    "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion - WSJ",
+    "desc": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlhBV1J2bUxsOE91QlNNNXZfWGU1Yi13WV9XOU4yTmV1anpQeUNFVjlLU2NCckhwY3BRTTR2a3B6WU1JcnZCNk91bWVDZGtqSDQta2o1MXMwTnBnZXdqTlQ0QUlNVnJ1X25iSDl1UG0xcG5uZ3pPeUVlNUlvSzZLVF92QUlsNUlrVmFmWF9QNFBhYVNWaFF4R3c0b3NzcjNEbEcxYTQxS1FKNzZyQU1iSlB5andaQQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:34"
+   },
+   {
+    "title": "Micron beats on earnings as revenue more than quadruples - CNBC",
+    "desc": "Micron beats on earnings as revenue more than quadruples CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:06"
+   },
+   {
+    "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand - Reuters",
+    "desc": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:21"
+   },
+   {
+    "title": "Micron stock falls despite handily topping estimates amid high expectations - Yahoo Finance",
+    "desc": "Micron stock falls despite handily topping estimates amid high expectations Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPanhINTgweExfc3N4VTFrWXRkSEg4czB2dVdjZGpVamUtcHlUX1N1M2dRVVByakhWRG44MU9EUDBZcjVXcWl0ZF9meld2RkdPUkxKV0FvV3ppMmZ4cmxOX3pLR1NPRDM0TjVZb2FtZ1BQc01FanFHTzBpeUN3WWtKYmpITkpfQTFhRFlrR2dVUE85QlBJelRnd09OeFp4aDlBRk5NTXNRQjBlWFR3ZW56allPZU9Ud2tfcmxuQWthTkJ1NXR0ZHJFTXQyRHdoUG5ZdUpfaEdR?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:21"
+   },
+   {
+    "title": "Micron Reports Strong Earnings. The Stock Slides Anyway. - Barron's",
+    "desc": "Micron Reports Strong Earnings. The Stock Slides Anyway. Barron's",
+    "src": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:13"
+   },
+   {
+    "title": "Micron Tops Views On AI-Driven Demand, But Stock Drops Late - Investor's Business Daily",
+    "desc": "Micron Tops Views On AI-Driven Demand, But Stock Drops Late Investor's Business Daily",
+    "src": "Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOVJjdU5Uc09kcHQteVZRYmJ3R3A4MlcxTHVPcjNwUl9JdWZHSHNNSXFaZnM5OVBjQVVHRklyRHVUdVpWeERVZjQzeFVjNjFJd2xlcUxlZWFNVHRMaGhrV290amVHZlFxcTB1Tk44bF9ydUsyQWlxUmtQUEY4ZXpEOUZMMDh0SjBMZEE?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:16"
+   },
+   {
+    "title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration - Wolfspeed investor relations",
+    "desc": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration Wolfspeed investor relations",
+    "src": "Wolfspeed investor relations",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR2FESFM3dkJ5U0t5b0ZYNTlObEkzMFNVd2VFbndCWmk1aEV6VUZLbGo1emZ6LTk5ODV2c0RpSHRKOUp5Z3p2UHprWnJkbWRsQmdydzZpV2M3c09qUGxlWXZmQ0ctNTRmQ0FPTkFQOXNmeWFOTjl2UWJITlVTX0FOcjZGa0MwLVhQdWV3SjhTSm5idGRkRjhURWdGbnUwWl9XUUlRb2FRLUc0UUhEd2NKWDlCSWJWS3RWcUZMVVA2ZllGcTlzREZ0X2xEZlk?oc=5",
+    "pub": "Thu, 17 Dec 2026 14:18"
+   },
+   {
+    "title": "Micron Earnings: (MU) Outlook Underwhelms Investors After AI-Fueled Stock Rally - Bloomberg.com",
+    "desc": "Micron Earnings: (MU) Outlook Underwhelms Investors After AI-Fueled Stock Rally Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:21"
+   },
+   {
+    "title": "Micron Stock Slips Despite Record Q1 Earnings, Revenue: Details - Micron Technology (NASDAQ:MU) - Benzinga",
+    "desc": "Micron Stock Slips Despite Record Q1 Earnings, Revenue: Details - Micron Technology (NASDAQ:MU) Benzinga",
+    "src": "Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2k0RE1qQTZZUjNac21ObFpKMmpFR2I2LXVLYUtsckl0UmhPWmRDWEJsNlJFWi1wcFAtZURDMGNvVWdrQWVXbElIOHIyMU95N3RCWnZja1AyOS1QVnFLLXFOb09VLUZzNmN0SmhWTF9jZHY3Yjg3OFk1MEpBd2M2dG1Ua1o1RzBBclE?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:16"
+   },
+   {
+    "title": "Micron beats Wall Street estimates on revenue and earnings - CNBC",
+    "desc": "Micron beats Wall Street estimates on revenue and earnings CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM1VxQ1g4QVFka3BNb1RDSkxBX3hfSVdUZnhUSmtEenlJeGJnU1FlY0h3ZFI3YXJxZEd3blhUREt4ZFB6WjlkeVk0eEZfTDU2UkZnNXZHTFgySHBIdlJtUm93LW1IU0owMFZWaThXUEYzeGRfWEtJdTZfeHZaekdQTGlNWkpWWmt2T3dzQ195TUFqbzlXX3FsUjk2UGp3cE90N3VJ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:46"
+   },
+   {
+    "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 - Yahoo Finance",
+    "desc": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDNEUWM5YnBjWGYzalhnQTk4X1ZaVHdmQjlFcWlqQXE1SUJzcGF6Z2E1TTBQYzJvXzVGeTM4VUNzdU0wdXF4ekhLeVN3M2t3emlOMUR6SmctbDgtX0FxMTdRNE5FSVNMcEowZlh1VmFfTEdwOGpXUE9SQ3ppNUlySnJ2c05QVGhCMS0tUjFfakJlOGxCbW1xWXhWbGlGQQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:01"
+   },
+   {
+    "title": "Micron to Invest $25 Billion in Advanced Packing Site in New York - WSJ",
+    "desc": "Micron to Invest $25 Billion in Advanced Packing Site in New York WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1Nzamd4VGdLLVZmcFM2UHZIR2ZZeVYxekNseU0tdkEzdTBmU3ozckxpemUwU2pGMjRMZ19VMlRmVERCUDBSb1Zzem5GUUlmaTcwaFFSTUJTRHV1SmZkdG1zdWJFZjR0WEVJU1RldzE3LVQ2d0FoYVBBX3BZRkRBbG13cVR0eVB4Y3lwamx1Z1c1UFZqZkE?oc=5",
+    "pub": "Thu, 17 Dec 2026 14:57"
+   },
+   {
+    "title": "Micron earnings: What they reveal about the AI boom - Yahoo Finance",
+    "desc": "Micron earnings: What they reveal about the AI boom Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnlva1ZQOWtELWZVV3oxbjZ6NWpQZGpxb1dWOHZMc3MzYURQMFRCaW1keFN6bWNtR0VJbGJSeE1JdUVESElvR3ptNGxXX3Q4MjVXeGY3VnpjcG5VVFRnTnNxbXBtVEZCTHVpd0ZrSkNJM25TbUEwaGxMa2huTTE2UUFvbGd6R1dOX3BTb1ZTQnV2R1VoLXpTR3AtNEhFQQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:34"
+   },
+   {
+    "title": "Nike is set to report earnings after the bell. Here's what to expect - CNBC",
+    "desc": "Nike is set to report earnings after the bell. Here's what to expect CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lODRONjhINW9FcHpRenZGSE5ZVXU1d0lrd2dxX2ZNY2ltLUxheHdFTVFRSDVGQ0dDbUtERnFoM0MxZ0luVHFwVFA1WFA5Nld2U2NkQ1UzUEpZeUJuMjVqVW5GWUNkLUgweHVLYkNPONIBdEFVX3lxTFBJTlR4bjRNdkVOYmlDQTJPWkc2UEIyTUg3S09IakQ2X0Y1QnYwZHRWSTBiMnZFX1dYMmNXdlBRdlRFdVk0Z3RmeDM0U202ZFJXZjlTR3hVMVN2MmRSSjQ3RHFMdmo2c2tJWVRranZsd3ZaV1Ry?oc=5",
+    "pub": "Thu, 17 Dec 2026 17:00"
+   },
+   {
+    "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback - Yahoo Finance",
+    "desc": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:13"
+   }
+  ],
+  "telegram": [
+   "[신한 전략 12-18 08:01] ★ Daily Market Digest - 2026년 12월 18일\n시황 강진혁 ☎02-3772-2329\n▶ Daily Review Summary\n- 미국 시장은 Lutnick 상무장관 청문회 안도감+MU 실적 기대 속 반도체 중심 Risk-on 확산. S&P500 +3.2%, NASDAQ +4.1%, Dow +2.2%\n- 호르무즈 유조선 피격에 WTI 4.0%↑+Hammack 매파 발언 등에 10Y 5% 접근\n- Lutnick, Jensen Huang의 AI칩 밀수 인지 의혹 일축. NVDA(+…",
+   "[키움 전략(한지영) 12-18 07:51] [12/18, 장 시작 전 생각: 금요일 징크스 극복, 키움 한지영]\n- 다우 +2.2%, S&P500 +3.2%, 나스닥 +4.1%\n- 엔비디아 +11.8%, 앤트로픽 +4.6%, 마이크론 +7.2%(시간외 -5%대)\n- 미 10년물 금리 4.99%, WTI 80.6달러, 달러 인덱스 105.7달러 \n1.\n미국 증시는 이틀 연속 급등이 나왔네요\n어제는 1) 엔비디아(+11.8%)에 긍정적이었던 러트닉 상무장관의 의회 증언으로 대중 수출 규제 우려가 완화된 가운데,\n2) 애플과 계약 체결 호재에 …",
+   "[글로벌마켓인사이트 12-18 07:41] 글로벌 마켓 브리핑(12월 18일)\n▶️유가와 금리와 반도체주의 급등\n*Key Indices\n1. 미국증시 주요지수\n-다우존스 산업평균: 48,973.79/ +2.21%\n- S&P500: 7,196.60/ +3.19%\n- 나스닥 종합: 24,420.17/ +4.14%\n- 나스닥100: 27,406.29/ +4.39%\n- 러셀2000: 2,667.86/ +2.34%\n- 필라델피아 반도체: 10,180.03/ +8.65%\n- VIX: 20.38/ -14.26%\n2. S&P500 업종지수 \n정보기술 +…",
+   "[유진 전략(허재환) 12-18 07:39] Micron Outlook Underwhelms Investors After AI-Fueled Rally\n- 마이크론 테크놀로지가 내놓은 매출 전망이 투자자들 기대에 미치지 못했음. 올해 주가가 세 배로 뛴 만큼 시장의 기대가 얼마나 높은지를 보여준 대목\n- 마이크론은 목요일 발표한 성명에서 내년 2월까지인 회계연도 2분기 매출을 약 680억 달러로 제시. 애널리스트 평균 추정치는 673억 달러였으나, 일부 전망치는 700억 달러를 웃돌았음\n- 업계 최고 수준 주가 랠리를 펼친 마이크론은 이제 폭…",
+   "[대신 전략 12-18 07:24] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 18일 주요국 이슈] 보내드립니다.\n# 미국\n마이크론, 회계연도 1분기 매출·주당순이익 모두 가이던스 상단과 시장 예상치 상회. 1분기 매출은 636억1천만달러로 전년 동기 대비 366% 증가했으며, 조정 주당순이익은 39.93달러를 기록. 회사 가이던스는 매출 615억달러±15억달러, 조정 주당순이익 38.15달러±1달러였고, 팩트셋 집계 시장 예상치는 매출 623억달러, 조정 주당순이익 38.50달러. …",
+   "[미래에셋 시황(서상영) 12-18 06:34] *한국 증시 관련 수치: 강한 상승 출발 후 외국인 수급 주목\nMSCI 한국 증시 ETF는 4.25% 상승. MSCI 신흥지수 ETF는 3.01% 상승. 필라델피아 반도체 지수는 8.65% 급등. 러셀2000지수는 2.34% 상승. 다우 운송지수는 1.77% 상승. KOSPI 야간 선물은 3.82% 급등. 전일 서울 환시에서 달러/원 환율은 1,344.80원을 기록. NDF 달러/원 환율 1개월물은 1,339.50원을 기록.\n미 증시가 엔비디아를 비롯한 AI 반도체 기업들의 급등과 데이터센터 건설…",
+   "[미래에셋 시황(서상영) 12-18 06:34] 테마(우주, 양자, 로봇): 위험자산 선호심리 개선에 대체로 강세\n스페이스X(+3.53%)는 일론 머스크가 브로드컴과의 자체 AI 반도체 개발 관련 보도를 부인했으나 기술주 전반의 투자심리 개선에 상승. 로켓랩(+5.50%)은 이리듐 인수를 완료하며 66기의 저궤도 위성과 262만 명 이상의 가입자를 확보하는 등 위성 제조·발사에서 통신 서비스까지 사업 영역을 확대했다는 소식에 상승. AST스페이스모바일(+12.77%)도 위성통신 산업 성장 기대와 반발 매수세에 급등. 아이온큐(+10.28%)는 …",
+   "[미래에셋 시황(서상영) 12-18 06:34] *특징 종목: 엔비디아, AMD, 모더나, 알파벳, MS, 아마존, 테슬라 상승, 마이크론 시간 외 하락 중\nAI 반도체: 엔비디아, 러트닉 장관 청문회에 급등\n엔비디아(+11.75%)는 러트닉 상무장관이 상원 은행위원회 청문회에서 젠슨 황 CEO가 메가스피드의 밀수를 인지했거나 기소 대상이라고 생각하지 않는다고 주장하자 급등. 여기에 앤트로픽이 엔비디아 반도체 구매를 위해 170억 달러 규모의 자금조달을 논의하고 있다는 소식에 급등, 특히 러트닉 장관 청문회 도중 숏포지션 청산이 급격하게 유입되…",
+   "[미래에셋 시황(서상영) 12-18 06:33] 12/17 미 증시, 러트닉 청문회 속 엔비디아, AI 인프라 호재, 연말 수급 기대에 나스닥 4%대 급등\n미 증시는 마이크론(+7.24%)의 실적 발표를 앞두고 전일에 이어 AI 인프라 투자 지속 기대에 반도체 중심으로 상승 출발. ECB의 금리 인상과 국제유가 급등에 따른 국채금리 상승으로 일부 매물을 소화하기도 했으나, 러트닉 상무장관이 상원 은행위원회 청문회에서 엔비디아(+11.90%)와 젠슨 황 CEO를 옹호하자 상승폭 확대. 여기에 오라클(+6.81%) 데이터센터 관련 가스관 승인 등 …",
+   "[미래에셋 ETF(윤재홍) 12-18 06:14] 마이크론(MU US) 실적 발표 후 시간외 하락\n본 게시물은 기업 공시 및 뉴스 등 공개된 정보를 공유하기 위한 것으로, 투자 권유를 목적으로 하지 않습니다. 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+   "[글로벌마켓인사이트 12-17 17:48] 한국&중국 마켓 클로징(12월 17일)\n다시 돌아온 AI 트레이드\n# 국내 마감\n▶️ Summary\n· 코스피 5,153.66(+2.26%), 코스닥 743.46(+1.49%)\n· 미국 반도체주 급등에 코스피·코스닥 동반 상승. 외국인은 코스피 10거래일 연속 순매도 지속\n· 달러-원 환율 1,346원대로 하락(-0.6%), 달러 인덱스 106.5로 21개월래 최고치\n· BIS, 25년말 기준 AI 관련 채권의 약 30%을 은행과 사모신용펀드가 보유, 보험사는 18% 보유 추정\n· 삼성전자, 미국…",
+   "[유안타 투자전략 12-17 17:23] [국내주식 마감시황] 자사주 매입 종료됐는데 지수가 견조한 이유 (12/17)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,154pt(+2.3%), KOSDAQ 743pt(+1.5%)\n① 해외 시황 : 반도체의 날, AI 관련 호재성 뉴스 연이어 출현\n-간밤 미국 주식시장은 다우 +0.4%, S&P500 +1.2%, 나스닥 +1.5%로 동반 상승(필라델피아 반도체지수 +6%, 마이크론 +7.9%). 마이크론과 애플의 85억달러 규모 메모리 공급 관련 계약 체결, 트럼프 대통령…",
+   "[신한 전략 12-17 16:50] 국내 주식 마감 시황 - 12월 17일\n『숨돌린 KOSPI, Micron 실적 대기』\n시황 강진혁 ☎02-3772-2329\n코스피 5,153.66 (+2.26%), 코스닥 743.46 (+1.49%)\n반도체 호재에 KOSPI 5,100p 회복\nKOSPI, KOSDAQ 각각 2.3%, 1.5% 상승했습니다. Macro 영향 제한된 가운데 반도체 호재가 시장 반등을 견인했습니다. 美 11월 소매판매(0.0% MoM)는 기대에 부합했고, WTI(+3.0%)는 원유재고 감소 등으로 80$ 회복했습니다. …",
+   "[한화 투자전략 12-17 15:50] ★ 주식 마감 시황 (12/17)\n- KOSPI 5,153.66pt +2.26%\n  KOSDAQ 743.46pt +1.49%\n- 국내 증시는 반도체 강세와 기관 매수세에 상승 마감. 애플과 마이크론의 85억 달러 메모리 공급 계약 보도에 반도체 업종 강세. 외국인의 10거래일 연속 순매도에도 기관 매수세에 힘입어 코스피 상승 마감. 한편, 해킹 사고 확산에 따른 보안 투자 기대 지속되며 안랩(+25.7%) 등 관련주 급등. 해약환급금준비금 완화 검토 소식에 현대해상(+15.1%) 등 보험주도 강세",
+   "[대신 전략 12-17 14:36] [장 중 시황] AI, 반도체 호재 속 마이크론 실적에 쏠리는 시선 [FICC리서치부 전략/시황: 이경민]\n- 국내 증시 수익률(14시 30분): KOSPI +1.97% 상승 / 5,138.88pt\n (KOSDAQ: +0.99% 상승 / 739.74pt, KOSPI200: +2.20% 상승 / 788.81pt)\n- 원/달러 환율 1348.1원 (-6.9원, 종가대비)\n- 업종 Top3: 보험(+6.98%), 전기·전자(+2.87%), 유통(+2.50%)\n- 업종 Bottom3: 오락·문화(-2.5…"
+  ]
+ },
+ "usage": {
+  "in": 7585,
+  "out": 1225,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

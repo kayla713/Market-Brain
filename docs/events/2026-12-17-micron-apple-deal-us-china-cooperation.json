@@ -1,0 +1,548 @@
+{
+ "id": "2026-12-17-micron-apple-deal-us-china-cooperation",
+ "slug": "micron-apple-deal-us-china-cooperation",
+ "name": "마이크론-애플 85억 달러 공급 계약 및 미·중 반도체 협력",
+ "created_at": "2026-12-17T10:05+09:00",
+ "updated_at": "2026-12-17T10:05+09:00",
+ "as_of": "2026-12-17 10:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI +2.43%"
+ ],
+ "key_figures": [
+  "코스피 5,132 (+2.43%)",
+  "코스닥 738.85 (-0.23%)",
+  "원달러 1,352원 (+0.82%)",
+  "S&P500 6,893 (-1.3%)",
+  "나스닥 23,448 (+1.48%)",
+  "VIX 23.77",
+  "미10년물 4.89%",
+  "WTI 78.75$ (+3.51%)",
+  "금ETF 339.13 (+1.12%)",
+  "KODEX반도체 91,650 (+2.79%)",
+  "KODEX2차전지 13,245 (-1.08%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.13
+    },
+    {
+     "t": "09:30",
+     "p": 0.17
+    },
+    {
+     "t": "09:45",
+     "p": 0.13
+    }
+   ],
+   "low": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.17
+   },
+   "last": {
+    "t": "09:45",
+    "p": 0.13
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.03
+    },
+    {
+     "t": "09:30",
+     "p": -0.02
+    },
+    {
+     "t": "09:45",
+     "p": -0.05
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.05
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "09:45",
+    "p": -0.05
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "14:15",
+     "p": 0.0
+    },
+    {
+     "t": "15:30",
+     "p": -0.09
+    },
+    {
+     "t": "16:45",
+     "p": -0.29
+    },
+    {
+     "t": "18:00",
+     "p": 0.07
+    },
+    {
+     "t": "19:15",
+     "p": -0.34
+    },
+    {
+     "t": "20:30",
+     "p": -0.05
+    },
+    {
+     "t": "21:45",
+     "p": 0.23
+    },
+    {
+     "t": "23:00",
+     "p": 0.22
+    },
+    {
+     "t": "00:15",
+     "p": -0.11
+    },
+    {
+     "t": "01:30",
+     "p": -0.2
+    },
+    {
+     "t": "02:45",
+     "p": 0.02
+    },
+    {
+     "t": "04:00",
+     "p": 0.95
+    },
+    {
+     "t": "05:15",
+     "p": 1.18
+    },
+    {
+     "t": "06:30",
+     "p": 0.92
+    },
+    {
+     "t": "08:45",
+     "p": 1.05
+    },
+    {
+     "t": "09:45",
+     "p": 0.98
+    }
+   ],
+   "low": {
+    "t": "01:15",
+    "p": -0.8
+   },
+   "high": {
+    "t": "08:00",
+    "p": 1.2
+   },
+   "last": {
+    "t": "09:45",
+    "p": 0.98
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "14:15",
+     "p": 0.0
+    },
+    {
+     "t": "15:30",
+     "p": -0.01
+    },
+    {
+     "t": "16:45",
+     "p": -0.1
+    },
+    {
+     "t": "18:00",
+     "p": 0.15
+    },
+    {
+     "t": "19:15",
+     "p": -0.19
+    },
+    {
+     "t": "20:30",
+     "p": -0.06
+    },
+    {
+     "t": "21:45",
+     "p": 0.01
+    },
+    {
+     "t": "23:00",
+     "p": -0.1
+    },
+    {
+     "t": "00:15",
+     "p": -0.34
+    },
+    {
+     "t": "01:30",
+     "p": -0.21
+    },
+    {
+     "t": "02:45",
+     "p": 0.04
+    },
+    {
+     "t": "04:00",
+     "p": 0.6
+    },
+    {
+     "t": "05:15",
+     "p": 0.68
+    },
+    {
+     "t": "06:30",
+     "p": 0.52
+    },
+    {
+     "t": "08:45",
+     "p": 0.62
+    },
+    {
+     "t": "09:45",
+     "p": 0.55
+    }
+   ],
+   "low": {
+    "t": "01:15",
+    "p": -0.66
+   },
+   "high": {
+    "t": "08:00",
+    "p": 0.7
+   },
+   "last": {
+    "t": "09:45",
+    "p": 0.55
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 22,
+  "미국 반도체": 14,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 18,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "마이크론-애플 85억 달러 공급 계약 및 반도체 업황 개선 기대",
+  "one_liner": "마이크론-애플 85억 달러 메모리 공급 계약 체결로 반도체 업황 고점론 완화 및 기술주 반등",
+  "severity": "중간",
+  "what_happened": [
+   "12/16 21:30경 마이크론과 애플이 85억 달러 규모의 메모리 공급 계약 체결 발표",
+   "마이크론은 버지니아 생산시설에서 애플의 자체 개발 통신 모뎀용 특수 메모리를 생산할 예정",
+   "트럼프 대통령의 대중 반도체 수출 확대 의사 표명 소식 동반",
+   "마이크론 주가 7.87% 급등하며 반도체 섹터 전반의 투자심리 회복 견인"
+  ],
+  "why_it_matters": "이번 계약은 마이크론의 AI 서버용 메모리뿐만 아니라 모바일 분야의 중장기 수요를 확보했다는 점에서 실적 고점론을 완화하는 계기가 됨. 미국 내 생산망 구축을 통해 지정학적 리스크를 줄이고, 애플의 공급망 다변화 전략과 맞물려 반도체 업종 전반의 밸류에이션 재평가 기대감을 높임. 결과적으로 반도체 섹터의 강한 반등을 유도하며 나스닥 지수 상승을 주도함.",
+  "market_reaction": "뉴욕 증시는 반도체주 중심의 매수세 유입으로 나스닥 1.48% 상승 마감. KOSPI는 반도체주 강세에 힘입어 2.43% 상승하며 5,132포인트 기록. 반면 미 10년물 국채금리는 4.89%로 상승하고 원달러 환율은 0.82% 상승하는 등 금리와 달러 강세 압력은 지속됨.",
+  "broker_takes": [
+   "미래에셋(서상영): 마이크론의 애플향 공급 계약으로 실적 정점 논란 완화 및 모바일 분야 중장기 수요 확보 긍정적",
+   "키움(한지영): G20 이후 대중 반도체 수출 확대 기대감과 마이크론-애플 계약이 맞물려 기술주 투자심리 회복",
+   "유진(이준영): 필라델피아 반도체 지수 6% 급반등 등 AI 하드웨어 랠리가 시장 전반의 상승을 주도"
+  ],
+  "scenarios": [
+   {
+    "name": "반도체 업황 긍정적 재평가",
+    "likelihood": "높음",
+    "trigger": "마이크론 실적 발표에서 가이던스 상향",
+    "market": "반도체 섹터 주도 상승세 유지",
+    "portfolio": "반도체 비중 유지 및 수익 실현 고려"
+   },
+   {
+    "name": "금리 및 환율 부담에 따른 차익실현",
+    "likelihood": "중간",
+    "trigger": "미 국채금리 5% 돌파 및 달러 강세 심화",
+    "market": "기술주 상승폭 축소 및 변동성 확대",
+    "portfolio": "단기채 비중 확대 및 포트폴리오 방어력 강화"
+   }
+  ],
+  "historical_analogs": [
+   "과거 대형 IT 기업 간 공급망 협력 발표 시 반도체 섹터의 단기 랠리 사례"
+  ],
+  "watch_next": [
+   "12/17 마이크론 실적 발표 내용 및 가이던스",
+   "미 10년물 국채금리 4.9% 상회 여부",
+   "원달러 환율 1,350원대 안착 여부",
+   "트럼프 행정부의 대중 반도체 수출 정책 구체화"
+  ],
+  "portfolio_note": "현재 미국 반도체(14%) 및 국내 대형주(10%) 비중은 이번 반등으로 수익률 개선이 예상됨. 다만 금리 상승과 환율 변동성이 공존하므로, 단기채(27%)와 현금(5%)을 활용한 리스크 관리를 병행하며 반도체 섹터의 추가 상승 탄력을 지켜볼 필요가 있음.",
+  "bottom_line": "마이크론-애플 계약은 반도체 업황 고점 우려를 불식시키는 호재이나, 거시경제의 금리·환율 부담이 여전하므로 실적 발표 이후의 변동성에 대비해야 함.",
+  "key_sources": [
+   "Apple announces $8.5 billion deal with Micron for memory (CNBC)",
+   "애플, 마이크론과 11조5000억원 규모 메모리 공급 계약 (매일일보)",
+   "마이크론, 애플과 반도체 공동 개발...주가 8% 급등 (오피니언뉴스)",
+   "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings (Yahoo Finance)"
+  ],
+  "usage": {
+   "in": 5617,
+   "out": 1206,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "마이크론 17일 실적 발표…사상 최대 실적 예고에 '고점론' 시험대 - 뉴스1",
+    "desc": "마이크론 17일 실적 발표…사상 최대 실적 예고에 '고점론' 시험대 뉴스1",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PNVloVFgwdktZaUxGbkdiRFZQUHk0SnoyRHJleVFxRmVJRHQxUzNWYWF3aHhMZjktUk9yUmtEZF81U2NmVlFHb05RT0ZkejljQllwNmlOaHN2Mm9melNXUnFfSHU?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:30"
+   },
+   {
+    "title": "애플, 마이크론과 11조5000억원 규모 메모리 공급 계약 - 매일일보",
+    "desc": "애플, 마이크론과 11조5000억원 규모 메모리 공급 계약 매일일보",
+    "src": "매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aakNtTnRQMldHZzJhcjFPMXYyZDJZS21pUXNzMzAwaHBWMlRZUy1ZQnZxRzhkeExhTExMM1ZDeVVfS0pFM0h3bll6SHF5dnJhcktkVHZvVWo0QTVpd0xuc1lsMmk?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:41"
+   },
+   {
+    "title": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라 - 조선일보",
+    "desc": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmFnNGg3Q2FvbUZha2tyTmlIWEczSGVCeFBvUkFEUFRFUVVkV29uQ2l2OWZYUHNBMmRHODdmaExCcnJTdGpxNTg0eGhneC1BR2o2TDdPd3VOUk5TUFNpVkVILWhwdVMwbWYwTnYtV1VNNkxYamo0aldRdURHdG9lV0dQNGlUMWxn?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:31"
+   },
+   {
+    "title": "애플, 마이크론과 85억달러 ‘미국산 메모리’ 동맹…삼성·SK 견제구 - 대한경제",
+    "desc": "애플, 마이크론과 85억달러 ‘미국산 메모리’ 동맹…삼성·SK 견제구 대한경제",
+    "src": "대한경제",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmhxQWxkN1ViNXQ4NktxZThjTGh5QzR4SUJzbmhTU2Etd2pnbTNmai1rMGtNXzY0bzRFVGRoQ2JrLUFMRElVOFZPZGhMTlNDR3NLdnpYeWV4YnNpdXNsVllEV29iVEdfQkNsRXhmaFdXdHRfUGJib0k3cmQyUm5ESGxIMFRUZw?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:47"
+   },
+   {
+    "title": "애플, 마이크론과 11조 원대 '반도체 동맹'…삼성·SK하이닉스 긴장 - KBC광주방송",
+    "desc": "애플, 마이크론과 11조 원대 '반도체 동맹'…삼성·SK하이닉스 긴장 KBC광주방송",
+    "src": "KBC광주방송",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wamFJcFBpZW5vR0ZUY2dBemRBR3BoV1BoRmNteDNqQ2k2MzBsM21TQktKUkNiTXhSYkVvZS1Cb3Y4Wjd0SUxSR2lMU0F4QWxKOFpZWWtRaE4taHVLYlQzNjhR?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:05"
+   },
+   {
+    "title": "애플·마이크론, 11조5000억원 ‘미국산 메모리’ 동맹 - 서울경제TV",
+    "desc": "애플·마이크론, 11조5000억원 ‘미국산 메모리’ 동맹 서울경제TV",
+    "src": "서울경제TV",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nem9OU1Y5dXlBRnIxY2JsMWY3MjNLcTJxS05QV2tjWFFoTVB4Y040cFVucmphb1hYM1BBZWJ1ZnhxTzl2N2hLX1gzTndBRlVVVkgtck1Ldm5TUkl0Vl8yMWlob0k?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:03"
+   },
+   {
+    "title": "애플·마이크론, 11.5조원 메모리 동맹…美서 저전력 D램 생산 - 아이뉴스24",
+    "desc": "애플·마이크론, 11.5조원 메모리 동맹…美서 저전력 D램 생산 아이뉴스24",
+    "src": "아이뉴스24",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aSTkwWTlJOGdxRkoyTzViNE1JZlpiNU9KdzVtWllLLWRLbjB4UXBMNDRjdkpISzY4ZG94QnJQaHJmNU1Fb1JDYUhGZw?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:27"
+   },
+   {
+    "title": "애플, 마이크론에 11.5조원 투입…美 메모리 공급망 구축 - 전자신문",
+    "desc": "애플, 마이크론에 11.5조원 투입…美 메모리 공급망 구축 전자신문",
+    "src": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9henJrMUgtQl9CckRIRUZ2MWdNeE1wVHAyWHRUbTZqNGhrZDVyQ0ViTF8tWTZSLTFPY1dNVmlFa29aUlJ6WEVTQ01yS2lPZw?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:31"
+   },
+   {
+    "title": "美 증시, 반도체주 반등에 나스닥 1.5%↑…마이크론·애플 85억달러 메모리 협력 - 디지털데일리",
+    "desc": "美 증시, 반도체주 반등에 나스닥 1.5%↑…마이크론·애플 85억달러 메모리 협력 디지털데일리",
+    "src": "디지털데일리",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84UHJlMzdwSG1BUklhNENwR3V3QUxfV1hYV2o2UzV2VjNPTEJGV1NKR0xtSmhEMFplVGtoYWR4ckRSWHdRR042VmdHWkhNZHl3X2tUUVdpcm5vMDFjYl9OUk1SSmY?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:32"
+   },
+   {
+    "title": "마이크론, 애플과 반도체 공동 개발...주가 8% 급등 - 오피니언뉴스",
+    "desc": "마이크론, 애플과 반도체 공동 개발...주가 8% 급등 오피니언뉴스",
+    "src": "오피니언뉴스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TN3lRU21KMkY5U19POGh6Q3dlVEpfaVE3MnRwWWoydGwtWjM2T2Rvd2FfeE5EMUxDWjQ1ZnhMMThvV1BWTDhuR04zR3RqQVlTU0dPaUlVS2RnNE9KWFQ0WUdwc1B5Qld6V3pDWkhlY00?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:57"
+   },
+   {
+    "title": "美기술주, 마이크론-애플 계약·中 협력설에 급등 - 매일경제 마켓",
+    "desc": "美기술주, 마이크론-애플 계약·中 협력설에 급등 매일경제 마켓",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTSzBBVFRvYW5MTzFQTnN3dWlIMnNiZGNkTG5vNExBZXRUcnFKc3VyRHN0dE5mNHhiQ1k1YlZ4bDBMMnlyMkxuM2k3bnByRWpRbGc?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:33"
+   },
+   {
+    "title": "삼성전자, 미 텍사스 투자 최대 180조원…TSMC·애플-마이크론 반도체 경쟁 격화 - 아시아투데이",
+    "desc": "삼성전자, 미 텍사스 투자 최대 180조원…TSMC·애플-마이크론 반도체 경쟁 격화 아시아투데이",
+    "src": "아시아투데이",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XbEUtUzdPaHNia3hrS0lBQTh2T1FXZGtKVkpzNDc4aVdkWW5qWFduel9pcU5LNnluSXlxYkJQRG5lanZJcUFBM2l1MEc3U1JsZ2RxVnNONlpHU3VIQjEwWDVLRGl0NjNIc0pVajdB?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:43"
+   },
+   {
+    "title": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 - 지디넷코리아",
+    "desc": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 지디넷코리아",
+    "src": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01azQyaUgwTWlrTkM3aC0wc19Scjd4dkxXVXI0dFU3YmhRZzgzZ3dVZDh5ZEpMY19IT2I1cFpweks4NDROUkVXTmtucDVubzMtS3Z1NEp3?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:21"
+   },
+   {
+    "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…마이크론, '애플 계약 훈풍' 7.87%↑ - 조세일보",
+    "desc": "뉴욕증시, AI 반도체주 강세에 일제히 상승…마이크론, '애플 계약 훈풍' 7.87%↑ 조세일보",
+    "src": "조세일보",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oMUZ4MHBscDBBZHhxQVFIZ00xSEJMUExlWm1pc3B5Umd4M21HX1hkMXgweUVxUzJGZS0yMFRmU0FaRmdWYktYSVZ5cEZLRVhyVG1qUHhWazVvYXhjNDk0?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:50"
+   },
+   {
+    "title": "[해외시황] 뉴욕증시, 애플·마이크론發 반도체 훈풍에 '반등'…나스닥 1.48%↑ - 프라임경제",
+    "desc": "[해외시황] 뉴욕증시, 애플·마이크론發 반도체 훈풍에 '반등'…나스닥 1.48%↑ 프라임경제",
+    "src": "프라임경제",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FT3RsY0ZhQy1RUWxucm9iTkFtMkF1aFhPaDZLQV9pRHVUMFlvbzBSWENrY0wxNkF1SUtvbGJsZnhlYjBTWm1UN1djYWFjZUNVS3h2WVhMaVNJVWRndG5ZNQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:42"
+   }
+  ],
+  "en": [
+   {
+    "title": "Apple announces $8.5 billion deal with Micron for memory - CNBC",
+    "desc": "Apple announces $8.5 billion deal with Micron for memory CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbjFZUDFaMC10VUx1YjY2YkFCUnk5WTM4OU1SSktrMGZRSl9rWGdUWmFOdXU0bXdfRkFuRENsTm1sc3poTWdXMzl0VlFNMVZmVkx3SE92OE1VeHh6d0VuTkd1OTZBYzFMQjNyYlVB0gFzQVVfeXFMUGJQYWdSM3V2VzZDQXRDMlhkMUo4dWNJQ2FfTkpZMkwxMUlzZHgyTkpzRVB1eUZyTmU4VUlDai1zZGlTMDNsVjBpb1pjbXNmT1phYVR5RF9FQzhYX1pQNndGYmRVMHpOcElYWDFmOHNwN0xjZw?oc=5",
+    "pub": "Wed, 16 Dec 2026 14:17"
+   },
+   {
+    "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips - Reuters",
+    "desc": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
+    "pub": "Wed, 16 Dec 2026 16:33"
+   },
+   {
+    "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future - Bloomberg",
+    "desc": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
+    "pub": "Wed, 16 Dec 2026 17:57"
+   },
+   {
+    "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
+    "desc": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5",
+    "pub": "Wed, 16 Dec 2026 17:26"
+   },
+   {
+    "title": "Apple Music has a fully functional iPod Easter Egg - Mashable",
+    "desc": "Apple Music has a fully functional iPod Easter Egg Mashable",
+    "src": "Mashable",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yLUhRWTU0OU9iXzRFNG1BVTJOMjlzenRFWkZ0SVFpUlpNOVFaQ1p4dnFPT3o0aGhFaW1vazRTNVVzYUh6a1NnaTh5dEo5X3M2QkxNcHl3TDI4R1pWYXRTUGcyWQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:43"
+   },
+   {
+    "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery - MarketWatch",
+    "desc": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery MarketWatch",
+    "src": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdjJGRmVKWWpIV0t0Q2VrSlczaS1QR2w1cHdYdkhSSDFKc1hfRzZsTHJsU0pjS3dSelZFUGJSdTVQeUJZVUJrVEZEeVdEM0lZa09aVEhvVTVYOHZPNzM2YUFsLW1oSkkwLUQwck9XSHZZcDV6cjctN3V1a01UQ0ZTVmI0YTVHX3VSVFlPMmpPeVRqUVE2S2t1bVE0bGREWnhQVC1qY1IyUGpSM1ZXaWh5Z21KYllnVllIc20yUXppSmR6MHJt?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:54"
+   },
+   {
+    "title": "Apple Home Collection available starting today - Apple",
+    "desc": "Apple Home Collection available starting today Apple",
+    "src": "Apple",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmIydm5uOVNQcjMxVTlzQXlFSDd2MFJHY0ZCUi02ZHd0ZXdUOG5uUDdmaUx1bGdjQjFmNlhpVER1a0RNUTFHaUFhYjVLdTY5by1YZ0lOR0UzT1NLaG05OUk1bmM4MFdKY3NUN2xiLXhOaFVMS2dhU1YxM185a25GRjd1OExDUWQ1dnNLM3lZOA?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:05"
+   },
+   {
+    "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal - Investor's Business Daily",
+    "desc": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal Investor's Business Daily",
+    "src": "Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSTVxVjNoZWt1ampwT1lnU2RoYTJIbGw3RXBEZWpyRHhjcXlpVzNUcHNaRFNzTVhMeDNXSmlGSU9IT3V3dmRHR0pIbUwwVUFOa0Z4WDlaTE9GYTc1ckxXaFR5aFgxdmxMNFB4V2UwQktvSFhtblVoMnFtLXhrcVQ4T25aX3UxT0ljSExZSjZDYVAtQjQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:21"
+   },
+   {
+    "title": "What I saw during Steve Job's exile from Apple | Bill Gates - Gates Notes",
+    "desc": "What I saw during Steve Job's exile from Apple | Bill Gates Gates Notes",
+    "src": "Gates Notes",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1REQ0xhZHlkS2tiUTlrZG1UeDJpVVJyQXZuMXItT1lLbE9MWHdYVWVleXRLdVFIcTVoNEZvR0xkdGpfX01SRjh6N0F5ZXVEQ2R3b2dRdGRMd01NQ19KSFVDS2FSTnNFeXhPUEhBelBXUnduREdONTVucE9lNDFldnRn?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:29"
+   },
+   {
+    "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
+    "desc": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:06"
+   },
+   {
+    "title": "Apple HomeView: Where to buy Apple's new smart home and entertainment hub - Mashable",
+    "desc": "Apple HomeView: Where to buy Apple's new smart home and entertainment hub Mashable",
+    "src": "Mashable",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yYjdMZFhSbEFuVTBNVnYwSS1fU05MUm1NQXc2c0gyQnpkTDRsd1JIMUwycVVVbjEyeGJld0RPeVZjY21wWEprNGJnVEEtWUQzakZwakROa3RTSVpwZV9yNE9rUEtvZTJNaTJWSXFINA?oc=5",
+    "pub": "Wed, 16 Dec 2026 19:39"
+   },
+   {
+    "title": "Apple is capping Siri AI just as it gives users more reasons to try it - CNBC",
+    "desc": "Apple is capping Siri AI just as it gives users more reasons to try it CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3FoalQ3NTFYbUhMbTdSZUVDQ3Y4N1ZtQ0VHTTZPdDc4N0VqcWZoLVNBQk1SXy1nbTNBcGdKRjBKMko1cFU1Z1ZudkFCSU9OakdIX0V3OEY0Sk85Ujk5ZWF3aURoN2ZGa3ZjbEl6bkY3U2VLSnl0Qnoya3M1ZnJNS9IBhgFBVV95cUxOZ05tT01DNlRjalh3RWNNT1dNWFh5X2hXUXZVWHhrOWhRcE0xRzhNMS1vanpPTi1nMllFZzdxZ1RCRFJiX0kxcVdONFAzb3lUMnhUWFh6R0wyUGVjUHpiQmQtNHNUZzJjRmZaajUyLS1TR0dOcVhDcXIzQkdIeTRZXzRBUEx6dw?oc=5",
+    "pub": "Wed, 16 Dec 2026 13:00"
+   },
+   {
+    "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring. - Yahoo Finance",
+    "desc": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring. Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0ljNnRYZFkwV2VKUHBEb0ZOYjBUUmx2ZlBhVmpXOEdlbmFfdkNIMWIzUnZ2R0Y3N0tBUmVIX2V5a2o4UjB1Z2xPU3lDN1RaZHh6cVNDYll6UUZoM25iQ3FreVJnUm1TVzBsWkRhcU9ubXBtUUh6enl6cTJSRHJPQU5UZXRHUTFKR2dOR1M3elBTVS1vVE9tVEg5SkpjU0c2LWxMZGR4ZDNsRFU?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:53"
+   },
+   {
+    "title": "Apple officially announces September iPhone launch event: 'Surprise and shine' - Mashable",
+    "desc": "Apple officially announces September iPhone launch event: 'Surprise and shine' Mashable",
+    "src": "Mashable",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qTXdmc0F1dy1iY0QzTzdzWDBxX0lnTDl1Rm50SFJrRmNpVGxGN0RRS0l6M3JnTjJYcEpYb09oZjF3T185QXJvell3NXgyMGUzNHlrM2thanJmWGc0RXlPUHBTeUNWTlc3WnhRT0c4ODdoaWJvaS1Ub0p5aw?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:44"
+   },
+   {
+    "title": "Options Action: Micron reports earnings tomorrow - CNBC",
+    "desc": "Options Action: Micron reports earnings tomorrow CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU3BDa2lMTVh6MkdFX0w3LU5IcUJJckVaZ1hlT19YQVluU2JkZkdmQWIyYkdFSDFZUkJDTWhFcU9WUy16Zzh2XzhFNWhXUnhwb21oTk5mNWdZV0hYTl9Gam12YURndTdDT08ycUJuMlhJVnRqLWdNYjh5d0Utdm51RDdXclFmWmNONXRWN2l4djAzV05v?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:33"
+   }
+  ],
+  "telegram": [
+   "[글로벌마켓인사이트 12-17 08:59] 월스파 뉴스(12/17)\nOpenAI, 추가 신용한도 확보 난항..일부 은행 대출 확대에 부정적\nReuters에 따르면 OpenAI는 IPO를 앞두고 기존 약 52억달러 규모의 회전신용한도(Revolving Credit Facility) 확대를 추진하고 있으나 일부 은행이 추가 대출에 우려를 표명했음. 기존 신용한도는 아직 인출하지 않은 상태이며, 신규 확대 목표액은 공개되지 않았음.\n출처: Reuters(12/16)\n마이크론·애플, 85억달러 규모 메모리 공급계약..2028년부터 생산\n마이크론과…",
+   "[한화 투자전략 12-17 08:13] ★ 주식 아침 시황 (12/17)\n- 다우지수 47,916.42pt +0.43%\n  S&P500지수 6,974.08pt +1.17%\n  나스닥지수 23,448.50pt +1.48%\n- 뉴욕 증시는 반도체 반발매수세 유입에 상승 마감. 마이크론(+7.87%)이 애플과 85억 달러 규모의 미국산 5G 모뎀용 메모리 공급을 계약하며 샌디스크(+11.9%) 등 반도체 업종 매수세 확대. 트럼프 대통령의 대중 반도체 수출 확대 의사까지 더해지며 투자심리 회복. 삼성전자의 텍사스 투자 규모 확대 소식에 장비…",
+   "[유진 전략(허재환) 12-17 08:07] 안녕하세요, 유진투자증권 시황 담당 이준영입니다. 자세한 내용은 자료 참고 부탁드립니다. 감사합니다!\n[코스피 5천 방어전(12/17) - 유진 시황 이준영]\n📍간밤 해외 증시: 필 반도체 +6% 급반등 & S&P500 추수감사절 이후 최대 상승\n- 뉴욕증시 3대 지수는 AI 하드웨어 랠리에 강세(다우 +0.4%·S&P500 +1.2%·나스닥 +1.5%), 필 반도체는 +6.0% 급반등. S&P500은 추수감사절 다음 날 이후 최대 상승폭, 나스닥은 연초 대비 플러스 복귀.\n- 마이크론의 애플향 …",
+   "[키움 전략(한지영) 12-17 07:44] [12/17, 장 시작 전 생각: 호재 반응력, 키움 한지영]\n- 다우 +0.4%, S&P500 +1.2%, 나스닥 +1.5%\n- 마이크론 +7.0%, 엔비디아 +3.4%, 샌디스크 +11.9%\n- 미 10년물 금리 4.90%, WTI 78.5달러, 달러 인덱스 106.3달러\n1.\n미국 증시는 AI주를 중심으로 모처럼 동반 강세를 연출했습니다.\n﻿1) G20 정상회의 이후 미국의 대중 반도체 수출 확대 기대감 부각, 2) 애플(-0.3%)과 마이크론(+7.0%)의 메모리 공급 계약 체결, \n3) …",
+   "[미래에셋 시황(서상영) 12-17 06:20] *특징 종목: 마이크론, 엔비디아, 브로드컴, AMD, 메타 상승\n메모리, 스토리지 반도체: 마이크론의 애플 공급 계약에 실적 정점 논란 완화\n마이크론(+7.87%)은 애플과 85억 달러 규모의 미국산 모뎀용 메모리 구매 관련 전략적 계약을 체결했다는 소식에 급등. 버지니아 생산시설에서 애플의 자체 개발 통신 모뎀에 사용되는 특수 메모리를 생산할 예정으로 AI 서버용 메모리뿐 아니라 모바일 분야에서도 중장기 수요가 확보됐다는 점이 긍정적. 특히 17일 실적 발표를 앞두고 메모리 수요 및 가격 전망…",
+   "[미래에셋 시황(서상영) 12-17 06:19] 12/16 미 증시, 금리, 달러 부담에도 규제 완화 기대에 반도체 중심 매수세 집중\n미 증시는 마이크론(+7.87%)등을 중심으로 호재가 부각되자 반도체 및 AI 인프라 투자심리 개선에 힘입어 상승 출발. 트럼프 대통령의 대중국 반도체 수출 확대 관련 발언도 긍정적. 그러나 견조한 소비와 기업활동 둔화 속 비용 상승 압력이 확인된 가운데 국제유가까지 급등하자 국채금리와 달러가 상승하며 지수 상승폭이 축소. 이후 미 하원 민주당의 AI 규제 기본원칙에 당초 우려했던 일률적인 데이터센터 건설 중단 …",
+   "[유안타 투자전략 12-16 17:19] [국내주식 마감시황] 5천피 절대사수 이후: 마이크론 실적, 자사주 매입 종료 (12/16)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,040pt(+0.6%), KOSDAQ 733pt(-1.1%)\n① 해외 시황 : 반복되는 AI 악재, 이번에는 글로벌 AI 규제 논의\n-간밤 미국 주식시장은 다우 -1.6%, S&P500 -1.3%, 나스닥 -0.9%로 동반 하락. 오라클(+9.9%)의 실적 호조와 클라우드플레어(+10.3%)의 86억달러 규모 AI 인프라 계약 체결 소식에도…"
+  ]
+ },
+ "usage": {
+  "in": 5617,
+  "out": 1206,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

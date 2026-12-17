@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-17-micron-apple-deal-us-china-cooperation",
+  "slug": "micron-apple-deal-us-china-cooperation",
+  "name": "마이크론-애플 85억 달러 공급 계약 및 미·중 반도체 협력",
+  "title": "마이크론-애플 85억 달러 공급 계약 및 반도체 업황 개선 기대",
+  "one_liner": "마이크론-애플 85억 달러 메모리 공급 계약 체결로 반도체 업황 고점론 완화 및 기술주 반등",
+  "severity": "중간",
+  "created_at": "2026-12-17T10:05+09:00",
+  "updated_at": "2026-12-17T10:05+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-17-micron-apple-deal-us-china-semiconductor",
   "slug": "micron-apple-deal-us-china-semiconductor",
   "name": "마이크론-애플 공급 계약 및 미·중 반도체 협력 강화",

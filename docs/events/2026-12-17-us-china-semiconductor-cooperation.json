@@ -1,0 +1,564 @@
+{
+ "id": "2026-12-17-us-china-semiconductor-cooperation",
+ "slug": "us-china-semiconductor-cooperation",
+ "name": "미·중 정상회담 반도체 협력 합의",
+ "created_at": "2026-12-17T11:04+09:00",
+ "updated_at": "2026-12-17T11:04+09:00",
+ "as_of": "2026-12-17 11:03 KST",
+ "versions": 1,
+ "shock": [],
+ "key_figures": [
+  "원달러 1,352원 (+0.81%)",
+  "S&P500 6,974 (+1.17%)",
+  "나스닥 23,448 (+1.48%)",
+  "VIX 23.77",
+  "미10년물 4.89%",
+  "WTI 79.17$ (+4.06%)",
+  "금ETF 339.13 (+1.12%)",
+  "KODEX반도체 91,750 (+2.9%)",
+  "KODEX2차전지 13,360 (-0.22%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.13
+    },
+    {
+     "t": "09:30",
+     "p": 0.17
+    },
+    {
+     "t": "09:45",
+     "p": 0.42
+    },
+    {
+     "t": "10:00",
+     "p": 0.05
+    },
+    {
+     "t": "10:15",
+     "p": 0.11
+    },
+    {
+     "t": "10:30",
+     "p": 0.39
+    }
+   ],
+   "low": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "high": {
+    "t": "09:45",
+    "p": 0.42
+   },
+   "last": {
+    "t": "10:30",
+    "p": 0.39
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.03
+    },
+    {
+     "t": "09:30",
+     "p": -0.02
+    },
+    {
+     "t": "09:45",
+     "p": 0.18
+    },
+    {
+     "t": "10:00",
+     "p": -0.27
+    },
+    {
+     "t": "10:15",
+     "p": -0.14
+    },
+    {
+     "t": "10:30",
+     "p": 0.4
+    }
+   ],
+   "low": {
+    "t": "10:00",
+    "p": -0.27
+   },
+   "high": {
+    "t": "10:30",
+    "p": 0.4
+   },
+   "last": {
+    "t": "10:30",
+    "p": 0.4
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "15:15",
+     "p": 0.0
+    },
+    {
+     "t": "16:30",
+     "p": -0.0
+    },
+    {
+     "t": "17:45",
+     "p": 0.03
+    },
+    {
+     "t": "19:00",
+     "p": -0.02
+    },
+    {
+     "t": "20:15",
+     "p": -0.01
+    },
+    {
+     "t": "21:30",
+     "p": 0.36
+    },
+    {
+     "t": "22:45",
+     "p": 0.43
+    },
+    {
+     "t": "00:00",
+     "p": 0.35
+    },
+    {
+     "t": "01:15",
+     "p": -0.65
+    },
+    {
+     "t": "02:30",
+     "p": 0.25
+    },
+    {
+     "t": "03:45",
+     "p": 1.03
+    },
+    {
+     "t": "05:00",
+     "p": 1.16
+    },
+    {
+     "t": "06:15",
+     "p": 1.06
+    },
+    {
+     "t": "08:30",
+     "p": 1.23
+    },
+    {
+     "t": "09:45",
+     "p": 1.17
+    },
+    {
+     "t": "10:45",
+     "p": 1.54
+    }
+   ],
+   "low": {
+    "t": "01:15",
+    "p": -0.65
+   },
+   "high": {
+    "t": "10:45",
+    "p": 1.54
+   },
+   "last": {
+    "t": "10:45",
+    "p": 1.54
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "15:15",
+     "p": 0.0
+    },
+    {
+     "t": "16:30",
+     "p": 0.09
+    },
+    {
+     "t": "17:45",
+     "p": 0.11
+    },
+    {
+     "t": "19:00",
+     "p": 0.04
+    },
+    {
+     "t": "20:15",
+     "p": -0.01
+    },
+    {
+     "t": "21:30",
+     "p": 0.11
+    },
+    {
+     "t": "22:45",
+     "p": 0.09
+    },
+    {
+     "t": "00:00",
+     "p": -0.15
+    },
+    {
+     "t": "01:15",
+     "p": -0.56
+    },
+    {
+     "t": "02:30",
+     "p": 0.19
+    },
+    {
+     "t": "03:45",
+     "p": 0.69
+    },
+    {
+     "t": "05:00",
+     "p": 0.72
+    },
+    {
+     "t": "06:15",
+     "p": 0.63
+    },
+    {
+     "t": "08:30",
+     "p": 0.71
+    },
+    {
+     "t": "09:45",
+     "p": 0.68
+    },
+    {
+     "t": "10:45",
+     "p": 0.9
+    }
+   ],
+   "low": {
+    "t": "01:15",
+    "p": -0.56
+   },
+   "high": {
+    "t": "10:45",
+    "p": 0.9
+   },
+   "last": {
+    "t": "10:45",
+    "p": 0.9
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 22,
+  "미국 반도체": 14,
+  "AI 응용·보안": 4,
+  "미국 단기국채": 27,
+  "국내 단기채·CD": 18,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미·중 정상회담: 반도체 협력 물꼬와 시장의 안도",
+  "one_liner": "트럼프-시진핑 회담서 '비첨단' 반도체 협력 합의, 반도체 업종 투자심리 개선",
+  "severity": "중간",
+  "what_happened": [
+   "12/15(현지시간) 마이애미에서 미·중 정상회담 개최",
+   "트럼프 대통령, '첨단 칩'을 제외한 중국향 반도체 수출 확대 의향 표명",
+   "양국 정상, 반도체 분야 협력 확대 및 AI 안전장치 논의 공감대 형성",
+   "트럼프 대통령, 시진핑 주석과 북한 문제도 짧게 논의했음을 확인"
+  ],
+  "why_it_matters": "미·중 간 기술 패권 갈등 속에서 반도체 규제 완화 가능성이 제기되며 시장의 불확실성이 일부 해소되었습니다. 특히 '첨단'을 제외한 범용 반도체 수출 허용은 공급망 경색 완화와 반도체 기업들의 매출 회복 기대로 이어집니다. 이는 글로벌 기술주 전반의 밸류에이션 부담을 덜어주는 재료로 작용하며 위험자산 선호 심리를 자극하고 있습니다.",
+  "market_reaction": "뉴욕 증시는 마이크론(+7.87%) 등 반도체주 강세에 힘입어 S&P500(+1.17%), 나스닥(+1.48%)이 상승 마감했습니다. 다만 유가 급등과 국채금리 상승으로 상승폭은 일부 제한되었습니다. 국내 증시 역시 반도체 대형주 중심으로 매수세가 유입되며 코스피가 반등 흐름을 이어가고 있습니다.",
+  "broker_takes": [
+   "대신증권: 대중국 반도체 수출 확대 의향은 양국 간 협력 강화를 시사하며 반도체 업종 투자심리 회복의 핵심 동력으로 작용",
+   "한화투자증권: 마이크론의 대규모 공급 계약과 트럼프의 발언이 맞물리며 반도체 업종 전반의 반발 매수세 유입",
+   "미래에셋증권: 규제 완화 기대감이 금리 및 달러 강세 부담을 상쇄하며 반도체 및 AI 인프라 중심의 매수세 집중"
+  ],
+  "scenarios": [
+   {
+    "name": "협력 구체화",
+    "likelihood": "중간",
+    "trigger": "실제 수출 허용 품목 리스트 발표",
+    "market": "반도체 및 관련 장비주 추가 상승",
+    "portfolio": "반도체 비중 유지 및 수익 극대화"
+   },
+   {
+    "name": "정치적 수사로 종결",
+    "likelihood": "높음",
+    "trigger": "실질적 수출 제한 조치 지속 확인",
+    "market": "상승분 반납 및 박스권 회귀",
+    "portfolio": "차익 실현 및 방어적 자산 비중 확대"
+   }
+  ],
+  "historical_analogs": [
+   "2018년 미·중 무역협상 초기 단계의 일시적 휴전 당시 기술주 반등 사례"
+  ],
+  "watch_next": [
+   "실제 대중국 수출 허용 품목 리스트 발표 여부",
+   "미국 10년물 국채금리 4.9% 돌파 여부",
+   "국제유가(WTI) 80달러 안착 여부",
+   "향후 미·중 간 AI 안전장치 관련 후속 협의 일정"
+  ],
+  "portfolio_note": "현재 미국 반도체(14%) 비중은 이번 호재로 긍정적이나, 금리 상승 압력이 상존하므로 추격 매수보다는 보유 비중을 유지하며 수익을 관리하는 전략이 유효합니다. 변동성(VIX 23.77)이 여전히 높으므로 현금(5%) 및 단기채 비중을 활용한 리스크 관리를 병행하십시오.",
+  "bottom_line": "반도체 규제 완화 기대감은 시장에 단기 호재이나, 금리·유가 등 거시경제 변수가 여전히 상승폭을 제한하고 있습니다.",
+  "key_sources": [
+   "트럼프 “첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의”(연합뉴스)",
+   "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner(Bloomberg)",
+   "트럼프 “시진핑과 AI·반도체 협력 논의…북한 논의는 짧게”(머니투데이)"
+  ],
+  "usage": {
+   "in": 5042,
+   "out": 1127,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "트럼프 “시진핑과 ‘북한’ 짧게 논의…첨단 칩 아니면 협력 의향” - KBS 뉴스",
+    "desc": "트럼프 “시진핑과 ‘북한’ 짧게 논의…첨단 칩 아니면 협력 의향” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMFA4VjJUYnlvNTVnTDF4a3IxWUJrakk0LUU0RE9BSUc2cVIzNWtteUpiYXV6VHk0RHc1TlQ1ZkhkR3VlZkZya05VeE5vOTQ5TFlsbkRiZ1d4bDB4TGY5MkpTeTNUZw?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:51"
+   },
+   {
+    "title": "트럼프 \"시진핑과 만찬서 북한 문제 짧게 논의\"...북미 회담 조율했나? - YTN",
+    "desc": "트럼프 \"시진핑과 만찬서 북한 문제 짧게 논의\"...북미 회담 조율했나? YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80eWktTXEyaC1HckxSbUtDdlNRM3R1dGFpbEZRd2x6aS1sMVNwNUxjd1dJZUZCZzlQMThIY0VQb1lkWS1xMGdfQ01QMFJhZGE1YTI4emFFdW9wem15WkJYNV9sVEsxRUo2b2llblhBNXk2SXREbHc?oc=5",
+    "pub": "Thu, 17 Dec 2026 00:55"
+   },
+   {
+    "title": "[속보] 트럼프 \"중국과 첨단 아닌 반도체 협력 확대 의향\" - 연합뉴스TV",
+    "desc": "[속보] 트럼프 \"중국과 첨단 아닌 반도체 협력 확대 의향\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04TkRiN3hxNmM0MmNqQnVLcF9pRUFFX0JjaWV2N2pocjVaWkZRdzk2b1RFTzNQb2JrbmRUUHFGMjdnMGt0akRsMVR3VElvcGJGS1NCa1RnSldMZ2pCOGNnSHZUVlI3eUk?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:44"
+   },
+   {
+    "title": "트럼프 “시진핑과 북한 문제 간단히 논의” - SPN 서울평양뉴스",
+    "desc": "트럼프 “시진핑과 북한 문제 간단히 논의” SPN 서울평양뉴스",
+    "src": "SPN 서울평양뉴스",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96RmxPU0R6NmVTampieTdCbElkRmNiU01JOEd6M09mM2NpNlRnc3JuZDZDV1pZVHlySGkxWEFNdXZPUEVXci1GR0N6VWd0ZTY4U0tBTG5tb2xoZHRnSnV4M25XSVIyYTNkZG9R?oc=5",
+    "pub": "Thu, 17 Dec 2026 00:08"
+   },
+   {
+    "title": "시진핑에 올인한 트럼프‥중국 \"반도체 더 판다고 해\" - MBC 뉴스",
+    "desc": "시진핑에 올인한 트럼프‥중국 \"반도체 더 판다고 해\" MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Mb2pabkpydmcwOVUwN0VpVTFJZjdsdUhxNEtxZ005a0IxTDZXeGV3Y2M3VmROek80YS01bFNYeVFZMWFwNGlEMmFXZnVtVHdOMFJlWDhPd2pfMEkyMXdnX0Z1Rkp6VmZqM0dHWTdRYXZKN3R2d2oySlFyRdIBe0FVX3lxTE9ucGV3RnF6d2pLaWJoVHlyY1VKMmZRb3d0SnI3M3l5eHlxMmdlRzhULVA3QUNQU21MeVNZWFdldG9HSlVqM3BYUW81TFhSbW1zTDNzSGRMbTJMeFM5OHg4VzFIQkcwalVPalN3RVhBa0xuWGtfZHg5bFkzdw?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:09"
+   },
+   {
+    "title": "트럼프 “시진핑과 북핵 ‘짧게’ 논의…주요 의제 아니었다” - 경향신문",
+    "desc": "트럼프 “시진핑과 북핵 ‘짧게’ 논의…주요 의제 아니었다” 경향신문",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SQU5EOGtDQ3BKQ0NBazRNZ1h3WnhlNWp4a3NXOTgteEFDa3dZcTFsOFAwa01QMmVtTW1vS2YxZUpCRWVDM25qTF9yYWxGR3MyMkx3Nmo2bVdCd9IBX0FVX3lxTFA0OEhkQll3bjJmMXIzcHhodnhqNnMyZ2FJOU9pSDZfcV9aaGFmMXhFalVLNTE0RlVJTlh5QUJuczBwQ2pwR1ZKeWFBWXpQSFMzWkhnbGZoaUZtTWxGeTlB?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:49"
+   },
+   {
+    "title": "[속보] 트럼프 \"시진핑과 북한 논의했다\" 로이터 發 - 전남일보|진일보",
+    "desc": "[속보] 트럼프 \"시진핑과 북한 논의했다\" 로이터 發 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YYVh1dlhweDVSeS1NYl9ZY2ZpYUxMeEN0Y2NaRHVHOWFLT1VDbkZrVDhoMmExLUdhdEZqdlBOQW5GYVBVMlcyelFBR3VnalNZNTJvY053Sm9xTTRhWmREa3JLT2VpZ051WlJWUW95WQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:46"
+   },
+   {
+    "title": "[속보]트럼프 “시진핑과 북 문제 논의…중국과 첨단 아닌 반도체 협력 확대 의향” - 문화일보",
+    "desc": "[속보]트럼프 “시진핑과 북 문제 논의…중국과 첨단 아닌 반도체 협력 확대 의향” 문화일보",
+    "src": "문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sSkdZaEpDS0RXMlpZMkh1ZEJ2TTFOak5jeE5EVWVQSEpMRjhWb1g5S2lpdFhWdUVWakJ2TDZKeHVUa0VwbHRJUE5BY05SbHRp?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:20"
+   },
+   {
+    "title": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합) - 연합뉴스",
+    "desc": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yMmludkJzRmxoc3VsQmdhLXVqTFdjZ3FWWE9RVFNobm00S2xEdFVVSUxLaVQ4UmZ3dUlaaF9XRmlhN2h0dDhocXBBdmFROGIyNEVPLTdRUl9vdDTSAWBBVV95cUxOODZ2NlBCMzBGXzRzT0lTTnl4M2dLbjN5dFota19TS3VmTGdING1aZ2dyS0tsOUk2bWwzVTdzbmtDWjNfYm1jT3BZNk1nUnZlZ3RpU0xOSzhhMUFzcEVtdnI?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:43"
+   },
+   {
+    "title": "[속보] 트럼프 \"시진핑과 북한 논의했다…큰 주제는 아냐\" - 한국경제",
+    "desc": "[속보] 트럼프 \"시진핑과 북한 논의했다…큰 주제는 아냐\" 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PVzFCNW4yMjRUSk1hVkJzelVUdHYwZ3RXVVN0VDBoM1YxU3JIbHJkOUduS0Q1eWk3SUhDakFDWVV4ZDBaSUhwNWRIUzdpMkwyaEk5OHRkb084dw?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:41"
+   },
+   {
+    "title": "트럼프 \"첨단 칩 아니면 中과 협력\"⋯AI 안전장치도 논의 - 포커스온경제",
+    "desc": "트럼프 \"첨단 칩 아니면 中과 협력\"⋯AI 안전장치도 논의 포커스온경제",
+    "src": "포커스온경제",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92X0d1SFplaEh5ZXhvR0NFS2RmWEFNWVlHa21hdEZVTUo2MHpDNkRQNTNlcGVZbWhTbUY2Q3ViQXpDeTFEZFY0czl0cWYxd2ZaanhKWUQ4TDItYjdDQ2ww?oc=5",
+    "pub": "Thu, 17 Dec 2026 01:08"
+   },
+   {
+    "title": "평일 반나절 골프장에서 보낸 트럼프… 한미 ‘골프 회동’ 기대감 상승 - 조선일보",
+    "desc": "평일 반나절 골프장에서 보낸 트럼프… 한미 ‘골프 회동’ 기대감 상승 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM2lXT255ZlZIUzhPMEpCMU9lM0ZiZ3Q3MFFUS3dtRnhDSV9pYWdvOFg4dW4tVThBRFdjd18ybHJfVHc3bWZySElYeHZpNHc4ZFRLZ0hpSDlzTU0zU0VOd21VakFONGxqQ0ZSQVJENGZlVTRhY0ZDVHc1T3QzeWFKczZqQmE?oc=5",
+    "pub": "Wed, 16 Dec 2026 20:19"
+   },
+   {
+    "title": "트럼프 \"시진핑과 북한 문제 논의…큰 주제는 아니었다\" - KBC광주방송",
+    "desc": "트럼프 \"시진핑과 북한 문제 논의…큰 주제는 아니었다\" KBC광주방송",
+    "src": "KBC광주방송",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JZTZRQTBDMGx1c1BRczlwSllDY1oyYnZ5WTZNOXp0aE5CZUQ3UFhSNUk1N0xxNlJWaklldVNiZnQyak9hTHczVmNaZXV3dnJtU19qTjYzMnZCN1VZNWFhRg?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:34"
+   },
+   {
+    "title": "트럼프 \"시진핑과 AI·반도체 협력 논의…북한 논의는 짧게\" - 머니투데이",
+    "desc": "트럼프 \"시진핑과 AI·반도체 협력 논의…북한 논의는 짧게\" 머니투데이",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vX3BRV2k2S3pqMTBsM3g1MG4tX1VPUlFkdFIySWZmM1dGdDJkWHNvbFl5dU9GNXBZX3oyYjg0cVFQSE1GNlFZYzBwb05OZ3I0Sm11UUs3NllYX0UtLXBESkhwN05jbFp50gFuQVVfeXFMTXd3dHk3MTE2YlJWd3NXRDEyUTgyQ2FqbVQ1VWgzdGlWMjRlWUg3LWc1RE01cHd4djNlMmRSZExWOV9RbU5VSEdGYmY3cnNGOWx3YkRCQk93R3Q5cW92TURxR29ZS1ZrY0kwNkpaV2c?oc=5",
+    "pub": "Thu, 17 Dec 2026 01:48"
+   },
+   {
+    "title": "트럼프 “시진핑과 北문제 아주 짧게 논의…주요 의제 아니었다” - 동아일보",
+    "desc": "트럼프 “시진핑과 北문제 아주 짧게 논의…주요 의제 아니었다” 동아일보",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QQ1NXUmFKam1Mcmo0eU9pU2VoOVFibEJmZHJCdktTNlAyODVzelhsVm9IblBMNDNBU0o3Zkh5V2E2NUNkRF91bHZRNTRXSkhyVjFpeVFyVFkzY281aGJQN01EWHhjUVlPV2gydkltRi1ERDjSAWZBVV95cUxNS0RuNUZERzZSRlUtcFkyckRISndHcEFuVWYwOFptazB0bXR1YVIyc1d3aTMyTjVnQk5LNm9EWFN6bWpVaHlrRFlhM1JLdkt6TFBSRFNHeXN1YVZMVkNiZDR0S1FzaGc?oc=5",
+    "pub": "Thu, 17 Dec 2026 00:25"
+   }
+  ],
+  "en": [
+   {
+    "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+    "desc": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 00:15"
+   },
+   {
+    "title": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority - PBS",
+    "desc": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority PBS",
+    "src": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODA4MHhuZlY2ODM5dVVFMzhXM2NSLUxTTzJJa1BGMGZjc2N4UGtGaFdHSmc3cTZEelVYeEhTVWdabDdDWEVPdk1aUTkwZXVoLTF6cDdScXJ2UFBBNXVrVVBBTy1XRDQybnZxSkthQVJsZmM5eGtFUkd2Rk4wR0M0WG5PRHRCMXhSVW0xWnhwTXZ0cDg4QS1hWkhvanBXYmVVcVVXdHotWTV2NFZ1aHFxY19JODkwS0V1NkNzeFNOM0d6bDlqSzd4dQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:10"
+   },
+   {
+    "title": "Court agrees to decide whether federal government may take President Trump’s place in E. Jean Carroll suit - SCOTUSblog",
+    "desc": "Court agrees to decide whether federal government may take President Trump’s place in E. Jean Carroll suit SCOTUSblog",
+    "src": "SCOTUSblog",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeVlrVDc2UHF4anRNbjdQYzRxbUdzQ2h5c2xfcGJyV1dJdGdPRUJXeUFLa3FNXzdpZnZVaDNRZThGbVZlX0NXOU8zRzJWWmJkRDFTbHlPcmhvSEx5ZUFraDZ6MWw3OXV2STJiYnBmc2Jrb1E3Vjh1N3dGRlJIS05FWDUtQzVzZUJnNDNMaExxWW9JRFVhZ0hwa1p0OGtxbnRJMHpYZzlHUTRYLUFrT3hMd0NTSnRBNFgwZkVodVcxS2ViNXJhbVRhbWtSSFA?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:35"
+   },
+   {
+    "title": "World Leaders Push Back on Trump Policies at G20 Summit - The New York Times",
+    "desc": "World Leaders Push Back on Trump Policies at G20 Summit The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hXMGtUX3R2RF85dTRSSEo2WjUtdkpJNVNSYWVBU2xGNVRWU3NKSV9jZW0xQTUwR2JWZTh5QjFOZlhqcGx5NjltdlNWcGdfbmpic3hqUEgtbnd0SzU4bm1CX2llNk1HRmFJZEd1SHNKR1d5R2xuMzAxenZxdUo4b0NrMU5JSFJx?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:41"
+   },
+   {
+    "title": "What can a Democrat-controlled Congress do with Trump in the White House? - NPR",
+    "desc": "What can a Democrat-controlled Congress do with Trump in the White House? NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ2NIYnlUSG9oTGxVZEtzSmVfM0F0aFhfX0FjaC12UldvOHB6aDhBeHpod3NnbmxJRDdpRXBTam1KRFdLNHh3OUlCRFV0SVI5ZkhhRnBodjJ1eVhLUkh1a0pPcmxLczBOZ3IwTkhrTEQ1Wi1QYms0YldFcXlsM0tRSjhZLTdielNSUDNmVnRJMmpWNzZGSHF6c3N0b0RaSGwydHo5NFlCeVVzc09fS0ZET2xkRzQ3cVZk?oc=5",
+    "pub": "Wed, 16 Dec 2026 16:45"
+   },
+   {
+    "title": "US Supreme Court to review E Jean Carroll judgement against Trump - BBC",
+    "desc": "US Supreme Court to review E Jean Carroll judgement against Trump BBC",
+    "src": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nUEhDenlZNGtjTGVWOTRzdjlibGFTYmE1czNhWl9iaS0yM1A3SlJUM3BoUlk4S0V4SVZDZm1NVF9ZZk03RGNXdGRqQVg3amdiTHIyUzd1QmFEaGs?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:50"
+   },
+   {
+    "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20 - The Guardian",
+    "desc": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20 The Guardian",
+    "src": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2ZqcGhsVUF2UEF0aGIyX3FNSlhmZFg3ODVwOEo2ekJrWFN6ZVZYNEc4ZzZsU0ttdmtRbU13eVNEN3hab1Zud2NmQUlqMTc0V1ZFUFNhMEhvaGxOSnZXNHlPb1ZEWDhkTDF3Unh3ZTVYQU1KLVhtTDJjMTRFTHFOVEVBQjEtRjBaeWZOczd4ZWVUaWhiU2c?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:35"
+   },
+   {
+    "title": "Trump approval drops to all-time low in new poll - The Hill",
+    "desc": "Trump approval drops to all-time low in new poll The Hill",
+    "src": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUNIZi1sMUxRQmJRTHJlV3FkYktrc2pkZWJfOXhCSEF3STBldDVVb0d4d2s2TjFWV2NzNncydXcxWFlfb0lJWUk2VUF4QkJxUFk4Sk9oUFR5cDA0bWpJdDQ5c1hRdXQySmI1cnFBMHY3R0NvemY1UE1sN3J6c21yLWdselnSAYoBQVVfeXFMTUhKSVV4WTc4WDBIX0c4X2ozQWZyYTdnQjBTLWpkNlJUcjlCczNfUEQtMFJwRlRiSkgxakNxNlhmTUVnZ05mN1pnaEs2N2lYd1JoSkdLd2RFaTFjX3BCQ0h2OVhUckZyT3lyVVNfRHh3SE5ob2FvcTF3OUl2cGVMQ1J4WjJqREZQM0ZR?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:23"
+   },
+   {
+    "title": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner - Bloomberg",
+    "desc": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:20"
+   },
+   {
+    "title": "Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case - The Washington Post",
+    "desc": "Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case The Washington Post",
+    "src": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHdqdFR4aTB6RGFSY255YnV4eHhITzNNWm9zYVRILUM2bjl4QXZad2hUdjc0eUVnSUVhZHBmMnFvUHV3OEd4MjhkZXJUV1BZRDhKRThURUR2dzhRUk9LVG5tZzNXaU9zeGZIMF9RaUJWcGtfblhpVmF0TFFROWI5ZldZZXlaVG5sdGZIWlZZYjhRRFhKelM4TnB2aS1EOWt5NkVJd2VWZno3U0FocE5IZDdyd1ZKM2k4RFVn?oc=5",
+    "pub": "Thu, 17 Dec 2026 01:22"
+   },
+   {
+    "title": "China says Trump pledged chips, slammed Taiwan during Xi dinner - Politico",
+    "desc": "China says Trump pledged chips, slammed Taiwan during Xi dinner Politico",
+    "src": "Politico",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 16:42"
+   },
+   {
+    "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
+    "desc": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China PBS",
+    "src": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
+    "pub": "Wed, 16 Dec 2026 15:23"
+   },
+   {
+    "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict - NPR",
+    "desc": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlh0QWJrbkR5MDVLRWI1RGZ1a1hVN0NTV0hENkpkLUlpeEdweF9TTHo2VkVjaWphWjc1eExwMzlyVE1LZXpGT0xOdUJXczg3MVE2dElsYlhHVG5KdkxId3RxbEduOG11cnFGN2FZcWhRaDhZaDFaT1NoeDRicUROREUtaG80R3FrODhsOHVDZy1EaGtQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:52"
+   },
+   {
+    "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk - NBC News",
+    "desc": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk NBC News",
+    "src": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTBlR2VQN2ljdFpPUmREajlMbFptQnZVdnZrMUI3U3JQLUJ4Q3M1LURnZnk2TGdENUg4c0M0b0QwUG56YWNOTVdwSTREOUJyOXZZVmFrV0FmTUpBWTJVUEZkS1ZPVUtYM09TM0J4dTBPdU55a1RyTmxxbVI2VTFOdHlrZ0dnamNoYk8wcFhUaHlSU1l5SFU5MlFQUldrN3dnVHJwOFRWdElQOWs?oc=5",
+    "pub": "Wed, 16 Dec 2026 23:11"
+   },
+   {
+    "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll - The Guardian",
+    "desc": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll The Guardian",
+    "src": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQXRVN3Q5TDBtYWRHX3Z1RXM0OGpTRXVzRnVwOWg5X01ncmtKZUw2S0FoZVp0dWxxZmJrWV9aZFJ5cVFUem1EdGdrSkt4ZUthWktncEt6cVJYRG1qWFhycjBIbGFyTG9fZFZrd2dZcHBIcnZLVFVVU1JrY1hYdmdwWUJHRWpfc3RCQjhuU1h4VnZ5Y00?oc=5",
+    "pub": "Wed, 16 Dec 2026 20:00"
+   }
+  ],
+  "telegram": [
+   "[대신 전략 12-17 08:24] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 17일 주요국 이슈] 보내드립니다.\n# 미국\n트럼프 대통령, 시진핑 중국 국가주석과의 정상회담에서 대중국 반도체 수출 확대 의향을 밝히며 양국 간 반도체 협력 강화 시사. 중국 관영 신화통신에 따르면 트럼프 대통령은 15일 미국 마이애미에서 열린 미·중 정상회담에서 중국에 더 많은 반도체를 수출할 용의가 있다고 언급했으며, 양국 정상은 반도체 분야 협력을 확대하는 데 공감대를 형성. 이는 최근 엔비디아의 대…",
+   "[한화 투자전략 12-17 08:13] ★ 주식 아침 시황 (12/17)\n- 다우지수 47,916.42pt +0.43%\n  S&P500지수 6,974.08pt +1.17%\n  나스닥지수 23,448.50pt +1.48%\n- 뉴욕 증시는 반도체 반발매수세 유입에 상승 마감. 마이크론(+7.87%)이 애플과 85억 달러 규모의 미국산 5G 모뎀용 메모리 공급을 계약하며 샌디스크(+11.9%) 등 반도체 업종 매수세 확대. 트럼프 대통령의 대중 반도체 수출 확대 의사까지 더해지며 투자심리 회복. 삼성전자의 텍사스 투자 규모 확대 소식에 장비…",
+   "[미래에셋 시황(서상영) 12-17 06:19] 12/16 미 증시, 금리, 달러 부담에도 규제 완화 기대에 반도체 중심 매수세 집중\n미 증시는 마이크론(+7.87%)등을 중심으로 호재가 부각되자 반도체 및 AI 인프라 투자심리 개선에 힘입어 상승 출발. 트럼프 대통령의 대중국 반도체 수출 확대 관련 발언도 긍정적. 그러나 견조한 소비와 기업활동 둔화 속 비용 상승 압력이 확인된 가운데 국제유가까지 급등하자 국채금리와 달러가 상승하며 지수 상승폭이 축소. 이후 미 하원 민주당의 AI 규제 기본원칙에 당초 우려했던 일률적인 데이터센터 건설 중단 …",
+   "[한화 투자전략 12-16 15:59] ★ 주식 마감 시황 (12/16)\n- KOSPI 5,039,69pt +0.59%\n  KOSDAQ 732.52pt -1.08%\n- 국내 증시는 반도체 반등에 힘입어 혼조 마감. 뉴욕 증시 약세 영향으로 증시 하락 출발. 다만, 트럼프 대통령이 시진핑 주석과의 회담에서 대중국 반도체 수출 확대 의사를 밝히며 낙폭 축소. SK하이닉스(+1.82%) 등 반도체 대형주 반등하며 코스피 상승 마감. 반면, 코스닥은 소부장 강세에도 알테오젠(-1.28%) 등 바이오와 로봇 업종 약세에 하락 마감"
+  ]
+ },
+ "usage": {
+  "in": 5042,
+  "out": 1127,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

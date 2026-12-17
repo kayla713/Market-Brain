@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-17-us-china-semiconductor-cooperation",
+  "slug": "us-china-semiconductor-cooperation",
+  "name": "미·중 정상회담 반도체 협력 합의",
+  "title": "미·중 정상회담: 반도체 협력 물꼬와 시장의 안도",
+  "one_liner": "트럼프-시진핑 회담서 '비첨단' 반도체 협력 합의, 반도체 업종 투자심리 개선",
+  "severity": "중간",
+  "created_at": "2026-12-17T11:04+09:00",
+  "updated_at": "2026-12-17T11:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-17-micron-apple-deal-us-china-cooperation",
   "slug": "micron-apple-deal-us-china-cooperation",
   "name": "마이크론-애플 85억 달러 공급 계약 및 미·중 반도체 협력",

@@ -1,5 +1,5 @@
 # ======================================================
-#  시황두뇌 v25 — 증권사 톤: 전망/묘사 구분·끈적한 톤·5일 추이·톤 지수 + 예약 분산 + Gemini 모델 선택 개선
+#  시황두뇌 v26 — 전략(월 1회 리뷰: 테제·촉매·플레이북) / 전술(매시 신호) 분리 + 선행 신호 + 이벤트 캘린더
 #  저장 위치: .github/workflows/market-brain.yml
 #  필요: GitHub Secret  GEMINI_API_KEY
 # ======================================================
@@ -14,7 +14,11 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: '강제 재해석 (AI 호출 + 새틀라이트 종목 재배분)'
+        description: '강제 재해석 (전술 AI 호출)'
+        type: boolean
+        default: false
+      review:
+        description: '전략 리뷰 강제 실행 (비중·종목 월간 리뷰를 지금)'
         type: boolean
         default: false
 
@@ -45,14 +49,14 @@ jobs:
           from urllib.request import Request, urlopen
           from xml.etree import ElementTree as ET
           import pandas as pd, yfinance as yf
-          
+
           ROOT = Path("."); DATA = ROOT / "docs" / "data"; DATA.mkdir(parents=True, exist_ok=True)
           KST = timezone(timedelta(hours=9)); NOW = datetime.now(KST)
           MODEL = os.getenv("CLAUDE_MODEL") or "claude-haiku-5-5"
           GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-3-flash", "gemini-2.5-flash-lite"] if m]
           MIN_CHANGE = float(os.getenv("MIN_CHANGE_PCT") or 0.3)
           MAX_HEADLINES = 45
-          
+
           def session_of(now):
               """KST 시간대별 관점"""
               hm = now.hour * 60 + now.minute
@@ -61,7 +65,7 @@ jobs:
               if hm < 15 * 60 + 30: return "장중", "장중: 지금 국내 장의 흐름(지수·수급·주도 업종)을 중심으로, 오늘 밤 미국 일정과 연결해 쓴다."
               if hm < 18 * 60: return "마감 후", "마감 후: 오늘 국내 장을 수치로 마감 정리하고, 오늘 밤 미국 일정과 내일 국내 장 관전 포인트를 쓴다."
               return "야간", "야간: 미국 장 진행 상황과 내일 국내 장에 줄 영향을 중심으로 쓴다."
-          
+
           # ===== 1층: 자산군(비중 단위) — 겹침 최소화 9개 =====
           GROUPS = {"국내 주식": ["국내 대형", "국내 테마"],
                     "미국 주식": ["미국 대형", "미국 반도체", "AI 응용·보안"],
@@ -85,7 +89,7 @@ jobs:
               "risk_on":  {"국내 대형": 10, "국내 테마": 5, "미국 대형": 30, "미국 반도체": 10, "AI 응용·보안": 10, "미국 단기국채": 15, "국내 단기채·CD": 10, "장기채": 5,  "현금": 5},
               "neutral":  {"국내 대형": 10, "국내 테마": 5, "미국 대형": 30, "미국 반도체": 7,  "AI 응용·보안": 8,  "미국 단기국채": 17, "국내 단기채·CD": 13, "장기채": 5,  "현금": 5},
               "risk_off": {"국내 대형": 10, "국내 테마": 0, "미국 대형": 22, "미국 반도체": 4,  "AI 응용·보안": 4,  "미국 단기국채": 27, "국내 단기채·CD": 18, "장기채": 10, "현금": 5}}
-          
+
           # ===== 2층: 자산군별 후보 종목 (참고용, 비중 없음) =====
           # (티커, 표시명, 메모). 국내 상장은 .KS/.KQ, 미국 상장은 심볼 그대로
           PICKS = {
@@ -111,7 +115,7 @@ jobs:
               "현금": [],
           }
           PICK_TICKERS = sorted({t for lst in PICKS.values() for t, _, _ in lst})
-          
+
           # 구버전 비중 → 새 자산군 매핑 (v16 7자산 → v17 7자산 → v19 12자산)
           LEGACY_MAP_V16 = {"KODEX 200": "국내 대형", "KODEX 코스닥150": "국내 중소형", "S&P 500": "미국 대형", "NASDAQ": "미국 AI·테크", "현금": "현금"}
           SPLIT_V17 = {"국내 대형": ["국내 대형"], "국내 중소형": ["국내 테마"], "미국 대형": ["미국 대형"],
@@ -133,11 +137,12 @@ jobs:
                   for i, x in enumerate(subs):
                       v = w[old] - acc if i == len(subs) - 1 else round(w[old] * (base[x] / tot)); out[x] += v; acc += v
               out["현금"] += 100 - sum(out.values()); return out
-          CARRY = ("broker_history", "tone_history", "baseline", "satellite", "satellite_as_of", "allocation_note", "event", "headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways",
+          CARRY = ("stance", "stance_why", "playbook_check", "thesis_check", "leading_history", "broker_history", "tone_history", "baseline", "satellite", "satellite_as_of", "allocation_note", "event", "headline_title", "summary", "issues", "weights", "rationale", "watch", "usage", "telegram_takeaways",
                    "action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes", "session", "prev_weights", "prev_as_of")
-          
+
           TICKERS = {"^KS11": "KOSPI", "^KQ11": "KOSDAQ", "KRW=X": "USD/KRW", "^GSPC": "S&P 500", "^IXIC": "NASDAQ",
                      "^VIX": "VIX", "^TNX": "US 10Y", "CL=F": "WTI 유가", "GLD": "금", "TLT": "미국 장기채", "SGOV": "미국 단기국채", "SOXX": "美 반도체",
+                     "^VIX9D": "VIX 9일", "^VIX3M": "VIX 3개월", "HYG": "하이일드채", "IEF": "美 중기국채", "DX-Y.NYB": "달러지수", "HG=F": "구리", "GC=F": "금선물", "^FVX": "US 5Y",
                      "069500.KS": "KODEX 200", "229200.KS": "KODEX 코스닥150", "091160.KS": "KODEX 반도체",
                      "305720.KS": "KODEX 2차전지", "XLK": "美 Tech", "XLF": "美 금융", "XLE": "美 에너지"}
           # 뉴스 소스 (RSS). 막히는 곳은 자동 건너뜀
@@ -151,7 +156,7 @@ jobs:
               "CNBC Markets": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
               "MarketWatch": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
           }
-          
+
           # 텔레그램 공개 채널 (t.me/s/<이름> 미리보기 페이지를 읽음. 봇·키 불필요)
           TG_CHANNELS = {
               # 사용자 지정
@@ -167,7 +172,7 @@ jobs:
           TG_PER_CHANNEL = 5     # 채널당 최대
           TG_MAX_CHARS = 280     # 메시지당 글자 수 제한
           TG_TOTAL = 40          # AI에 넘길 총 메시지 수
-          
+
           def fetch_telegram():
               """공개 채널 미리보기(HTML)에서 최근 메시지 추출"""
               out, status = [], {}
@@ -197,13 +202,13 @@ jobs:
                       status[label] = f"실패 {type(e).__name__}"
               out.sort(key=lambda x: x["ts"], reverse=True)
               return out, status
-          
+
           # ---------- 국제금융센터(KCIF) ----------
           KCIF_LISTS = {"국제금융속보": "https://www.kcif.or.kr/annual/newsflashList", "KCIF 이슈브리핑": "https://www.kcif.or.kr/brief/briefList",
                         "KCIF 분석보고서": "https://www.kcif.or.kr/analysis/analysisList"}
           KCIF_MAX_PER_LIST = 4
           KCIF_BODY_CHARS = 1500
-          
+
           def _kcif_body(url):
               """상세 페이지 → PDF 링크가 열리면 앞부분 텍스트. 유료/차단이면 빈 문자열"""
               try:
@@ -218,7 +223,7 @@ jobs:
                   return re.sub(r"\s+", " ", text).strip()[:KCIF_BODY_CHARS]
               except Exception:
                   return ""
-          
+
           def fetch_kcif():
               """목록(제목·날짜)은 공개. 본문은 가능할 때만"""
               items, status = [], {}
@@ -241,7 +246,7 @@ jobs:
                   except Exception as e:
                       status[src] = f"실패 {type(e).__name__}"
               return items, status
-          
+
           # ---------- 뉴스 ----------
           def fetch_news():
               items, status = [], {}
@@ -272,7 +277,7 @@ jobs:
               kw = re.compile(r"코스피|코스닥|증시|주가|금리|연준|Fed|환율|반도체|실적|국채|유가|관세|stocks?|market|rate|inflation|Treasury|earnings|Nasdaq|S&P|Dow|tariff", re.I)
               out.sort(key=lambda x: 0 if kw.search(x["title"]) else 1)
               return out[:MAX_HEADLINES], status
-          
+
           # ---------- 시세 ----------
           def collect(symbols=None):
               symbols = symbols or list(TICKERS)
@@ -281,7 +286,7 @@ jobs:
               df = df.dropna(how="all").tail(90)
               # 티커별로 결측일(휴장·미개장)은 채우지 않고 제거 → 미국 지수가 한국 장중에 0.0%로 찍히는 문제 방지
               return {s: [float(v) for v in df[s].dropna()] for s in symbols if s in df.columns and not df[s].isna().all()}
-          
+
           def picks_table(closes):
               """자산군별 후보 종목 시세 요약"""
               out = {}
@@ -289,19 +294,19 @@ jobs:
                   rows = []
                   for t, name, note in lst:
                       x = indicators(closes.get(t, [])) if closes.get(t) else {}
-                      rows.append({"ticker": t.replace(".KS", "").replace(".KQ", ""), "name": name, "note": note, "last": x.get("last"), "d1": x.get("d1"), "d20": x.get("d20"), "kr": t.endswith((".KS", ".KQ"))})
+                      rows.append({"ticker": t.replace(".KS", "").replace(".KQ", ""), "name": name, "note": note, "last": x.get("last"), "d1": x.get("d1"), "d20": x.get("d20"), "d60": x.get("d60"), "kr": t.endswith((".KS", ".KQ"))})
                   out[bucket] = rows
               return out
-          
+
           def pct(a, b): return None if not a or not b else round((a / b - 1) * 100, 2)
-          
+
           def indicators(c):
               c = [v for v in c if v is not None]
               if len(c) < 25: return {}
               last, ma20 = c[-1], statistics.fmean(c[-20:]); ma60 = statistics.fmean(c[-60:]) if len(c) >= 60 else None
-              return {"last": round(last, 2), "d1": pct(last, c[-2]), "d5": pct(last, c[-6]), "d20": pct(last, c[-21]),
+              return {"last": round(last, 2), "d1": pct(last, c[-2]), "d5": pct(last, c[-6]), "d20": pct(last, c[-21]), "d60": pct(last, c[-61]) if len(c) >= 61 else None,
                       "vs_ma20": pct(last, ma20), "vs_ma60": pct(last, ma60) if ma60 else None}
-          
+
           def regime_of(ind):
               score, why = 0, []
               for name, x in (("S&P500", ind.get("^GSPC", {})), ("NASDAQ", ind.get("^IXIC", {})), ("KOSPI", ind.get("^KS11", {}))):
@@ -317,58 +322,46 @@ jobs:
                   if k > 2: score -= 1; why.append("원화 약세(외국인 이탈 우려)")
                   elif k < -2: score += 1; why.append("원화 강세")
               return ("risk_on" if score >= 2 else "risk_off" if score <= -2 else "neutral"), score, why
-          
+
           # ---------- AI ----------
-          SYSTEM = """너는 한국·미국 시장을 함께 보는 시황 애널리스트이자 자산배분 담당자다. 독자는 바쁜 개인 투자자다. 숫자 나열이 아니라 "지금 무슨 일이 벌어지고 있고, 그래서 오늘 무엇을 할지"를 알고 싶어한다.
-          
+          SYSTEM = """너는 한국·미국 시장을 함께 보는 시황 애널리스트다. 독자는 바쁜 개인 투자자다. 숫자 나열이 아니라 "지금 무슨 일이 벌어지고 있고, 그래서 오늘 무엇을 할지"를 알고 싶어한다.
+
+          중요한 전제: 포트폴리오 비중과 종목은 월 1회 전략 리뷰(strategy)에서 정해졌고 다음 리뷰(strategy.next_review)까지 고정이다. 너는 매시 '전술 신호'만 낸다. 비중 숫자를 새로 정하지 않는다. 비중이 바뀌는 유일한 경로는 strategy.playbook의 조건이 실제로 충족됐다고 네가 판정하는 것뿐이다.
+
           입력 JSON 설명:
-          - session / session_guide: 지금 시간대와 그에 맞는 서술 지침. 반드시 따른다.
-          - key_figures: 핵심 수치 목록(지수·환율·VIX·금리 등). 글(summary, overnight_us, korea, issues.detail)에는 이 수치를 직접 인용한다. 입력에 없는 수치는 절대 만들지 않는다.
-          - news: 뉴스 헤드라인. kcif_reports: 국제금융센터(KCIF) 공식 보고서 제목(본문 일부가 있으면 함께). 공신력 높은 거시·국제금융 시각이므로 overnight_us와 issues에 적극 반영하고 출처를 "국제금융센터"로 밝힌다. telegram_by_channel: 증권사 애널리스트 텔레그램 채널별 최근 메시지(검증되지 않은 의견이지만 전문가 시각으로 가치가 있음).
-          - regime / rule_signals / base_weights: 규칙 기반 레짐과 기본 비중. previous_weights / previous_as_of / previous_action: 직전 실행의 비중과 결론.
-          - previous_broker_stances: 채널별 직전 톤과 최근 5일 톤 이력(예 "약세←중립←중립"). 톤을 끈적하게 유지하는 기준.
-          - asset_desc: 각 자산군이 무엇인지. 자산배분 원칙(하우스 뷰): ① 방어는 장기채 베팅이 아니라 단기채(미국 단기국채·국내 단기채)로 이자를 받으며 대기한다(금리 급락 베팅 금지). 원화 약세 국면엔 미국 단기국채, 원화 강세 국면엔 국내 단기채 쪽을 상대적으로 선호한다. ② 장기채는 금리 하락 기대가 뚜렷할 때만 전술적으로 소량 늘린다. ③ 위험회피 국면에도 주식은 40% 안팎을 지킨다(과도한 방어 금지, 성장 기회 선별). ④ 미국 성장 축은 미국 대형(S&P500/나스닥100)·미국 반도체·AI 응용·보안 세 자산군다. AI 인프라(반도체) 노이즈가 클 때는 AI 응용·보안 쪽으로 무게를 옮기는 식으로 '같은 테마 안에서의 선별'을 한다. 국내 대형(반도체 비중 큼)과 미국 반도체는 같은 사이클이므로 합산 노출을 의식한다. ⑤ 분산은 자산군 수가 아니라 수익동인 기준으로 본다(달러 자산인 단기채가 원화 약세 국면의 완충 역할). ⑥ 투자자 선호는 미국 중심이다: 국내 대형은 10% 안팎의 핵심 최소선으로 유지하되 크게 늘리지 않고, 국내 테마(개별)는 국내 대형이 상승 추세일 때만 늘리며 대형이 꺾이면 테마부터 먼저 줄인다. 환율(원화 강세는 미국 자산 수익을 깎고, 약세는 완충)을 비중 판단에 함께 쓴다.
-          
+          - session / session_guide: 지금 시간대와 서술 지침. 반드시 따른다.
+          - key_figures: 핵심 수치. 글에는 이 수치를 직접 인용한다. 입력에 없는 수치는 절대 만들지 않는다.
+          - leading: 선행 신호(VIX 기간구조·크레딧·달러·구리/금·금리차·원달러 속도·반도체 상대강도)와 종합 라벨. 시장이 '앞으로'를 어떻게 선반영하는지 읽는 핵심 재료다. 지수 등락(후행)보다 이 신호의 변화를 우선 해석한다.
+          - calendar: 앞으로 2주 일정. calendar_flags: 일정 기반 사전 규칙(예: 실적 D-2 → 신규 매수 보류).
+          - strategy: 이번 달 전략(regime_view·weights·satellite(각 종목의 thesis/catalyst/invalidation)·playbook(조건부 규칙, status 대기/집행)).
+          - news, kcif_reports(국제금융센터 보고서 제목; 출처를 "국제금융센터"로 밝힘), telegram_by_channel(증권사 채널 메시지; 검증되지 않은 의견).
+          - previous_broker_stances: 채널별 직전 톤과 5일 이력.
+
           할 일:
-          1) action: 오늘의 행동 결론을 명령형 한 문장(25자 내외)으로. 예 "오늘은 유지, 코스닥은 수급 확인 후", "채권 5%p 늘리고 나스닥 축소". action_type은 유지|조정|주의 중 하나(비중 변화 없으면 유지, 있으면 조정, 급변 경계 상황이면 주의).
-          2) overnight_us: 미국·글로벌 쪽 2~3문장(session에 맞춰 '밤사이' 또는 '현재'), 숫자 포함. korea: 국내 장 2~3문장, 숫자·수급 포함.
-          3) summary: 전체 흐름을 원인→영향으로 엮은 4~5문장. 텔레그램에서만 나온 내용은 "증권사 채널에 따르면"으로 출처를 밝힌다.
-          4) issues: 핵심 이슈 3~5개. detail에는 반드시 구체 수치나 고유명사가 들어간다.
-          5) broker_view: 증권사 채널의 '방향 의견'을 집계한다. 중요: 톤(stance)은 "앞으로 ~할 것/~에 대비/비중 확대·축소 권고/반등·조정 예상"처럼 **전망·전략 문장**에서만 매긴다. "오늘 코스피 -3% 마감, 외국인 매도"처럼 그날 장을 **묘사만** 한 메시지는 톤의 근거가 아니다(장이 빠진 날 전부 약세로 찍히는 오류를 막기 위함). 채널별로 basis를 "전망"(전망 문장 있음) 또는 "묘사"(묘사만 있음)로 표시하고, basis가 "묘사"인 채널은 stance를 previous_broker_stances의 이전 톤으로 유지한다(이전 톤이 없으면 "중립"). basis가 "전망"인데 내용이 이전 톤과 같은 방향이면 그대로, 분명히 달라졌을 때만 바꾸고 changed_why에 한 줄 근거를 쓴다. point에는 그 채널의 핵심 주장(전망 문장 우선)을 쓴다. consensus(공통된 시각 1~2문장)와 divergence(의견이 갈리는 지점 1~2문장)는 basis가 "전망"인 채널 위주로 쓴다. 시장 방향에 대한 글이 있는 채널은 모두 by_channel에 넣고(가능하면 5개 이상), 종목·상품 소개만 있는 채널만 뺀다.
-          6) weights: previous_weights를 출발점으로 삼아 최종 비중을 정한다(합계 100, 각 자산 정수). 각 자산은 반드시 allowed_range의 [최소, 최대] 안에서만 정한다 — 범위 밖 숫자는 시스템이 잘라내므로 글과 숫자가 어긋난다. 더 크게 바꾸고 싶으면 "다음 실행에서 추가 조정 예정"이라고 쓴다. 근거가 약하면 바꾸지 않는다. weight_changes에는 바뀐 자산만 {asset, from, to, why}로 적고, 바뀐 게 없으면 빈 배열.
-          7) rationale: 자산별로 '왜 이 비중인가'를 수치·이슈를 근거로 한 문장씩(9개 모두, 짧게).
-          8) watch: 앞으로 지켜볼 것 3개(일정·레벨·수급 등 구체적으로). telegram_takeaways: 증권사 채널에서만 포착된 포인트 0~3개.
-          9) satellite: 포트폴리오는 코어(core_buckets: 지수·채권 ETF, 기본 비중 유지)와 새틀라이트(satellite_buckets: 판단이 들어가는 곳)로 나뉜다. 새틀라이트 각 자산군의 비중을 satellite_candidates 안의 종목에만 나눠 담는다(자산군 합 = 그 자산군 비중, 종목당 최대 5%p, 정수). 새틀라이트는 '판단'이 들어가는 곳이므로 개별 종목(etf=false) 중심으로 담는다: 자산군 비중이 3%p 이상이면 반드시 개별 종목을 2개 이상 넣고 그 60% 이상을 개별 종목에 배분한다. ETF는 자산군당 최대 1개(없어도 됨). refresh_satellite가 true인 날은 previous_satellite에 얽매이지 말고 satellite_candidates 전체를 다시 평가해 고른다(d20=20일 수익률 참고). 종목 선택 근거는 20일 수익률·뉴스·증권사 채널 언급을 수치로 쓴다. refresh_satellite가 false면 previous_satellite를 그대로 유지하고(비중만 자산군에 맞춰 비례 조정) why만 갱신한다. true일 때만 교체·편출·신규를 판단하며, 교체 이유는 수치(20일 수익률·뉴스)로 쓴다. 후보 밖 종목은 넣지 않는다.
-          10) allocation_note: 이번 포트폴리오를 왜 이렇게 짰는지 2~3문장(예: "AI 한 테마에 쏠린 구조를 코어 60·새틀 40으로 바꿈. 반도체 -17% 구간에서 S&P500은 -2.5%…"처럼 수치 근거 포함).
-          11) event: 지금 시장을 움직이는 '단일 핵심 사건'이 있는지 판단한다. is_major는 그 사건이 지수를 2% 안팎 이상 움직였거나 변동성을 급등시킨 경우에만 true. name은 사건을 한 줄로(예 "OpenAI 매출 성장 둔화 보도"), slug는 영문 소문자-하이픈 식별자(예 "openai-revenue-slowdown"), keywords_ko/keywords_en은 뉴스 검색용 핵심어 2~3개씩.
-          
-          규칙: 입력에 없는 사실·수치는 지어내지 않는다. 특정 종목 매수 권유 문구는 옮기지 않는다. 투자 권유가 아닌 참고 정보다. 한국어로, 반드시 아래 JSON만 출력(마크다운 금지):
-          {"action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","basis":"전망|묘사","point":"...","changed_why":""}]},"weights":{"국내 대형":0,"국내 테마":0,"미국 대형":0,"미국 반도체":0,"AI 응용·보안":0,"미국 단기국채":0,"국내 단기채·CD":0,"장기채":0,"현금":0},"weight_changes":[{"asset":"...","from":0,"to":0,"why":"..."}],"rationale":{"국내 대형":"...","국내 테마":"...","미국 대형":"...","미국 반도체":"...","AI 응용·보안":"...","미국 단기국채":"...","국내 단기채·CD":"...","장기채":"...","현금":"..."},"satellite":[{"asset":"새틀라이트 자산군명","ticker":"후보 티커","name":"종목명","weight":0,"why":"..."}],"allocation_note":"...","watch":["...","...","..."],"telegram_takeaways":["..."],"event":{"is_major":false,"name":"...","slug":"...","keywords_ko":["..."],"keywords_en":["..."]}}"""
-          
+          1) stance: 오늘의 전술 자세를 방어|중립|공격 중 하나로. 기준은 선행 신호(leading.label)와 일정이지 지수 등락이 아니다. stance_why에 선행 신호 수치를 들어 1~2문장.
+          2) action: 오늘의 행동 결론 한 문장(25자 내외, 명령형). 비중은 고정이므로 "신규 매수 보류", "분할 매수 진행", "현금 집행 서두르지 않기", "리밸런싱 없음·관망"처럼 '집행 속도와 타이밍'에 대한 결론을 쓴다. action_type은 유지|조정|주의(플레이북 집행이 있으면 조정, 선행 신호 위험이면 주의, 아니면 유지).
+          3) overnight_us: 미국·글로벌 2~3문장(수치 포함). korea: 국내 장 2~3문장(수치·수급 포함).
+          4) summary: 전체 흐름을 원인→영향으로 4~5문장. 선행 신호가 말하는 '다음 1~2주'를 한 문장 포함. 텔레그램에서만 나온 내용은 "증권사 채널에 따르면"으로 출처를 밝힌다.
+          5) issues: 핵심 이슈 3~5개(detail에 수치·고유명사 필수).
+          6) broker_view: 증권사 채널의 '방향 의견' 집계. 톤(stance)은 전망·전략 문장에서만 매긴다. 그날 장을 묘사만 한 메시지는 근거가 아니다. 채널별 basis를 "전망"/"묘사"로 표시하고, "묘사"인 채널은 previous_broker_stances의 이전 톤을 유지(없으면 "중립"). "전망"이어도 방향이 분명히 달라졌을 때만 바꾸고 changed_why에 근거. point에 핵심 주장. consensus/divergence는 "전망" 채널 위주. 방향 의견이 있는 채널은 모두 by_channel에(가능하면 5개 이상).
+          7) playbook_check: strategy.playbook의 status가 "대기"인 규칙마다 {id, triggered(true/false), evidence}. triggered는 입력의 수치·뉴스로 '명백히' 조건이 충족된 경우에만 true. 애매하면 false. evidence에는 근거 수치/헤드라인을 그대로 인용.
+          8) thesis_check: strategy.satellite 각 종목에 대해 {ticker, status: 유효|주의|훼손, why}. '훼손'은 invalidation 조건이 실제로 발생했을 때만. 오늘 주가가 빠졌다는 이유로 '주의'를 남발하지 않는다.
+          9) watch: 앞으로 지켜볼 것 3개(일정·레벨·선행 신호 임계값을 구체적으로). telegram_takeaways: 증권사 채널에서만 포착된 포인트 0~3개.
+          10) event: 지금 시장을 움직이는 '단일 핵심 사건'. is_major는 지수 2% 안팎 이상 또는 변동성 급등일 때만 true. name/slug/keywords_ko/keywords_en.
+
+          규칙: 입력에 없는 사실·수치는 지어내지 않는다. 종목 매수 권유 문구는 옮기지 않는다. 투자 권유가 아닌 참고 정보. 한국어로, 반드시 아래 JSON만 출력(마크다운 금지):
+          {"stance":"방어|중립|공격","stance_why":"...","action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","basis":"전망|묘사","point":"...","changed_why":""}]},"playbook_check":[{"id":"PB1","triggered":false,"evidence":"..."}],"thesis_check":[{"ticker":"...","status":"유효|주의|훼손","why":"..."}],"watch":["...","...","..."],"telegram_takeaways":["..."],"event":{"is_major":false,"name":"...","slug":"...","keywords_ko":["..."],"keywords_en":["..."]}}"""
+
           def parse_out(text, payload):
               text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
               out = json.loads(text)
-              w = out.get("weights") or {}
-              try: w = {k: int(round(float(w[k]))) for k in ASSETS}
-              except Exception: w = None
-              base = payload.get("previous_weights") or payload["base_weights"]
-              if not w or abs(sum(w.values()) - 100) > 3:
-                  w = dict(base); out["weight_changes"] = []
-              else:
-                  lim = 10 if payload.get("regime_changed") else 5
-                  w = {k: max(base[k] - lim, min(base[k] + lim, w[k])) for k in ASSETS}   # 직전 대비 변화폭 제한
-                  bw = payload["base_weights"]; w = {k: max(bw[k] - 15, min(bw[k] + 15, w[k])) for k in ASSETS}   # 레짐 기본값 ±15p 밖으로는 못 감
-                  diff = 100 - sum(w.values())
-                  if diff: w["현금"] = max(0, w["현금"] + diff)
-              raw_w = {k: int(round(float((out.get("weights") or {}).get(k, w[k])))) for k in ASSETS} if isinstance(out.get("weights"), dict) else dict(w)
-              rat = out.get("rationale") if isinstance(out.get("rationale"), dict) else {}
-              for k in ASSETS:
-                  if raw_w.get(k) != w[k] and k in rat: rat[k] = f"{rat[k]} ※ 변화폭 한도 적용: 제안 {raw_w[k]}% → 실제 {w[k]}%"
-              out["rationale"] = rat; out["weights"] = w
-              out["satellite"] = normalize_satellite(out.get("satellite"), w, payload)
-              out["weight_changes"] = [{"asset": k, "from": base[k], "to": w[k], "why": next((c.get("why", "") for c in (out.get("weight_changes") or []) if isinstance(c, dict) and c.get("asset") == k), "")}
-                                       for k in ASSETS if w[k] != base[k]]
-              if out.get("action_type") not in ("유지", "조정", "주의"): out["action_type"] = "조정" if out["weight_changes"] else "유지"
+              if out.get("stance") not in ("방어", "중립", "공격"): out["stance"] = "중립"
+              pc = [c for c in (out.get("playbook_check") or []) if isinstance(c, dict)]
+              ids = {r["id"] for r in (payload.get("strategy") or {}).get("playbook", [])}
+              out["playbook_check"] = [{"id": str(c.get("id")), "triggered": bool(c.get("triggered")), "evidence": str(c.get("evidence", ""))[:200]} for c in pc if str(c.get("id")) in ids]
+              tc = [c for c in (out.get("thesis_check") or []) if isinstance(c, dict)]
+              out["thesis_check"] = [{"ticker": str(c.get("ticker")), "status": c.get("status") if c.get("status") in ("유효", "주의", "훼손") else "유효", "why": str(c.get("why", ""))[:200]} for c in tc]
+              if out.get("action_type") not in ("유지", "조정", "주의"): out["action_type"] = "주의" if out["stance"] == "방어" else "유지"
               bv = out.get("broker_view") if isinstance(out.get("broker_view"), dict) else {}
               bc = [c for c in (bv.get("by_channel") or []) if isinstance(c, dict)]
               prev_st = payload.get("previous_broker_stances") or {}
@@ -393,7 +386,7 @@ jobs:
               out["broker_view"] = {"bullish": sum(1 for c in bc if c.get("stance") == "강세"), "neutral": sum(1 for c in bc if c.get("stance") == "중립"),
                                     "bearish": sum(1 for c in bc if c.get("stance") == "약세"), "consensus": bv.get("consensus", ""), "divergence": bv.get("divergence", ""), "by_channel": bc}
               return out
-          
+
           def normalize_satellite(sat, w, payload):
               """후보 밖 제거 → 자산군별 합을 자산군 비중에 맞춤 → 종목당 상한. refresh가 아니면 이전 배분을 비례 조정"""
               cands = payload.get("satellite_candidates") or {}
@@ -440,22 +433,22 @@ jobs:
                               if over <= 0: break
                               room = SAT_MAX - alloc[i]; add = min(room, over); alloc[i] += add; over -= add
                       for r, a in zip(items, alloc):
-                          if a > 0: out.append({"asset": b, "ticker": r["ticker"], "name": names.get(r["ticker"], r.get("name", r["ticker"])), "weight": a, "why": str(r.get("why", ""))[:120]})
+                          if a > 0: out.append({"asset": b, "ticker": r["ticker"], "name": names.get(r["ticker"], r.get("name", r["ticker"])), "weight": a, "why": str(r.get("why") or r.get("thesis") or "")[:300]})
                   return out
               if not refresh and prev:
                   why = {r.get("ticker"): r.get("why", "") for r in rows}
                   kept = [dict(r, why=why.get(r.get("ticker"), r.get("why", ""))) for r in prev]
                   return build(kept)
               return build(rows) if rows else build(prev)
-          
+
           MEMO = DATA / "gemini_memo.json"   # {"good": "최근 성공 모델", "bad": {"모델": "쿼터 소진 날짜"}}
-          
+
           def load_memo():
               try: return json.loads(MEMO.read_text(encoding="utf-8"))
               except Exception: return {"good": None, "bad": {}}
-          
+
           def save_memo(m): MEMO.write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
-          
+
           def gemini_candidates(key, memo):
               """사용 가능 모델 조회 → flash 계열 우선, 최근 성공 모델 최우선, 오늘 쿼터 소진 모델은 맨 뒤"""
               cands = []
@@ -485,7 +478,7 @@ jobs:
               names = [n for n in names if bad.get(n) != today] + [n for n in names if bad.get(n) == today]
               if memo.get("good") in names: names.remove(memo["good"]); names.insert(0, memo["good"])
               return names[:10]
-          
+
           def call_gemini(payload, system=None, parser=None):
               system = system or SYSTEM; parser = parser or parse_out
               key = os.environ["GEMINI_API_KEY"]; errors = []; memo = load_memo()
@@ -514,7 +507,7 @@ jobs:
                               time.sleep(15); continue   # 일시 오류 → 잠시 후 재시도
                           break                          # 404 등 → 다음 모델
               raise RuntimeError(" | ".join(errors))
-          
+
           def call_claude(payload, system=None, parser=None):
               from anthropic import Anthropic
               system = system or SYSTEM; parser = parser or parse_out
@@ -523,7 +516,7 @@ jobs:
               out = parser("".join(b.text for b in msg.content if getattr(b, "type", "") == "text"), payload)
               out["usage"] = {"in": msg.usage.input_tokens, "out": msg.usage.output_tokens, "model": MODEL}
               return out
-          
+
           def call_ai(payload, system=None, parser=None):
               """Gemini → Claude 순으로 시도"""
               errs = []
@@ -532,12 +525,13 @@ jobs:
                   try: return fn(payload, system, parser)
                   except Exception as e: errs.append(f"{name} 실패: {type(e).__name__} {str(e)[:250]}")
               raise RuntimeError(" | ".join(errs) or "AI 키 없음")
-          
+
           def needs_llm(sig, prev, news):
               if os.getenv("FORCE_AI"): return True, "강제 재해석"
               if not prev or "summary" not in prev: return True, "첫 실행"
               if (prev.get("usage") or {}).get("model") == "rule-digest" or prev.get("stale_from"): return True, "AI 재시도"
               if sig["regime"] != prev.get("regime"): return True, "레짐 변경"
+              if (sig.get("leading") or {}).get("label") != ((prev.get("leading") or {}).get("label")): return True, "선행 신호 전환"
               if sig.get("session") != prev.get("session"): return True, f"시간대 전환({sig.get('session')})"
               old = set(n["title"] for n in prev.get("news", [])); new = sum(1 for n in news if n["title"] not in old)
               if new >= 8: return True, f"새 뉴스 {new}건"
@@ -547,8 +541,8 @@ jobs:
               if moved >= MIN_CHANGE: return True, f"지수 변동 {moved:.2f}%"
               if NOW.hour in (8, 17): return True, "정기 갱신"
               return False, f"변동 없음(새 뉴스 {new}건, 텔레그램 {new_tg}건)"
-          
-          
+
+
           # ---------- AI 없이도 되는 뉴스 다이제스트 ----------
           THEMES = [("금리·연준", r"금리|연준|Fed|FOMC|국채|Treasury|yield|rate cut|inflation|물가"),
                     ("환율·외국인", r"환율|원화|달러|외국인|dollar|KRW|yen|엔화"),
@@ -557,7 +551,7 @@ jobs:
                     ("정치·관세", r"관세|tariff|선거|election|트럼프|Trump|정부|government|규제"),
                     ("유가·원자재·금", r"유가|oil|WTI|금값|gold|원자재|commodit"),
                     ("증시 전반", r"코스피|코스닥|증시|주가|stocks?|market|Nasdaq|S&P|Dow|급락|급등|rally|selloff")]
-          
+
           def rule_digest(sig):
               news = sig["news"]; h = sig["headline_ind"]; regime = sig["regime"]
               groups = {}
@@ -576,14 +570,12 @@ jobs:
               why = {a: f"{ASSET_DESC[a]} — 레짐 '{rk}' 기본 비중" for a in ASSETS}
               watch = [f"가장 많이 언급된 테마 '{issues[0]['title']}'의 후속 뉴스" if issues else "주요 테마 변화",
                        "VIX 25 상회/16 하회 여부", "코스피·S&P500의 20일선 회복 여부"]
-              base = sig.get("prev_weights") or sig["weights"]
-              return {"headline": f"[{rk}] 뉴스 테마: {lead}", "summary": summary, "issues": issues, "action": "AI 해석 없음 — 직전 비중 유지", "action_type": "유지",
+              return {"headline": f"[{rk}] 뉴스 테마: {lead}", "summary": summary, "issues": issues, "action": "AI 해석 없음 — 전략 비중 유지·관망", "action_type": "유지",
+                      "stance": {"risk_on": "공격", "neutral": "중립", "risk_off": "방어"}[regime], "stance_why": "AI 해석 없음 — 규칙 레짐 기준",
                       "overnight_us": f"S&P500 {s_.get('last')} ({s_.get('d1')}%), 나스닥 {n_.get('d1')}%, VIX {vix.get('last')}.", "korea": f"코스피 {k.get('last')} ({k.get('d1')}%), 원달러 {fx.get('last')}.",
-                      "broker_view": {"bullish": 0, "neutral": 0, "bearish": 0, "consensus": "", "divergence": "", "by_channel": []}, "weight_changes": [],
-                      "weights": base, "rationale": why, "watch": watch, "telegram_takeaways": [], "usage": {"model": "rule-digest"},
-                      "satellite": normalize_satellite(None, base, {"satellite_candidates": {b: [{"ticker": r["ticker"], "name": r["name"], "etf": True} for r in (sig.get("picks", {}).get(b) or [])] for b in SATELLITE}, "previous_satellite": sig.get("prev_satellite") or [], "refresh_satellite": False}),
-                      "allocation_note": "AI 해석 없음 — 레짐 기본 비중과 직전 종목 배분을 유지합니다."}
-          
+                      "broker_view": {"bullish": 0, "neutral": 0, "bearish": 0, "consensus": "", "divergence": "", "by_channel": []},
+                      "watch": watch, "telegram_takeaways": [], "usage": {"model": "rule-digest"}, "playbook_check": [], "thesis_check": []}
+
           # ---------- 출력 ----------
           def portfolio_table(L):
               """샘플 형식: 구분 | 종목 | 이전 | 이번 (+신규/편출), 소계·합계, 국내 상장 버전"""
@@ -608,17 +600,21 @@ jobs:
                   code, name = KR_ETF[b]
                   kr.append({"grp": "코어" if b in CORE else "새틀라이트", "bucket": b, "name": name, "code": (code or "").replace(".KS", ""), "cur": W[b]})
               return {"rows": rows, "core": (core_prev, core_cur), "sat": (sat_prev, sat_cur), "kr": kr}
-          
+
           def ticker_line(h):
               return " · ".join(key_figures(h)[:6])
-          
+
           def write_readme(L):
               h = L["headline_ind"]; rk = {"risk_on": "🟢 위험선호", "neutral": "🟡 중립", "risk_off": "🔴 위험회피"}[L["regime"]]
               s = lambda v: "-" if v is None else f"{'+' if v > 0 else ''}{v}%"
               at = L.get("action_type") or "유지"; am = {"유지": "🟢", "조정": "🟠", "주의": "🔴"}.get(at, "⚪")
               o = ["# 🧠 시황두뇌", ""]
               if L.get("action"): o += [f"## {am} {at} — {L['action']}", ""]
-              o += [f"**{L['as_of']}** · {L.get('session','')} · 레짐 {rk}  ", f"{ticker_line(h)}", ""]
+              st = L.get("stance"); sm = {"방어": "🔵", "공격": "🔴"}.get(st, "🟡")
+              o += [f"**{L['as_of']}** · {L.get('session','')} · 레짐 {rk}" + (f" · 전술 {sm} **{st}**" if st else "") + "  ", f"{ticker_line(h)}", ""]
+              if L.get("stance_why"): o += [f"_{L['stance_why']}_", ""]
+              for x in (L.get("flags") or []): o += [f"> 🚩 **{x}**", ""]
+              for x in (L.get("calendar_flags") or []): o += [f"> 📅 {x}", ""]
               if L.get("stale_from"): o += [f"> ℹ️ 이번 시간 AI 해석 실패 → **{L['stale_from']}** 해석을 유지합니다. `{L.get('ai_error','')[:200]}`", ""]
               elif L.get("ai_error"): o += [f"> ⚠️ AI 해석 실패 (규칙 요약으로 대체): `{L['ai_error']}`", ""]
               for e in (L.get("recent_events") or [])[:3]:
@@ -645,9 +641,20 @@ jobs:
                           basis = "" if c.get("basis", "전망") == "전망" else " _(묘사만, 이전 톤 유지)_"
                           o += [f"| {c.get('channel','')} | {dot(c.get('stance'))} {c.get('stance','')}{chg} | {''.join(dot(x) for x in (c.get('trail') or []))} | {c.get('point','')}{basis} |"]
                       o += [""]
-                  T = portfolio_table(L); pa = ((L.get("baseline") or {}).get("as_of") or L.get("prev_as_of") or "이전"); na = L["as_of"][5:16]; W = L["weights"]
-                  o += ["## 포트폴리오", ""]
+                  lead = L.get("leading") or {}
+                  if lead.get("items"):
+                      o += [f"## 선행 신호 — 종합 {lead.get('label','')} ({lead.get('composite',0):+.2f})", "", "| 신호 | 값 | 상태 | 해석 |", "|---|---:|:-:|---|"]
+                      ls = {"위험": "🔴", "주의": "🟡", "양호": "🟢"}
+                      o += [f"| {x['name']} | {x['value']} | {ls.get(x['status'],'')} {x['status']} | {x['note']} |" for x in lead["items"]]
+                      o += ["", "_지수 등락(후행)보다 먼저 움직이는 신호. 전술 자세는 이 신호와 일정으로 정합니다._", ""]
+                  cal = [e for e in (L.get("calendar") or []) if e["date"] >= L["as_of"][:10]][:10]
+                  if cal:
+                      o += ["## 앞으로 2주 일정", "", "| 날짜 | 일정 | 영향 |", "|---|---|:-:|"] + [f"| {e['date'][5:]} | {e['name']} | {e['impact']} |" for e in cal] + [""]
+                  T = portfolio_table(L); pa = ((L.get("baseline") or {}).get("as_of") or "없음"); na = L["as_of"][5:16]; W = L["weights"]; S = L.get("strategy") or {}
+                  o += [f"## 이번 달 전략 포트폴리오 — {S.get('as_of','')} 리뷰 · 다음 리뷰 {S.get('next_review','')}", ""]
+                  if S.get("regime_view"): o += [f"**다음 한 달 시장 환경:** {S['regime_view']}", ""]
                   if L.get("allocation_note"): o += [f"> {L['allocation_note']}", ""]
+                  for x in (L.get("playbook_fired") or []): o += [f"> ⚡ 플레이북 {x['id']} 집행: " + ", ".join(f"{k} {v:+d}%p" for k, v in x["then"].items()) + f" — {x.get('evidence','')}", ""]
                   o += [f"| 구분 | 종목 | 이전 | 이번 |", "|---|---|---:|---:|"]
                   def pv(v): return "—" if v is None else f"{v}%"
                   def tag(t): return {"신규": " 🟢신규", "편출": " 🔴편출"}.get(t, "")
@@ -658,9 +665,19 @@ jobs:
                   o += [f"| **새틀라이트 소계** | | {pv(T['sat'][0])} | **{T['sat'][1]}%** |"]
                   o += [f"| 편출 | {r['name']}{tag(r['tag'])} | {pv(r['prev'])} | **0%** |" for r in out_rows]
                   o += [f"| **합계** | | {'100%' if T['core'][0] is not None else '—'} | **100%** |", ""]
-                  o += [f"_이전 = {pa} · 새틀라이트 종목 배분 기준 {L.get('satellite_as_of') or na} (개장 전 1회 갱신, 종목당 최대 {SAT_MAX}%)_", ""]
-                  if any(r.get("why") for r in sat_rows):
-                      o += ["<details><summary>새틀라이트 종목별 이유</summary>", ""] + [f"- **{r['name']}** {r['cur']}% — {r['why']}" for r in sat_rows if r.get("why")] + ["", "</details>", ""]
+                  o += [f"_이전 = 지난 리뷰({pa}) · 비중·종목은 매월 첫 영업일 개장 전 리뷰에서만 바뀝니다(플레이북 조건 충족 시 예외) · 종목당 최대 {SAT_MAX}%_", ""]
+                  tc = {x["ticker"]: x for x in (L.get("thesis_check") or [])}
+                  sat = L.get("satellite") or []
+                  if any(r.get("thesis") for r in sat):
+                      o += ["### 새틀라이트 종목별 테제 · 촉매 · 훼손 조건", ""]
+                      for r in sat:
+                          t = tc.get(r["ticker"], {})
+                          o += [f"- **{r['name']}** ({r['ticker']}) {r['weight']}%" + (f" · 편입가 {r['entry_price']}" if r.get("entry_price") else "") + (f" · 오늘 점검 **{t['status']}**" if t.get("status") else ""),
+                                f"  - 테제: {r.get('thesis','')}", f"  - 촉매: {r.get('catalyst','')}", f"  - 훼손 조건: {r.get('invalidation','')}"] + ([f"  - 점검 메모: {t['why']}"] if t.get("why") else [])
+                      o += [""]
+                  if S.get("playbook"):
+                      o += ["### 이번 달 플레이북 (조건이 충족되면 그때만 비중이 움직입니다)", ""]
+                      o += [f"- **{r['id']}** 만약 _{r['if']}_ → " + ", ".join(f"{k} {v:+d}%p" for k, v in r["then"].items()) + f" · `{r['status']}`" + (f" — {r['why']}" if r.get("why") else "") for r in S["playbook"]] + [""]
                   o += ["**연금·원화 계좌용 국내 상장 ETF 버전**", "", "| 구분 | 국내 상장 ETF | 코드 | 비중 |", "|---|---|---|---:|"]
                   o += [f"| {r['grp']} · {r['bucket']} | {r['name']} | {r['code'] or '-'} | {r['cur']}% |" for r in T["kr"]]
                   o += ["", "<details><summary>자산군별 비중 근거</summary>", ""] + [f"- **{a}** {W.get(a,0)}%: {L.get('rationale', {}).get(a, '')}" for a in ASSETS] + ["", "</details>", ""]
@@ -698,9 +715,10 @@ jobs:
               o += ["", "---", f"_텔레그램 상태: {', '.join(f'{k} {v}' for k, v in L.get('telegram_status', {}).items())}_",
                     f"_뉴스 소스 상태: {', '.join(f'{k} {v}' for k, v in L['news_status'].items())}_",
                     f"_이벤트 분석: {L.get('event_status','-')}_",
-                    f"_평일 08~17시(KST) 매시 자동 갱신 · 작성 {L.get('usage', {}).get('model', '-')} · AI {L.get('llm_reason','-')} · 투자 권유가 아닌 참고 정보입니다._"]
+                    f"_캘린더: {', '.join(f'{k} {v}' for k, v in (L.get('calendar_status') or {}).items())} · {L.get('review_status','')}_",
+                    f"_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 {L.get('usage', {}).get('model', '-')} · AI {L.get('llm_reason','-')} · 투자 권유가 아닌 참고 정보입니다._"]
               (ROOT / "README.md").write_text("\n".join(o), encoding="utf-8")
-          
+
           INDEX_HTML = r"""<!doctype html>
           <html lang="ko">
           <head>
@@ -764,6 +782,15 @@ jobs:
           .grp{margin:12px 0 16px}.gh{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:10px}.gh b{color:var(--ink)}
           .dt{margin:8px 0}.dt summary{cursor:pointer;padding:8px 0;font-size:14.5px}.dt ul{font-size:13.5px;color:var(--mute)}.dt table td{font-size:13.5px;vertical-align:top}
           .warn{background:#fff6d6;color:#6b5300;border-radius:10px;padding:10px 12px;font-size:13px;margin-top:12px}
+          .flag{background:#fdeceb;color:#8a1f18;border-radius:10px;padding:10px 12px;font-size:13.5px;margin:8px 0}
+          @media(prefers-color-scheme:dark){.flag{background:#3d1b19;color:#f1a7a1}}
+          .stance{display:inline-block;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px;color:#fff;background:#A48A1E;margin-left:6px}.stance.방어{background:var(--down)}.stance.공격{background:var(--up)}
+          .lead{display:grid;gap:8px}.lead .r{display:grid;grid-template-columns:10px 1fr auto;gap:10px;align-items:center;font-size:14px;padding:6px 0;border-bottom:1px solid var(--line)}
+          .lead .r i{width:10px;height:10px;border-radius:50%;display:block;background:#C9A227}.lead .r i.위험{background:var(--down)}.lead .r i.양호{background:#2F6F4F}
+          .lead .r .n{font-weight:700}.lead .r .v{font-variant-numeric:tabular-nums;font-weight:800}.lead .r .d{grid-column:2/-1;font-size:12.5px;color:var(--mute)}
+          .cal{font-size:14px}.cal .r{display:grid;grid-template-columns:64px 1fr auto;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}.cal .r .dd{font-weight:700;font-variant-numeric:tabular-nums}.cal .r .im{font-size:12px;color:var(--mute)}
+          .pb{font-size:14px;padding:8px 0;border-bottom:1px solid var(--line)}.pb .id{font-weight:800;margin-right:6px}.pb .st{font-size:12px;padding:1px 6px;border-radius:6px;border:1px solid var(--line);color:var(--mute);margin-left:6px}.pb .st.fired{color:#1f7a4a;border-color:#8fcfae}
+          .th{font-size:13px;margin-top:4px}.th b{font-weight:700}.th .s{display:inline-block;font-size:11px;padding:0 6px;border-radius:6px;border:1px solid var(--line);margin-left:4px}.th .s.훼손{color:#b3261e;border-color:#e6a9a5}.th .s.주의{color:#8a6a00;border-color:#e0c76a}
           @media(prefers-color-scheme:dark){.warn{background:#3a3010;color:#f1d98a}}
           </style>
           </head>
@@ -780,12 +807,22 @@ jobs:
             ${d.action?`<div class="action ${esc(d.action_type||"유지")}"><div class="k">오늘의 결론 · ${esc(d.action_type||"유지")}</div><div class="v">${esc(d.action)}</div></div>`:""}
             ${(d.recent_events||[]).length?`<a href="events/?id=${encodeURIComponent(d.recent_events[0].id)}" class="blk" style="display:block;text-decoration:none;color:inherit;border-left:4px solid var(--up)"><div class="lb">🔎 이벤트 심층 분석 · ${esc(d.recent_events[0].severity||"")} · ${esc((d.recent_events[0].updated_at||"").slice(0,16).replace("T"," "))}</div><div style="font-weight:800;font-size:16px">${esc(d.recent_events[0].title||d.recent_events[0].name)}</div><div class="d" style="color:var(--mute);font-size:14px">${esc(d.recent_events[0].one_liner||"")} <b>자세히 →</b></div>${d.recent_events.length>1?`<div class="d" style="color:var(--mute);font-size:12.5px;margin-top:4px">외 ${d.recent_events.length-1}건 · <u>목록</u></div>`:""}</a>`:""}
             <div class="ticker">${(d.key_figures||[]).slice(0,7).map(x=>{const m=x.match(/^(\S+)\s(.*)$/);return m?`<b>${esc(m[1])}</b> ${esc(m[2])}`:esc(x)}).join(" · ")}</div>
-            <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>${d.session?`<span class="chip">${esc(d.session)}</span>`:""}
+            ${(d.flags||[]).length?d.flags.map(x=>`<div class="flag">🚩 ${esc(x)}</div>`).join(""):""}
+            ${(d.calendar_flags||[]).length?d.calendar_flags.map(x=>`<div class="warn" style="margin-top:6px">📅 ${esc(x)}</div>`).join(""):""}
+            <div class="hero"><span class="pill ${d.regime}">${RK[d.regime]||d.regime}</span>${d.stance?`<span class="stance ${esc(d.stance)}">전술 ${esc(d.stance)}</span>`:""}${d.session?`<span class="chip" style="margin-left:6px">${esc(d.session)}</span>`:""}
+              ${d.stance_why?`<div class="d" style="font-size:13.5px;color:var(--mute);margin-top:8px">${esc(d.stance_why)}</div>`:""}
               <h1>${esc(d.headline_title||"오늘의 시황")}</h1>
               ${d.overnight_us?`<div class="blk"><div class="lb">🇺🇸 미국·글로벌</div>${esc(d.overnight_us)}</div>`:""}
               ${d.korea?`<div class="blk"><div class="lb">🇰🇷 국내</div>${esc(d.korea)}</div>`:""}
               <p>${esc(d.summary||"")}</p>
               ${d.stale_from?`<div class="warn">이번 시간 AI 해석 실패 → ${esc(d.stale_from)} 기준 해석 유지</div>`:d.ai_error?`<div class="warn">AI 해석 실패 → 규칙 요약으로 대체</div>`:""}</div>
+            ${(()=>{const L=d.leading||{};const it=L.items||[];if(!it.length)return"";const lh=d.leading_history||[];
+              return `<section><h2>선행 신호 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 종합 ${esc(L.label||"")} (${L.composite>0?"+":""}${L.composite})</small></h2>
+              <div class="lead">${it.map(x=>`<div class="r"><i class="${esc(x.status)}"></i><span class="n">${esc(x.name)}</span><span class="v">${esc(x.value)}</span><span class="d">${esc(x.note)}</span></div>`).join("")}</div>
+              ${lh.length>=2?`<div class="d" style="font-size:12.5px;color:var(--mute);margin-top:8px">종합 추이: ${lh.slice(-7).map(x=>`${esc(x.d)} <b>${x.c>0?"+":""}${x.c}</b>`).join(" → ")}</div>`:""}
+              <div class="d" style="font-size:12px;color:var(--mute);margin-top:6px">지수 등락(후행)보다 먼저 움직이는 신호들. 전술 자세는 이 신호와 일정으로 정합니다.</div></section>`})()}
+            ${(()=>{const cal=(d.calendar||[]).filter(e=>e.date>=d.as_of.slice(0,10)).slice(0,10);if(!cal.length)return"";const t0=new Date(d.as_of.slice(0,10));
+              return `<section><h2>앞으로 2주 일정</h2><div class="cal">${cal.map(e=>{const dd=Math.round((new Date(e.date)-t0)/864e5);return `<div class="r"><span class="dd">${esc(e.date.slice(5))}<div style="font-size:11px;color:var(--mute);font-weight:500">${dd===0?"오늘":"D-"+dd}</div></span><span>${esc(e.name)}</span><span class="im">${esc(e.impact)}</span></div>`}).join("")}</div></section>`})()}
             ${(()=>{const b=d.broker_view||{};const bc=b.by_channel||[];if(!bc.length)return"";const n=b.bullish+b.neutral+b.bearish||1;
               return `<section><h2>증권사 뷰 종합</h2><div class="tone"><i class="b" style="width:${b.bullish/n*100}%"></i><i class="n" style="width:${b.neutral/n*100}%"></i><i class="s" style="width:${b.bearish/n*100}%"></i></div>
               <div class="tl"><span>🟥 강세 ${b.bullish}</span><span>🟨 중립 ${b.neutral}</span><span>🟦 약세 ${b.bearish}</span></div>
@@ -794,15 +831,21 @@ jobs:
                 const path=ks.map((k,i)=>(i?"L":"M")+sx(i).toFixed(1)+" "+sy(days[k]).toFixed(1)).join(" ");
                 return `<div class="blk"><div class="lb">톤 지수 추이 · 강세−약세 비율 (−1 약세 일색 ~ +1 강세 일색)</div><svg viewBox="0 0 ${W} ${H}" style="width:100%;height:56px;display:block"><line x1="0" x2="${W}" y1="${sy(0)}" y2="${sy(0)}" stroke="var(--line)"/><path d="${path}" fill="none" stroke="var(--ink)" stroke-width="2"/>${ks.map((k,i)=>`<circle cx="${sx(i)}" cy="${sy(days[k])}" r="3" fill="${days[k]>0.15?"var(--up)":days[k]<-0.15?"var(--down)":"#C9A227"}"/>`).join("")}</svg><div class="tl" style="justify-content:space-between;margin:2px 0 0">${ks.map(k=>`<span>${esc(k)} <b>${days[k]>0?"+":""}${days[k]}</b></span>`).join("")}</div></div>`})()}
               ${bc.map(c=>`<div class="ch"><span class="st ${esc(c.stance)}">${esc(c.stance)}${c.changed?`<div style="font-size:10.5px;font-weight:500;color:var(--mute)">${esc(c.prev_stance)}→</div>`:""}</span><span><b>${esc(c.channel)}</b> <span class="trail">${(c.trail||[]).map(s=>`<i class="${s==="강세"?"b":s==="약세"?"s":"n"}"></i>`).join("")}</span>${c.basis==="묘사"?` <span class="chip" style="font-size:10.5px">묘사만·유지</span>`:""}<br>${esc(c.point)}${c.changed&&c.changed_why?`<div class="d" style="font-size:12.5px;color:var(--mute)">변경 이유: ${esc(c.changed_why)}</div>`:""}</span></div>`).join("")}</section>`})()}
-            <section><h2>포트폴리오</h2>
+            <section><h2>이번 달 전략 포트폴리오 <small style="font-weight:400;text-transform:none;letter-spacing:0">· ${esc((d.strategy||{}).as_of||"")} 리뷰 · 다음 리뷰 ${esc((d.strategy||{}).next_review||"")}</small></h2>
+              ${(d.strategy||{}).regime_view?`<div class="blk"><div class="lb">다음 한 달 시장 환경 (${esc(RK[(d.strategy||{}).regime]||"")})</div>${esc(d.strategy.regime_view)}</div>`:""}
               ${d.allocation_note?`<div class="blk" style="border-left:4px solid var(--ink)">${esc(d.allocation_note)}</div>`:""}
+              ${(d.playbook_fired||[]).length?d.playbook_fired.map(x=>`<div class="warn">⚡ 플레이북 ${esc(x.id)} 집행: ${Object.entries(x.then).map(([k,v])=>`${esc(k)} ${v>0?"+":""}${v}%p`).join(", ")} — ${esc(x.evidence)}</div>`).join(""):""}
               ${(()=>{const T=d.table||{};const rows=T.rows||[];const pv=v=>v==null?"—":v+"%";const tg=t=>t==="신규"?' <span class="tag new">신규</span>':t==="편출"?' <span class="tag out">편출</span>':"";
                 const core=rows.filter(r=>r.grp==="코어"),sat=rows.filter(r=>r.grp.startsWith("새틀")),out=rows.filter(r=>r.grp==="편출");
-                const tr=(g,r)=>`<tr><td class="g">${esc(g)}</td><td>${esc(r.name)}${tg(r.tag)}${r.why?`<div class="d" style="font-size:12px;color:var(--mute)">${esc(r.why)}</div>`:""}</td><td class="n">${pv(r.prev)}</td><td class="n b">${r.cur}%</td></tr>`;
+                const tr=(g,r)=>`<tr><td class="g">${esc(g)}</td><td>${esc(r.name)}${tg(r.tag)}</td><td class="n">${pv(r.prev)}</td><td class="n b">${r.cur}%</td></tr>`;
                 return `<table class="pf"><tr><th>구분</th><th>종목</th><th>이전</th><th>이번</th></tr>${core.map(r=>tr("코어",r)).join("")}<tr class="sum"><td>코어 소계</td><td></td><td class="n">${pv(T.core?.[0])}</td><td class="n b">${T.core?.[1]}%</td></tr>
                 ${sat.map(r=>tr(r.grp.replace("새틀라이트 · ","새틀 · "),r)).join("")}<tr class="sum"><td>새틀라이트 소계</td><td></td><td class="n">${pv(T.sat?.[0])}</td><td class="n b">${T.sat?.[1]}%</td></tr>
                 ${out.map(r=>tr("편출",r)).join("")}<tr class="sum tot"><td>합계</td><td></td><td class="n">${T.core?.[0]==null?"—":"100%"}</td><td class="n b">100%</td></tr></table>
-                <div class="d" style="font-size:12.5px;color:var(--mute);margin:8px 0 0">이전 = ${esc((d.baseline||{}).as_of||d.prev_as_of||"-")} · 새틀라이트 종목 배분 기준 ${esc(d.satellite_as_of||d.as_of)} (개장 전 1회 갱신)</div>
+                <div class="d" style="font-size:12.5px;color:var(--mute);margin:8px 0 0">이전 = 지난 리뷰(${esc((d.baseline||{}).as_of||"없음")}) · 비중·종목은 매월 첫 영업일 개장 전 리뷰에서만 바뀝니다(플레이북 조건 충족 시 예외)</div>
+                ${(()=>{const S=d.satellite||[];const tc={};(d.thesis_check||[]).forEach(x=>tc[x.ticker]=x);if(!S.some(r=>r.thesis))return"";
+                  return `<details class="dt" open><summary><b>새틀라이트 종목별 테제 · 촉매 · 훼손 조건</b></summary>${S.map(r=>{const t=tc[r.ticker]||{};return `<div class="blk"><div style="font-weight:800">${esc(r.name)} <small style="color:var(--mute)">${esc(r.ticker)} · ${r.weight}%${r.entry_price?` · 편입가 ${r.entry_price}`:""}</small>${t.status?`<span class="th"><span class="s ${esc(t.status)}">${esc(t.status)}</span></span>`:""}</div>
+                  <div class="th"><b>테제</b> ${esc(r.thesis||"")}</div><div class="th"><b>촉매</b> ${esc(r.catalyst||"")}</div><div class="th"><b>훼손 조건</b> ${esc(r.invalidation||"")}</div>${t.why?`<div class="th" style="color:var(--mute)">오늘 점검: ${esc(t.why)}</div>`:""}</div>`}).join("")}</details>`})()}
+                ${(()=>{const pb=(d.strategy||{}).playbook||[];if(!pb.length)return"";return `<details class="dt" open><summary><b>이번 달 플레이북</b> <small style="color:var(--mute)">· 조건이 충족되면 그때만 비중이 움직입니다</small></summary>${pb.map(r=>`<div class="pb"><span class="id">${esc(r.id)}</span>만약 <b>${esc(r.if)}</b> → ${Object.entries(r.then||{}).map(([k,v])=>`${esc(k)} ${v>0?"+":""}${v}%p`).join(", ")}<span class="st ${r.status!=="대기"?"fired":""}">${esc(r.status)}</span>${r.why?`<div class="d" style="font-size:12.5px;color:var(--mute)">${esc(r.why)}</div>`:""}</div>`).join("")}</details>`})()}
                 ${(T.kr||[]).length?`<details class="dt"><summary><b>연금·원화 계좌용 국내 상장 ETF 버전</b></summary><table class="pf"><tr><th>구분</th><th>국내 상장 ETF</th><th>코드</th><th>비중</th></tr>${T.kr.map(r=>`<tr><td class="g">${esc(r.grp)}<div style="font-size:12px;color:var(--mute)">${esc(r.bucket)}</div></td><td>${esc(r.name)}</td><td>${esc(r.code||"-")}</td><td class="n b">${r.cur}%</td></tr>`).join("")}</table></details>`:""}`})()}
               <details class="dt"><summary>자산군별 비중 근거</summary><ul>${Object.entries(W).map(([k,v])=>`<li><b>${esc(k)}</b> ${v}% — ${esc(R[k]||"")}</li>`).join("")}</ul></details>
               <details class="dt"><summary>자산군 설명</summary><ul>${Object.entries(d.asset_desc||{}).map(([k,v])=>`<li><b>${esc(k)}</b> — ${esc(v)}</li>`).join("")}</ul></details></section>
@@ -815,19 +858,19 @@ jobs:
               <p style="font-size:13px;color:var(--mute);margin:12px 0 0">규칙 신호: ${(d.reasons||[]).map(esc).join(" · ")}</p></section>
             ${(d.telegram||[]).length?`<section class="news"><h2>텔레그램 최근 메시지 ${d.telegram.length}건</h2><div class="cards">${d.telegram.slice(0,20).map(t=>`<div class="card"><div class="d" style="font-size:12.5px;margin-bottom:4px">${esc(t.src)} · ${esc(t.time)}</div><div style="font-size:14.5px;white-space:pre-line">${esc(t.text.length>220?t.text.slice(0,220)+"…":t.text)}</div><div style="margin-top:6px;font-size:12.5px"><a href="${esc(t.link)}" target="_blank" rel="noopener">원문 보기 ↗</a></div></div>`).join("")}</div></section>`:""}
             <section class="news"><h2>참고한 뉴스 ${(d.news||[]).length}건</h2><ul>${(d.news||[]).slice(0,25).map(n=>`<li>${n.link?`<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)} <small>· ${esc(n.src)}</small></li>`).join("")}</ul></section>
-            <footer>작성: ${esc((d.usage||{}).model||"-")} · ${esc(d.llm_reason||"")}<br>평일 08~17시(KST) 매시 자동 갱신 · 투자 권유가 아닌 참고 정보입니다.</footer>`;
+            <footer>작성: ${esc((d.usage||{}).model||"-")} · ${esc(d.llm_reason||"")}<br>전략(비중·종목) 매월 첫 영업일 리뷰 · 전술 신호 평일 08~17시(KST) 매시 갱신 · 투자 권유가 아닌 참고 정보입니다.</footer>`;
           }).catch(()=>{document.getElementById("app").innerHTML='<p>데이터(data/latest.json)가 아직 없어요. Actions를 한 번 실행해 주세요.</p>'});
           </script></body></html>
           """
           ICON_B64 = "iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAGvElEQVR42u2dT1MURxiHm9nZNReB5Y+UpbEsEMTFIIeUFZIYqvIBoilzEHPJzc/kLZckHJKKfIFUpaIx5ckYIEQ015RhWUAvEVk2B6hlnJ3d+dcz3dP9PMWBcoeZ2e7H3/v2DDv0jZ0/K7LnxDuuAHm8/m8/h6NkOGeVE6X2961WixnNaGz3XjcLI4f3vCFPUaRb4uIElmQoB1roaUl6RVy0QJFuOJhhT+uaR3KghSUR4mAGESJHDsywyg8XLSgxqZIDM+yMEAcz8COhHJhhsx8OYwRJ5CA2LA+PrquVSqUkuM1ugx+V0t5eM0ZyVCpkhl1+0HNAPALKSrlSop7YRrlSetNRXJzOjRgpa/2grECipSyxQXj06DloNiAoOcoVSgy8pQFCQLSeAyBADmoKdFYWnADKCiSTg5oCgZXFFYKrG0BZgZjwTBWVfD9wsv39F7uvtEuOcpnwgKC2o+xgBtBzQIKeg5WKJmg4ESQHIAfkvJQ9OTTECKai+SaHwXzVaCiQI/FR4QjPdQ4NB5OyAsgByAES6TszeY5RyIcfPB1GKDc1uNXSd+bCu0xbHmYM9sf9kZs7LykrQM8ByAHIAcgBSvnr91WFR+fXBBVw+eeHkczw+HHxygzJYQUrC/OUFZDmh5L64rSE4CuHr5R+TF2Zyf+cSQ7qC2UFP1it5MngB9+0v9/57cs0fkRcv5AcgBygPS4fsZdDimGMVFNUTBPJoRg9uw3k0NQMfdYvqVYr/SPDTHDUofB8RCXUjM71S5qhflnfUiBH4qMaspSdjDMU1f5YmeHzQ8lQU1b0rSZTszNqzxM5tO4z1Prh8ri4PNeyMTvQlhBiarb29MmakmkiOQqwNpmarRVvtWJX+zn/bfRXdx7eLtaqleTIyozQ7Z8+WSucGciRBwU1Q/BMsKwb1I0UZiifGpIjQzYKmxnIgRmhqxVb68qPQwPt7z9v7Mrd+aO7cxLMUD01JEdOFCszkCMrOmNj8r1a3HCSHmaJygpkb0a3+c60tJEcuptRaJAjWzPasYEcmGGOGcp6juqHx7cetn+9jRnIYVGTcfXOYwPeHXLI7z3NMIOeAzNIjrwWqyaZkVaOgdGR9GcgZSehfN3xsREv3otRQoivSuW4WnSaEel9ec4qu3HY3awrkCPxUauTEnYSHd/cRzHJd71y46e5TAbHc2I5jANlRTIbf6yFbmNYNTmWo9VSfGNY+Qn0OKtnK38mNiPK+7qxtUNDWjzSaEFDqph7w4MZ/f+L8kwE47U4hOscmKE0OYY++i76q40Hi2hhixy9zQjcPmc/0IKyktyMC5cv2Tk4LlpE0aLxYDFWBKoqjsihJjA659urixk22C5HFC1WFuY1vzyFHArMKOKnS5Ajp8BACOvkIDCQI5ged0lwwgQ5vHdSQl9t95K9b55hRgQ5NLxh/vYp3RsZjGvSjfrOs9V0gdFKdc5mYOYV0rRmgJE9R+/eEzPiyaF9VZFjRlwtqCrmJAeBgRyxzZiYuSSEWI7Z0kZk6/4icnSlOjaaxTn5d9vzIyc9zHj/00+OdtVzD3m+NSVsv9hMLEcrxVH/Dd1meDL1bkeqCUrJxMx06B5SvjXKSvFKycrC/PX6NlNroxz0nrnhYAYUPjnQAjn8PF9dD90m1Izr9e3lOD0pLYvuckjRosd8e3XBBjVybN2/NfzxUvTtH92dE2I9ypaUkuzlyP6uwNYvt3z/Mnxtyffq87V1mYfk1ogBZSV6ThAYtsiR4DHQOGG+HAnKB1oYLkcCJyZqRzdHlkerzJOBcqRxAtTLoUmfPi7VCRYrUnDUTvnVO4/Ha9PjpAUNqU8LRt92OcZr0397Oo/DkBi5tsTQI0cmLYUUPtvkforSnkNbM0DfnqPecbcFLE0OQA5dmgOaCVn0nTp3OvEPD50eU3Xe3r+fEvjnUaBN458XCnqOxEeVwKkhLU6DsgLIAYAcgByAHIAcgBygD64BvwTF73FllRyOU2IUIMiMEmUFutI3dv7swUGTgQCSA2KuVmg7oDM2xPFdWTp+CEwOgF5yOCUqCwifDCQHUFYgjRxUFvBpQHJAV1yfNQfNfQbF4thw6TkgUUPqcwesjY3g5MAPzKCsQJyG1OtRk87UGkpdaoUT9wfAEjNCygp+2GyGCP8gNbfyWcp2NcslPMyNjbDJddLvAow0I+pSFj8sNENEf3jL4e6a+6xvrdAiRnIQIRaaIRJcIcUPS8wQyZ4JRokxXouEyUGEWGKGSPk0QSLEVC0kyIEipmohTQ7fCWFJ0Z2QLweWGONEhnIEnjSiFEUIL/8DMvGzx/MxlwoAAAAASUVORK5CYII="
-          
-          
+
+
           # ---------- 이벤트 심층 분석 ----------
           EVENTS_DIR = ROOT / "docs" / "events"; EVENTS_IDX = DATA / "events.json"
           EVENT_REFRESH_H = 3        # 같은 사건은 3시간마다 갱신
           EVENT_MAX_PER_DAY = 4      # 하루 최대 심층 분석 횟수(비용 보호)
           EVENT_SHOW_H = 48          # 메인 페이지에 노출하는 기간
-          
+
           def shock_level(h):
               """시장 충격 지표: 큰 움직임이 있으면 설명 문자열 목록"""
               hits = []
@@ -839,7 +882,7 @@ jobs:
               fx = (h.get("USD/KRW") or {}).get("d1")
               if fx is not None and abs(fx) >= 1.0: hits.append(f"원달러 {fx:+.2f}%")
               return hits
-          
+
           def google_news(query, lang):
               """구글 뉴스 RSS 검색 (ko/en)"""
               from urllib.parse import quote
@@ -858,7 +901,7 @@ jobs:
               except Exception as e:
                   items.append({"title": f"(검색 실패 {type(e).__name__})", "desc": "", "src": "", "link": "", "pub": ""})
               return items
-          
+
           def intraday_path():
               """당일 15분봉으로 시간대별 흐름 요약 (시작 대비 %). 코스피·코스닥·미국 선물"""
               out = {}
@@ -882,12 +925,12 @@ jobs:
                   except Exception:
                       continue
               return out
-          
+
           EVENT_SYSTEM = """너는 시장 급변 사건을 깊게 파고드는 리서치 애널리스트다. 독자는 개인 투자자로, "무슨 일이 왜 일어났고, 시장이 어떻게 반응했고, 앞으로 어떤 경우의 수가 있으며, 내 포트폴리오에 무엇을 뜻하는가"를 알고 싶어한다.
           입력: event(사건명·키워드), news_ko/news_en(사건 관련 검색 뉴스: 제목·요약·출처·시각), telegram(증권사 채널의 관련 메시지), intraday(당일 15분봉 흐름: 시작 대비 %), key_figures(현재 수치), portfolio(현재 비중), previous_report(있다면 직전 보고서 — 바뀐 점 위주로 갱신).
           규칙: 입력에 있는 사실·수치만 쓴다. 출처가 갈리는 내용은 "A는 ~라고 보도, B는 ~"처럼 병기한다. 추측은 '추정'이라고 표시한다. 종목 매수 권유는 하지 않는다. 한국어, 반드시 아래 JSON만 출력(마크다운 금지):
           {"title":"보고서 제목","one_liner":"한 줄 요약(40자 내외)","severity":"낮음|중간|높음","what_happened":["시간 순 사실 3~6개. 가능하면 시각(HH:MM) 포함"],"why_it_matters":"왜 시장에 중요한지 3~4문장(메커니즘: 사건→기대 변화→자산가격)","market_reaction":"시장 반응을 수치로 3~4문장(지수·업종·환율·금리·변동성, 분봉 흐름에서 꺾인 시점)","broker_takes":["증권사 채널의 해석 2~4개 (채널명 포함)"],"scenarios":[{"name":"시나리오명","likelihood":"높음|중간|낮음","trigger":"이 시나리오로 가는 신호","market":"그때 시장 반응 예상","portfolio":"그때 포트폴리오 대응"}],"historical_analogs":["과거 유사 사례와 당시 전개 1~3개 (확실한 것만)"],"watch_next":["다음 24~48시간 체크포인트 3~5개(일정·레벨)"],"portfolio_note":"현재 비중에 대한 시사점 2~3문장","bottom_line":"결론 1~2문장","key_sources":["근거로 쓴 핵심 기사 제목 3~6개"]}"""
-          
+
           def parse_event(text, payload):
               text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
               out = json.loads(text)
@@ -895,11 +938,11 @@ jobs:
                   if not isinstance(out.get(k), list): out[k] = []
               if out.get("severity") not in ("낮음", "중간", "높음"): out["severity"] = "중간"
               return out
-          
+
           def load_events():
               try: return json.loads(EVENTS_IDX.read_text(encoding="utf-8"))
               except Exception: return []
-          
+
           def event_should_run(L, prev):
               """심층 분석 실행 여부와 사유"""
               ev = L.get("event") if isinstance(L.get("event"), dict) else None
@@ -919,7 +962,7 @@ jobs:
                       if NOW - last < timedelta(hours=EVENT_REFRESH_H): return None, None, f"{EVENT_REFRESH_H}시간 내 갱신됨"
                       return e["id"], e, "갱신"
               return eid, None, "신규"
-          
+
           def run_event(L, prev):
               eid, existing, why = event_should_run(L, prev)
               L["event_status"] = why
@@ -953,7 +996,7 @@ jobs:
               EVENTS_IDX.write_text(json.dumps(idx[:60], ensure_ascii=False, indent=1), encoding="utf-8")
               (EVENTS_DIR / "index.html").write_text(EVENT_HTML, encoding="utf-8")
               L["event_status"] = f"{why} ({report.get('usage', {}).get('model', '')})"; L["event_id"] = eid
-          
+
           def recent_events():
               cut = NOW - timedelta(hours=EVENT_SHOW_H); out = []
               for e in load_events():
@@ -961,7 +1004,7 @@ jobs:
                       if datetime.fromisoformat(e["updated_at"]) >= cut: out.append(e)
                   except Exception: pass
               return out
-          
+
           EVENT_HTML = r"""<!doctype html>
           <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
           <title>이벤트 분석 · 시황두뇌</title><link rel="apple-touch-icon" href="../icon.png"><link rel="icon" href="../icon.png">
@@ -1018,17 +1061,282 @@ jobs:
            <footer>작성 ${esc((d.usage||{}).model||"-")} · 입력에 있는 보도와 수치만 근거로 작성. 투자 권유가 아닌 참고 정보입니다.</footer>`}
           main().catch(e=>{document.getElementById("app").innerHTML="<p>불러오지 못했어요. "+esc(e)+"</p>"});
           </script></body></html>"""
-          
+
+
+          # ========== 선행 신호 (시장이 미리 가격에 반영하는 것들) ==========
+          def leading_signals(ind):
+              """각 신호: value, status(위험/주의/양호), score(-1~+1), note. 이동평균 같은 후행 지표는 제외"""
+              g = lambda k: ind.get(k) or {}
+              out = []
+              v9, v1, v3 = g("^VIX9D").get("last"), g("^VIX").get("last"), g("^VIX3M").get("last")
+              if v9 and v3:
+                  r = v9 / v3; sc = -1 if r > 1.05 else (-0.4 if r > 0.95 else (0.6 if r < 0.85 else 0.2))
+                  out.append({"key": "vix_term", "name": "VIX 기간구조 (9일/3개월)", "value": f"{r:.2f}", "score": sc, "note": "1 이상이면 단기 충격을 선반영(역전)" if r > 1 else "정상(콘탱고): 단기 공포 낮음"})
+              hy, ie = g("HYG"), g("IEF")
+              if hy.get("d20") is not None and ie.get("d20") is not None:
+                  rel = round(hy["d20"] - ie["d20"], 2); sc = -1 if rel < -2 else (-0.4 if rel < -0.7 else (0.6 if rel > 1 else 0.2))
+                  out.append({"key": "credit", "name": "크레딧 (하이일드−국채, 20일)", "value": f"{rel:+.2f}%p", "score": sc, "note": "하이일드가 국채보다 약하면 위험회피 선행" if rel < 0 else "크레딧 양호"})
+              dx = g("DX-Y.NYB")
+              if dx.get("d20") is not None:
+                  sc = -0.8 if dx["d20"] > 2 else (-0.3 if dx["d20"] > 0.7 else (0.5 if dx["d20"] < -1 else 0.1))
+                  out.append({"key": "dollar", "name": "달러지수 (20일)", "value": f"{dx['d20']:+.2f}%", "score": sc, "note": "달러 강세 가속은 신흥국·위험자산에 역풍" if dx["d20"] > 0.7 else "달러 안정/약세: 위험자산 우호"})
+              cu, au = g("HG=F"), g("GC=F")
+              if cu.get("d20") is not None and au.get("d20") is not None:
+                  rel = round(cu["d20"] - au["d20"], 2); sc = 0.7 if rel > 3 else (0.2 if rel > 0 else (-0.4 if rel > -3 else -0.9))
+                  out.append({"key": "cu_au", "name": "구리/금 (20일 상대)", "value": f"{rel:+.2f}%p", "score": sc, "note": "구리>금이면 경기 기대 개선" if rel > 0 else "금>구리: 안전선호·경기 둔화 선반영"})
+              t10, t5 = g("^TNX").get("last"), g("^FVX").get("last")
+              if t10 and t5:
+                  sp = round(t10 - t5, 2); sc = 0.3 if sp > 0.2 else (0 if sp > 0 else -0.5)
+                  out.append({"key": "curve", "name": "금리차 (10Y−5Y)", "value": f"{sp:+.2f}%p", "score": sc, "note": "역전/평탄은 성장 둔화 신호" if sp <= 0 else "정상 기울기"})
+              fx = g("KRW=X")
+              if fx.get("d5") is not None:
+                  sc = -0.8 if fx["d5"] > 1.5 else (-0.3 if fx["d5"] > 0.5 else (0.5 if fx["d5"] < -0.8 else 0.1))
+                  out.append({"key": "krw", "name": "원달러 속도 (5일)", "value": f"{fx['d5']:+.2f}%", "score": sc, "note": "원화 급락은 외국인 이탈 선행" if fx["d5"] > 0.5 else "원화 안정/강세: 외국인 유입 우호"})
+              sx, sp5 = g("SOXX"), g("^GSPC")
+              if sx.get("d5") is not None and sp5.get("d5") is not None:
+                  rel = round(sx["d5"] - sp5["d5"], 2); sc = 0.5 if rel > 1.5 else (0.1 if rel > -1.5 else -0.6)
+                  out.append({"key": "semi_rs", "name": "반도체 상대강도 (5일, vs S&P)", "value": f"{rel:+.2f}%p", "score": sc, "note": "주도주가 먼저 꺾이면 지수가 따라감" if rel < -1.5 else "주도주 상대강도 유지"})
+              for o in out: o["status"] = "위험" if o["score"] <= -0.5 else ("주의" if o["score"] < 0.1 else "양호")
+              comp = round(sum(o["score"] for o in out) / len(out), 2) if out else 0
+              label = "위험회피 선행" if comp <= -0.3 else ("위험선호 선행" if comp >= 0.3 else "혼재")
+              return {"items": out, "composite": comp, "label": label}
+
+          def long_trend(ind):
+              """월간 레짐용 장기 추세(후행이지만 '큰 방향' 확인용): 코스피·S&P 60일/200일"""
+              out = {}
+              for sym, name in (("^KS11", "KOSPI"), ("^GSPC", "S&P500"), ("^IXIC", "NASDAQ")):
+                  x = ind.get(sym) or {}
+                  out[name] = {"vs_ma60": x.get("vs_ma60"), "d20": x.get("d20"), "d60": x.get("d60")}
+              return out
+
+          def strategic_regime(lead, trend):
+              """월간 레짐: 선행 신호(가중 0.6) + 장기 추세(0.4)"""
+              tr = 0
+              for v in trend.values():
+                  if v.get("vs_ma60") is not None: tr += (1 if v["vs_ma60"] > 0 else -1)
+              tr = tr / max(1, len(trend))
+              score = 0.6 * lead["composite"] + 0.4 * tr
+              return ("risk_on" if score >= 0.25 else "risk_off" if score <= -0.25 else "neutral"), round(score, 2)
+
+          # ========== 이벤트 캘린더 (앞으로 2~4주) ==========
+          KR_FIXED_HOLIDAYS = {(1, 1), (3, 1), (5, 1), (5, 5), (6, 6), (8, 15), (10, 3), (10, 9), (12, 25)}
+          def is_kr_bizday(d): return d.weekday() < 5 and (d.month, d.day) not in KR_FIXED_HOLIDAYS
+          def first_bizday(year, month):
+              d = datetime(year, month, 1, tzinfo=KST)
+              while not is_kr_bizday(d): d += timedelta(days=1)
+              return d
+          def next_review_date(after):
+              y, m = (after.year + (after.month // 12), after.month % 12 + 1)
+              return first_bizday(y, m)
+
+          def _fetch_text(url, timeout=20):
+              return urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0 (market-brain)"}), timeout=timeout).read().decode("utf-8", errors="replace")
+
+          MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], 1)}
+          def fetch_calendar(holdings):
+              """FOMC·CPI·고용(BLS) 일정 + 옵션만기 + 보유종목 실적일. 실패해도 나머지는 진행"""
+              ev, status = [], {}
+              horizon = NOW + timedelta(days=35)
+              try:   # FOMC (federalreserve.gov 캘린더 페이지 구조: 연도 패널 → month/date 블록)
+                  page = _fetch_text("https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm")
+                  ABBR = {"Jan":1,"Feb":2,"Mar":3,"Apr":4,"May":5,"Jun":6,"Jul":7,"Aug":8,"Sep":9,"Sept":9,"Oct":10,"Nov":11,"Dec":12}
+                  mon_of = lambda w: MONTHS.get(w) or ABBR.get(w)
+                  for ypanel in re.finditer(r'(\d{4}) FOMC Meetings(.*?)(?=\d{4} FOMC Meetings|$)', page, re.S):
+                      year = int(ypanel.group(1))
+                      for m in re.finditer(r'fomc-meeting__month[^>]*>\s*(?:<strong>)?\s*([A-Za-z]+)(?:/([A-Za-z]+))?\s*(?:</strong>)?\s*</div>\s*<div[^>]*fomc-meeting__date[^>]*>\s*(\d{1,2})-(\d{1,2})', ypanel.group(2), re.S):
+                          m1, m2 = mon_of(m.group(1)), mon_of(m.group(2)) if m.group(2) else None
+                          if not m1: continue
+                          end_mon = m2 or m1
+                          try: d2 = datetime(year, end_mon, int(m.group(4)), tzinfo=KST)
+                          except Exception: continue
+                          d_kst = d2 + timedelta(days=1)   # 현지 둘째 날 14:00 발표 = KST 다음날 새벽 04:00
+                          if NOW - timedelta(days=1) <= d_kst <= horizon: ev.append({"date": d_kst.strftime("%Y-%m-%d"), "name": "FOMC 결과 발표(KST 새벽)", "kind": "macro", "impact": "높음"})
+                  status["FOMC"] = "ok"
+              except Exception as e: status["FOMC"] = f"실패 {type(e).__name__}"
+              for key, url, label in (("CPI", "https://www.bls.gov/schedule/news_release/cpi.htm", "미국 CPI"), ("고용", "https://www.bls.gov/schedule/news_release/empsit.htm", "미국 고용보고서")):
+                  try:
+                      page = _fetch_text(url)
+                      for m in re.finditer(r'([A-Z][a-z]+)\.?\s+(\d{1,2}),\s+(\d{4})', page):
+                          mon = MONTHS.get(m.group(1)) or MONTHS.get({"Jan":"January","Feb":"February","Mar":"March","Apr":"April","Jun":"June","Jul":"July","Aug":"August","Sep":"September","Sept":"September","Oct":"October","Nov":"November","Dec":"December"}.get(m.group(1), ""))
+                          if not mon: continue
+                          d = datetime(int(m.group(3)), mon, int(m.group(2)), tzinfo=KST) + timedelta(days=0)
+                          d_kst = d + timedelta(hours=22, minutes=30)   # 08:30 ET ≈ 22:30 KST
+                          if NOW - timedelta(days=1) <= d_kst <= horizon: ev.append({"date": d_kst.strftime("%Y-%m-%d"), "name": f"{label} (KST 22:30)", "kind": "macro", "impact": "높음"})
+                      status[key] = "ok"
+                  except Exception as e: status[key] = f"실패 {type(e).__name__}"
+              # 옵션만기: 미국 셋째 금요일, 한국 둘째 목요일
+              d = NOW.replace(hour=0, minute=0)
+              for i in range(36):
+                  x = d + timedelta(days=i)
+                  if x.weekday() == 4 and 15 <= x.day <= 21: ev.append({"date": x.strftime("%Y-%m-%d"), "name": "미국 옵션만기", "kind": "flow", "impact": "중간"})
+                  if x.weekday() == 3 and 8 <= x.day <= 14: ev.append({"date": x.strftime("%Y-%m-%d"), "name": "한국 옵션만기", "kind": "flow", "impact": "중간"})
+              # 보유 종목 실적일
+              got = 0
+              for h in holdings:
+                  t = h.get("ticker", ""); sym = t if (t.isalpha()) else (t + (".KQ" if h.get("kq") else ".KS") if t.isdigit() else t)
+                  if not t.isalpha(): continue   # 국내 종목 실적일은 yfinance 신뢰도가 낮아 제외
+                  try:
+                      cal = yf.Ticker(sym).calendar
+                      dates = cal.get("Earnings Date") if isinstance(cal, dict) else None
+                      if dates:
+                          dd = dates[0]; dd = datetime(dd.year, dd.month, dd.day, tzinfo=KST)
+                          if NOW - timedelta(days=1) <= dd <= horizon: ev.append({"date": dd.strftime("%Y-%m-%d"), "name": f"{h.get('name', t)} 실적 발표", "kind": "earnings", "impact": "높음", "ticker": t}); got += 1
+                  except Exception: continue
+              status["실적일"] = f"{got}건"
+              seen = set(); uniq = []
+              for e in sorted(ev, key=lambda e: e["date"]):
+                  k = (e["date"], e["name"])
+                  if k in seen: continue
+                  seen.add(k); uniq.append(e)
+              return uniq, status
+
+          def calendar_rules(cal, strategy):
+              """캘린더 기반 사전 규칙 → 깃발"""
+              flags = []; today = NOW.strftime("%Y-%m-%d")
+              for e in cal:
+                  dd = (datetime.strptime(e["date"], "%Y-%m-%d") - datetime.strptime(today, "%Y-%m-%d")).days
+                  if e["kind"] == "earnings" and 0 <= dd <= 3: flags.append(f"{e['name']} D-{dd}: 실적 전 신규 매수·비중 확대 보류")
+                  if e["name"].startswith("FOMC") and 0 <= dd <= 1: flags.append("FOMC 결과 발표 전: 신규 편입 보류, 플레이북 'FOMC' 규칙 대기")
+                  if e["name"].startswith("미국 CPI") and dd == 0: flags.append("오늘 밤 미국 CPI: 변동성 대비")
+              return flags
+
+
+          # ========== 전략 포트폴리오 (월 1회 리뷰) ==========
+          STRAT = DATA / "strategy.json"
+          REVIEW_SYSTEM = """너는 중장기(6~12개월) 자산배분과 종목 선정을 담당하는 포트폴리오 매니저다. 이 리뷰는 한 달에 한 번만 열린다. 이번 달 결정은 다음 리뷰까지 그대로 유지되므로, 하루하루의 등락이 아니라 앞으로 1~3개월에 '무엇이 가격에 반영될 것인가'를 기준으로 판단한다. 후행 지표(지나간 수익률·이동평균)는 과열·침체 확인용으로만 쓴다.
+
+          입력: leading(선행 신호: VIX 기간구조·크레딧·달러·구리/금·금리차·원달러 속도·반도체 상대강도), long_trend, strategic_regime(선행+추세 종합), base_weights(레짐 기본 비중), house_view(자산배분 원칙), previous(직전 전략: 비중·보유 종목과 테제·편입 후 성과·플레이북 집행 기록), candidates(새틀라이트 후보: 티커·이름·메모·20일/60일 수익률), calendar(앞으로 한 달 일정), broker_trails(증권사 채널별 톤 5일 추이: 수준보다 '돌아서는 방향'을 본다), kcif(국제금융센터 보고서 제목), news, telegram_highlights.
+
+          할 일:
+          1) regime_view: 다음 한 달 시장 환경을 3~4문장으로. 선행 신호가 무엇을 선반영하는지, 일정상 어떤 이벤트가 분기점인지.
+          2) weights: 자산군 비중(합 100, 정수). base_weights를 출발점으로 allowed_range 안에서. 변화에는 선행 신호·일정 근거를 댄다.
+          3) satellite: 새틀라이트 자산군별로 후보 안에서 종목을 고른다(종목당 최대 5%p, 각 자산군 비중의 60% 이상은 개별 종목, ETF는 자산군당 최대 1개). 각 종목에 thesis(왜 6~12개월 뒤 더 좋아지는가, 1~2문장), catalyst(다가오는 촉매: 실적·제품·정책 일정, 구체적으로), invalidation(어떤 숫자/사건이 나오면 테제가 깨지는가, 구체적으로). 직전 보유 종목은 thesis가 유효하면 유지하고(잦은 교체 금지), 교체할 때는 why_replaced에 이유를 쓴다. 20일 수익률이 높다는 이유만으로 고르지 않는다.
+          4) playbook: 다음 한 달의 조건부 행동 3~6개. 각 규칙은 {id, if(누가 봐도 판정 가능한 구체 조건: 수치·이벤트 결과), then(자산군 비중 변화 — 자산군당 ±5%p 이내, 한 규칙에 최대 2개 자산군, 합이 0이 되게 짝으로), why}. 예: {"if":"FOMC 점도표가 2027년 인상 2회 이상 시사","then":{"장기채":-5,"미국 단기국채":+5}}.
+          5) note: 이번 달 포트폴리오를 한 문단으로(수치 근거 포함, 지난달 대비 무엇이 달라졌는지).
+          규칙: 입력에 없는 사실·수치는 쓰지 않는다. 투자 권유가 아닌 참고 정보. 한국어, 반드시 아래 JSON만 출력(마크다운 금지):
+          {"regime_view":"...","weights":{"국내 대형":0,"국내 테마":0,"미국 대형":0,"미국 반도체":0,"AI 응용·보안":0,"미국 단기국채":0,"국내 단기채·CD":0,"장기채":0,"현금":0},"weights_why":{"자산군":"..."},"satellite":[{"asset":"...","ticker":"...","name":"...","weight":0,"thesis":"...","catalyst":"...","invalidation":"...","why_replaced":""}],"playbook":[{"id":"PB1","if":"...","then":{"자산군":0},"why":"..."}],"note":"..."}"""
+
+          def load_strategy():
+              try: return json.loads(STRAT.read_text(encoding="utf-8"))
+              except Exception: return None
+
+          def parse_review(text, payload):
+              text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
+              out = json.loads(text)
+              base = payload["base_weights"]; rng = payload["allowed_range"]
+              w = out.get("weights") or {}
+              try: w = {k: int(round(float(w.get(k, base[k])))) for k in ASSETS}
+              except Exception: w = dict(base)
+              w = {k: max(rng[k][0], min(rng[k][1], w[k])) for k in ASSETS}
+              diff = 100 - sum(w.values())
+              if diff: w["미국 단기국채"] = max(0, w["미국 단기국채"] + diff)
+              out["weights"] = w
+              sat = normalize_satellite(out.get("satellite"), w, {"satellite_candidates": payload["candidates"], "previous_satellite": [], "refresh_satellite": True})
+              meta = {r.get("ticker"): r for r in (out.get("satellite") or []) if isinstance(r, dict)}
+              for r in sat:
+                  m = meta.get(r["ticker"], {})
+                  for k in ("thesis", "catalyst", "invalidation", "why_replaced"): r[k] = str(m.get(k, "") or "")[:300]
+              out["satellite"] = sat
+              pb = []
+              for i, r in enumerate(out.get("playbook") or []):
+                  if not isinstance(r, dict) or not isinstance(r.get("then"), dict): continue
+                  then = {k: max(-5, min(5, int(round(float(v))))) for k, v in r["then"].items() if k in ASSETS}
+                  if not then or len(then) > 2 or sum(then.values()) != 0: continue
+                  pb.append({"id": str(r.get("id") or f"PB{i+1}"), "if": str(r.get("if", ""))[:200], "then": then, "why": str(r.get("why", ""))[:200], "status": "대기"})
+              out["playbook"] = pb[:6]
+              out["weights_why"] = out.get("weights_why") if isinstance(out.get("weights_why"), dict) else {}
+              return out
+
+          def review_due(strategy, session):
+              if os.getenv("FORCE_REVIEW"): return True, "강제 리뷰"
+              if not strategy: return True, "최초 리뷰"
+              nr = strategy.get("next_review")
+              if nr and NOW.strftime("%Y-%m-%d") >= nr and session in ("개장 전", "장중"): return True, f"정기 리뷰({nr})"
+              return False, "리뷰 없음"
+
+          def run_review(sig, prev_latest, reason):
+              """월간 전략 리뷰: AI 호출 → strategy.json 갱신"""
+              old = load_strategy(); ind_raw = sig["_ind"]; picks = sig.get("picks") or {}
+              lead = sig["leading"]; trend = sig["long_trend"]; regime, rscore = sig["strategic_regime"], sig["strategic_score"]
+              base = BASE_WEIGHTS[regime]; prev_w = (old or {}).get("weights") or base
+              rng = {k: [max(0, base[k] - 15, prev_w[k] - 10), min(100, base[k] + 15, prev_w[k] + 10)] for k in ASSETS}
+              # 직전 보유 성과
+              perf = []
+              for r in (old or {}).get("satellite") or []:
+                  px = next((p["last"] for rows in picks.values() for p in rows if p["ticker"] == r["ticker"]), None)
+                  chg = round((px / r["entry_price"] - 1) * 100, 1) if (px and r.get("entry_price")) else None
+                  perf.append({**{k: r.get(k) for k in ("asset", "ticker", "name", "weight", "thesis", "catalyst", "invalidation")}, "since_entry_pct": chg})
+              cands = {b: [{"ticker": r["ticker"], "name": r["name"], "note": r["note"], "d20": r["d20"], "d60": r.get("d60"), "etf": not str(r["note"]).startswith("개별")} for r in (picks.get(b) or [])] for b in SATELLITE}
+              payload = {"as_of": sig["as_of"], "review_reason": reason, "leading": lead, "long_trend": trend, "strategic_regime": regime, "strategic_score": rscore,
+                         "base_weights": base, "allowed_range": rng, "house_view": HOUSE_VIEW, "asset_desc": ASSET_DESC,
+                         "previous": {"as_of": (old or {}).get("as_of"), "weights": (old or {}).get("weights"), "holdings": perf, "playbook_log": (old or {}).get("playbook_log", [])[-10:], "note": (old or {}).get("note")},
+                         "candidates": cands, "calendar": sig.get("calendar", [])[:25],
+                         "broker_trails": {ch: "←".join(x["s"] for x in reversed(arr[-5:])) for ch, arr in ((prev_latest or {}).get("broker_history") or {}).items()},
+                         "kcif": [k["title"] for k in sig.get("kcif", [])][:10], "news": [f"[{n['src']}] {n['title']}" for n in sig["news"][:30]],
+                         "telegram_highlights": [f"[{t['src']}] {t['text'][:160]}" for t in sig["telegram"][:15]]}
+              out = call_ai(payload, REVIEW_SYSTEM, parse_review)
+              price = {p["ticker"]: p["last"] for rows in picks.values() for p in rows}
+              prev_hold = {r["ticker"]: r for r in (old or {}).get("satellite") or []}
+              for r in out["satellite"]:
+                  r["entry_price"] = prev_hold[r["ticker"]].get("entry_price") if r["ticker"] in prev_hold else price.get(r["ticker"])
+                  r["entry_date"] = prev_hold[r["ticker"]].get("entry_date") if r["ticker"] in prev_hold else NOW.strftime("%Y-%m-%d")
+              nr = next_review_date(NOW)
+              strat = {"as_of": sig["as_of"], "review_reason": reason, "next_review": nr.strftime("%Y-%m-%d"), "regime": regime, "regime_score": rscore, "regime_view": out.get("regime_view", ""),
+                       "weights": out["weights"], "weights_why": out["weights_why"], "satellite": out["satellite"], "playbook": out["playbook"], "playbook_log": (old or {}).get("playbook_log", [])[-30:],
+                       "note": out.get("note", ""), "leading_at_review": lead, "usage": out.get("usage", {}),
+                       "previous": {"as_of": (old or {}).get("as_of"), "weights": (old or {}).get("weights"), "satellite": (old or {}).get("satellite") or []},
+                       "history": ((old or {}).get("history") or [])[-12:] + [{"as_of": sig["as_of"], "regime": regime, "weights": out["weights"], "satellite": [(r["ticker"], r["weight"]) for r in out["satellite"]]}]}
+              STRAT.write_text(json.dumps(strat, ensure_ascii=False, indent=1), encoding="utf-8")
+              return strat
+
+          def apply_playbook(strategy, checks, as_of):
+              """매시 AI가 '조건 충족'으로 판정한 규칙을 1회 집행(비중 변경은 플레이북으로만)"""
+              changed = []
+              for c in checks or []:
+                  if not isinstance(c, dict) or not c.get("triggered"): continue
+                  rule = next((r for r in strategy.get("playbook", []) if r["id"] == c.get("id") and r.get("status") == "대기"), None)
+                  if not rule: continue
+                  w = dict(strategy["weights"])
+                  for k, v in rule["then"].items(): w[k] = max(0, w.get(k, 0) + v)
+                  diff = 100 - sum(w.values())
+                  if diff: w["현금"] = max(0, w["현금"] + diff)
+                  strategy["weights"] = w; rule["status"] = f"집행 {as_of[5:16]}"; rule["evidence"] = str(c.get("evidence", ""))[:200]
+                  strategy.setdefault("playbook_log", []).append({"at": as_of, "id": rule["id"], "if": rule["if"], "then": rule["then"], "evidence": rule["evidence"]})
+                  changed.append(rule)
+              if changed:
+                  # 새틀라이트 종목 비중을 바뀐 자산군 비중에 비례 조정
+                  for b in SATELLITE:
+                      rows = [r for r in strategy["satellite"] if r["asset"] == b]; tot = sum(r["weight"] for r in rows)
+                      if rows and tot and strategy["weights"][b] != tot:
+                          for r in rows: r["weight"] = max(0, int(round(r["weight"] * strategy["weights"][b] / tot)))
+                  STRAT.write_text(json.dumps(strategy, ensure_ascii=False, indent=1), encoding="utf-8")
+              return changed
+
+          def emergency_flags(strategy, picks, events):
+              flags = []
+              price = {p["ticker"]: p["last"] for rows in (picks or {}).values() for p in rows}
+              for r in strategy.get("satellite", []):
+                  px, ep = price.get(r["ticker"]), r.get("entry_price")
+                  if px and ep and px / ep - 1 <= -0.20: flags.append(f"{r['name']} 편입가 대비 {(px/ep-1)*100:.0f}% — 테제 점검 필요(긴급 리뷰 고려)")
+              for e in events or []:
+                  if e.get("severity") == "높음": flags.append(f"심각도 높음 이벤트 진행 중: {e.get('title') or e.get('name')} — 보유 종목 영향 점검")
+              return flags
+
+          HOUSE_VIEW = ["방어는 장기채 베팅이 아니라 단기채(미국 단기국채·국내 단기채)로 이자를 받으며 대기한다(금리 급락 베팅 금지). 원화 약세 국면엔 미국 단기국채, 원화 강세 국면엔 국내 단기채를 상대적으로 선호",
+                        "장기채는 금리 하락 기대가 뚜렷할 때만 전술적으로 소량", "위험회피 국면에도 주식은 40% 안팎을 지킨다(과도한 방어 금지, 성장 기회 선별)",
+                        "미국 성장 축은 미국 대형(S&P500/나스닥100)·미국 반도체·AI 응용·보안. AI 인프라 노이즈가 클 때는 AI 응용·보안으로 무게 이동. 국내 대형(반도체 비중 큼)과 미국 반도체는 같은 사이클",
+                        "분산은 수익동인 기준(달러 자산인 단기채가 원화 약세 완충)", "투자자 선호는 미국 중심: 국내 대형 10% 안팎 핵심 최소선, 국내 테마는 국내 대형이 상승 추세일 때만 확대",
+                        "새틀라이트는 테제·촉매·훼손조건이 있는 종목만. 교체는 테제가 깨졌거나 더 나은 촉매가 있을 때만"]
+
           PEND = DATA / "pending.json"
-          
+
           def apply(L, out, reason):
               L["headline_title"] = out.get("headline", ""); L["summary"] = out.get("summary", ""); L["issues"] = out.get("issues", [])
-              L["weights"] = out.get("weights", L["weights"]); L["rationale"] = out.get("rationale", {}); L["watch"] = out.get("watch", [])
+              L["watch"] = out.get("watch", [])
               L["telegram_takeaways"] = out.get("telegram_takeaways", []) if isinstance(out.get("telegram_takeaways"), list) else []
-              for k in ("action", "action_type", "overnight_us", "korea", "broker_view", "weight_changes", "event", "satellite", "allocation_note"): L[k] = out.get(k)
-              if out.get("_refresh_satellite") or not L.get("satellite_as_of"): L["satellite_as_of"] = L["as_of"]
+              for k in ("action", "action_type", "overnight_us", "korea", "broker_view", "event", "stance", "stance_why", "playbook_check", "thesis_check"): L[k] = out.get(k)
               L["usage"] = out.get("usage", {}); L["llm_reason"] = reason
-          
+
           def key_figures(h):
               def f(name, label, unit="", pct=True):
                   x = h.get(name) or {}
@@ -1040,65 +1348,81 @@ jobs:
                        f("VIX", "VIX", pct=False), f("US 10Y", "미10년물", "%", pct=False), f("WTI 유가", "WTI", "$"), f("금", "금ETF"),
                        f("KODEX 반도체", "KODEX반도체"), f("KODEX 2차전지", "KODEX2차전지")]
               return [i for i in items if i]
-          
+
           def prepare():
-              """1단계: 수집·지표·뉴스 → pending.json + AI 프롬프트 파일. GITHUB_OUTPUT에 need_ai 기록"""
+              """1단계: 수집·지표·선행신호·캘린더 → pending.json + AI 프롬프트. 비중은 strategy.json(월 1회)에서만 온다"""
               closes = collect(); ind = {s: indicators(c) for s, c in closes.items()}
               regime, score, why = regime_of(ind)
+              lead = leading_signals(ind); trend = long_trend(ind); sregime, sscore = strategic_regime(lead, trend)
               try: picks = picks_table(collect(PICK_TICKERS))
               except Exception as e: picks = {}; print("picks 수집 실패:", e)
               news, status = fetch_news()
               try: kcif, kcif_status = fetch_kcif()
               except Exception as e: kcif, kcif_status = [], {"KCIF": f"실패 {type(e).__name__}"}
               status.update(kcif_status)
-              news = [{"src": k["src"], "title": k["title"], "link": k["link"]} for k in kcif] + news   # KCIF 제목을 뉴스 맨 앞에
+              news = [{"src": k["src"], "title": k["title"], "link": k["link"]} for k in kcif] + news
               tg, tg_status = fetch_telegram()
               session, guide = session_of(NOW)
               p = DATA / "latest.json"; prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
-              migrated = bool(prev and set((prev or {}).get("weights", {})) != set(ASSETS))   # 자산군 구조가 바뀐 첫 실행 → 변화폭 ±10 허용
-              prev_w = migrate_weights((prev or {}).get("weights"), regime) if prev else None
-              if prev_w and set(prev_w) != set(ASSETS): prev_w = None
+              strat = load_strategy()
+              due, due_why = review_due(strat, session)
+              holdings = (strat or {}).get("satellite") or []
+              try: cal, cal_status = fetch_calendar(holdings)
+              except Exception as e: cal, cal_status = [], {"calendar": f"실패 {type(e).__name__}"}
               sig = {"as_of": NOW.strftime("%Y-%m-%d %H:%M KST"), "regime": regime, "score": score, "reasons": why, "session": session,
-                     "weights": prev_w or BASE_WEIGHTS[regime], "base_weights": BASE_WEIGHTS[regime], "prev_weights": prev_w, "prev_as_of": (prev or {}).get("as_of"),
+                     "leading": lead, "long_trend": trend, "strategic_regime": sregime, "strategic_score": sscore, "_ind": ind,
+                     "calendar": cal, "calendar_status": cal_status, "review_due": due, "review_reason": due_why,
+                     "weights": (strat or {}).get("weights") or BASE_WEIGHTS[sregime], "base_weights": BASE_WEIGHTS[sregime], "prev_as_of": (prev or {}).get("as_of"),
                      "headline_ind": {TICKERS[s]: ind[s] for s in TICKERS if ind.get(s)},
                      "news": news, "news_status": status, "telegram": tg, "telegram_status": tg_status, "picks": picks, "groups": GROUPS, "kcif": kcif,
-                     "prev_satellite": (prev or {}).get("satellite") or [], "core": CORE, "satellite_buckets": SATELLITE}
-              use, reason = needs_llm(sig, prev, news); sig["ai_reason"] = reason; sig["need_ai"] = use
+                     "core": CORE, "satellite_buckets": SATELLITE}
+              use, reason = needs_llm(sig, prev, news); sig["ai_reason"] = reason; sig["need_ai"] = use or due
               PEND.write_text(json.dumps(sig, ensure_ascii=False), encoding="utf-8")
               by_ch = {}
               for t in tg[:TG_TOTAL]: by_ch.setdefault(t["src"], []).append(f"({t['time']}) {t['text']}")
-              payload = {"as_of": sig["as_of"], "session": session, "session_guide": guide, "regime": regime, "rule_signals": why, "asset_desc": ASSET_DESC,
-                         "regime_changed": bool(prev and prev.get("regime") != regime) or migrated, "base_weights": BASE_WEIGHTS[regime],
-                         "previous_weights": prev_w or BASE_WEIGHTS[regime], "previous_as_of": (prev or {}).get("as_of"), "previous_action": (prev or {}).get("action"),
-                         "allowed_range": {k: [max(0, max(BASE_WEIGHTS[regime][k] - 15, (prev_w or BASE_WEIGHTS[regime])[k] - (10 if ((prev and prev.get("regime") != regime) or migrated) else 5))),
-                                               min(100, min(BASE_WEIGHTS[regime][k] + 15, (prev_w or BASE_WEIGHTS[regime])[k] + (10 if ((prev and prev.get("regime") != regime) or migrated) else 5)))] for k in ASSETS},
-                         "key_figures": key_figures(sig["headline_ind"]),
+              payload = {"as_of": sig["as_of"], "session": session, "session_guide": guide, "rule_regime": regime, "rule_signals": why,
+                         "leading": lead, "calendar": [e for e in cal if e["date"] <= (NOW + timedelta(days=14)).strftime("%Y-%m-%d")][:15],
+                         "key_figures": key_figures(sig["headline_ind"]), "previous_action": (prev or {}).get("action"), "previous_stance": (prev or {}).get("stance"),
                          "previous_broker_stances": {ch: {"stance": (arr[-1]["s"] if arr else None), "trail": "←".join(x["s"] for x in reversed(arr[-5:]))} for ch, arr in ((prev or {}).get("broker_history") or {}).items()},
-                         "core_buckets": CORE, "satellite_buckets": SATELLITE, "satellite_max_per_stock": SAT_MAX,
-                         "satellite_candidates": {b: [{"ticker": r["ticker"], "name": r["name"], "note": r["note"], "d20": r["d20"], "etf": not str(r["note"]).startswith("개별")} for r in (picks.get(b) or [])] for b in SATELLITE},
-                         "previous_satellite": (prev or {}).get("satellite") or [], "previous_satellite_as_of": (prev or {}).get("satellite_as_of"),
-                         "refresh_satellite": bool(os.getenv("FORCE_AI") or session == "개장 전" or not (prev or {}).get("satellite") or (prev or {}).get("regime") != regime),
-                         "indicators": {k: {kk: v[kk] for kk in ("last", "d1", "d5", "d20")} for k, v in sig["headline_ind"].items()},
+                         "indicators": {k: {kk: v.get(kk) for kk in ("last", "d1", "d5", "d20")} for k, v in sig["headline_ind"].items()},
                          "news": [f"[{n['src']}] {n['title']}" for n in news], "telegram_by_channel": by_ch,
                          "kcif_reports": [f"[{k['src']}] {k['title']}" + (f" — {k['body']}" if k.get("body") else "") for k in kcif]}
               Path("ai_payload.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
-              print("prepare:", regime, reason, "need_ai=", use, status)
-          
+              print("prepare:", regime, "/ 전략레짐", sregime, sscore, "/ 선행", lead["label"], lead["composite"], "/ 리뷰", due_why, "/ need_ai=", sig["need_ai"], reason, status, cal_status)
+
+          def strategy_payload(strat):
+              return {"as_of": strat["as_of"], "next_review": strat["next_review"], "regime": strat["regime"], "regime_view": strat.get("regime_view", ""), "weights": strat["weights"],
+                      "satellite": [{k: r.get(k) for k in ("asset", "ticker", "name", "weight", "thesis", "catalyst", "invalidation", "entry_price")} for r in strat.get("satellite", [])],
+                      "playbook": [{k: r.get(k) for k in ("id", "if", "then", "why", "status")} for r in strat.get("playbook", [])]}
+
           def finish():
-              """2단계: AI 응답 파일 → 없으면 Claude 키 → 없으면 규칙 다이제스트. README 작성"""
+              """2단계: (리뷰 예정이면 월간 전략 리뷰) → 전술 AI → 플레이북 집행 → 깃발 → README/페이지"""
               sig = json.loads(PEND.read_text(encoding="utf-8")); L = dict(sig)
-              use, reason = sig.pop("need_ai"), sig.pop("ai_reason"); L.pop("need_ai"); L.pop("ai_reason")
+              use, reason = sig.pop("need_ai"), sig.pop("ai_reason"); L.pop("need_ai"); L.pop("ai_reason"); L.pop("_ind", None)
               p = DATA / "latest.json"; prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
               payload = json.loads(Path("ai_payload.json").read_text(encoding="utf-8"))
+              has_key = bool(os.getenv("GEMINI_API_KEY") or os.getenv("ANTHROPIC_API_KEY"))
+              # --- 월간 전략 리뷰 ---
+              strat = load_strategy()
+              if sig.get("review_due") and has_key:
+                  try: strat = run_review(sig, prev, sig.get("review_reason", "")); L["review_status"] = f"전략 리뷰 완료 ({sig.get('review_reason')})"
+                  except Exception as e: L["review_status"] = f"전략 리뷰 실패: {type(e).__name__} {str(e)[:200]}"
+              if not strat:   # 리뷰가 아직 없으면 규칙 기본 비중으로 임시 전략
+                  sregime = sig["strategic_regime"]; base = BASE_WEIGHTS[sregime]
+                  cands = {b: [{"ticker": r["ticker"], "name": r["name"], "etf": not str(r["note"]).startswith("개별"), "d20": r["d20"]} for r in (sig.get("picks", {}).get(b) or [])] for b in SATELLITE}
+                  strat = {"as_of": sig["as_of"], "next_review": next_review_date(NOW).strftime("%Y-%m-%d"), "regime": sregime, "regime_view": "", "weights": base, "weights_why": {},
+                           "satellite": normalize_satellite(None, base, {"satellite_candidates": cands, "previous_satellite": [], "refresh_satellite": True}), "playbook": [], "playbook_log": [], "note": "AI 전략 리뷰 전 — 규칙 기본 비중(임시)", "previous": {}, "history": []}
+                  STRAT.write_text(json.dumps(strat, ensure_ascii=False, indent=1), encoding="utf-8")
+              payload["strategy"] = strategy_payload(strat); payload["calendar_flags"] = calendar_rules(sig.get("calendar", []), strat)
+              # --- 전술 AI ---
               done = False
               if use:
                   for name, env, fn in (("Gemini", "GEMINI_API_KEY", call_gemini), ("Claude", "ANTHROPIC_API_KEY", call_claude)):
                       if done or not os.getenv(env): continue
-                      try: out = fn(payload); out["_refresh_satellite"] = payload.get("refresh_satellite"); L["satellite_as_of"] = (prev or {}).get("satellite_as_of"); apply(L, out, f"호출 ({reason}, {name} {out['usage'].get('model','')})"); done = True; L.pop("ai_error", None); L.pop("stale_from", None)
+                      try: out = fn(payload); apply(L, out, f"호출 ({reason}, {name} {out['usage'].get('model','')})"); done = True; L.pop("ai_error", None); L.pop("stale_from", None)
                       except Exception as e: L["ai_error"] = (L.get("ai_error", "") + f" {name} 실패: {type(e).__name__} {str(e)[:250]}").strip()[:500]
                   if not done:
-                      if not (os.getenv("GEMINI_API_KEY") or os.getenv("ANTHROPIC_API_KEY")):
-                          L["ai_error"] = "AI 키가 없습니다. GitHub Secret에 GEMINI_API_KEY를 추가하세요."
+                      if not has_key: L["ai_error"] = "AI 키가 없습니다. GitHub Secret에 GEMINI_API_KEY를 추가하세요."
                       prev_model = ((prev or {}).get("usage") or {}).get("model", "")
                       if prev and prev.get("summary") and prev_model and prev_model != "rule-digest":
                           for k in CARRY:
@@ -1113,8 +1437,17 @@ jobs:
                   L["llm_reason"] = f"스킵 ({reason})"
               else:
                   apply(L, rule_digest(sig), f"규칙 다이제스트 ({reason})")
+              # --- 플레이북 집행(조건 충족 판정 시 1회) → 전략 비중/종목은 strategy.json이 유일한 원천 ---
+              if done:
+                  fired = apply_playbook(strat, L.get("playbook_check"), L["as_of"])
+                  if fired: L["playbook_fired"] = [{"id": r["id"], "then": r["then"], "evidence": r.get("evidence", "")} for r in fired]; L["action_type"] = "조정"
+              L["weights"] = strat["weights"]; L["satellite"] = strat["satellite"]; L["satellite_as_of"] = strat["as_of"]; L["allocation_note"] = strat.get("note", "")
+              L["rationale"] = strat.get("weights_why") or {}
+              L["strategy"] = {k: strat.get(k) for k in ("as_of", "next_review", "regime", "regime_score", "regime_view", "note", "playbook", "playbook_log", "review_reason", "history")}
+              L["baseline"] = {"as_of": (strat.get("previous") or {}).get("as_of"), "weights": (strat.get("previous") or {}).get("weights") or {}, "satellite": (strat.get("previous") or {}).get("satellite") or []}
+              L["calendar_flags"] = payload["calendar_flags"]
               L["key_figures"] = key_figures(L["headline_ind"]); L["asset_desc"] = ASSET_DESC
-              # --- 증권사 톤 이력(채널별, 하루 1칸) + 톤 지수 추이 ---
+              # --- 증권사 톤 이력 ---
               hist = dict((prev or {}).get("broker_history") or {}); today = NOW.strftime("%m-%d")
               for c in ((L.get("broker_view") or {}).get("by_channel") or []):
                   ch = c.get("channel")
@@ -1125,23 +1458,20 @@ jobs:
               th = list((prev or {}).get("tone_history") or [])
               if n: th.append({"t": L["as_of"][5:16], "idx": round((bv.get("bullish", 0) - bv.get("bearish", 0)) / n, 2), "n": n})
               L["tone_history"] = th[-80:]
-              for c in (bv.get("by_channel") or []):   # 채널별 5일 띠
-                  c["trail"] = [x["s"] for x in hist.get(c.get("channel"), [])][-5:]
-              refreshed = bool(prev) and L.get("satellite_as_of") == L["as_of"] and L.get("satellite_as_of") != (prev or {}).get("satellite_as_of")
-              if refreshed or not (prev or {}).get("baseline"):
-                  L["baseline"] = {"as_of": (prev or {}).get("as_of"), "weights": (prev or {}).get("weights") or {}, "satellite": (prev or {}).get("satellite") or []} if prev else None
-              else:
-                  L["baseline"] = prev["baseline"]
+              for c in (bv.get("by_channel") or []): c["trail"] = [x["s"] for x in hist.get(c.get("channel"), [])][-5:]
+              # --- 선행 신호 이력(하루 1칸) ---
+              lh = [x for x in ((prev or {}).get("leading_history") or []) if x.get("d") != today]; lh.append({"d": today, "c": L["leading"]["composite"]}); L["leading_history"] = lh[-30:]
               L["table"] = portfolio_table(L)
               try: run_event(L, prev)
               except Exception as e: L["event_status"] = f"오류 {type(e).__name__}: {str(e)[:100]}"
               L["recent_events"] = recent_events()
+              L["flags"] = emergency_flags(strat, L.get("picks"), L["recent_events"]) + [f"테제 훼손 신호: {c['ticker']} — {c['why']}" for c in (L.get("thesis_check") or []) if c.get("status") == "훼손"]
               p.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
               write_readme(L); (ROOT / "docs" / "index.html").write_text(INDEX_HTML, encoding="utf-8")
               import base64; (ROOT / "docs" / "icon.png").write_bytes(base64.b64decode(ICON_B64))
-              print("finish:", L["regime"], L["llm_reason"])
+              print("finish:", L["regime"], L.get("stance"), L["llm_reason"], L.get("review_status", ""))
               PEND.unlink(missing_ok=True)
-          
+
           if __name__ == "__main__":
               import sys
               prepare() if sys.argv[1:] == ["prepare"] else finish()

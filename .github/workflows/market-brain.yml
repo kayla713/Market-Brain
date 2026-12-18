@@ -1169,6 +1169,7 @@ jobs:
                       y, m = (NOW.year + (NOW.month - 1 + k) // 12, (NOW.month - 1 + k) % 12 + 1)
                       d = datetime(y, m, 1, tzinfo=KST)
                       fri = d + timedelta(days=(4 - d.weekday()) % 7)
+                      if (fri.month, fri.day) == (1, 1): fri += timedelta(days=7)   # 신정이면 다음 주
                       if status.get("고용") != "ok" and NOW - timedelta(days=1) <= fri <= horizon: ev.append({"date": fri.strftime("%Y-%m-%d"), "name": "미국 고용보고서 (통상 첫째 금요일·추정)", "kind": "macro", "impact": "높음", "est": True})
                       tue = d + timedelta(days=(1 - d.weekday()) % 7 + 7)
                       if status.get("CPI") != "ok" and NOW - timedelta(days=1) <= tue <= horizon: ev.append({"date": tue.strftime("%Y-%m-%d"), "name": "미국 CPI (둘째 주 발표·추정)", "kind": "macro", "impact": "높음", "est": True})

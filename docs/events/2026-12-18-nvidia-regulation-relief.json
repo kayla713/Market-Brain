@@ -1,0 +1,584 @@
+{
+ "id": "2026-12-18-nvidia-regulation-relief",
+ "slug": "nvidia-regulation-relief",
+ "name": "엔비디아 규제 리스크 완화 및 AI 인프라 랠리",
+ "created_at": "2026-12-18T09:05+09:00",
+ "updated_at": "2026-12-18T09:05+09:00",
+ "as_of": "2026-12-18 09:04 KST",
+ "versions": 1,
+ "shock": [
+  "NASDAQ +4.14%",
+  "S&P 500 +3.19%",
+  "원달러 -1.12%"
+ ],
+ "key_figures": [
+  "코스피 5,040 (+0.59%)",
+  "코스닥 732.52 (-1.08%)",
+  "원달러 1,338원 (-1.12%)",
+  "S&P500 7,197 (+3.19%)",
+  "나스닥 24,420 (+4.14%)",
+  "VIX 20.38",
+  "미10년물 4.97%",
+  "WTI 80.42$ (+2.66%)",
+  "금ETF 339.19 (+1.22%)",
+  "KODEX반도체 92,800 (+4.08%)",
+  "KODEX2차전지 13,250 (-1.05%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": -0.15
+    },
+    {
+     "t": "13:45",
+     "p": -0.25
+    },
+    {
+     "t": "14:00",
+     "p": -0.24
+    },
+    {
+     "t": "14:15",
+     "p": -0.02
+    },
+    {
+     "t": "14:30",
+     "p": 0.08
+    },
+    {
+     "t": "14:45",
+     "p": 0.22
+    }
+   ],
+   "low": {
+    "t": "13:45",
+    "p": -0.25
+   },
+   "high": {
+    "t": "14:45",
+    "p": 0.22
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.22
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.1
+    },
+    {
+     "t": "13:45",
+     "p": -0.1
+    },
+    {
+     "t": "14:00",
+     "p": 0.01
+    },
+    {
+     "t": "14:15",
+     "p": 0.27
+    },
+    {
+     "t": "14:30",
+     "p": 0.35
+    },
+    {
+     "t": "14:45",
+     "p": 0.51
+    }
+   ],
+   "low": {
+    "t": "13:45",
+    "p": -0.1
+   },
+   "high": {
+    "t": "14:45",
+    "p": 0.51
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.51
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": 0.06
+    },
+    {
+     "t": "15:45",
+     "p": 0.17
+    },
+    {
+     "t": "17:00",
+     "p": 0.27
+    },
+    {
+     "t": "18:15",
+     "p": 0.68
+    },
+    {
+     "t": "19:30",
+     "p": 0.84
+    },
+    {
+     "t": "20:45",
+     "p": 0.88
+    },
+    {
+     "t": "22:00",
+     "p": 0.88
+    },
+    {
+     "t": "23:15",
+     "p": 0.8
+    },
+    {
+     "t": "00:30",
+     "p": 2.08
+    },
+    {
+     "t": "01:45",
+     "p": 2.74
+    },
+    {
+     "t": "03:00",
+     "p": 2.96
+    },
+    {
+     "t": "04:15",
+     "p": 2.79
+    },
+    {
+     "t": "05:30",
+     "p": 3.07
+    },
+    {
+     "t": "06:45",
+     "p": 2.81
+    },
+    {
+     "t": "08:45",
+     "p": 2.4
+    }
+   ],
+   "low": {
+    "t": "14:00",
+    "p": -0.11
+   },
+   "high": {
+    "t": "05:45",
+    "p": 3.38
+   },
+   "last": {
+    "t": "08:45",
+    "p": 2.4
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "13:15",
+     "p": 0.0
+    },
+    {
+     "t": "14:30",
+     "p": 0.0
+    },
+    {
+     "t": "15:45",
+     "p": 0.06
+    },
+    {
+     "t": "17:00",
+     "p": 0.22
+    },
+    {
+     "t": "18:15",
+     "p": 0.44
+    },
+    {
+     "t": "19:30",
+     "p": 0.65
+    },
+    {
+     "t": "20:45",
+     "p": 0.69
+    },
+    {
+     "t": "22:00",
+     "p": 0.72
+    },
+    {
+     "t": "23:15",
+     "p": 0.64
+    },
+    {
+     "t": "00:30",
+     "p": 1.73
+    },
+    {
+     "t": "01:45",
+     "p": 2.22
+    },
+    {
+     "t": "03:00",
+     "p": 2.42
+    },
+    {
+     "t": "04:15",
+     "p": 2.31
+    },
+    {
+     "t": "05:30",
+     "p": 2.48
+    },
+    {
+     "t": "06:45",
+     "p": 2.44
+    },
+    {
+     "t": "08:45",
+     "p": 2.17
+    }
+   ],
+   "low": {
+    "t": "14:00",
+    "p": -0.12
+   },
+   "high": {
+    "t": "05:45",
+    "p": 2.73
+   },
+   "last": {
+    "t": "08:45",
+    "p": 2.17
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 30,
+  "미국 반도체": 22,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 17,
+  "국내 단기채·CD": 8,
+  "장기채": 0,
+  "현금": 0
+ },
+ "report": {
+  "title": "엔비디아 규제 리스크 완화 및 AI 인프라 랠리",
+  "one_liner": "러트닉 상무장관의 엔비디아 옹호와 AI 인프라 투자 기대감으로 나스닥 4.14% 급등",
+  "severity": "높음",
+  "what_happened": [
+   "17일(현지시간) 러트닉 미 상무장관이 상원 청문회에서 엔비디아 및 젠슨 황 CEO의 대중 밀수 연루 의혹을 일축",
+   "엔비디아가 해외 클라우드 사업자 대상 '수익공유' 기반의 임대 모델 도입 소식 보도",
+   "앤트로픽이 엔비디아 칩 구매를 위해 170억 달러 규모의 자금 조달을 논의 중이라는 소식 전해짐",
+   "마이크론의 실적 호조 및 첨단 패키징 투자 계획이 반도체 업종 전반의 투자 심리 개선",
+   "뉴욕 증시 마감 기준 엔비디아 주가 11.9% 급등, 나스닥 4.14% 상승"
+  ],
+  "why_it_matters": "엔비디아를 둘러싼 대중 수출 규제 및 법적 리스크가 해소되면서 AI 반도체 공급망에 대한 시장의 불안감이 급격히 완화되었습니다. 특히 판매에서 임대 모델로의 전환은 엔비디아의 안정적인 현금 흐름 창출 능력을 입증하며 AI 인프라 투자의 지속성을 뒷받침합니다. 이는 기술주 전반의 숏커버링을 유도하며 시장의 위험 선호 심리를 강하게 자극했습니다.",
+  "market_reaction": "나스닥은 4.14%, S&P 500은 3.19% 급등하며 11월 23일 이후 최대 상승폭을 기록했습니다. 반도체 업종은 필라델피아 반도체 지수 8.65% 상승으로 화답했으며, 원달러 환율은 1.12% 하락하며 위험자산 선호 현상을 반영했습니다. 다만 미 10년물 국채 금리는 4.97% 수준까지 상승하며 인플레이션 및 긴축 우려를 동시에 시사했습니다.",
+  "broker_takes": [
+   "유안타증권: 국채 금리 상승에도 불구하고 엔비디아 공급망 호재와 마이크론 실적이 성장주 전반의 AI 트레이드를 재점화",
+   "미래에셋증권: 러트닉 장관의 청문회 발언 도중 숏포지션 청산이 급격히 유입되며 상승폭이 확대됨",
+   "한화투자증권: 엔비디아의 클라우드 수익배분 모델 제시와 앤트로픽 자금조달 협력이 투자 심리 회복의 핵심 동력"
+  ],
+  "scenarios": [
+   {
+    "name": "AI 인프라 투자 가속화",
+    "likelihood": "높음",
+    "trigger": "주요 클라우드 기업들의 엔비디아 칩 임대 계약 체결 발표",
+    "market": "기술주 중심의 추가 상승 및 반도체 섹터 강세 지속",
+    "portfolio": "미국 반도체 및 AI 응용 비중 유지 또는 확대"
+   },
+   {
+    "name": "규제 리스크 재부각",
+    "likelihood": "낮음",
+    "trigger": "미 의회의 러트닉 장관 청문회 후속 조사 및 추가 제재안 발표",
+    "market": "기술주 변동성 확대 및 단기 조정",
+    "portfolio": "미국 단기국채 비중을 통한 방어적 포지션 강화"
+   }
+  ],
+  "historical_analogs": [
+   "2026년 11월 23일 젠슨 황 CEO 복귀 당시의 기술주 급등 사례와 유사한 시장 반응"
+  ],
+  "watch_next": [
+   "미 10년물 국채 금리 5% 돌파 여부",
+   "엔비디아 임대 모델 관련 구체적인 계약사 발표",
+   "외국인의 국내 증시 순매도 기조 변화 여부",
+   "마이크론 시간외 주가 변동에 따른 반도체 섹터 영향"
+  ],
+  "portfolio_note": "현재 미국 반도체(22%)와 미국 대형(30%) 비중이 높아 이번 랠리의 수혜가 예상됩니다. 다만 국채 금리 상승세가 가파르므로, 포트폴리오 내 미국 단기국채(17%)를 유지하여 금리 변동성 리스크를 헤지하는 전략이 유효합니다.",
+  "bottom_line": "엔비디아 리스크 완화로 AI 트레이드가 재개되었으나, 국채 금리 상승이라는 매크로 부담이 공존하므로 기술주 중심의 변동성 관리가 필요합니다.",
+  "key_sources": [
+   "AI 투자 우려 완화에 나스닥 4.1% 상승···엔비디아 11.9%↑",
+   "엔비디아, 해외 클라우드 '수익공유' 조건 제시…시간당 5달러",
+   "러트닉 옹호에 엔비디아 급등...나스닥 4.14%↑",
+   "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites"
+  ],
+  "usage": {
+   "in": 7678,
+   "out": 1316,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "AI 투자 우려 완화에 나스닥 4.1% 상승···엔비디아 11.9%↑ - 경향신문",
+    "desc": "AI 투자 우려 완화에 나스닥 4.1% 상승···엔비디아 11.9%↑ 경향신문",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0b1pDYmFlMVppZHBYcjhjVjZfc184c0Zmakd0OEotS0hiczgzaW9kR0xqWjloaDVqdEs5dUVrdDFidDZqQjBFTlM5U3Fkdi1DbHN2X283UEhtUdIBX0FVX3lxTFBNQzRhRDVfVm1ZMTlhZm5DeFpYWXI4aUJkTFlyTUd0OHNqdjJWRmlsZUlOcTBXOGFRVVlCcXBwQjhqOUtlQ2JuWldxMUpqN0gzRGh4eFB4OTB1NTBVM00w?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:25"
+   },
+   {
+    "title": "엔비디아, 해외 클라우드 '수익공유' 조건 제시…시간당 5달러 - 연합뉴스",
+    "desc": "엔비디아, 해외 클라우드 '수익공유' 조건 제시…시간당 5달러 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Na1Z2X19GbWJaUGxCTzB2WHpZdnVzR2RWWDlSLXBSaE1SMWtrQnBrVF82VUxDTkN6ZmFudXBXbnQ4bjY4MU5oNHR1Y1c3ZExrQk1KSGgxSDh0cExrQXFKOdIBYEFVX3lxTE1Na1Z2X19GbWJaUGxCTzB2WHpZdnVzR2RWWDlSLXBSaE1SMWtrQnBrVF82VUxDTkN6ZmFudXBXbnQ4bjY4MU5oNHR1Y1c3ZExrQk1KSGgxSDh0cExrQXFKOQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:27"
+   },
+   {
+    "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑] - 한국경제",
+    "desc": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑] 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtRHk1V0w5X0M4eVR4YjRPQmFmNDlWcjZFUjl2c0w3d080aDgxaFBtWmpKZ3NqeG5CbDE2UEgySm1YaElWa04yQzh6NktUcEpuMGFVOHZzV2hwUQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:19"
+   },
+   {
+    "title": "美서 트럭째 털린 2억달러 엔비디아칩, 고속도로서 회수 - 동아일보",
+    "desc": "美서 트럭째 털린 2억달러 엔비디아칩, 고속도로서 회수 동아일보",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MOHdiSndQME1nM2k3bE9NcXNoT2J5NE1vOU9Od1BDZHZTQ0VEeUxickwzaDhvVDR4WGgtUzJuU1ZuZGRaR0N1dW4tMU5kck9scFNwa09mTnltY3BCV3ZCblQxci1aOWs5aGZLaG5JV2g4Q0HSAWZBVV95cUxNUm9mUEJWWFl1OXQ2aWJFWTV6aGlrSTBBUk1CbUIyVFVjellZdzJvaXlEVF9TNTFFQWpmaGdETDZXUU9lR2xSbkI3SEtpM3R4Z2dKQTR3cFoxdm02NzlYWmdXbEhNVWc?oc=5",
+    "pub": "Thu, 17 Dec 2026 19:30"
+   },
+   {
+    "title": "엔비디아·AMD 11% 급등…반도체 랠리에 나스닥 4%↑ - 티제이비",
+    "desc": "엔비디아·AMD 11% 급등…반도체 랠리에 나스닥 4%↑ 티제이비",
+    "src": "티제이비",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yR2dtcWI1MklzYTd4Qkp2YV9RZmRIRy1lNkJ5cjhPRjQ2VkxpcUNvZWxNLWQ4V2V3YnNBMU5Nc1BGdWZpLTBiRW9xSmM0ZmRheTg2NktxX05Nbnhk?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:10"
+   },
+   {
+    "title": "엔비디아 11.7% 급등...반도체주 상승에 뉴욕증시 상승 마감 - 한국일보",
+    "desc": "엔비디아 11.7% 급등...반도체주 상승에 뉴욕증시 상승 마감 한국일보",
+    "src": "한국일보",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52blBXTHpnM1QtekFxeFZZZUVlcEpYNGVBYzFYSTZ0M3pYVTJtVjgtbDZLcmFHMWlic1JPUmVGYUJWYlkyUzMxNUtjQ3BDX0MyYUlHNExvTG4tMUk0UXhpUG5KT202bXZrVEg2TTI1R0lmNzTSAXNBVV95cUxOdm5QV0x6ZzNULXpBcXhWWWVFZXBKWDRlQWMxWEk2dDN6WFUybVY4LWw2S3JhRzFpYnNST1JlRmFCVmJZMlMzMTVLY0NwQ19DMmFJRzRMb0xuLTFJNFF4aVBuSk9tNm12a1RINk0yNUdJZjc0?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:03"
+   },
+   {
+    "title": "엔비디아, 첨단 AI칩 판매서 임대로 전환...시간당 5달러 우선 확보 - M이코노미뉴스",
+    "desc": "엔비디아, 첨단 AI칩 판매서 임대로 전환...시간당 5달러 우선 확보 M이코노미뉴스",
+    "src": "M이코노미뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zWVYyeVp3YWRWZE1ncXgzc3MxVFhFRnpzTGlvdm9KcnRINmQwY3pRajlCWmRvdVIweEUxeS00eFpaRk0xVTY2blN4cVFCOGlfSHNqVEo0ZkgtVDkwYWVQQlEyandoUm8?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:03"
+   },
+   {
+    "title": "“中, 엔비디아 칩 '한국·동유럽 경유' 새 밀반입로 개척” - 전자신문",
+    "desc": "“中, 엔비디아 칩 '한국·동유럽 경유' 새 밀반입로 개척” 전자신문",
+    "src": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5UUdCUldvRThWYm95UVZyVXI3R3ZhQzR4Tm9WVDhZcFBmTTV3dG9kYnFoSUo1TlRHOWZuS3dSbDNOV1F0RThIZWdKMmZRQQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:10"
+   },
+   {
+    "title": "러트닉 옹호에 엔비디아 급등...나스닥 4.14%↑ [뉴욕증시] - 매일일보",
+    "desc": "러트닉 옹호에 엔비디아 급등...나스닥 4.14%↑ [뉴욕증시] 매일일보",
+    "src": "매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kbEU3Zkd1TnUxQldpT3JsNGkwSWdBajJSQU9WcDdfMGZkdEZhZFk2YWRSTkY1OEVyMnFGbjhZSXhnUWtJNEw5R2poVWNfZGtaN2RTeU1wUmdDUFYwMmo3QzV6Um8?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:19"
+   },
+   {
+    "title": "대중 반도체 수출 기대…앤트로픽, 엔비디아용 자금 조달 [마켓 브리핑] - SBS Biz",
+    "desc": "대중 반도체 수출 기대…앤트로픽, 엔비디아용 자금 조달 [마켓 브리핑] SBS Biz",
+    "src": "SBS Biz",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVeE1CSWJKbS1yMEZMem9fVkdSUjBEbkhubTRQZEJGbmFXTlZTeXptcWRqYi03dXJQRzBaa0JJRkt5TmZfMVk4eXhPQmw3NWUzR05v0gFYQVVfeXFMUExFbHBEbURaSDEtSVg1MERWTjBBMDBpQm8wdlBvYXl4ZWRDOWxCRF9BTjBrZG52UTdVZ0pWQjVuRGZndXlSU3FUR2ZrVEtMYm9UOXVYM2t5RA?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:57"
+   },
+   {
+    "title": "청문회서 안도한 엔비디아…하루 만에 468조원 불었다 - JTBC",
+    "desc": "청문회서 안도한 엔비디아…하루 만에 468조원 불었다 JTBC",
+    "src": "JTBC",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTDAzYmprS2RvRDJybzNJVXRldU9Ba1A3QWlYWWM2MVF0cXp1ZzJVUGpiN1lJUkNOYmVialhZU2hlLUtZajRYbDRGcHdJYUlZa3c0YQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:01"
+   },
+   {
+    "title": "러트닉 \"젠슨 황 기소 안 돼‥트럼프 엔비디아 주주인지 몰랐다\" - MBC 뉴스",
+    "desc": "러트닉 \"젠슨 황 기소 안 돼‥트럼프 엔비디아 주주인지 몰랐다\" MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uVVdvQ19xd2JyV0JhSGdVbi1RNmRESnNFV2VYWllXem4zb1VBQlMyY05sSkswQkMxZGc1elZYSGp4UXJGdVNSWjh6T2k4QURBXzhKZFM0dS11Z043aXc5NUlxSWNEZEhLVm4zSkIydzl2Qzl1Z2fSAXZBVV95cUxQWm01T2MxMVB1QXNlaHFMem1nSlBvbi1reUhLRTlyaWV0VDdGMGJQM05JVEFiUU5qQ091b2FNekFpSC05UWRzb0pzX1BZcGpnU3IwTUs2em1VU3g1aTE2R1BiejRzQ1BRS2JjWm8wa2taQVJMWHl3?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:33"
+   },
+   {
+    "title": "미 상원의원들, ‘엔비디아 칩 중국 밀수’ 러트닉 상무장관 추궁 - VOA 한국어 홈페이지",
+    "desc": "미 상원의원들, ‘엔비디아 칩 중국 밀수’ 러트닉 상무장관 추궁 VOA 한국어 홈페이지",
+    "src": "VOA 한국어 홈페이지",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ydVlEVE5DbWFYUlZxZEJQbmswTjljeklVT1JkeVZpRDJJT3RTcjlKLUNQRjNnekN0akgzM3pERUlfMzNfVHhjMkVvcDRuNnp40gFTQVVfeXFMTXVSMUc3OGduemVUWXdBMEpJVW1zdlZRUUVkVXhrazhsN3IzcjVHZjZnbGF5N3VURjM3T3BBNTgxNzFWVkN1LW5XelBaeDZ4OElRTTg?oc=5",
+    "pub": "Thu, 17 Dec 2026 19:31"
+   },
+   {
+    "title": "엔비디아, AI 칩 판매 대신 임대 과금안 제시…해외 클라우드와 수익 배분 조건 개정 - 파이낸스스코프",
+    "desc": "엔비디아, AI 칩 판매 대신 임대 과금안 제시…해외 클라우드와 수익 배분 조건 개정 파이낸스스코프",
+    "src": "파이낸스스코프",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQ0Fub18xR0JTYXkxb0VfYzl3cm5rOWRGaVZWVDlPUUpnTG1iSEZ3Nm5UMHQxeWFfeVVtNkRUdVN4M1kwRnhCVGdqRUVpM2FFV25QYklibVhQTDZVdGhfbUFnVThxQTBwZlE?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:48"
+   },
+   {
+    "title": "엔비디아 AI칩 中 밀반입 제재 지연 논란⋯美 상무장관 \"무역팀 결정 따랐다\" - 아이뉴스24",
+    "desc": "엔비디아 AI칩 中 밀반입 제재 지연 논란⋯美 상무장관 \"무역팀 결정 따랐다\" 아이뉴스24",
+    "src": "아이뉴스24",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tVGI5WGxfZTQ2MGdGOTUxblJ1TnpQdGRvUHplYTI2ZkUzaVZ1UV9USDh2N2ZkczcyM0tBdi1XbU1kV0MwMVFvX200dw?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:58"
+   }
+  ],
+  "en": [
+   {
+    "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China - NBC News",
+    "desc": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China NBC News",
+    "src": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:31"
+   },
+   {
+    "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
+    "desc": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:07"
+   },
+   {
+    "title": "There’s Only 1 Way Nvidia Gets Back to $5 Trillion. It Has Little to Do With AI. - The Motley Fool",
+    "desc": "There’s Only 1 Way Nvidia Gets Back to $5 Trillion. It Has Little to Do With AI. The Motley Fool",
+    "src": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUko3YkFGM3kySHVya0s4NXNfWnJrSlAtWVJUczdxWXVKUVVvLV8td2lRbTFQWThoOElrYV82R3Z0T0RlTVNMaFEyQWFLYnUzeFlxV1hqRldOYm0wVUVmRER3SjlqUXZXRTNWYkt3UFhyNXFSejJTTlFHWHByUXBnUTlPV3lJVFo4YUhldzBiZ0NBSkNpVFNLRkk2YmcyWUcwWURCMmNxaTh0Y0tGbjNmcFN2MUotSXotbElBSjZnNFU?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:55"
+   },
+   {
+    "title": "Nvidia options did something interesting during Lutnick's testimony - CNBC",
+    "desc": "Nvidia options did something interesting during Lutnick's testimony CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0FmWmE3RUtscFp5ZXRtdmVKT29KRmNLcGVINlNsYTBYdXBUdlRmazRJMk5QeTl5dEJrMnZsUmNpX000NHFpcDlaRU1uSEh4VjBSSGFiUXpYeDFVcEhteVdMOEhza1BBM2Zia3hveWVQc21LNmotZnVQT1ZPdzVNZ1dtTXExRlVYUVN0T3prNlRaX21BQjJ5OXRLU2xod043Ti0za1pHa9IBrAFBVV95cUxOcjBRSzFnQzI4OHhXQVVha1hHZW1OdGNMNnZrT1ZTUXpidDNOT2xuLUJGajU1MnRTU0VjTUxGVXdubkdoXzBGTi0zNVZtczNNMGZMMGNUQk8xZkVZRjQyYWxoNTI0UUdGaXlJNnIyOEJ1T3E2a2tvb291UmFZMlFydy1HaGEzNXlRYmFyYlB6VVR2b0tXYjNJbGxoQ19yTDRBalNqRGVIb0N6MUJ6?oc=5",
+    "pub": "Thu, 17 Dec 2026 19:19"
+   },
+   {
+    "title": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China - PBS",
+    "desc": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China PBS",
+    "src": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:07"
+   },
+   {
+    "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate - Reuters",
+    "desc": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUJ4QXBDRXlxUWllXzBYX21FempTWmM5SkFPYXB2amFHTGhzVXhJdHN5eFVmRGlEV3RVVTl1UVowNUFZYjFlY21rOHBwOG10X0JjZVBoTTJaNWc5a2p2SUx5dEphSnc2NXFxX2tpUGhaV3p6S1ZuWjc5U0NHUVFhaUVyMF90djdDbVJTdGZNaDlNT2JVVW52VWVBZFNXZ1hjUU41TlotV2JjcVpMV05CdU9ZaXRuazdhR1F2eFRtdWJXOWtrMGpPRUJB?oc=5",
+    "pub": "Thu, 17 Dec 2026 20:28"
+   },
+   {
+    "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+    "desc": "See How Much Nvidia Stock Is Held by Members of Congress WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:21"
+   },
+   {
+    "title": "Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling - Barron's",
+    "desc": "Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling Barron's",
+    "src": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
+    "pub": "Thu, 17 Dec 2026 19:29"
+   },
+   {
+    "title": "Nvidia Stock Rises As Commerce Secretary Decries 'Fake News' - Investor's Business Daily",
+    "desc": "Nvidia Stock Rises As Commerce Secretary Decries 'Fake News' Investor's Business Daily",
+    "src": "Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHNFZEQ2Y1VqMjAzRmx6SEh3QXVVcXpDTFdWenhFRW80Zm4xY0Mwb3RyRjZVbVpPcWZ1RWdIU0Q2UDF1OE1lQVU1aHN5eVdjbU1VWkY0MWtZODhQaHhUVndoOTNRWmdkMzA3aWJwOVZzenhWY2gtTk9sOXpuYWZpdmhrZzRRdDIwYmpDaEZLX3RCWHU2UGRZ?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:01"
+   },
+   {
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing - BBC",
+    "desc": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing BBC",
+    "src": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:20"
+   },
+   {
+    "title": "Is Nvidia Stock a Bargain or a Falling Knife? - Nasdaq",
+    "desc": "Is Nvidia Stock a Bargain or a Falling Knife? Nasdaq",
+    "src": "Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HWUlEdzdGMTB4V1BnTDY2cmcxc2Zyc3FoT2hNeFFpM1hzNHpkWjIyUjhhUXlyaFh5Tk12X1BtZnctLTJzWExoLU80b0c1NC1FYmFMbkMxNEdIMFNHanh5WDhSUHRFR2NkdmJiN1NuSjFnQlNIamgtOQ?oc=5",
+    "pub": "Thu, 17 Dec 2026 23:20"
+   },
+   {
+    "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
+    "desc": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing AP News",
+    "src": "AP News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+    "pub": "Thu, 17 Dec 2026 20:35"
+   },
+   {
+    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+    "desc": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 The Motley Fool",
+    "src": "The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRURfeW45Z2ZZSXF6RWFYSkRUSEFEYV8zdFFzU1JST2J4YkJZU1lWOFhJU1RDcC1jR0xZU1N1NHI5czR2T19OWE5JOEYyQWg0dEFjR3k5Z0R3ZHRlMFpjSWU2eUNrR2hiY2o0Z1FCV0ZJRGNkZ1BkR0Z2SXhDVWhodEhPNEtoelI0VWNaa3FhYU9KR0pBUlVxbE1Qc2hIYm9LbElFRDQ5QTl5MkZtOEE?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:24"
+   },
+   {
+    "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters",
+    "desc": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:20"
+   },
+   {
+    "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them - CNBC",
+    "desc": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmhXbE9EN293ZGdCb01QMTB4ZUR0ak1nNjltZjVDc19PQkxOWDJrZnByaFpiQmxJQl9HOUxlQXhaWTdhZ3JsLTROQ1FNUm5fOUt1UmRSelNhN2VseTkzUGI0bEZ3YmxXUDRwSDdUcFBFZFliTHhRZUZPU1g3N2NBMXExbnA?oc=5",
+    "pub": "Thu, 17 Dec 2026 17:07"
+   }
+  ],
+  "telegram": [
+   "[유안타 투자전략 12-18 08:39] 🧿 유안타 AI 미국 주식시장 마감시황(12/18)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n국채 금리가 일제히 뛰어오르는 와중에도 엔비디아의 신규 칩 공급 소식과 마이크론 실적 호조가 성장주 전반의 AI 트레이드에 다시 불을 지피며, 나스닥이 연중 최고의 이틀 상승을 완성한 하루였습니다.\n━━━━━━━━━━━━━━━\n🔥 [1] 오늘의 핵심 이슈 5가지\n1️⃣ AI 주도로 4대 지수 일제 급등\n • 기술주 강…",
+   "[한화 투자전략 12-18 08:11] ★ 주식 아침 시황 (12/18)\n- 다우지수 48,973.79pt +2.21%\n  S&P500지수 7,196.60pt +3.19%\n  나스닥지수 24,420.18pt +4.14%\n- 뉴욕 증시는 AI 투자 우려 완화되며 급등 마감. 러트닉 상무장관의 상원 청문회로 엔비디아(+11.8%) 관련 불확실성 완화. 클라우드 수익배분 모델 제시와 앤트로픽과의 자금조달 협상 보도되며 나스닥 급등. 마이크론(+7.24%)의 뉴욕 첨단 패키징 투자 소식까지 더해지며 반도체 업종 전반 강세. 다만, 장 마감 후…",
+   "[유진 전략(허재환) 12-18 08:06] 안녕하세요, 유진투자증권 시황 담당 이준영입니다. 자세한 내용은 자료 참고 부탁드립니다. 감사합니다!\n[반도체, 어쨌든 반도체(12/18) - 유진 시황 이준영]\n📍간밤 해외 증시: 엔비디아 +11.8% & 필 반도체 +8.6% 11/23 이후 최대 반등\n- 뉴욕증시 3대 지수는 AI 반도체주 이틀째 반등 확대에 급등(다우 +2.2%·S&P500 +3.2%·나스닥 +4.1%·필 반도체 +8.6%). 3대 지수와 필 반도체 모두 11/23 이후 최대 일간 상승률, S&P500 전 섹터 상승, 정보기…",
+   "[신한 전략 12-18 08:01] ★ Daily Market Digest - 2026년 12월 18일\n시황 강진혁 ☎02-3772-2329\n▶ Daily Review Summary\n- 미국 시장은 Lutnick 상무장관 청문회 안도감+MU 실적 기대 속 반도체 중심 Risk-on 확산. S&P500 +3.2%, NASDAQ +4.1%, Dow +2.2%\n- 호르무즈 유조선 피격에 WTI 4.0%↑+Hammack 매파 발언 등에 10Y 5% 접근\n- Lutnick, Jensen Huang의 AI칩 밀수 인지 의혹 일축. NVDA(+…",
+   "[키움 전략(한지영) 12-18 07:51] [12/18, 장 시작 전 생각: 금요일 징크스 극복, 키움 한지영]\n- 다우 +2.2%, S&P500 +3.2%, 나스닥 +4.1%\n- 엔비디아 +11.8%, 앤트로픽 +4.6%, 마이크론 +7.2%(시간외 -5%대)\n- 미 10년물 금리 4.99%, WTI 80.6달러, 달러 인덱스 105.7달러 \n1.\n미국 증시는 이틀 연속 급등이 나왔네요\n어제는 1) 엔비디아(+11.8%)에 긍정적이었던 러트닉 상무장관의 의회 증언으로 대중 수출 규제 우려가 완화된 가운데,\n2) 애플과 계약 체결 호재에 …",
+   "[글로벌마켓인사이트 12-18 07:41] 글로벌 마켓 브리핑(12월 18일)\n▶️유가와 금리와 반도체주의 급등\n*Key Indices\n1. 미국증시 주요지수\n-다우존스 산업평균: 48,973.79/ +2.21%\n- S&P500: 7,196.60/ +3.19%\n- 나스닥 종합: 24,420.17/ +4.14%\n- 나스닥100: 27,406.29/ +4.39%\n- 러셀2000: 2,667.86/ +2.34%\n- 필라델피아 반도체: 10,180.03/ +8.65%\n- VIX: 20.38/ -14.26%\n2. S&P500 업종지수 \n정보기술 +…",
+   "[유진 전략(허재환) 12-18 07:39] Stocks Notch Best Day Since Huang's Reinstatement: Markets Wrap\n- 목요일 미국 증시는 기술주 주도로 이틀 연속 급등. 여러 AI 관련 사업 소식이 투자 심리를 되살렸음\n- 나스닥100 지수 4.4%, S&P500 지수 3.2% 뛰었음. 엔비디아, 브로드컴, 마이크로소프트 주가 상승이 지수를 끌어올렸음. 두 지수 모두 젠슨 황이 엔비디아 CEO로 복귀한 11월 23일 이후 최대 상승폭 기록\n- 앤트로픽, 애플 등 대형 기업들의 최근 긍정적인 소식이…",
+   "[미래에셋 시황(서상영) 12-18 06:34] *한국 증시 관련 수치: 강한 상승 출발 후 외국인 수급 주목\nMSCI 한국 증시 ETF는 4.25% 상승. MSCI 신흥지수 ETF는 3.01% 상승. 필라델피아 반도체 지수는 8.65% 급등. 러셀2000지수는 2.34% 상승. 다우 운송지수는 1.77% 상승. KOSPI 야간 선물은 3.82% 급등. 전일 서울 환시에서 달러/원 환율은 1,344.80원을 기록. NDF 달러/원 환율 1개월물은 1,339.50원을 기록.\n미 증시가 엔비디아를 비롯한 AI 반도체 기업들의 급등과 데이터센터 건설…",
+   "[미래에셋 시황(서상영) 12-18 06:34] 테마(우주, 양자, 로봇): 위험자산 선호심리 개선에 대체로 강세\n스페이스X(+3.53%)는 일론 머스크가 브로드컴과의 자체 AI 반도체 개발 관련 보도를 부인했으나 기술주 전반의 투자심리 개선에 상승. 로켓랩(+5.50%)은 이리듐 인수를 완료하며 66기의 저궤도 위성과 262만 명 이상의 가입자를 확보하는 등 위성 제조·발사에서 통신 서비스까지 사업 영역을 확대했다는 소식에 상승. AST스페이스모바일(+12.77%)도 위성통신 산업 성장 기대와 반발 매수세에 급등. 아이온큐(+10.28%)는 …",
+   "[미래에셋 시황(서상영) 12-18 06:34] *특징 종목: 엔비디아, AMD, 모더나, 알파벳, MS, 아마존, 테슬라 상승, 마이크론 시간 외 하락 중\nAI 반도체: 엔비디아, 러트닉 장관 청문회에 급등\n엔비디아(+11.75%)는 러트닉 상무장관이 상원 은행위원회 청문회에서 젠슨 황 CEO가 메가스피드의 밀수를 인지했거나 기소 대상이라고 생각하지 않는다고 주장하자 급등. 여기에 앤트로픽이 엔비디아 반도체 구매를 위해 170억 달러 규모의 자금조달을 논의하고 있다는 소식에 급등, 특히 러트닉 장관 청문회 도중 숏포지션 청산이 급격하게 유입되…",
+   "[미래에셋 시황(서상영) 12-18 06:33] 12/17 미 증시, 러트닉 청문회 속 엔비디아, AI 인프라 호재, 연말 수급 기대에 나스닥 4%대 급등\n미 증시는 마이크론(+7.24%)의 실적 발표를 앞두고 전일에 이어 AI 인프라 투자 지속 기대에 반도체 중심으로 상승 출발. ECB의 금리 인상과 국제유가 급등에 따른 국채금리 상승으로 일부 매물을 소화하기도 했으나, 러트닉 상무장관이 상원 은행위원회 청문회에서 엔비디아(+11.90%)와 젠슨 황 CEO를 옹호하자 상승폭 확대. 여기에 오라클(+6.81%) 데이터센터 관련 가스관 승인 등 …",
+   "[글로벌마켓인사이트 12-17 17:48] 한국&중국 마켓 클로징(12월 17일)\n다시 돌아온 AI 트레이드\n# 국내 마감\n▶️ Summary\n· 코스피 5,153.66(+2.26%), 코스닥 743.46(+1.49%)\n· 미국 반도체주 급등에 코스피·코스닥 동반 상승. 외국인은 코스피 10거래일 연속 순매도 지속\n· 달러-원 환율 1,346원대로 하락(-0.6%), 달러 인덱스 106.5로 21개월래 최고치\n· BIS, 25년말 기준 AI 관련 채권의 약 30%을 은행과 사모신용펀드가 보유, 보험사는 18% 보유 추정\n· 삼성전자, 미국…",
+   "[유안타 투자전략 12-17 17:23] [국내주식 마감시황] 자사주 매입 종료됐는데 지수가 견조한 이유 (12/17)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,154pt(+2.3%), KOSDAQ 743pt(+1.5%)\n① 해외 시황 : 반도체의 날, AI 관련 호재성 뉴스 연이어 출현\n-간밤 미국 주식시장은 다우 +0.4%, S&P500 +1.2%, 나스닥 +1.5%로 동반 상승(필라델피아 반도체지수 +6%, 마이크론 +7.9%). 마이크론과 애플의 85억달러 규모 메모리 공급 관련 계약 체결, 트럼프 대통령…",
+   "[신한 전략 12-17 16:50] 국내 주식 마감 시황 - 12월 17일\n『숨돌린 KOSPI, Micron 실적 대기』\n시황 강진혁 ☎02-3772-2329\n코스피 5,153.66 (+2.26%), 코스닥 743.46 (+1.49%)\n반도체 호재에 KOSPI 5,100p 회복\nKOSPI, KOSDAQ 각각 2.3%, 1.5% 상승했습니다. Macro 영향 제한된 가운데 반도체 호재가 시장 반등을 견인했습니다. 美 11월 소매판매(0.0% MoM)는 기대에 부합했고, WTI(+3.0%)는 원유재고 감소 등으로 80$ 회복했습니다. …",
+   "[한화 투자전략 12-17 15:50] ★ 주식 마감 시황 (12/17)\n- KOSPI 5,153.66pt +2.26%\n  KOSDAQ 743.46pt +1.49%\n- 국내 증시는 반도체 강세와 기관 매수세에 상승 마감. 애플과 마이크론의 85억 달러 메모리 공급 계약 보도에 반도체 업종 강세. 외국인의 10거래일 연속 순매도에도 기관 매수세에 힘입어 코스피 상승 마감. 한편, 해킹 사고 확산에 따른 보안 투자 기대 지속되며 안랩(+25.7%) 등 관련주 급등. 해약환급금준비금 완화 검토 소식에 현대해상(+15.1%) 등 보험주도 강세"
+  ]
+ },
+ "usage": {
+  "in": 7678,
+  "out": 1316,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

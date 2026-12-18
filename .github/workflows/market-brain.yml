@@ -1164,6 +1164,14 @@ jobs:
                           if NOW - timedelta(days=1) <= d_kst <= horizon: ev.append({"date": d_kst.strftime("%Y-%m-%d"), "name": f"{label} (KST 22:30)", "kind": "macro", "impact": "높음"})
                       status[key] = "ok"
                   except Exception as e: status[key] = f"실패 {type(e).__name__}"
+              if status.get("CPI") != "ok" or status.get("고용") != "ok":   # BLS가 막히면 관례 기반 추정일(첫째 금요일 고용, 둘째 주 CPI)로 대체
+                  for k in range(3):
+                      y, m = (NOW.year + (NOW.month - 1 + k) // 12, (NOW.month - 1 + k) % 12 + 1)
+                      d = datetime(y, m, 1, tzinfo=KST)
+                      fri = d + timedelta(days=(4 - d.weekday()) % 7)
+                      if status.get("고용") != "ok" and NOW - timedelta(days=1) <= fri <= horizon: ev.append({"date": fri.strftime("%Y-%m-%d"), "name": "미국 고용보고서 (통상 첫째 금요일·추정)", "kind": "macro", "impact": "높음", "est": True})
+                      tue = d + timedelta(days=(1 - d.weekday()) % 7 + 7)
+                      if status.get("CPI") != "ok" and NOW - timedelta(days=1) <= tue <= horizon: ev.append({"date": tue.strftime("%Y-%m-%d"), "name": "미국 CPI (둘째 주 발표·추정)", "kind": "macro", "impact": "높음", "est": True})
               # 옵션만기: 미국 셋째 금요일, 한국 둘째 목요일
               d = NOW.replace(hour=0, minute=0)
               for i in range(36):
@@ -1197,7 +1205,7 @@ jobs:
                   dd = (datetime.strptime(e["date"], "%Y-%m-%d") - datetime.strptime(today, "%Y-%m-%d")).days
                   if e["kind"] == "earnings" and 0 <= dd <= 3: flags.append(f"{e['name']} D-{dd}: 실적 전 신규 매수·비중 확대 보류")
                   if e["name"].startswith("FOMC") and 0 <= dd <= 1: flags.append("FOMC 결과 발표 전: 신규 편입 보류, 플레이북 'FOMC' 규칙 대기")
-                  if e["name"].startswith("미국 CPI") and dd == 0: flags.append("오늘 밤 미국 CPI: 변동성 대비")
+                  if e["name"].startswith("미국 CPI") and dd == 0 and not e.get("est"): flags.append("오늘 밤 미국 CPI: 변동성 대비")
               return flags
 
 

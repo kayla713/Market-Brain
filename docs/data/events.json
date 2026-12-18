@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-18-micron-earnings-miss",
+  "slug": "micron-earnings-miss",
+  "name": "마이크론 실적 가이던스 시장 기대 하회",
+  "title": "마이크론 실적 발표: 역대급 성과에도 가이던스 실망으로 시간외 급락",
+  "one_liner": "마이크론이 사상 최대 실적을 냈으나, 향후 가이던스가 시장 기대치에 미치지 못하며 시간외 주가가 5%대 하락했습니다.",
+  "severity": "중간",
+  "created_at": "2026-12-18T10:05+09:00",
+  "updated_at": "2026-12-18T10:05+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-18-nvidia-regulation-relief",
   "slug": "nvidia-regulation-relief",
   "name": "엔비디아 규제 리스크 완화 및 AI 인프라 랠리",

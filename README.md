@@ -2,10 +2,10 @@
 
 ## 🟢 유지 — 기존 포트폴리오 유지 및 관망
 
-**2026-12-19 17:04 KST** · 주말 · 레짐 🟡 중립 · 전술 🔵 **방어**  
+**2026-12-20 08:03 KST** · 주말 · 레짐 🟡 중립 · 전술 🔵 **방어**  
 코스피 5,150 (-0.06%) · 코스닥 746.92 (+0.47%) · 원달러 1,347원 (+0.61%) · S&P500 7,301 (+1.46%) · 나스닥 24,888 (+1.92%) · VIX 17.39
 
-_달러지수(+2.30%)와 원달러 속도(+1.79%)가 위험 신호를 보내고 있으며, 구리 대비 금의 상대적 강세가 경기 둔화 우려를 선반영하고 있습니다._
+_달러지수(+2.30%)와 원달러 환율(+1.79%)의 급격한 상승이 위험자산에 역풍을 가하고 있으며, 구리/금 상대강도(-4.09%p)가 경기 둔화를 선반영하고 있어 보수적 대응이 필요합니다._
 
 > 🚩 **심각도 높음 이벤트 진행 중: 엔비디아 규제 리스크 완화 및 AI 인프라 랠리 — 보유 종목 영향 점검**
 
@@ -15,33 +15,34 @@ _달러지수(+2.30%)와 원달러 속도(+1.79%)가 위험 신호를 보내고 
 
 > 🔎 **이벤트 심층 분석 (중간)** — [마이크론 실적 발표: 역대급 성과와 가이던스 실망의 괴리](https://kayla713.github.io/Market-Brain/events/?id=2026-12-18-micron-earnings-guidance) · 마이크론이 사상 최대 실적을 냈으나, 시장 기대치를 밑도는 가이던스로 시간외 주가가 하락했습니다. _(2026-12-18 11:10, 1차)_
 
-### 매크로 노이즈와 반도체 불확실성 속 연말 수급 주시
+### 매크로 노이즈와 환율 급등, 연말까지는 리스크 관리 우선
 
-**🇺🇸 미국·글로벌** — 미 증시는 마이크론의 실적 가이던스 둔화 우려에도 불구하고, 연말 수급 개선과 경기 침체 우려 완화로 나스닥이 1.92% 상승했습니다. 다만, 미·중 반도체 규제 강화와 연준의 추가 긴축 가능성 언급이 상단을 제한하고 있습니다.
+**🇺🇸 미국·글로벌** — 미국 증시는 기술주 반등에 힘입어 나스닥이 1.92% 상승했으나, 10년물 국채금리가 4.98%로 상승하며 긴축 우려를 자극했습니다. 반도체 업종의 신용스프레드 축소는 긍정적이나, 연말 물가 지표를 앞두고 경계심이 여전합니다.
 
-**🇰🇷 국내** — 코스피는 5,150선에서 보합권 등락을 보였으며, 외국인 수급 부담이 여전히 지수 하방 압력으로 작용 중입니다. 반도체 업종은 마이크론 실적 여파로 숨 고르기에 들어갔으나, 전력·원전 등 수주 모멘텀이 있는 종목으로 순환매가 나타나고 있습니다.
+**🇰🇷 국내** — 코스피는 5,150선에서 횡보하며 박스권 상단 돌파에 실패했습니다. 원달러 환율이 1,347원까지 치솟으며 외국인 수급의 이탈 압력이 커졌고, 반도체 대형주를 향한 투심은 여전히 차가운 상태입니다.
 
-미국의 대중국 반도체 수출 통제 확대와 마이크론의 실적 가이던스 둔화가 시장의 기술주 투자 심리를 자극하고 있습니다. 국제금융센터에 따르면 미국은 첨단 반도체 우회 공급 차단을 강화하고 있으며, 이는 국내 반도체 관련주에 단기적인 불확실성 요인입니다. 증권사 채널에 따르면 23일 발표될 11월 PCE 물가지표가 연말 랠리의 향방을 결정할 핵심 변수가 될 전망입니다. 선행 신호인 달러 강세와 원화 약세가 지속되고 있어, 향후 1~2주는 보수적인 포트폴리오 유지와 리스크 관리가 필요합니다.
+미국 AI 투자 열기는 지속되고 있으나, 글로벌 중앙은행의 재긴축 기조와 환율 급등이 국내 증시의 발목을 잡고 있습니다. 증권사 채널에 따르면 반도체 업종의 신용스프레드 하락은 투자심리 완화의 신호일 수 있으나, 실질적인 주가 반등은 23일 발표될 미국 물가 지표 이후로 미뤄질 전망입니다. 향후 1~2주는 매크로 불확실성이 높은 만큼 무리한 추격 매수보다는 포트폴리오의 방어력을 점검해야 합니다. 환율 안정화 전까지는 현금 비중을 유지하며 시장의 변동성을 관망할 것을 권고합니다.
 
 ## 증권사 뷰 종합 — 강세 1 · 중립 1 · 약세 3
 
-- **공통 시각:** 연말 수급 개선 기대감은 있으나, 매크로 불확실성과 외국인 수급 부담으로 인해 보수적 접근이 우세함.
-- **갈리는 지점:** 글로벌마켓인사이트는 강세를 유지하는 반면, 대신·유진·키움 등은 외국인 수급 부담을 이유로 약세 전망을 고수함.
+- **공통 시각:** 매크로 불확실성 해소 전까지는 보수적 대응이 필요하다는 의견이 우세합니다.
+- **갈리는 지점:** 글로벌마켓인사이트는 여전히 강세 의견을 유지하며 AI 인프라 확장에 주목하고 있습니다.
 
-톤 지수(강세−약세 비율, -1~+1) 최근 추이: 12-15 -0.57 → 12-16 -0.40 → 12-17 -0.20 → 12-18 -0.40 → 12-19 -0.40
+톤 지수(강세−약세 비율, -1~+1) 최근 추이: 12-16 -0.40 → 12-17 -0.20 → 12-18 -0.40 → 12-19 -0.40 → 12-20 -0.40
 
 | 채널 | 톤 | 5일 추이 | 핵심 포인트 |
 |---|:-:|:-:|---|
-| 글로벌마켓인사이트 | 🟢 강세 | 🟢🟢🟢🟢🟢 | AI 투자심리 개선 및 연말 랠리 기대 |
-| 대신 전략 | 🔴 약세 | 🟡🔴🔴🔴🔴 | 외국인 순매도 지속에 따른 하방 압력 |
-| 유진 전략(허재환) | 🔴 약세 | 🔴🔴🔴🔴🔴 | 통화정책 불확실성 및 수급 부담 |
-| 키움 전략(한지영) | 🔴 약세 | 🔴🔴🔴🔴🔴 | 반도체 규제 및 금리 인상 우려 |
-| 미래에셋 ETF(윤재홍) | 🟡 중립 | 🟡🟡🟡🟡🟡 | 물가 지표 확인 전까지 변동성 장세 지속 |
+| 글로벌마켓인사이트 | 🟢 강세 | 🟢🟢🟢🟢🟢 | AI 투자붐에 따른 기술주 중심의 상승세 지속 전망 |
+| 키움 전략(한지영) | 🔴 약세 | 🔴🔴🔴🔴🔴 | 긴축 우려와 환율 상승이 증시 상단 제한 |
+| 유진 전략(허재환) | 🔴 약세 | 🔴🔴🔴🔴🔴 | 매크로 노이즈 지속으로 인한 위험회피 심리 강화 |
+| 대신 전략 | 🔴 약세 | 🔴🔴🔴🔴🔴 | 코스피 박스권 돌파 실패에 따른 조정 가능성 |
+| 하나 매크로 | 🟡 중립 | 🟡🟡🟡🟡🟡 | 반도체 신용스프레드 축소 등 긍정적 변화와 긴축 우려가 혼재 |
 
-## 선행 신호 — 종합 위험회피 선행 (-0.30)
+## 선행 신호 — 종합 혼재 (-0.17)
 
 | 신호 | 값 | 상태 | 해석 |
 |---|---:|:-:|---|
+| VIX 기간구조 (9일/3개월) | 0.70 | 🟢 양호 | 정상(콘탱고): 단기 공포 낮음 |
 | 크레딧 (하이일드−국채, 20일) | -0.42%p | 🟢 양호 | 하이일드가 국채보다 약하면 위험회피 선행 |
 | 달러지수 (20일) | +2.30% | 🔴 위험 | 달러 강세 가속은 신흥국·위험자산에 역풍 |
 | 구리/금 (20일 상대) | -4.09%p | 🔴 위험 | 금>구리: 안전선호·경기 둔화 선반영 |
@@ -87,31 +88,31 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 
 ### 새틀라이트 종목별 테제 · 촉매 · 훼손 조건
 
-- **마이크론** (MU) 4% · 편입가 859.81 · 오늘 점검 **주의**
+- **마이크론** (MU) 4% · 편입가 859.81 · 오늘 점검 **유효**
   - 테제: HBM 메모리 수요의 구조적 성장과 AI 인프라 투자 지속으로 인한 실적 회복이 기대됩니다.
   - 촉매: 내년 1분기 전후 반도체 업황 반등 및 실적 가이던스 상향
   - 훼손 조건: 데이터센터 AI 투자 축소 발표 및 HBM 점유율 하락
-  - 점검 메모: 분기 매출 증가율 둔화 및 DRAM 가격 상승세 약화 확인
+  - 점검 메모: HBM 수요의 구조적 성장세는 유효함
 - **브로드컴** (AVGO) 4% · 편입가 389.05 · 오늘 점검 **유효**
   - 테제: 맞춤형 AI 칩 설계 분야의 독보적 지위로 AI 인프라 확대의 직접적 수혜가 예상됩니다.
   - 촉매: 차세대 AI 가속기 칩 공급 계약 체결 및 실적 발표
   - 훼손 조건: 주요 고객사의 자체 칩 개발 가속화로 인한 매출 감소
-  - 점검 메모: AI 가속기 수요 기반의 독보적 지위 유지
+  - 점검 메모: AI 가속기 시장 내 독보적 지위 유지
 - **팔로알토** (PANW) 4% · 편입가 465.99 · 오늘 점검 **유효**
   - 테제: AI 도입 확산에 따른 사이버 보안 수요 증가로 플랫폼 매출 성장이 지속될 전망입니다.
   - 촉매: 기업 보안 예산 증액 및 신규 AI 보안 솔루션 채택률 상승
   - 훼손 조건: 보안 시장 경쟁 심화로 인한 영업이익률 하락
-  - 점검 메모: AI 도입 확산에 따른 보안 수요 견조
+  - 점검 메모: 사이버 보안 수요는 경기와 무관하게 지속
 - **삼성SDS** (018260) 4% · 편입가 283000.0 · 오늘 점검 **유효**
   - 테제: 국내 기업들의 AX(AI 전환) 수요 증가에 따른 클라우드 및 솔루션 매출 확대가 기대됩니다.
   - 촉매: 정부의 AI·반도체 정책금융 지원 및 기업향 AI 솔루션 수주
   - 훼손 조건: 국내 기업들의 IT 투자 예산 삭감
-  - 점검 메모: 기업 AX 전환 수요 지속
+  - 점검 메모: 국내 기업 AX 전환 수요 지속
 - **LS ELECTRIC** (010120) 5% · 편입가 154800.0 · 오늘 점검 **유효**
   - 테제: AI 데이터센터 전력 수요 급증에 따른 초고압 변압기 및 배전 설비의 장기 호황이 예상됩니다.
   - 촉매: 미국 및 국내 데이터센터 전력 인프라 수주 잔고 증가
   - 훼손 조건: 글로벌 전력망 투자 지연 및 원자재 가격 급등으로 인한 마진 훼손
-  - 점검 메모: 데이터센터 전력 인프라 수주 잔고 증가
+  - 점검 메모: 데이터센터 전력 인프라 수주 잔고 견조
 
 ### 이번 달 플레이북 (조건이 충족되면 그때만 비중이 움직입니다)
 
@@ -266,20 +267,20 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 
 ## 핵심 이슈
 
-- 🔴 **美 대중국 반도체 수출 통제 강화** — 첨단 반도체 우회 공급 차단 대상 확대, 관련 기업 불확실성 증대
-- 🔴 **마이크론 실적 가이던스 둔화** — 분기 매출 증가율 31%→17%로 둔화, DRAM 가격 상승률 10%대→10% 내외
-- 🟡 **11월 PCE 물가지표 대기** — 12월 23일 발표 예정, 근원 PCE 전월 대비 0.25% 상승 전망
+- 🔴 **미국 수출통제 강화** — 對中 첨단반도체 우회 공급 차단 조치 확대
+- 🔴 **환율 및 금리 변동성** — 원달러 1,347원 돌파 및 미 10년물 금리 4.98% 기록
+- 🔴 **주요국 금리 인상 기조** — 일본 금리 31년 만에 최고치 및 ECB 등 주요국 긴축 동참
 
 ## 앞으로 지켜볼 것
 
-- 12월 23일 발표되는 미국 11월 PCE 물가지표
-- 원/달러 환율 1,350원 돌파 여부
-- 미국 반도체 섹터 상대강도 유지 여부
+- 12월 23일 미국 물가 지표 발표
+- 원달러 환율 1,300원 하향 돌파 여부
+- 미국 10년물 국채금리 5% 안착 여부
 
 ## 증권사 채널에서만 포착된 포인트 (검증되지 않은 정보)
 
-- 미국 투자등급 Tech 섹터 신용스프레드 축소로 반도체 투자심리 완화 가능성
-- 데이터센터 전력 공급 승인 소식에 따른 원자력 발전 기업 강세
+- 미국 투자등급 Tech 섹터 신용스프레드 축소로 반도체 투심 완화 가능성
+- 반도체 업종 EPS는 사상 최고치 경신 중이나 주가는 괴리 발생
 
 ## 주요 지표
 
@@ -298,6 +299,7 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 | 미국 단기국채 | 100.29 | +0.04% | +0.07% | +0.34% |
 | 美 반도체 | 148.74 | -0.03% | +11.38% | +7.99% |
 | VIX 9일 | 14.29 | -26.64% | -38.64% | -51.16% |
+| VIX 3개월 | 20.29 | -7.81% | -16.23% | -24.94% |
 | 하이일드채 | 76.04 | +0.27% | +0.45% | +0.43% |
 | 美 중기국채 | 90.95 | +0.13% | -0.49% | +0.85% |
 | 달러지수 | 106.29 | +0.23% | +0.74% | +2.3% |
@@ -315,53 +317,46 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 ## 규칙 신호
 
 
-## 텔레그램 최근 메시지 (8건)
+## 텔레그램 최근 메시지 (1건)
 
 - **[하나 주식전략 12-19 15:04]** 12/21일 하나증권 전략 이재만 [↗](https://t.me/HANAStrategy/7897)
-- **[미래에셋 시황(서상영) 12-19 06:42]** 12/21~12/25 주간 변화요인: PCE 물가와 금리, 수급 개선, 그리고 산타랠리 [↗](https://t.me/ehdwl/11420)
-- **[미래에셋 시황(서상영) 12-19 06:33]** 한국 증시 관련 수치: 상승 출발 후 연말 랠리 기대와 외국인 수급 주목 [↗](https://t.me/ehdwl/11419)
-- **[미래에셋 시황(서상영) 12-19 06:32]** *특징 종목: 앤트로픽, 아이온큐 급등, 테슬라, 애플, 엔비디아, MS, 팔란티어 상승, 마이크론 낙폭 축소 [↗](https://t.me/ehdwl/11417)
-- **[미래에셋 시황(서상영) 12-19 06:32]** 전력, 원전: 원자력 발전 기업 급등 [↗](https://t.me/ehdwl/11418)
-- **[미래에셋 시황(서상영) 12-19 06:30]** 12/18 미 증시, 반도체 부진에도 옵션 및 연말 수급 개선에 상승 확대 [↗](https://t.me/ehdwl/11416)
-- **[대신 전략 12-18 18:16]** [퀀틴전시 플랜] 마이크론 실적과 통화정책 소화, 외국인 수급 부담 잔존 [↗](https://t.me/daishinstrategy/6499)
-- **[유안타 투자전략 12-18 18:02]** [국내주식 마감시황] 마이크론 한 방에 미지근해진 증시 (12/18) [↗](https://t.me/yuantais/14154)
 
-## 참고한 뉴스 (53건)
+## 참고한 뉴스 (49건)
 
 - [[12.19] 美, 수출통제 대상 확대. 對中 첨단반도체 우회 공급 차단 강화](https://www.kcif.or.kr/annual/reportView?rpt_no=37816&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.18] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37808&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.17] 美中 정상회담, 반도체 협력 등에 합의. 美 11월 소매판매는 견조한 소비 시사 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37806&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
 - [[12.16] 미국 11월 근원 생산자물가, 오름세 지속. 뉴욕 연은 총재는 추가 긴축 가능성 언급 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37804&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
-- [[12.19] 美, 수출통제 대상 확대. 對中 첨단반도체 우회 공급 차단 강화](https://www.kcif.or.kr/annual/reportView?rpt_no=37816&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[Fund Flow] 북미를 중심으로 주식펀드 유입 확대, 채권펀드 유입 지속](https://www.kcif.or.kr/annual/reportView?rpt_no=37812&mn=001003&pe=003003&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.18] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37808&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.17] 美中 정상회담, 반도체 협력 등에 합의. 美 11월 소매판매는 견조한 소비 시사 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37806&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
+- [맥쿼리 "韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건"](https://www.yna.co.kr/view/AKR20261218163200008) · 연합뉴스 경제
+- [자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐](https://www.yna.co.kr/view/AKR20261219057400008) · 연합뉴스 경제
+- [AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시](https://www.yna.co.kr/view/AKR20261219049000008) · 연합뉴스 경제
+- [코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]](https://www.hankyung.com/article/2026121893846) · 한국경제 증권
 - [뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]](https://www.hankyung.com/article/202612190129i) · 한국경제 증권
 - [뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]](https://www.hankyung.com/article/2026121999507) · 한국경제 증권
-- ["코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야"](https://www.hankyung.com/article/202612176918i) · 한국경제 증권
-- [최고 90% 넘는 반도체 이익률…대형 5사 비교해보니](https://www.hankyung.com/article/202612189231i) · 한국경제 증권
+- [호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피](https://www.mk.co.kr/news/stock/12238408) · 매일경제 증권
 - [역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”](https://www.mk.co.kr/news/stock/12238324) · 매일경제 증권
 - [삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?](https://www.mk.co.kr/news/stock/12238221) · 매일경제 증권
 - [“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까](https://www.mk.co.kr/news/business/12237859) · 매일경제 증권
 - [마이크론 호실적도 '반도체 투심' 못 살렸다](https://www.mk.co.kr/news/stock/12238026) · 매일경제 증권
-- [반도체벨트 소비 훈풍 … 서울보다 2배 뛰어](https://www.mk.co.kr/news/economy/12238049) · 매일경제 경제
-- [Dream Finders Homes director buys $10,095 in stock](https://www.investing.com/news/insider-trading-news/dream-finders-homes-director-buys-10095-in-stock-93CH-5096301) · Investing.com
-- [Tyra Biosciences vp of finance sells $22,400 in company stock](https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-22400-in-company-stock-93CH-5096292) · Investing.com
-- [Topline Capital buys $1.16 million in Zevia PBC stock](https://www.investing.com/news/insider-trading-news/topline-capital-buys-116-million-in-zevia-pbc-stock-93CH-5096293) · Investing.com
-- [Akamai Technologies CTO sells $472,000 in common stock](https://www.investing.com/news/insider-trading-news/akamai-technologies-cto-sells-472000-in-common-stock-93CH-5096291) · Investing.com
-- [Trimble CEO sells $479,970 in company stock](https://www.investing.com/news/insider-trading-news/trimble-ceo-sells-479970-in-company-stock-93CH-5096267) · Investing.com
+- [10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유](https://www.mk.co.kr/news/economy/12237893) · 매일경제 경제
+- [Beta Bionics officer sells $12,028 in common stock](https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-12028-in-common-stock-93CH-5096618) · Investing.com
+- [Wyndham Hotels CEO Geoffrey Ballotti sells $1.44M in company stock](https://www.investing.com/news/insider-trading-news/wyndham-hotels-ceo-geoffrey-ballotti-sells-144m-in-company-stock-93CH-5096617) · Investing.com
+- [Kinder Morgan VP Michael Garthwaite sells $48k in company stock](https://www.investing.com/news/insider-trading-news/kinder-morgan-vp-michael-garthwaite-sells-48k-in-company-stock-93CH-5096616) · Investing.com
+- [General American Investors CEO buys $7,424 in common stock](https://www.investing.com/news/insider-trading-news/general-american-investors-ceo-buys-7424-in-common-stock-93CH-5096598) · Investing.com
+- [ANI Pharmaceuticals CEO Nikhil Lalwani sells $385,230 in stock](https://www.investing.com/news/insider-trading-news/ani-pharmaceuticals-ceo-nikhil-lalwani-sells-385230-in-stock-93CH-5096597) · Investing.com
+- [Russia stocks lower at close of trade; MOEX Russia Index unchanged](https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574) · Investing.com
 - [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) · CNBC Markets
 - [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html) · CNBC Markets
 - [Europe’s major central banks poised to follow the Fed with year-end rate hikes](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html) · CNBC Markets
 - [India’s retail inflation jumps to 6.17% in November, undershooting forecasts](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html) · CNBC Markets
 - [Fed's Warsh may not be able to avoid the Cook case much longer](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html) · CNBC Markets
-- [Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion](https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories) · MarketWatch
 - [Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA](https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories) · MarketWatch
-- [How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards](https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories) · MarketWatch
+- [롯데하이마트, 공정위 '공정 거래 자율 준수' A등급 획득](https://www.yna.co.kr/view/AKR20261218151700030) · 연합뉴스 경제
+- [국내 신용평가사, LG전자 신용등급 전망 잇따라 상향](https://www.yna.co.kr/view/AKR20261218136000003) · 연합뉴스 경제
 
 ---
-_텔레그램 상태: 글로벌마켓인사이트 0, 미래에셋 ETF(윤재홍) 0, 유진 전략(허재환) 0, 미래에셋 투자전략 0, 미래에셋 시황(서상영) 5, 미래에셋 채권 0, 미래에셋 반도체 0, 키움 전략(한지영) 0, 대신 전략 1, 하나 매크로 0, 하나 주식전략 1, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 0, KB 시황(하인환) 0, 한화 투자전략 0, 유안타 투자전략 1, 현대차 투자전략 0_
-_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 실패 URLError_
+_텔레그램 상태: 글로벌마켓인사이트 0, 미래에셋 ETF(윤재홍) 0, 유진 전략(허재환) 0, 미래에셋 투자전략 0, 미래에셋 시황(서상영) 0, 미래에셋 채권 0, 미래에셋 반도체 0, 키움 전략(한지영) 0, 대신 전략 0, 하나 매크로 0, 하나 주식전략 1, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 0, KB 시황(하인환) 0, 한화 투자전략 0, 유안타 투자전략 0, 현대차 투자전략 0_
+_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 실패 URLError, KCIF 분석보고서 실패 URLError_
 _이벤트 분석: 사건 없음_
 _캘린더: FOMC ok, CPI 실패 HTTPError, 고용 실패 HTTPError, 실적일 0건 · _
 _전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.1-flash-lite · AI 호출 (선행 신호 전환, Gemini gemini-3.1-flash-lite) · 투자 권유가 아닌 참고 정보입니다._

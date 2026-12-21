@@ -1,0 +1,686 @@
+{
+ "id": "2026-12-21-us-ai-chip-export-control",
+ "slug": "us-ai-chip-export-control",
+ "name": "미국 AI 반도체 수출통제 법안 상원 통과",
+ "created_at": "2026-12-21T14:22+09:00",
+ "updated_at": "2026-12-21T14:22+09:00",
+ "as_of": "2026-12-21 14:20 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI +2.62%"
+ ],
+ "key_figures": [
+  "코스피 5,285 (+2.62%)",
+  "코스닥 757.16 (+1.37%)",
+  "원달러 1,333원 (-0.45%)",
+  "S&P500 7,301 (+1.46%)",
+  "나스닥 24,888 (+1.92%)",
+  "VIX 17.39",
+  "미10년물 4.98%",
+  "WTI 81.23$ (-0.02%)",
+  "금ETF 333.99 (-1.53%)",
+  "KODEX반도체 94,735 (+3.2%)",
+  "KODEX2차전지 13,210 (+0.08%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.26
+    },
+    {
+     "t": "09:30",
+     "p": 0.06
+    },
+    {
+     "t": "09:45",
+     "p": -0.23
+    },
+    {
+     "t": "10:00",
+     "p": -0.11
+    },
+    {
+     "t": "10:15",
+     "p": -0.25
+    },
+    {
+     "t": "10:30",
+     "p": -0.06
+    },
+    {
+     "t": "10:45",
+     "p": 0.11
+    },
+    {
+     "t": "11:00",
+     "p": 0.43
+    },
+    {
+     "t": "11:15",
+     "p": 0.3
+    },
+    {
+     "t": "11:30",
+     "p": 0.3
+    },
+    {
+     "t": "11:45",
+     "p": 0.93
+    },
+    {
+     "t": "12:00",
+     "p": 1.27
+    },
+    {
+     "t": "12:15",
+     "p": 1.3
+    },
+    {
+     "t": "12:30",
+     "p": 1.14
+    },
+    {
+     "t": "12:45",
+     "p": 1.11
+    },
+    {
+     "t": "13:00",
+     "p": 1.17
+    },
+    {
+     "t": "13:15",
+     "p": 1.14
+    },
+    {
+     "t": "13:30",
+     "p": 1.29
+    },
+    {
+     "t": "13:45",
+     "p": 1.92
+    },
+    {
+     "t": "14:00",
+     "p": 1.94
+    }
+   ],
+   "low": {
+    "t": "10:15",
+    "p": -0.25
+   },
+   "high": {
+    "t": "14:00",
+    "p": 1.94
+   },
+   "last": {
+    "t": "14:00",
+    "p": 1.94
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.12
+    },
+    {
+     "t": "09:30",
+     "p": 0.11
+    },
+    {
+     "t": "09:45",
+     "p": -0.11
+    },
+    {
+     "t": "10:00",
+     "p": -0.43
+    },
+    {
+     "t": "10:15",
+     "p": -0.62
+    },
+    {
+     "t": "10:30",
+     "p": -0.27
+    },
+    {
+     "t": "10:45",
+     "p": -0.26
+    },
+    {
+     "t": "11:00",
+     "p": -0.21
+    },
+    {
+     "t": "11:15",
+     "p": -0.3
+    },
+    {
+     "t": "11:30",
+     "p": -0.52
+    },
+    {
+     "t": "11:45",
+     "p": -0.2
+    },
+    {
+     "t": "12:00",
+     "p": -0.29
+    },
+    {
+     "t": "12:15",
+     "p": -0.27
+    },
+    {
+     "t": "12:30",
+     "p": -0.31
+    },
+    {
+     "t": "12:45",
+     "p": -0.22
+    },
+    {
+     "t": "13:00",
+     "p": -0.18
+    },
+    {
+     "t": "13:15",
+     "p": -0.34
+    },
+    {
+     "t": "13:30",
+     "p": -0.32
+    },
+    {
+     "t": "13:45",
+     "p": -0.43
+    },
+    {
+     "t": "14:00",
+     "p": -0.28
+    }
+   ],
+   "low": {
+    "t": "10:15",
+    "p": -0.62
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.11
+   },
+   "last": {
+    "t": "14:00",
+    "p": -0.28
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.07
+    },
+    {
+     "t": "08:30",
+     "p": 0.04
+    },
+    {
+     "t": "08:45",
+     "p": 0.05
+    },
+    {
+     "t": "09:00",
+     "p": -0.08
+    },
+    {
+     "t": "09:15",
+     "p": -0.02
+    },
+    {
+     "t": "09:30",
+     "p": -0.18
+    },
+    {
+     "t": "09:45",
+     "p": -0.28
+    },
+    {
+     "t": "10:00",
+     "p": -0.44
+    },
+    {
+     "t": "10:15",
+     "p": -0.53
+    },
+    {
+     "t": "10:30",
+     "p": -0.52
+    },
+    {
+     "t": "10:45",
+     "p": -0.4
+    },
+    {
+     "t": "11:00",
+     "p": -0.08
+    },
+    {
+     "t": "11:15",
+     "p": -0.05
+    },
+    {
+     "t": "11:30",
+     "p": -0.05
+    },
+    {
+     "t": "11:45",
+     "p": 0.07
+    },
+    {
+     "t": "14:00",
+     "p": 0.15
+    }
+   ],
+   "low": {
+    "t": "10:15",
+    "p": -0.53
+   },
+   "high": {
+    "t": "14:00",
+    "p": 0.15
+   },
+   "last": {
+    "t": "14:00",
+    "p": 0.15
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "08:00",
+     "p": 0.0
+    },
+    {
+     "t": "08:15",
+     "p": 0.02
+    },
+    {
+     "t": "08:30",
+     "p": 0.02
+    },
+    {
+     "t": "08:45",
+     "p": 0.0
+    },
+    {
+     "t": "09:00",
+     "p": -0.04
+    },
+    {
+     "t": "09:15",
+     "p": 0.0
+    },
+    {
+     "t": "09:30",
+     "p": -0.01
+    },
+    {
+     "t": "09:45",
+     "p": -0.1
+    },
+    {
+     "t": "10:00",
+     "p": -0.24
+    },
+    {
+     "t": "10:15",
+     "p": -0.3
+    },
+    {
+     "t": "10:30",
+     "p": -0.28
+    },
+    {
+     "t": "10:45",
+     "p": -0.26
+    },
+    {
+     "t": "11:00",
+     "p": -0.11
+    },
+    {
+     "t": "11:15",
+     "p": -0.08
+    },
+    {
+     "t": "11:30",
+     "p": -0.06
+    },
+    {
+     "t": "11:45",
+     "p": -0.02
+    },
+    {
+     "t": "14:00",
+     "p": -0.07
+    }
+   ],
+   "low": {
+    "t": "10:15",
+    "p": -0.3
+   },
+   "high": {
+    "t": "08:15",
+    "p": 0.02
+   },
+   "last": {
+    "t": "14:00",
+    "p": -0.07
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 22,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 32,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국 AI 반도체 수출통제 강화법 상원 통과와 시장 영향",
+  "one_liner": "미 상원의 대중국 AI 반도체 수출통제 강화법 만장일치 통과로 반도체 공급망 불확실성 증대",
+  "severity": "높음",
+  "what_happened": [
+   "12/20 17:17 미 상원, 대중국 AI 반도체 수출통제 강화 법안 패키지 만장일치 통과",
+   "법안에는 블랙웰급 AI 칩 수출 제한, 우회 유출 방지, 중국의 특정 반도체 제조장비 확보 차단 내용 포함",
+   "동맹국의 대중 수출통제 수준을 미국과 동기화하도록 강제하는 '매치법' 포함",
+   "12/21 02:44 AI 반도체 위치 확인부터 제조장비까지 규제 범위 대폭 확대 확인"
+  ],
+  "why_it_matters": "미국의 대중국 기술 봉쇄가 법제화되면서 글로벌 반도체 공급망의 재편이 가속화될 전망입니다. 특히 HBM 등 고부가가치 제품의 대중국 수출길이 막히고 장비 반입이 제한됨에 따라 국내 반도체 기업의 매출 구조와 장기적 업황에 불확실성이 커졌습니다. 이는 반도체 섹터의 밸류에이션 조정 압력으로 작용할 수 있습니다.",
+  "market_reaction": "코스피는 오전 중 -0.25%까지 하락했으나, 오후 들어 반등하며 14:00 기준 +1.94% 상승세를 보이고 있습니다. 반면 코스닥은 -0.28%로 약세가 지속되는 등 종목별 차별화가 뚜렷합니다. 나스닥 선물은 10:15 저점(-0.53%) 이후 회복하며 보합권에서 등락 중입니다.",
+  "broker_takes": [
+   "대신증권: 동맹국 수출통제 동기화로 ASML 등 장비사의 대중 수출 제한이 현실화되어 국내 반도체 장비·소재 기업의 영향권 확인 필요",
+   "미래에셋: 규제 이슈 재부각은 반도체 섹터에 부담이며, OpenAI 등 AI 기업의 자금조달 조건 강화 가능성도 주시해야 함"
+  ],
+  "scenarios": [
+   {
+    "name": "하원 통과 및 규제 현실화",
+    "likelihood": "높음",
+    "trigger": "12/21 미 하원 표결 통과",
+    "market": "반도체 섹터 변동성 확대 및 관련 소재·장비주 조정",
+    "portfolio": "반도체 비중 축소 및 방어적 자산(단기국채) 비중 확대"
+   },
+   {
+    "name": "규제 완화 및 예외 조항 마련",
+    "likelihood": "낮음",
+    "trigger": "동맹국과의 협상 과정에서 예외 조항 신설",
+    "market": "반도체 섹터 안도 랠리",
+    "portfolio": "반도체 비중 유지 및 성장주 비중 확대"
+   }
+  ],
+  "historical_analogs": [
+   "2022년 10월 미국의 대중국 반도체 수출통제 발표 당시 반도체 지수 급락 및 공급망 재편 우려 확산"
+  ],
+  "watch_next": [
+   "12/21 미 하원 표결 결과",
+   "국내 반도체 대형주(삼성전자, SK하이닉스)의 장중 수급 변화",
+   "ASML 및 도쿄일렉트론 등 주요 장비사의 대중국 매출 비중 관련 공시",
+   "원달러 환율의 1,330원대 지지 여부"
+  ],
+  "portfolio_note": "현재 미국 반도체(8%)와 국내 대형주(10%) 비중이 높아 규제 리스크에 직접 노출되어 있습니다. 하원 통과 여부를 확인하며 반도체 섹터의 변동성을 관리하고, 단기국채(32%)를 활용한 방어적 포지션을 유지하는 것이 적절합니다.",
+  "bottom_line": "미 상원의 수출통제법 통과는 반도체 섹터의 구조적 불확실성을 높이는 요인으로, 하원 통과 이후의 실질적 제재 범위를 면밀히 주시해야 합니다.",
+  "key_sources": [
+   "美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결",
+   "美상원, 반도체 수출통제법 통과…韓 영향도 주목",
+   "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시",
+   "US Senate passes export-control bill amid Nvidia concerns"
+  ],
+  "usage": {
+   "in": 5129,
+   "out": 1159,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위치 확인부터 제조장비까지 규제 확대 - 인공지능신문",
+    "desc": "美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위치 확인부터 제조장비까지 규제 확대 인공지능신문",
+    "src": "인공지능신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BQkg3X1d6Wk1rVVpLM20wNHR3bTJiY3VrSkFNa1Y5VUJPUUtGTklDZl9Pa01HUzhDa0t0bXJmdGU4UWFBS0xtQUpfTHZtcWdnY3ljY292QjE2M2FGZy1zMURqWmtjLVU?oc=5",
+    "pub": "Mon, 21 Dec 2026 02:44"
+   },
+   {
+    "title": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 - 연합뉴스TV",
+    "desc": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ia3B6RXdrcHlkU0FEck1TUFM2VGlFUW5QWjlqdzNKODVXQnhnV2drOUFzRGRCcEh5ZkplM3VqRUNKNVJ2ellHWHFvY010YjlMVDI0NXFJS1FrcEtMMFpGMF9kTjRtLU0?oc=5",
+    "pub": "Mon, 21 Dec 2026 04:19"
+   },
+   {
+    "title": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권 - 전자신문",
+    "desc": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권 전자신문",
+    "src": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NM3NockctemROeDJXRExNQmwxY2pYZ19FdlFlcWZ1dmN3LXgtYU95VHFERnEtOFcyU0Jndm5mZk5pT3E5aE5uNG9HV1lYQQ?oc=5",
+    "pub": "Sun, 20 Dec 2026 21:10"
+   },
+   {
+    "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 - 연합뉴스",
+    "desc": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSms4cmx4X25CWGJiaTE5bS1fU0cyX0VkczdUVEw1N0tOeTRIbDhSVlVybHJCTlJGcFY1UGQtRlFsdmpEU3VIYVNKdmJ1WE1mUkY1R1J6Q3lGYzjSAWBBVV95cUxQMnhMcFVybEVuWUJHWkZ1M2lqTG5wVjdwZ1NHWk90N0Z4dDFUdTh3TWhTMkZlOGgzWFY5SEY5bUdMN1R3U3FHR2loaWlpRUk0M3JtMUE3Zk5DTW1qdnpkRDk?oc=5",
+    "pub": "Sun, 20 Dec 2026 23:16"
+   },
+   {
+    "title": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시 - 디일렉",
+    "desc": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시 디일렉",
+    "src": "디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UdHhmT1FpVzdpTHJzRXh4MG5maVE1WnVsMGxXWlJoZDNNclJPMGY3eUhsT0Nnak5vX3JZMzhvYmZVai1uT1E2ZFFHcnI3VWtJa2h0NkI4MzNsYmFoemxSUnBtX3hZUQ?oc=5",
+    "pub": "Mon, 21 Dec 2026 00:53"
+   },
+   {
+    "title": "[이슈체크] 美-中 ‘반도체 수출통제 3법’의 역설…한국 영향권은? - 조세금융신문",
+    "desc": "[이슈체크] 美-中 ‘반도체 수출통제 3법’의 역설…한국 영향권은? 조세금융신문",
+    "src": "조세금융신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nTTVxbWRaMm5SRVdjZDVwNVRSRktxTldIUWhzVkdWY0xOb0d1NUJPOG9RWHlVM0NET3ZEcS1UX3hTYWc2Y2U5by1mcE1XeWRZNEMwU25qcngydGVoRHRpSWRaRQ?oc=5",
+    "pub": "Mon, 21 Dec 2026 03:18"
+   },
+   {
+    "title": "미 상원, AI 칩 수출 통제 강화 법안 통과…중국의 해외 클라우드 이용도 제한 - AI타임스",
+    "desc": "미 상원, AI 칩 수출 통제 강화 법안 통과…중국의 해외 클라우드 이용도 제한 AI타임스",
+    "src": "AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjZUVKLVUwaVRHT0lxdlNMMnlnQThCZElMR0xIekdnbkxkczZZQUhJRnZVajRoWFctWmk3eHNEaGN3VjFHUmg1QUtXTHpRdmNlOUFmWDIxMFlxdy00bXhVaVQzREplMFAtclE?oc=5",
+    "pub": "Mon, 21 Dec 2026 03:25"
+   },
+   {
+    "title": "'AI·반도체'에 붙잡힌 환율…높아진 업황 민감도에 변동성 예의주시 - 연합인포맥스",
+    "desc": "'AI·반도체'에 붙잡힌 환율…높아진 업황 민감도에 변동성 예의주시 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVGtIbFJiSk9tRmFwa0FrRkE1elF4XzJvUVZfUEFvdkJkQUk3LUVBM29Wekk4RGpwY3dIY1dyQTZ1bFJUQ05uc0pndFJjMU5fdmg0N2tJZlhaQ1AwYmFLblVmRzVMZFYySEFDMUJQOXA?oc=5",
+    "pub": "Mon, 21 Dec 2026 01:47"
+   },
+   {
+    "title": "미 상원, 대중 반도체 수출통제 강화 법안 만장일치 통과 - 민중의소리",
+    "desc": "미 상원, 대중 반도체 수출통제 강화 법안 만장일치 통과 민중의소리",
+    "src": "민중의소리",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5la0Jac0c3TG1rRkVEOGdJS2lIalg5TXlGV1N6QTMzUWx3Q19XUGNwc21MSzY2d2swWktaTi1lUHNuZlBwY3JXUVdvdw?oc=5",
+    "pub": "Mon, 21 Dec 2026 00:37"
+   },
+   {
+    "title": "[속보] \"삼전닉스 어쩌나\"...美 '반도체 수출통제법' 만장일치 통과 - 이코노미스트",
+    "desc": "[속보] \"삼전닉스 어쩌나\"...美 '반도체 수출통제법' 만장일치 통과 이코노미스트",
+    "src": "이코노미스트",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZSms2YlZjdDhqRS1rd0g4TXFBVmNEMTBYajJPOWhSamdVRUc4Y2NkSDBIYl9hckh2NG9ZeWVCSXJOQzM3Z0REeDJ6YUI5V2s2Z254MnZUX0kwcmt4UndSVnpR?oc=5",
+    "pub": "Mon, 21 Dec 2026 01:01"
+   },
+   {
+    "title": "중국 AI 숨통 조이는 미국… 4개 족쇄로 강력 수출통제 - 문화일보",
+    "desc": "중국 AI 숨통 조이는 미국… 4개 족쇄로 강력 수출통제 문화일보",
+    "src": "문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WaTJxTGxWdDFBSjdzbkRieHZUTWRGZmJGWEhORmltOTNSUmhtTUlXMTBKdDYtQUZrSHJHZ19kSF91ZWtTUG1UZmhUSXVMZjg5?oc=5",
+    "pub": "Mon, 21 Dec 2026 02:43"
+   },
+   {
+    "title": "미 상원서, 중국 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 - MBC 뉴스",
+    "desc": "미 상원서, 중국 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcWVOWXBTZVFEMFFoNmVIaTRpQjMxREpaWjZaak1Qa21XWGlHTHN3alZxb2dyNGtkcDZnTWpDOXYwSFZ4QnZ3S01wSm9USURUTUs5eDB2OHpINTB4aUw3MldrUXlXNTUwYXJLZFJGNW91TTE1bXfSAXZBVV95cUxPU1NvcGJyR1ZZT3NmT3FBQjV3RTA5QmdPazhNbENpdTBseGduTG1lSlJyWS16Z01fZURZbUNzOEMzSm9OcEN4aTZWam50Y1NldEJPVGI3T3RfMGpzVHpXYWVuelJMLXdKRjVoX2tqNHZsdXFxUHFB?oc=5",
+    "pub": "Sun, 20 Dec 2026 20:43"
+   },
+   {
+    "title": "美상원, AI칩 대중 유출 차단 '수출통제 현대화법' 만장일치 통과 - 지디넷코리아",
+    "desc": "美상원, AI칩 대중 유출 차단 '수출통제 현대화법' 만장일치 통과 지디넷코리아",
+    "src": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IbWZuRk5fRWVSU2ZCOEhpWXl1cVlfXzRGRVczWGFvQjRlb3lnMmUwNW1HYW8zTTJJVEdQeHpmNTBPcVFlMkxJbmdPUTVmbWNMYnNwWnVB?oc=5",
+    "pub": "Mon, 21 Dec 2026 02:22"
+   },
+   {
+    "title": "美 상원, 對中 반도체 수출규제 3법 묶어 만장일치 통과 - 글로벌이코노믹",
+    "desc": "美 상원, 對中 반도체 수출규제 3법 묶어 만장일치 통과 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXRWR1N2NlplNHBfdmNrWE5ZT2x1cnFXb2l4NkJnREpkemFNRTRELWJxTnBpM0pCbXZyTjNobmR0aHlva1N5NjV1RzlqRllWZ3BlWmttRGlUWjdmQXF6VUFEOHJJR2dURjlSelk1YW5fY2o2blVhdXpacTVJRUhoVFJn?oc=5",
+    "pub": "Sun, 20 Dec 2026 22:09"
+   },
+   {
+    "title": "美상원, 반도체 수출통제법 통과…중동 곳곳 반정부 시위 - 연합뉴스TV",
+    "desc": "美상원, 반도체 수출통제법 통과…중동 곳곳 반정부 시위 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqSnhhRC02cTgyc2lpTGE5a094UWlSTncwT2d3dEhRV1UxUFlzLTNUTkhSc2dqT0ZpdTVCeTR2bVlvZzR6TW51SmRoTEpSTzV6cTZHTUZIYXdONjc1S0tWT1c3YWpRQnM?oc=5",
+    "pub": "Mon, 21 Dec 2026 00:25"
+   }
+  ],
+  "en": [
+   {
+    "title": "US Senate passes export-control bill amid Nvidia concerns - The Guardian",
+    "desc": "US Senate passes export-control bill amid Nvidia concerns The Guardian",
+    "src": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5",
+    "pub": "Mon, 21 Dec 2026 00:19"
+   },
+   {
+    "title": "US Senate passes new chip export controls - TechCrunch",
+    "desc": "US Senate passes new chip export controls TechCrunch",
+    "src": "TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGcyZFI3ZWJRUHNmd2ctU3JWM3RmN1ZYcEdVN09xRWdIUDhrN0lGM2x3LWlxQ3VJeXhaVHNNMVZTZGVSV2xwblpCVm9wQVVQR3ZZbjhOdHlLS29rVHZNNFpWcnlrT3pxajlEc3FoYk51VHZjTnJXNTRMb3VRa2ZKZ3l3?oc=5",
+    "pub": "Sun, 20 Dec 2026 21:05"
+   },
+   {
+    "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+    "desc": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+    "pub": "Mon, 21 Dec 2026 01:55"
+   },
+   {
+    "title": "US Senate passes chip export controls amid Nvidia scandal - Al Jazeera",
+    "desc": "US Senate passes chip export controls amid Nvidia scandal Al Jazeera",
+    "src": "Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5",
+    "pub": "Mon, 21 Dec 2026 01:50"
+   },
+   {
+    "title": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling - SiliconANGLE",
+    "desc": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling SiliconANGLE",
+    "src": "SiliconANGLE",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnFTT3otUGFOWlYwdWtjQUcwSVJfZVJRcWtlVzF4Yl94ZDZoSlpvUlBETW53RG1JS2Q2aEI2dXVDZTJNOHA2RU9jRUloMVdDTWl3NVhEajc1WEhrN1dSbWQ5QmpGYnUySEtFeGl1Y3FSSEFVR1VIaUFIZjdOY0pUVXJ0RnFGd0t2VjRLRDJjM1NkQXl3RVRNOVQtVEt0dl8xV2E1V3dVSE5zcFctdzNHYlIzWmxaSjVHc3hQOGhB?oc=5",
+    "pub": "Sun, 20 Dec 2026 22:31"
+   },
+   {
+    "title": "Watch New AI Chip Export Controls Pass US Senate - Bloomberg.com",
+    "desc": "Watch New AI Chip Export Controls Pass US Senate Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGEzVlprRm1jUUg2LXRTOXVUU2hIaklmYmpVUFdkZ05FbnZ1Ul9qZWgtQnU2a0xMVTJUOVJXaUlOc2NrdDRmMTh0NFl3ZGw4Y1hVRUZjeWY3eldhdDZib2p2YlBFN2ZsSzhrWGtPR0psQnNSZE9LM3VZOEQ4aWtLZllyeEoyZjZxS2ZvdjhubVBQdUFvcURlRndqZ2pLdw?oc=5",
+    "pub": "Mon, 21 Dec 2026 00:00"
+   },
+   {
+    "title": "AI chip export controls pass U.S. Senate in measure aimed at China - The Japan Times",
+    "desc": "AI chip export controls pass U.S. Senate in measure aimed at China The Japan Times",
+    "src": "The Japan Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hKdFJZX1dLNUExVHJ2Q3JfWGZfYktWczlpYndZY3RLZmc4eHVYTk5QbjRSSnc3cUhlY09KV2RLLXdQMHhNZEdneEdCVl9haFFyUmd6Z3pCVkZWRHc4bzZCUS1RWFpJaWVNcWpJbEQtZE1aRUMzRDBGcTdvR29BMVlRSFU?oc=5",
+    "pub": "Mon, 21 Dec 2026 00:40"
+   },
+   {
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
+    "desc": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+    "pub": "Sun, 20 Dec 2026 17:39"
+   },
+   {
+    "title": "Senate passes chip export control bill in wake of Nvidia controversy - The Washington Post",
+    "desc": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
+    "src": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5",
+    "pub": "Mon, 21 Dec 2026 01:05"
+   },
+   {
+    "title": "Senate unanimously passes AI chip control laws amid Nvidia scandal - upi",
+    "desc": "Senate unanimously passes AI chip control laws amid Nvidia scandal upi",
+    "src": "upi",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXV1RTNwU1YxeFl4enJ3d1ZwMXU5aVM4cFNOaWJUZlVFZ3hNX2J6RHlURHM2eGctYnR6NU1jRWFLU29rWFVTZmZJZkVwQ2lEckxXVmNGejF3MG03em1NOGNTbllZZDhTeTZrdjYxWWdwMUxPSjMwMXNvOVByRmVpVVVQUW52QnlHcWl1X01XOFMxUFdwc2NhUDlFTDlyc25iSHRONUFqOGdXSzVNQ05rQlVaYmhUR3ZmVGVGdjVpWWtVQdIBxwFBVV95cUxQblYwTTNacWtoUDRzRHBfWEhYZWpZWjBxb3BWY0s4QWtjMmh6Z3ZwVWo2VVFmSmZEVnZiTmxsbEtLRFVXV0ktajdBeHhUdlhSVTZQeU9rOVFXM19SS3diVUJBZFVPbHUxUklTOVhnaTVQNzlJVnhuYW9XX2dkZDVPWVVFWFBlY25Uc1pOeWpfeDl0VFhCWXpwQy1qWTVZU3c4WndGazBscEY2VFl5QXlKYzNINDhYM1FOSzlHMkp4SFJNc1RUNDNz?oc=5",
+    "pub": "Sun, 20 Dec 2026 22:49"
+   },
+   {
+    "title": "US Senate unanimously passes bill tightening AI export controls - Semafor",
+    "desc": "US Senate unanimously passes bill tightening AI export controls Semafor",
+    "src": "Semafor",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmIwbE5OQmhGZUN2V3VwN042T3lLS2pUd0kzdkhzVllrMEVYZGpIc3dyUDQ4NTFIWjY4Q0F2TW1UNU5mM1kwV2otdncyRDVQd1ZvVXhwaHVKZXctdHRYOTJVUXM3OTJreEpsRUtYdVBXUVhsSVF3M2lBeXNYcm5GT2l2U0hHMzZfNnVYOUVLYlFxMkxmb1hqZTdTcjBva1FVVWszaTlPUWNXZw?oc=5",
+    "pub": "Sun, 20 Dec 2026 22:28"
+   },
+   {
+    "title": "US Senate in final lame-duck hours restores Federal Election Commission quorum - News From The States",
+    "desc": "US Senate in final lame-duck hours restores Federal Election Commission quorum News From The States",
+    "src": "News From The States",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmZBOUFLTWZoR3VwMWZVOW9ud1dtSDdqbUNFLW1Zenoza1pyZVJMMk1tOXVUQXgyWXczUENzSVM4YkdJOXZHWHR5UV94OHRzWWNWNklWemx4TzcyN0lteDFnVnltTkgzUDFWSW9JdF9WbXBIZXBRZGhuMjRDblQ5cDExVnNiV2NNaUVPSkxsU1VHVC1nVno0czlZQWVkSW13WEtkUGtuWWs3Um5VTndZZl9EWU9SSzZE?oc=5",
+    "pub": "Sun, 20 Dec 2026 23:18"
+   },
+   {
+    "title": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ - The Hill",
+    "desc": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ The Hill",
+    "src": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFVGSWprT3M2ekNsSThKZVZjT196VFdDTlJ4UW1tbUxYa1pJZzdnTmJxaExXWGY0c3FoTExRRUU2UGp2NG03SjMyRVFTMlFRQ3pRdnhteUE1MWVTMkJIb1JlUUo3UkpUc29XNzRwa2cwRzhoVV9DZXJUU1RmZ2pKem1ZWGHSAYoBQVVfeXFMTlladXBVREU1ZURReFROVnNDU2U3a2VCZXExSTdMSzdramtmbHBhdmdWYVN3YkJUSVd0SHBLR0MxXy10eTM4bkZQeGZIQ21mTTdyWUozRGFzSUN2UmphNXhzTWpoY3JSd0pYNkZLSWdJQWNfMlBOWVJNbVZ6NERNR3U4dWJmcmVld3hn?oc=5",
+    "pub": "Sun, 20 Dec 2026 17:17"
+   },
+   {
+    "title": "US Senate passes tougher AI chip export controls targeting China amid Nvidia controversy - Open Magazine",
+    "desc": "US Senate passes tougher AI chip export controls targeting China amid Nvidia controversy Open Magazine",
+    "src": "Open Magazine",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbjEyclFXVFNPSkdRYmh5NENFdUpCamdKckNWaVlFcFdvX2RlQzRGVFpacEtnN1NTMXJXM1R3Y0ZXNEh3NTlUclA4MHFLOEQyRkZZMXNZNElSd204dVlBLXRYeHZVdkpBNFZ0aklSSlN4S2tGb1hSN1ZkWU5UczY5dnlINTFlUXk1TlYtZGh0N3hnRndvc1NhYXVsamk5dkF5VlVHYllqeGJ5WE9BYnNMcUQ5TW94OUdOSjlVRTRBNA?oc=5",
+    "pub": "Mon, 21 Dec 2026 03:56"
+   },
+   {
+    "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China - South China Morning Post",
+    "desc": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China South China Morning Post",
+    "src": "South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZmRnTFp2RW1wZ3h0bmsxNEZOUmlCYUJwRmdYYnNKRDZITjRicmlBb1FFY1dKUUQtTWd4OElxMTBYQkkxb1h3REFqTXhJRTFOUmlpWXE2SUs4VE5MbTZuVnFFeEt3RzZ0Nm1hYlVzVExwRGNOeHlnSjhXT1kxOGg0aVdVTnZJb2FRMU5QMDNoTzRmRmtXQjlSbXdFTWJTdHY4eU5kM1F1NndTSTh2eUhSODRtOEpIX2Rnc2c1c3FBeUtQZFdfcm43MFdB0gHKAUFVX3lxTE5TaHFMYTNtOHUzZ2VDQk1qblh1TlpvRGlZZVY1SDNVRXRkZmRBVEYwT3pqdTROOFFUaVlrY1F2WUl1MEIxNkMxSFhTMmlaYXBHWlMzdWdjQWl1ODlwYWVLUEhySzRiUnFacGFla0xiVTZFczQ0aExQVE16bDR6Z3FLY2MyS1NEdUpvd0JsOE0yS1FsOEs0VHpZUkk1NW9UMEdUVWlWd081X0V6TlY1dUhYLVV6VTgxNHRrcXhucXk1Y1VSTV9YRkFQeHc?oc=5",
+    "pub": "Sun, 20 Dec 2026 17:31"
+   }
+  ],
+  "telegram": [
+   "[대신 전략 12-21 07:48] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 21일 주요국 이슈] 보내드립니다.\n# 미국\n미 상원, 중국의 첨단 AI 칩 접근을 막는 수출통제 법안 만장일치 통과. 법안에는 블랙웰급 AI 칩의 우려국 수출을 제한하는 'AI 감시법', 수출 칩의 우회 유출을 막는 '칩 보안법', 중국의 특정 반도체 제조장비 확보를 차단하는 '매치법' 등이 포함. 매치법은 동맹국의 대중 수출통제를 미국 수준으로 높이도록 하며, ASML·도쿄일렉트론 등이 중국에 판매할 수…",
+   "[미래에셋 시황(서상영) 12-21 07:34] 12/21 주말 금융시장 변화요인: AI 반도체 규제 강화, 자금조달 불안, 연말 수급 개선\n주말 미 상원은 국방수권법 처리가 무산되자 AI 반도체 수출통제 관련 법안을 별도로 묶어 만장일치로 통과. 미 하원은 21일 관련 법안들을 표결에 부칠 것으로 예상. 지난주 반도체 기업들의 상승 요인 중 하나가 규제 관련 우려가 일부 완화된 점이였는데 규제 이슈 재 부각은 부담. 한편, FT는 OpenAI의 신용도에 대한 우려로 일부 대출기관들이 반도체 담보 대출의 만기를 단축하는 등 자금조달 조건을 강화…"
+  ]
+ },
+ "usage": {
+  "in": 5129,
+  "out": 1159,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

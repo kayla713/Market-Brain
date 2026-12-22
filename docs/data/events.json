@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-22-us-china-chip-export-ban",
+  "slug": "us-china-chip-export-ban",
+  "name": "미 대중 반도체 수출통제 법안 통과",
+  "title": "미 대중 반도체 수출통제 법안 가결과 국내 증시 영향",
+  "one_liner": "미 의회의 대중 반도체 수출통제법 가결로 반도체 업종 중심의 투자심리 위축 및 국내 증시 하락세",
+  "severity": "높음",
+  "created_at": "2026-12-22T14:05+09:00",
+  "updated_at": "2026-12-22T14:05+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-22-us-china-chip-ban",
   "slug": "us-china-chip-ban",
   "name": "미국 대중 반도체 수출 통제 법안 가결",

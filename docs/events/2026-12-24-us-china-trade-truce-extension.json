@@ -1,0 +1,605 @@
+{
+ "id": "2026-12-24-us-china-trade-truce-extension",
+ "slug": "us-china-trade-truce-extension",
+ "name": "미중 무역휴전 6개월 연장 합의",
+ "created_at": "2026-12-24T08:05+09:00",
+ "updated_at": "2026-12-24T08:05+09:00",
+ "as_of": "2026-12-24 08:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI +2.72%"
+ ],
+ "key_figures": [
+  "코스피 5,290 (+2.72%)",
+  "코스닥 759.19 (+1.64%)",
+  "원달러 1,337원 (+0.42%)",
+  "S&P500 7,378 (+0.4%)",
+  "나스닥 25,029 (+0.05%)",
+  "VIX 15.68",
+  "미10년물 5.03%",
+  "WTI 81.18$ (-3.75%)",
+  "금ETF 331.31 (+0.01%)",
+  "KODEX반도체 88,700 (-0.68%)",
+  "KODEX2차전지 12,815 (-0.58%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": 0.14
+    },
+    {
+     "t": "12:45",
+     "p": 0.17
+    },
+    {
+     "t": "13:00",
+     "p": 0.25
+    },
+    {
+     "t": "13:15",
+     "p": 0.52
+    },
+    {
+     "t": "13:30",
+     "p": 0.63
+    },
+    {
+     "t": "13:45",
+     "p": 0.78
+    },
+    {
+     "t": "14:00",
+     "p": 1.11
+    },
+    {
+     "t": "14:15",
+     "p": 0.82
+    },
+    {
+     "t": "14:30",
+     "p": 0.88
+    },
+    {
+     "t": "14:45",
+     "p": 0.92
+    }
+   ],
+   "low": {
+    "t": "12:15",
+    "p": 0.0
+   },
+   "high": {
+    "t": "14:00",
+    "p": 1.11
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.92
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": 0.19
+    },
+    {
+     "t": "12:45",
+     "p": 0.29
+    },
+    {
+     "t": "13:00",
+     "p": 0.4
+    },
+    {
+     "t": "13:15",
+     "p": 0.56
+    },
+    {
+     "t": "13:30",
+     "p": 0.86
+    },
+    {
+     "t": "13:45",
+     "p": 1.02
+    },
+    {
+     "t": "14:00",
+     "p": 0.97
+    },
+    {
+     "t": "14:15",
+     "p": 0.75
+    },
+    {
+     "t": "14:30",
+     "p": 0.76
+    },
+    {
+     "t": "14:45",
+     "p": 1.16
+    }
+   ],
+   "low": {
+    "t": "12:15",
+    "p": 0.0
+   },
+   "high": {
+    "t": "14:45",
+    "p": 1.16
+   },
+   "last": {
+    "t": "14:45",
+    "p": 1.16
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.31
+    },
+    {
+     "t": "14:45",
+     "p": 0.18
+    },
+    {
+     "t": "16:00",
+     "p": 0.44
+    },
+    {
+     "t": "17:15",
+     "p": 0.67
+    },
+    {
+     "t": "18:30",
+     "p": 0.68
+    },
+    {
+     "t": "19:45",
+     "p": 0.77
+    },
+    {
+     "t": "21:00",
+     "p": 0.73
+    },
+    {
+     "t": "22:15",
+     "p": 0.79
+    },
+    {
+     "t": "23:30",
+     "p": 1.2
+    },
+    {
+     "t": "00:45",
+     "p": 0.95
+    },
+    {
+     "t": "02:00",
+     "p": 1.17
+    },
+    {
+     "t": "03:15",
+     "p": 1.5
+    },
+    {
+     "t": "04:30",
+     "p": 1.54
+    },
+    {
+     "t": "05:45",
+     "p": 1.87
+    },
+    {
+     "t": "06:45",
+     "p": 2.07
+    }
+   ],
+   "low": {
+    "t": "12:15",
+    "p": 0.0
+   },
+   "high": {
+    "t": "06:30",
+    "p": 2.07
+   },
+   "last": {
+    "t": "06:45",
+    "p": 2.07
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "13:30",
+     "p": 0.14
+    },
+    {
+     "t": "14:45",
+     "p": 0.09
+    },
+    {
+     "t": "16:00",
+     "p": 0.25
+    },
+    {
+     "t": "17:15",
+     "p": 0.35
+    },
+    {
+     "t": "18:30",
+     "p": 0.42
+    },
+    {
+     "t": "19:45",
+     "p": 0.47
+    },
+    {
+     "t": "21:00",
+     "p": 0.52
+    },
+    {
+     "t": "22:15",
+     "p": 0.55
+    },
+    {
+     "t": "23:30",
+     "p": 0.7
+    },
+    {
+     "t": "00:45",
+     "p": 0.35
+    },
+    {
+     "t": "02:00",
+     "p": 0.56
+    },
+    {
+     "t": "03:15",
+     "p": 0.86
+    },
+    {
+     "t": "04:30",
+     "p": 0.9
+    },
+    {
+     "t": "05:45",
+     "p": 1.12
+    },
+    {
+     "t": "06:45",
+     "p": 1.27
+    }
+   ],
+   "low": {
+    "t": "12:15",
+    "p": 0.0
+   },
+   "high": {
+    "t": "06:30",
+    "p": 1.29
+   },
+   "last": {
+    "t": "06:45",
+    "p": 1.27
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 22,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 32,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미중 무역휴전 6개월 연장 합의: 단기 불확실성 해소와 글로벌 증시 반등",
+  "one_liner": "미중 무역휴전이 2026년 7월 10일까지 6개월 연장되며 글로벌 증시가 상승했습니다.",
+  "severity": "중간",
+  "what_happened": [
+   "2026년 12월 23일 20:58, 미국 재무부는 미중 무역휴전을 내년 7월 10일까지 6개월 연장하기로 합의했다고 발표함.",
+   "21:02, 스콧 베선트 미 재무장관과 제이미슨 그리어 USTR 대표가 공동 성명을 내고 경제 차질 방지 및 핵심 산업 회복 노력을 강조함.",
+   "21:42, 트럼프 미국 대통령이 무역휴전 연장으로 추가 긴장 고조는 없을 것이라고 직접 밝힘.",
+   "22:23, 관세 인상 및 반도체·희토류 갈등 관련 추가 조치가 유예되면서 시장의 불안감이 완화됨."
+  ],
+  "why_it_matters": "1월 종료 예정이던 미중 무역 휴전이 7월까지 연장되면서 연말을 앞두고 관세 인상 및 공급망 통제에 대한 최악의 우려가 일단락되었습니다. 이는 트럼프 행정부가 추가적인 무역 전쟁 확전을 피하고 경제적 충격을 관리하겠다는 의지로 해석됩니다. 이에 따라 글로벌 투자 심리가 개선되며 위험자산 선호가 회복되는 메커니즘으로 작용했습니다.",
+  "market_reaction": "미중 무역휴전 연장 소식에 힘입어 뉴욕증시에서 다우지수가 5만선을 회복했고, 나스닥과 S&P500이 상승세를 기록했습니다. 국내 증시에서는 코스피가 +2.72% 급등한 5,290포인트를 기록했고 코스닥도 +1.64% 상승했습니다. 원달러 환율은 1,337원(+0.42%) 소폭 상승했으며, WTI 유가는 -3.75% 하락했습니다. 나스닥 선물은 발표 이후 꾸준히 상승폭을 확대하며 장마감 기준 +2.07%를 기록했습니다.",
+  "broker_takes": [
+   "대신증권 이경민: 스콧 베선트 재무장관과 USTR 대표의 공동 성명을 통해 경제 불필요한 차질을 막고 핵심 산업 회복 노력을 강화할 것이라 설명함.",
+   "미래에셋증권 윤재홍: 미중 무역 휴전이 6개월 연장(7월 10일까지)되면서 AI칩 수출 제한 등으로 고조되었던 긴장이 완화되고 주가가 상승세를 확장함."
+  ],
+  "scenarios": [
+   {
+    "name": "휴전 기간 내 타협안 도출",
+    "likelihood": "중간",
+    "trigger": "미중 양국 간 고위급 회담에서 추가적인 무역 협상 진전 신호 포착",
+    "market": "글로벌 공급망 불확실성 완전 해소로 위험자산 랠리 지속",
+    "portfolio": "위험자산 비중 유지 및 성장주 중심 포지션 강화"
+   },
+   {
+    "name": "7월 시한 임박 갈등 재발",
+    "likelihood": "중간",
+    "trigger": "반도체·희토류 관련 제재 재개 및 트럼프 행정부의 강경 발언",
+    "market": "변동성 확대 및 안전자산 선호 복귀",
+    "portfolio": "단기채 및 현금 비중 확대로 방어력 확보"
+   },
+   {
+    "name": "협상 결렬 및 전면 관세 부과",
+    "likelihood": "낮음",
+    "trigger": "공동 성명 파기 및 양국 간 보복 조치 현실화",
+    "market": "증시 급락 및 원달러 환율 급등",
+    "portfolio": "위험자산 축소 및 안전자산 집중"
+   }
+  ],
+  "historical_analogs": [
+   "2019년 미중 무역분쟁 당시 일시적 휴전 및 관세 부과 유예 발표 직후 글로벌 증시가 단기 반등세를 보였던 사례"
+  ],
+  "watch_next": [
+   "2026년 7월 10일 무역휴전 만기 시점까지의 양국 추가 협상 동향",
+   "미국 대중국 AI 칩 수출 통제 관련 입법 진행 상황",
+   "스콧 베선트 미 재무장관 및 USTR의 추가 성명 발표 여부",
+   "원달러 환율 및 글로벌 채권금리 변동성 추이"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 대형(22%)과 단기국채(32%), 국내외 단기채·CD(42%) 등 방어적 자산 비중이 높습니다. 미중 무역휴전 연장으로 시장의 단기 불확실성이 해소되었으나, 향후 7월까지 남은 기간 동안 반도체 및 첨단산업 갈등 변수가 상존하므로 현재의 자산 배분 기조를 유지하며 추이를 관망하는 것이 적절합니다.",
+  "bottom_line": "미중 무역휴전의 6개월 연장은 연말 글로벌 증시에 강력한 숨통을 틔워주었으나, 근본적인 갈등의 불씨는 남아있어 7월까지 지속적인 모니터링이 필요합니다.",
+  "key_sources": [
+   "[속보] 트럼프 \"미중 무역휴전 연장…추가 긴장고조 없을 것\" (부산일보)",
+   "Bessent and Greer announce six-month extension of U.S.-China trade truce (CNBC)",
+   "미중 무역휴전 6개월 연장 합의…휴전 시한 내년 7월10일 (전남일보|진일보)",
+   "뉴욕증시, 미중 무역휴전 연장에 반등 … 다우 5만선 회복·나스닥 1.14%↑ (뉴데일리)"
+  ],
+  "usage": {
+   "in": 4788,
+   "out": 1315,
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "[속보] 트럼프 \"미중 무역휴전 연장…추가 긴장고조 없을 것\" - 부산일보",
+    "desc": "[속보] 트럼프 \"미중 무역휴전 연장…추가 긴장고조 없을 것\" 부산일보",
+    "src": "부산일보",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYUZIUC1hV3dxSnprYnpVNjBLTkMzLW5fSThsekNjU3BGdEVmZjE0ZVNCSU1Bb2hIM0tjbzNYcnpWWkRqODhlN09yLUFmZ2tweko4SE9QZDhtb25fZlU3VWJVdFIydHRZOGc5WmdGelNkdU1o?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:07"
+   },
+   {
+    "title": "미중 무역휴전 6개월 연장 합의…휴전 시한 내년 7월10일 - 전남일보|진일보",
+    "desc": "미중 무역휴전 6개월 연장 합의…휴전 시한 내년 7월10일 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VYmI2dF9vRkNudGZFcDlUSTFCMUhkb19aMEtiekw0SzBDMC01ZjRUUkg4bFRjZXZTdHhDRk9jOGdRUEUyYWhVWWRGNWpFZ0lnTmxVR05KTUhFRHppRmU2TTNhejhNZ2dma3BOeWFDOA?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:37"
+   },
+   {
+    "title": "트럼프 “미중 무역휴전 연장으로 추가 긴장 고조 없을 것” - Chosunbiz",
+    "desc": "트럼프 “미중 무역휴전 연장으로 추가 긴장 고조 없을 것” Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlhjMGw0bTRubDNFcnFEQ3JIQW1aUFB5OFRpOWt3RVJQbmVjUlA0RHNJd1NXejdlNzJ6c3I1VldYVjR2ZEpnSU56bDJUNWVPdzRkWTh2cVBjUWdvN1F1RW5HSTRiOHI1VTlacHh5UGhQNUQxMDVDdDRPQXpJRUdfNW9kX2t6RHlWY1ppT1Bqcy05M1lPUk1MVERoU1RMZ9IBsgFBVV95cUxNdVpiYjI0aC1oQmdzeXBPS0Vna0hlT3ZhbERqYmRMdVRfRUpiU2x4b3oya0ZOb0pwTHBtYmlfVk5jWUN3ZUgzRFdpVFU4OVB0Vm1yaEJha0FxaVJNMDFTand0YWN4N3lsNTVrVE1jcHRYS0t6MkpzSk5EbEpXY2dYdjB3c2hnbHRDVlFtWS0ycUxKTEhoN2VMdnViYW5kSWFwYzR0YjRmOWFDbzZVY0F5bGN3?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:23"
+   },
+   {
+    "title": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" - 연합뉴스TV",
+    "desc": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iMWRzWEd2cVR4YncxNUFrZlBpT3JnRXMtdXpKZWZBOG5mZ0JnUUgxWDNjRTB5NmVWR2dEWWFqZjItYjRlclBqWi1VUlVEaVZfdkhCbmNOYnd1dktncHpJRGxDZ2hJbDg?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:42"
+   },
+   {
+    "title": "[속보]‘급한 불 껐다’…1월 종료 예정 ‘미중 무역 휴전’ 7월까지 연장 - 문화일보",
+    "desc": "[속보]‘급한 불 껐다’…1월 종료 예정 ‘미중 무역 휴전’ 7월까지 연장 문화일보",
+    "src": "문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiNGU2bmNxamQwamp4b1l5M2EtTGdPU2JTaXh0NDV4dlpoQkJiVHkzdDlSbU51RmJ5NHpWZmRPRVphVkNCc2t2S0xSYXNOYWJY?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:22"
+   },
+   {
+    "title": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" - 한국경제",
+    "desc": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MdGRnRjhYUTcxX3V5SDVHQzgtZDZ1eUpFLWxlZUNrQjk0SDVvYmxZUFN3bG5GWkg1NzVfZDNBS2l5Wm1FY3hrTWJCbVdxcmZJQ3FJak85VF9SZw?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:43"
+   },
+   {
+    "title": "[속보] 미국 재무 “미중 무역휴전, 내년 7월 10일까지 6개월 연장 합의” - KBS 뉴스",
+    "desc": "[속보] 미국 재무 “미중 무역휴전, 내년 7월 10일까지 6개월 연장 합의” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RR183d0l1Q0I0alFXTEw0bFgyazRSdmZSREZoSkR6Yi1lZ1NTcmIyTlN4VndxdEpmeGFWdjJqVVQ1TFdWbXpNTFNLTUlZQjFxeHAxSURRZFR5Qk0?oc=5",
+    "pub": "Wed, 23 Dec 2026 20:58"
+   },
+   {
+    "title": "미중 무역휴전 6개월 연장... 내년 7월 10일까지 - 한국일보",
+    "desc": "미중 무역휴전 6개월 연장... 내년 7월 10일까지 한국일보",
+    "src": "한국일보",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03Mko3NXo0QTN2bHhRMnJaQTFLT1d5VU9zSF9tQXM2c1RiTEtKamVBaWowZVpjVV9PVmlMNTE0YXBaMUwzdnlZZy1UV2gwWVlvVFY5el9kMjNlWkNBbFV1bWYxenFfaEw0NjNkbVd30gFzQVVfeXFMT1lXaXI3NzNqRWt4bUZZNjlPVXljV3htejdHcVdlSWxsdGtQeXBKZUtKN0NkdmNOREFkRTVlNTFkMDVna3VoWTI5OEVSZ1RGS2lweVJtTThUZGJJYTI3NnhJZHMzWlVQVjVnMDh0Uy11RDBENA?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:42"
+   },
+   {
+    "title": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" - 이투데이",
+    "desc": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" 이투데이",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LNXViaDlJdUxxWUIwUWlWQTQ2X3U5RVprbFNjT2lBNlZjY3BWWm4zQnhFVC0yTFZ0TklrcXAwbXFhQXFvcDJiMy1sMEtPVWhJVXhHVg?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:50"
+   },
+   {
+    "title": "미중 무역 휴전 6개월 연장…내년 7월 10일까지 관세 인상 유예 - 라디오코리아",
+    "desc": "미중 무역 휴전 6개월 연장…내년 7월 10일까지 관세 인상 유예 라디오코리아",
+    "src": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3U0wzS0hyc3BpVVR1QkNtWEg3OE92cVM1VjRhZE9TdHFKXzFjLWpOVjVQSmtHcHNMU2RlaURQYTUwRnVJendPLWVFTmdzaUdMT1NrSDgtV0ZmX3ptbVl2OWtjWVY?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:36"
+   },
+   {
+    "title": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" - 연합뉴스",
+    "desc": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\" 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9laE5uOWdja3QxNWs1SFgwTHZwa2RRb2duV1ZaTnRGZkdQbHB3czdhWVF1M2g4aEg2UzJvR1kxRThxenRaU1ZOb19IaFJBRHhuUE5XRUJxZEMtQjFmWnZvQtIBYEFVX3lxTE9laE5uOWdja3QxNWs1SFgwTHZwa2RRb2duV1ZaTnRGZkdQbHB3czdhWVF1M2g4aEg2UzJvR1kxRThxenRaU1ZOb19IaFJBRHhuUE5XRUJxZEMtQjFmWnZvQg?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:42"
+   },
+   {
+    "title": "미중, 무역휴전 내년 7월까지 6개월 연장...반도체·희토류 갈등은 변수 - M이코노미뉴스",
+    "desc": "미중, 무역휴전 내년 7월까지 6개월 연장...반도체·희토류 갈등은 변수 M이코노미뉴스",
+    "src": "M이코노미뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ubXBjZ1NJWWNKc0EwbHVDcDd4aGxMSDhBbGlsTEh0ZVZzZ0NyeVIzTmdkTVF6cjVxYjY1MDJ6c1RZQm5HcHpVZm9sQjdWOXRvakpYV2RSSm5oVVN5MUZ3eEl6UTRDeEU?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:43"
+   },
+   {
+    "title": "미중 무역 휴전 6개월 연장…관세·희토류 통제 유예 이어간다 - 디지털데일리",
+    "desc": "미중 무역 휴전 6개월 연장…관세·희토류 통제 유예 이어간다 디지털데일리",
+    "src": "디지털데일리",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GS2xKcE1QWDZ0N1o0S2NvTzdKSmdqbk42OEhEMEtmTHpLcThiNWswVHlMLUpoMlI5TU1WeFB0YVlCR1JzSEoxajNEd2d1OW5BTk5obVBoNGpEdDJwbjk2dVNwY3A?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:09"
+   },
+   {
+    "title": "뉴욕증시, 미중 무역휴전 연장에 반등 … 다우 5만선 회복·나스닥 1.14%↑ - 뉴데일리",
+    "desc": "뉴욕증시, 미중 무역휴전 연장에 반등 … 다우 5만선 회복·나스닥 1.14%↑ 뉴데일리",
+    "src": "뉴데일리",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iUHotcFhiVVU4RDV1blVHWmVTbXpXVUVPOW9YYVRuNnpqWWhRUjh0VXAxTkwxZ2xrTnQtLTVXc3hNZktUeTlXR2MyaDd5MkoyRlZzSW9pUjBKbVByREVLOGJKWWlrVFp1Wk1hS1dEeEVKTnFjR1I3UTBSUdIBgAFBVV95cUxQdjFqOXBUMkJxUlZJLXo2X0xVUW9tamJHM0lUZGdrWDRNYVZ4YmFad1dXSjBXS2dhampFSGx2ZjBXZ0U4dkN4d3k0TVZBeDJ3NWZ1UlYxWWpPX3oxSXN4Wmt0Y3JPRXppcmozemxGenZvVEVqX1h6ZWNqTDRTT1pRSw?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:18"
+   },
+   {
+    "title": "美 반도체지수 1.75% 반등…미중 무역휴전 연장·엔비디아 4.4% 상승 - 뉴스1",
+    "desc": "美 반도체지수 1.75% 반등…미중 무역휴전 연장·엔비디아 4.4% 상승 뉴스1",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qNjZsRE05c2dfRWFLcy0xQm84TW9OLWNkSllOa0haQnRnZWJWZ09UZ3F6SUswY21WRHcwcXktYnhsUThUTTN6d3hqVjNkUVNOVnpYMGxfSzRxbHI1R0dKSVRGOUxRNmM?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:50"
+   }
+  ],
+  "en": [
+   {
+    "title": "Bessent and Greer announce six-month extension of U.S.-China trade truce - CNBC",
+    "desc": "Bessent and Greer announce six-month extension of U.S.-China trade truce CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjRtUk1sNm1rSnM0MGlKVWR4RXJsRWZuOEx5bDVmRWoxU05ISlM1bHZZTnZfQUhkY3hqbjBTbmtaMXRXSEVNTmU3WUdCbUwyODdHeGg5TUV4MGpiOUx3M3d3ZjcyaHBHaF8wRThxVUk5NEJycnNOMTVtZHB0MDkwNXRrZUxmM01GQW9TelRQVXRxN2o5SHRlM19fR2VfcWJLR0N2cFViZ3pKQUQtdGZBdFdkUGo?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:02"
+   },
+   {
+    "title": "Bessent announces 6-month extension of US-China trade truce - Fox Business",
+    "desc": "Bessent announces 6-month extension of US-China trade truce Fox Business",
+    "src": "Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nWHpFdkhXMDlfZlQzeEY3WGh2a284YWJkb1lMbzdPeW5iMjRwaENud2ExcXVuTm40YW1zUGlDZ0F5WEZTLS10WFFGdWwwVWRNc0gzNzVWM1JKTHc?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:13"
+   },
+   {
+    "title": "US-China trade truce extended 6 months to July 10, Bessent says - Nikkei Asia",
+    "desc": "US-China trade truce extended 6 months to July 10, Bessent says Nikkei Asia",
+    "src": "Nikkei Asia",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbDhlVjV5Ny1TTHhyWXRiczlfVWd1VzdUVVZpS0c5eW5FcDhHR2d3UFBqOEktRFc2YXI1OEo1MTFZc3kyWFVHS2QtVkFHcDFrbU1ZUFQ0M3pMVjdGemZwcHRSc2c3eU9uTFlZWExrR2VZaVZROV9oWFVwSXhUZHo4TGhoa2JpRVpzdERTS05IUE54N203Y3pTc1R2UWRKUkhfU09IeVVzOXNibGRXUDBpV3NjQUkxUHd5N3p2WXRZSW80N2N1NE83MWpjOVNTVENUNnYw?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:43"
+   },
+   {
+    "title": "US-China Trade Escalation Threats Fly Into the Holidays - Bloomberg.com",
+    "desc": "US-China Trade Escalation Threats Fly Into the Holidays Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5",
+    "pub": "Wed, 23 Dec 2026 12:00"
+   },
+   {
+    "title": "US-China Trade Truce Extension Fuels Nvidia Rally, Dow Reclaims 50,000 - 조선일보",
+    "desc": "US-China Trade Truce Extension Fuels Nvidia Rally, Dow Reclaims 50,000 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajd1bFVoX2NIMUZoQ1llejJUanZRaEQ3MS1wM0xydlV5WkNpSUV2dkJOdjZCOXI3a0ZFZ1R6Y3hBOEZoWlo2eTRlOENQN21NUk13Z0ZvazFvZ05lZ1VBbzlOWjl1aVd1aXNTRTRFN3RLYm1rRnBxekRLQkJxc0ZnVk5XYjBEbkNHNUhNMWR3?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:35"
+   },
+   {
+    "title": "US-China Trade Truce Extended for 6 Months - Cryptonews.net",
+    "desc": "US-China Trade Truce Extended for 6 Months Cryptonews.net",
+    "src": "Cryptonews.net",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vTkIzc2liWHBIZ0N2cmpLdkxsV3Q5dEtHb3BHZHFsNnFuR3JpRzAxb1hOb2hFd0RtaHhNOXNzcWZRNTBjbzhoSW54MmVSVzdaSU5PSTNlQ3E?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:29"
+   },
+   {
+    "title": "US China trade truce July 2027 - Startup Fortune",
+    "desc": "US China trade truce July 2027 Startup Fortune",
+    "src": "Startup Fortune",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16SVhXQzNPYUx1c0pkZVQ5d1dheU9tbTZtQzhUUXVpWjUwcFEzVFJBVENKZHo3Ni0xVWRkU0htejRkbHhvVmVaajd0cG1oOUhTOGVuQ05hcWFUUTNKVEF6cUpWVV9sWnNBd0hPQWtGVQ?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:32"
+   },
+   {
+    "title": "Scott Bessent shares sunny outlook on U.S. economy - TheStreet",
+    "desc": "Scott Bessent shares sunny outlook on U.S. economy TheStreet",
+    "src": "TheStreet",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjlYeHJ5NmVNM0tldUNXQVBELU90Wm5kdzNDZ3NmbExaT3JsbnItQ2ZvelRYdlJ4M3JUY1JZaG9Ed2tXQnU5TGJFQTg4N1JGTWMxM1hvb0w4VTEyV3QxSzN4TlA4d3M4Qzd5WEFxb1EwSGVjc1BVQ0lnVmNoX04wMjN4VlNOTkY5amk1eWlxN0tvazVKLXc?oc=5",
+    "pub": "Wed, 23 Dec 2026 12:07"
+   },
+   {
+    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
+    "desc": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:05"
+   },
+   {
+    "title": "Wall Street Advances Following US-China Trade Truce Extension - marketscreener.com",
+    "desc": "Wall Street Advances Following US-China Trade Truce Extension marketscreener.com",
+    "src": "marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmJCTHFSRW1yS1ozTTlNc3BEeFNjbHA0ZlRiVkRTM05pTU1telBuN0k4cDJUS1ZZY1BmajZvWkV0RTJwblUxSTl5ZGVrUmtHLTNVVmNNZi03SzYtbVpYRXFPMDA4R3BWWUtNb29lX2IwM3VzbTJJQXo0S25pb0VBX3l3M0N3UEZieWstek9GQVR1dnkweS1wQzF4M3Y0OW5fUXJncUxnNmtPN3prcVRHS1M1Yzg?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:46"
+   },
+   {
+    "title": "SpaceX share donations put 'Trump Accounts' for kids in spotlight - The National",
+    "desc": "SpaceX share donations put 'Trump Accounts' for kids in spotlight The National",
+    "src": "The National",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzRTU2l5WExNbUJDNWNXNXpHOXlJMTdWVS1adHFXekZ1YVFrcUg0cjJnYlNBMzdTNE8wWGYtUHRPU1RRRmdyLVBtRVVJYXZQQ0w4Uk5NUm9DNThvOHIycm1CVzNnZGdaWE9NdVQybzhvd0hkbkU2TC1Zc01LSHRoSDByWE9ES0ZmTjViX05WMlFuTUhNMXBScHJDVWlpM2hE?oc=5",
+    "pub": "Wed, 23 Dec 2026 16:25"
+   },
+   {
+    "title": "Iran has lost control of its treasury: Scott Bessent delivers stark warning as US targets Tehran’s financial network - MSN",
+    "desc": "Iran has lost control of its treasury: Scott Bessent delivers stark warning as US targets Tehran’s financial network MSN",
+    "src": "MSN",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcHctSHlRRS1iTDRISjU3Q0xtX2htZkFKa0lhUzBuR014eVUtTEpKVDg5dFM4cEFyM3NPbDBwVjdudld1TllPb0g3X1BCWWhxMGp1UW9RRzJSQU9lSUhUUXV3Z3ltQkRQREM5NFpLanRsRDFoZ3EyOGloVVRhaVdqVTNoYzc5aWM0azJLd3VtV2VZb3o5WUk2bkFVUVZOQkZGTlBEWU9HcTdLcmxzb2dQUWFCRXY1VlJSU0NIcFFsS3lSNEg3R2hWdHV1ckJRR1FScFBESGEtdlJ1eEczTVhpZGswX1JJc1dJRXNxZmVBLVZnRm5GNC1HZEwySFc4Y1BlWWI1ckdiQWc0c2FYLUFnSHhkOVNVR0V3Q1E?oc=5",
+    "pub": "Wed, 23 Dec 2026 08:31"
+   },
+   {
+    "title": "US, China extend trade truce by six months as Trump seeks to avoid fresh tariff war - The Times of India",
+    "desc": "US, China extend trade truce by six months as Trump seeks to avoid fresh tariff war The Times of India",
+    "src": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdU1VNjBuZW1IdWZxa0FuemQ4c0JRY2h3c1hCLW5rMk9aWDlHT3hUYmRlZDZuQmZHemRJc1V0aVlpWFd3WWlZOE1PX3NzR0NMa1Z1TzZqQTYyVzVjdmNOWVFLSTBaNXFVejQybGVoM2xpN2tDLTdRSTRvU3ZTNXhKRF8zREt5MmIyd0RmbXhaVU9YY19leEMzUmJQa3Z3Y296cjJOejJQRlJWR2NzaENtYnpOYXhNMXBLa3Rnb0RVRjRtODZ5UjZtV0tDeGhVeG9CMjNwalhjVlZMUEppLWkxNkQ0bFJQejJv0gHuAUFVX3lxTE5KcnNCaTNReTJERGNTekwwM0VnYjV3blZ2ZVRvYUM1ODl0ckpRMUpFQkF1RTVVS3RpT05VRFN5YUh3SFRCVlk2M052b05nVE54c2lpT1RZdEVkREFEZF9PX2tfbTJwdVkydVllYmJPQmpfenRDaDZCQko3aVFsQlhyejk4ckdEV1IyR2RIaHczdjVmTDQwbmtyZmtwYXAzWDg2ZldINC1aT3Job0E5NVVwZW1zN3VZNGJHOWFPRkpBZVlIMmlYZzFvLVlQeFNYNHFMaUNuOHVjaDROejlzWTBfTGxxcVZBSVBVc1ljZlE?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:58"
+   },
+   {
+    "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months - Castanet",
+    "desc": "Trump administration says the US and China have agreed to extend their trade truce for 6 months Castanet",
+    "src": "Castanet",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzFFazlCVzdxd0RvVUZHcVptejNVY3VTYXBabXlKb2VCZXFLNVJEbGlBOFBpSmRwX05xRW9HQ2xlWUJRWV9ydjZORnlwMHlVTUhKdDJBWmFBYU0xYWFSUUp1X1MzTlhMenZTc0RLQS02QWNvNGRTc3I3Y3JiSzUzZnNmb1ZobzdQb0lRUWtSNDFsQ1RFTjI2OGZycF9EZnlwMDVPR3JobVlhNFYxWkZBWnpsTk90dzhxdUZwLVhmTFhpZzdQdno0b1EzekEtVFhjNXVyb1NyUHU?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:31"
+   },
+   {
+    "title": "Trump says US-China trade truce extension will prevent tariff escalation - Chosunbiz",
+    "desc": "Trump says US-China trade truce extension will prevent tariff escalation Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3kzLWg3WW5zYmw2c09xOUQ4QW9WRHQ2VDNicXRQbGJTaHlkR2xkMHZhZWIzbUdkSDdfZGxQTnA0d0pDcGQxY0V5RzVEN09LenUxTVBFcjZIY1drWEhqNHJvTkZXRTBiX2U2SjRpczllQURCVW9iSno3aExWV3Y0c2QtWmxKbG510gGcAUFVX3lxTFAtUHAyQWRvZmZ5UTRfRGpvTHdRX004TzF3QXVyUUwxNjJmR01DLVJuRk03NFZ6aWZ5eHAybkczWE5xMjhydnlSZU1LenZSejVHb3ZFRWJlbm10eGV2UE0tNVNHR1U1UWpBdERoWC00dm1zdDc3NXdaZDF6UzljczBIZ3VIZE5rM3l6anZqZk1GaTZSSDVTTDNKRnVtZA?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:23"
+   }
+  ],
+  "telegram": [
+   "[대신 전략 12-24 07:49] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 24일 주요국 이슈] 보내드립니다.\n# 미국\n스콧 베선트 미 재무장관, 미·중 무역휴전을 내년 7월 10일까지 6개월 연장하기로 합의했다고 발표. 베선트 장관은 제이미슨 그리어 미국무역대표부(USTR) 대표와 공동 명의의 성명을 내고, 내년 1월 10일 만료 예정이던 휴전을 연장해 경제에 불필요한 차질을 막는 동시에 핵심 산업 회복 노력을 강화하겠다고 설명. 트럼프 대통령과 시진핑 국가주석이 올해 4차례 회…",
+   "[미래에셋 ETF(윤재홍) 12-24 06:43] 미-중 무역 휴전 연장(6개월)\nThe US and China agreed to prolong their trade truce by six months until July 10, Scott Bessent said in a post on X. Stocks extended gains. US legislation limiting Chinese access to AI chips had heightened tensions, with Reuters reporting Beijing was mulling bro…"
+  ]
+ },
+ "usage": {
+  "in": 4788,
+  "out": 1315,
+  "model": "gemini-3.5-flash-lite"
+ }
+}

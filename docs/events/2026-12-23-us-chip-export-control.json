@@ -1,0 +1,621 @@
+{
+ "id": "2026-12-23-us-chip-export-control",
+ "slug": "us-chip-export-control",
+ "name": "미국 대중 반도체 수출 통제 법안 가결",
+ "created_at": "2026-12-23T12:04+09:00",
+ "updated_at": "2026-12-23T12:04+09:00",
+ "as_of": "2026-12-23 12:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSDAQ -3.25%"
+ ],
+ "key_figures": [
+  "코스피 5,211 (-1.51%)",
+  "코스닥 734.52 (-3.25%)",
+  "원달러 1,338원 (+0.45%)",
+  "S&P500 7,318 (-0.42%)",
+  "나스닥 24,746 (-1.08%)",
+  "VIX 17.35",
+  "미10년물 5.01%",
+  "WTI 84.18$ (+2.73%)",
+  "금ETF 331.29 (-0.81%)",
+  "KODEX반도체 88,850 (-0.52%)",
+  "KODEX2차전지 12,810 (-0.62%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.45
+    },
+    {
+     "t": "09:30",
+     "p": 0.55
+    },
+    {
+     "t": "09:45",
+     "p": 0.09
+    },
+    {
+     "t": "10:00",
+     "p": -0.23
+    },
+    {
+     "t": "10:15",
+     "p": -0.54
+    },
+    {
+     "t": "10:30",
+     "p": -0.97
+    },
+    {
+     "t": "10:45",
+     "p": -0.77
+    },
+    {
+     "t": "11:00",
+     "p": -1.22
+    },
+    {
+     "t": "11:15",
+     "p": -1.55
+    },
+    {
+     "t": "11:30",
+     "p": -1.12
+    },
+    {
+     "t": "11:45",
+     "p": -1.18
+    }
+   ],
+   "low": {
+    "t": "11:15",
+    "p": -1.55
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.55
+   },
+   "last": {
+    "t": "11:45",
+    "p": -1.18
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": 0.42
+    },
+    {
+     "t": "09:30",
+     "p": 0.62
+    },
+    {
+     "t": "09:45",
+     "p": 0.37
+    },
+    {
+     "t": "10:00",
+     "p": 0.33
+    },
+    {
+     "t": "10:15",
+     "p": -0.04
+    },
+    {
+     "t": "10:30",
+     "p": -0.48
+    },
+    {
+     "t": "10:45",
+     "p": -0.32
+    },
+    {
+     "t": "11:00",
+     "p": -0.72
+    },
+    {
+     "t": "11:15",
+     "p": -1.03
+    },
+    {
+     "t": "11:30",
+     "p": -0.84
+    },
+    {
+     "t": "11:45",
+     "p": -0.84
+    }
+   ],
+   "low": {
+    "t": "11:15",
+    "p": -1.03
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.62
+   },
+   "last": {
+    "t": "11:45",
+    "p": -0.84
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "16:15",
+     "p": 0.0
+    },
+    {
+     "t": "17:30",
+     "p": -0.24
+    },
+    {
+     "t": "18:45",
+     "p": -0.28
+    },
+    {
+     "t": "20:00",
+     "p": -0.34
+    },
+    {
+     "t": "21:15",
+     "p": -0.48
+    },
+    {
+     "t": "22:30",
+     "p": -0.57
+    },
+    {
+     "t": "23:45",
+     "p": -0.78
+    },
+    {
+     "t": "01:00",
+     "p": -1.01
+    },
+    {
+     "t": "02:15",
+     "p": -1.35
+    },
+    {
+     "t": "03:30",
+     "p": -0.6
+    },
+    {
+     "t": "04:45",
+     "p": -0.81
+    },
+    {
+     "t": "06:00",
+     "p": -0.41
+    },
+    {
+     "t": "08:15",
+     "p": -0.34
+    },
+    {
+     "t": "09:30",
+     "p": -0.31
+    },
+    {
+     "t": "10:45",
+     "p": -0.79
+    },
+    {
+     "t": "11:45",
+     "p": -1.03
+    }
+   ],
+   "low": {
+    "t": "02:15",
+    "p": -1.35
+   },
+   "high": {
+    "t": "16:15",
+    "p": 0.0
+   },
+   "last": {
+    "t": "11:45",
+    "p": -1.03
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "16:15",
+     "p": 0.0
+    },
+    {
+     "t": "17:30",
+     "p": -0.06
+    },
+    {
+     "t": "18:45",
+     "p": -0.11
+    },
+    {
+     "t": "20:00",
+     "p": -0.13
+    },
+    {
+     "t": "21:15",
+     "p": -0.15
+    },
+    {
+     "t": "22:30",
+     "p": -0.27
+    },
+    {
+     "t": "23:45",
+     "p": -0.4
+    },
+    {
+     "t": "01:00",
+     "p": -0.45
+    },
+    {
+     "t": "02:15",
+     "p": -0.74
+    },
+    {
+     "t": "03:30",
+     "p": -0.21
+    },
+    {
+     "t": "04:45",
+     "p": -0.39
+    },
+    {
+     "t": "06:00",
+     "p": -0.19
+    },
+    {
+     "t": "08:15",
+     "p": -0.15
+    },
+    {
+     "t": "09:30",
+     "p": -0.14
+    },
+    {
+     "t": "10:45",
+     "p": -0.36
+    },
+    {
+     "t": "11:45",
+     "p": -0.48
+    }
+   ],
+   "low": {
+    "t": "02:15",
+    "p": -0.74
+   },
+   "high": {
+    "t": "17:00",
+    "p": 0.03
+   },
+   "last": {
+    "t": "11:45",
+    "p": -0.48
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 22,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 32,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국 대중 반도체 수출 통제 법안 가결과 시장의 불확실성",
+  "one_liner": "미국 의회의 대중 반도체 수출 통제법 가결로 미중 갈등 고조 및 반도체 섹터 변동성 확대",
+  "severity": "높음",
+  "what_happened": [
+   "12/22 20:32(한국시간) 미국 하원, 대중국 반도체 수출 통제 강화 법안 가결",
+   "12/22 22:12 중국 정부, 미국의 규제에 대해 '반드시 반격'하겠다며 보복 경고",
+   "12/23 00:12 트럼프 대통령, 법안 서명에 대해 '두고 보자'며 유보적 입장 표명",
+   "12/23 02:18 EU 및 일본 등 동맹국들, 자국 산업 타격 우려로 반발 기류 형성"
+  ],
+  "why_it_matters": "미국의 이번 법안은 중국의 AI 반도체 접근을 원천 차단하려는 시도로, 글로벌 공급망 재편을 강제합니다. 중국의 보복 예고는 희토류 등 핵심 소재 공급망 리스크를 자극하며, 동맹국들의 반발은 글로벌 무역 분쟁 확산 가능성을 시사합니다. 이는 반도체 기업의 매출 타격과 AI 인프라 투자 비용 증가로 이어져 자산 가격의 하방 압력으로 작용합니다.",
+  "market_reaction": "뉴욕 증시는 반도체 업종 중심으로 하락하며 나스닥 1.08%, S&P500 0.42% 하락 마감했습니다. 국내 증시는 코스피가 1.51%, 코스닥이 3.25% 급락하며 반도체 및 기술주 투자 심리가 크게 위축되었습니다. 코스피는 장중 09:30 고점 이후 11:15까지 지속적으로 하락하며 저점을 형성했습니다.",
+  "broker_takes": [
+   "신한투자증권: 엔비디아 신용 이슈와 수출 통제 불확실성이 겹치며 반도체 중심의 변동성 확대 지속",
+   "유진투자증권: 대중 수출 통제 강화로 인한 글로벌 공급망 갈등 재부각, 반도체 섹터의 단기적 하방 압력 불가피",
+   "유안타증권: 기술주 주도 하락세 속에서 유가 급등 및 비트코인 강세 등 자산 간 차별화 장세 심화"
+  ],
+  "scenarios": [
+   {
+    "name": "트럼프의 법안 거부권 행사",
+    "likelihood": "중간",
+    "trigger": "산업계 타격 및 동맹국 반발에 따른 트럼프의 최종 결정",
+    "market": "기술주 중심의 단기 반등 및 불확실성 해소",
+    "portfolio": "반도체 비중 유지 및 낙폭 과대주 저점 매수 고려"
+   },
+   {
+    "name": "중국의 실질적 보복 조치 단행",
+    "likelihood": "높음",
+    "trigger": "중국 상무부의 구체적인 제재 발표",
+    "market": "희토류 등 원자재 가격 급등 및 글로벌 증시 추가 하락",
+    "portfolio": "원자재 관련 테마주 헤지 및 방어적 자산(단기채) 비중 확대"
+   }
+  ],
+  "historical_analogs": [
+   "2022년 10월 미국의 대중 반도체 수출 통제 발표 당시 글로벌 반도체 지수 급락 사례"
+  ],
+  "watch_next": [
+   "트럼프 대통령의 법안 서명 여부 최종 발표",
+   "중국 정부의 구체적인 보복 조치 내용 및 시점",
+   "필라델피아 반도체 지수의 기술적 지지선 이탈 여부",
+   "원달러 환율의 1,340원 돌파 여부"
+  ],
+  "portfolio_note": "현재 미국 반도체(8%) 및 국내 대형주(10%) 비중은 단기 변동성 확대에 노출되어 있습니다. 불확실성이 해소될 때까지 추가 매수를 자제하고, 현금(5%) 및 단기국채(32%) 비중을 활용해 방어적인 포지션을 유지하는 것이 적절합니다.",
+  "bottom_line": "미중 갈등 재점화로 반도체 섹터의 변동성이 극대화된 상황입니다. 트럼프의 최종 결정과 중국의 보복 강도를 확인하기 전까지는 리스크 관리에 집중해야 합니다.",
+  "key_sources": [
+   "美 의회 반도체 수출통제 후폭풍... EU·日 반발, 中 보복 경고",
+   "트럼프, 의회 통과한 AI칩 수출통제 법안에 제동 시사",
+   "美 반도체 수출통제법에 中 '규제 땐 반드시 반격'",
+   "Fears grow Trump may veto export control bills",
+   "Chinese semiconductor body calls for countermeasures against US action"
+  ],
+  "usage": {
+   "in": 7615,
+   "out": 1226,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "미국의 반도체 수출규제에 일본 장비업계 촉각…실적 악화 우려 - KBS 뉴스",
+    "desc": "미국의 반도체 수출규제에 일본 장비업계 촉각…실적 악화 우려 KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TWmQtaGtrejViYW4zRzRtQWYyVDdHcENzcGo5QjY1alNEYV9NdURhZVQydkJzOFNEX2RDaE42RjNNVHRoejh5aVZnQ1pwTHpyNk9Ed2xsS1p2YWs?oc=5",
+    "pub": "Wed, 23 Dec 2026 01:13"
+   },
+   {
+    "title": "美 대중 반도체 수출규제에 日장비업계 촉각…실적 악화 우려 - 연합뉴스",
+    "desc": "美 대중 반도체 수출규제에 日장비업계 촉각…실적 악화 우려 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FN2o0QlhoajFhVTlXc3Rnb0NDX2xzWGJFal9RN25qMWxhcWNQQlJvR0NicjY4dmRqQ1liQmJMVkpKS215OHJnbFJFb0ctMFJ2RlZINFN6Sk1NeHfSAWBBVV95cUxPWTlmM3VEU0NDQUc3SWZ1bFh4bFQwN19yS0F0Y0U3R1IxM1E5aEwtVUVUUVpHQmt2N1dqWFA4SEhZaEc1ZGZRSkEyaDJLelhja1d6TXdObEdSU2NNN2V1aWw?oc=5",
+    "pub": "Tue, 22 Dec 2026 23:56"
+   },
+   {
+    "title": "미국 반도체 수출 통제 강화…정부·업계 대응 논의 - 연합뉴스TV",
+    "desc": "미국 반도체 수출 통제 강화…정부·업계 대응 논의 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFUFB4djE4YkFReGo0dHR4THY4UTZkcHhrd05hbWdUczFjaDhNbWJ6VlN6Yk5ZVlExNmVyNm1NWUNOdmVDQ0gtallnb2dyZUlzR2dFMWdwR3c4UnRoYWpERV8wc3NyRmM?oc=5",
+    "pub": "Tue, 22 Dec 2026 20:32"
+   },
+   {
+    "title": "美의회 반도체 수출통제 후폭풍... EU·日 반발, 中 보복 경고…트럼프 ‘고심’ - 조선일보",
+    "desc": "美의회 반도체 수출통제 후폭풍... EU·日 반발, 中 보복 경고…트럼프 ‘고심’ 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWjA3OFNUQU16NnZ3NUViTWwyWFZLMVN2V3dCVXNVOE5sSGhPV0M5Y3dOQm50SG9hdTdNdjNPd0M0MEFwWnZwSjlxT0dXa0MzeFBxVkFtU3hpR3cwZVZFemZ2d2VKQ2dYNTFtTlpCVVJWZllsRWpxeENxeTdob1lmUWtIOA?oc=5",
+    "pub": "Wed, 23 Dec 2026 02:18"
+   },
+   {
+    "title": "[뉴욕 증시] 美 의회 對中 반도체 수출 규제 강화 법안 통과...뉴욕 3대 지수 동반 하락 - 한양경제",
+    "desc": "[뉴욕 증시] 美 의회 對中 반도체 수출 규제 강화 법안 통과...뉴욕 3대 지수 동반 하락 한양경제",
+    "src": "한양경제",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBibW9rNTk2eUswNkxYdFF3Z0RIT2tuVlFETDU0RzRDZ29ITTdqYm1FMk5oY2k5M1BlTnBKNzlULWJteGp6RnZGRUdWNGZzdHd5M1Q2RFlQUEtUbFcwak5zSVFGV0oxSWxVM2dFV1ZMRy1Udw?oc=5",
+    "pub": "Wed, 23 Dec 2026 00:51"
+   },
+   {
+    "title": "미국 반도체 통제법에 중국 \"보복\"·유럽 '반발' - MBC 뉴스",
+    "desc": "미국 반도체 통제법에 중국 \"보복\"·유럽 '반발' MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OcHNTTkdheGxxaXllQ1g2WnhqTE5RX1B1MFZfNVRXaXpYUmZHZm9aWlZ3aEE4VHZsa1RpNkY4Y3JhNmRnc2lJN3R0MnhNOWd4Uk9xM3dwcWVwZWtXWWNaUjM3VHNCR2NlSXpmNzBhWllvQ01GOFhoTXVOZ9IBe0FVX3lxTE9IUjJYRExISzI4bjNma2FrSGdoWExwZHlIUmh4a0xCRnFvVk5IZW0zcDFCcHEyc2xrR3FucDdjMksyeVM4LWpNbUtReE1EM0FwM09rbFdydTJuYURRMFlxZTlNd192RHlsMWhxZFFsbm1JOVJRRDRDTVVwRQ?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:12"
+   },
+   {
+    "title": "트럼프, 對中 AI 반도체 수출통제 법안 서명 유보…\"두고 보자\" - 조세일보",
+    "desc": "트럼프, 對中 AI 반도체 수출통제 법안 서명 유보…\"두고 보자\" 조세일보",
+    "src": "조세일보",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82bFZGbjlCa0lhRkRfM1RNdmpEc1RMeGFUdkgtY0g4LWVCZmlRTEtyX3pFdjZHTDBqTVlneVp4bXR0ZXNCNDhwVUZDeldvLUxRU0ZwM081dzVvVzU3MzB3?oc=5",
+    "pub": "Wed, 23 Dec 2026 00:12"
+   },
+   {
+    "title": "美 하원, 반도체 수출통제 강화 법안 가결…韓 기업의 중국 공장 영향 주목 - SPN 서울평양뉴스",
+    "desc": "美 하원, 반도체 수출통제 강화 법안 가결…韓 기업의 중국 공장 영향 주목 SPN 서울평양뉴스",
+    "src": "SPN 서울평양뉴스",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qSTR0S0xCZHdzUGVCSlBZRjhSSFJhZy1EeGZTbUVZV1pKMlVOOFZHR2FzZ2xDeVY2ODc1S1hUTHBvWnVGYkJBTzkyVFJVaWxPTzJEVU9WTmlwOVRlYUdXS3cyQXd5OW94dGlr?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:32"
+   },
+   {
+    "title": "美 반도체 수출통제법에… 中 “규제 땐 반드시 반격” - 문화일보",
+    "desc": "美 반도체 수출통제법에… 中 “규제 땐 반드시 반격” 문화일보",
+    "src": "문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kTlZWTnNBRUxpbm5VbVhYWDZyY3MyV2JKV20zVDBOYk9GQjZjRlo0OE5pYnJialJsYjQySjFlcjA1ZVRPaUhmY0Vqam1xTk1P?oc=5",
+    "pub": "Wed, 23 Dec 2026 02:53"
+   },
+   {
+    "title": "美 칩 수출통제법에 트럼프 선택은…中 \"반격\" 경고, 글로벌 파장 - 티제이비",
+    "desc": "美 칩 수출통제법에 트럼프 선택은…中 \"반격\" 경고, 글로벌 파장 티제이비",
+    "src": "티제이비",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LbTJFX2NFVENPdTg1Zk1tMC14UEVYckRiV0djQ0d6a0sxc1BWM1hyeXlwQnZPUndJR3ItNDJ6WE8weXBKSVVfcnJXUkxnTEU3VTNNbDNDUmZMMmcw?oc=5",
+    "pub": "Wed, 23 Dec 2026 01:02"
+   },
+   {
+    "title": "中 겨냥한 美 반도체 규제 후폭풍⋯EU·日 반발에 자국 업계도 우려 - 아이뉴스24",
+    "desc": "中 겨냥한 美 반도체 규제 후폭풍⋯EU·日 반발에 자국 업계도 우려 아이뉴스24",
+    "src": "아이뉴스24",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yT1d4Q1lqZnBHangwREszWUF5bHl3bjRmUnF4emozTmtna2ZHajZtckV6dkQ0dVEydk1zTWZCQk11V2xTUkpienRqNA?oc=5",
+    "pub": "Wed, 23 Dec 2026 01:41"
+   },
+   {
+    "title": "트럼프, 의회 통과한 AI칩 수출통제 법안에 제동 시사…\"산업 타격 우려\" - 뉴스핌",
+    "desc": "트럼프, 의회 통과한 AI칩 수출통제 법안에 제동 시사…\"산업 타격 우려\" 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRUN6SEYxSDdNd3pLRC1ORVp2ak1pNExtT01pVjJvcGZScTFBV3RjaVc2bFNaWkprS3lUWkowckVmcnp4YXZiaWVjTVIzWW1mb1RLN2pvWldkZw?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:58"
+   },
+   {
+    "title": "中, 美 반도체 수출통제법 통과에 \"반드시 반격\" - 연합뉴스TV",
+    "desc": "中, 美 반도체 수출통제법 통과에 \"반드시 반격\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43WlUzakVzUkwtYjkybzdDUE5wOEhFZUdvcWxFbEY2OEZxZnppRVNlRGVsS1RtYklMMGNIQ2FLQUVqemkxM3haNDZ2Q1hmaUkxdkQxZXZ4LUFqUFhlazdlbkg2cnREVFE?oc=5",
+    "pub": "Tue, 22 Dec 2026 20:28"
+   },
+   {
+    "title": "[특징주] 美 반도체 수출통제법에 중국 보복 우려…희토류 관련주 강세 - 연합뉴스",
+    "desc": "[특징주] 美 반도체 수출통제법에 중국 보복 우려…희토류 관련주 강세 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZ1RlbWxkcFlSMFhjbFgxQ3p3WXdicE8tVTl0UDNuaEl5b2Y2bDNKSUNnd3lKdjd3UTRkOEJDTUE2bFd4R2NRSUJuV0tKVTBZajRYQnZKU0JERVnSAWBBVV95cUxObGFJdEYydnVPTlhNdVBXLW02Nmw5QXFabWtDZEl1bE42YjRGTmVtcl9LT3JvQjBCYi1HY3VHWXk4VXFpZ2t0N3JtYUl6Q01sMFZfb3FSNmM1WGxrV0VyTHU?oc=5",
+    "pub": "Wed, 23 Dec 2026 00:52"
+   },
+   {
+    "title": "대중 수출통제 강화, 기술주 휘청…반도체지수 급락 - KBS 뉴스",
+    "desc": "대중 수출통제 강화, 기술주 휘청…반도체지수 급락 KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMUNXeU9kYkp3S3hxenZpeF9McVpSUl9EUXc5SW5jMG84bFJod0tQNm9qNUtwcGliZjl2R3p0MDhNVlNxb2loMUFtSG96aWJwd1gwZ0RzYVZNUXhxdVNaOGdpcW9mQQ?oc=5",
+    "pub": "Tue, 22 Dec 2026 21:37"
+   }
+  ],
+  "en": [
+   {
+    "title": "Fears grow Trump may veto export control bills - Semafor",
+    "desc": "Fears grow Trump may veto export control bills Semafor",
+    "src": "Semafor",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkxrTHhnVFE3bVFzek5MRnNZR2V3TEZVX29ZYUV3UHRJMFYzdTFTRGNaN29qLXgtLWhFdGwydjFoYWE4TXBVQ2w5Z1ptQzhuOGN4bXJVYWZ6dkRhcE10cnZndUhKQWpXSzRLZzRiQWxGSkpXNEowLURCWVNmcEZRT19naTlNNE5RdC1tRi1qZHlnVmc?oc=5",
+    "pub": "Wed, 23 Dec 2026 00:34"
+   },
+   {
+    "title": "Trump leaves open whether he’ll sign AI chip export control bill - CNBC",
+    "desc": "Trump leaves open whether he’ll sign AI chip export control bill CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:15"
+   },
+   {
+    "title": "Trump signals hesitation over signing chip export control bill - Yahoo Finance",
+    "desc": "Trump signals hesitation over signing chip export control bill Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5",
+    "pub": "Tue, 22 Dec 2026 23:08"
+   },
+   {
+    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction - NPR",
+    "desc": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
+    "pub": "Tue, 22 Dec 2026 13:30"
+   },
+   {
+    "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US - South China Morning Post",
+    "desc": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US South China Morning Post",
+    "src": "South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHJjXzVONkNyYXM4VmVPTHhqT1ZzNUwxRHVSNU9rdjRSc016UGNZc1lLQ0NlZDd6QUIycVphdXpYUm5zVFdaV19GT3BUNFg4bkMyanpRZGFqcFJWdzlSckhWWVhaWXVfMnRvSGtldHBZRnNHenVaUDVubERXQ2FLVVkzQWdxaURMSWY0RTNMWjBGUnJCVUFSaW1vVUcyZTJwc0NqT2FlelhkT1VLcDJCQ1Nha1FjYXVTRkVyRUM4UHQ3aUd3NGZqTHpR0gHKAUFVX3lxTE10bTh0YVBmbHNPbi1GWk9TNnRjcXJHTWxjV0ZLUkZKOFZxTFlEVVVDOTRhSjRPbk1Gb3l0aS1BTzFtd3BiRFZsR2g4cnlhQVNkdjhFenhWbEQxTWFjWHBRZENEX0xReW5ONERQRl9ZY014ZjR2R2NMcGpZVUlCMF80NUxPRXZkVXZMTUMxazhFR2RQZ2lfdjRVTkd2eUNRaEg5ejZrOWhWeURzUlQ4Zmo1NVcwQU9JRGFJYk5YNzl2Q0N3Qm9mdWRLYVE?oc=5",
+    "pub": "Wed, 23 Dec 2026 01:22"
+   },
+   {
+    "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously - ABC News - Breaking News, Latest News",
+    "desc": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously ABC News - Breaking News, Latest News and Videos",
+    "src": "ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUJHYkRpbjQ5U1NMUXBzemJVSEpTWm45MU1FNERrbDlZTGZlMlJNZDNlRzhZLUtMdWNTVVF3RlNGeWp1V25ydFNkQ2c4T3h3U0dlTFY3MG5mdFhWdzZCRFBvT0t1Z1VuY3U4NUpuMkk0NjR0eVhsZThqM0pIWWFKNzlCRm81WWdPa1h1Z1hZckZGTlNBTmo1YmducUlDbDhzU2ZyazBJclRSMDc30gGyAUFVX3lxTE11bTNTTVJqd3BfNl9GelhwMkl5Rmx4V1lYd0o1Mmx4WHFWRmZPekZqQzRHdDBxT0NuLU5heEdDelI4cDJCa2k1NDJacUxwZzNXQVdKeWM2LTZJT3ZRVVVOdTN2MjFrcENiNVNuS2dnTlhmSUlKd2VJblFud09HSVZ5X1FOalMyWmM3TW01bmRtTXF3RThUQUdKeWxPdHAzTk1EUDFCdm5vNmhSWk84Y25VQVE?oc=5",
+    "pub": "Tue, 22 Dec 2026 23:44"
+   },
+   {
+    "title": "Congress Just Passed ‘Significant’ New Export-Control Legislation. Here’s What It Would Do. - Kharon",
+    "desc": "Congress Just Passed ‘Significant’ New Export-Control Legislation. Here’s What It Would Do. Kharon",
+    "src": "Kharon",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01M1BaTkpoMHl1WDlFRlhod05WQlpKUHZOZURob1NnYXBicnhOSG02SUE0b1RpTXlfOXZNTkN1U1YwMkVHWWpZVmw1M3pjMVR6eUdqQ3RIMkg1eHM0RzJzMnRIR2s4NjRSUkZRUzVhNmxQSVcwcmZrbkZB?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:03"
+   },
+   {
+    "title": "Chinese semiconductor body calls for countermeasures against US action - Reuters",
+    "desc": "Chinese semiconductor body calls for countermeasures against US action Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM?oc=5",
+    "pub": "Tue, 22 Dec 2026 14:19"
+   },
+   {
+    "title": "$3.33M Grant awarded to Samsung Austin Semiconductor - Texas Border Business",
+    "desc": "$3.33M Grant awarded to Samsung Austin Semiconductor Texas Border Business",
+    "src": "Texas Border Business",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDhrV0pYeWRiOXZORngtVzBEdHFWeF9ZSG9EZVJJSXVUeHlSM2x0amNNb1V5QThwdHNBaGFCYnRmem5XLXJiSzhjUnNWZVYxOXZPcFhpTzNndEhmekZYWXJzd0R5OXhUZDNZSFhuN00zMl9nTWthRjk0Q09uQXhCMDZKOFNKaHdDZDJoWg?oc=5",
+    "pub": "Tue, 22 Dec 2026 21:48"
+   },
+   {
+    "title": "South Korea assesses impact of tighter U.S. chip export controls - upi",
+    "desc": "South Korea assesses impact of tighter U.S. chip export controls upi",
+    "src": "upi",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbE5GZUpQbnBhdlY0d0dlelVyUEV1ZTNSdFRGbmNabTJtQWpzT3hDeUI5c2JqV2FpTDdpZHFVWVNIV2dPakczc3dpVHFUV1JqMWZzT011TjNyQkhWS3VWSkdiZ01TQW1Ma1pWV2JhckZETmJTMkRlWU5pUmZ5VW9HVF9EX0Y0c0JqWmdPWTVfSkNJbzZZcVlTNnJ1dVBJaTV0SUJDWkFYb0dDTFhDUWfSAbMBQVVfeXFMT2ZEcTdnVnpTcENsVHV4S1VUZE05ZUhPTkNtdDhGWk5pVXVTQkliM0hFQWR6VWlUOWlFNFZuSkFsamxhZThKWHRXVGktajhoOEJKTV9Qc2R6U2dzSl93NkdWbnRNcElUMF9yM0YyZWxVaXkxbzV6Uk5uWW9fZUdXbXN6NEtqbDJsTWxlSVdjTlZTLWRJVTh4cTlaZWxUdFhnX2xzRmNEdG5VQ0N1VXNUNko4TGs?oc=5",
+    "pub": "Tue, 22 Dec 2026 23:51"
+   },
+   {
+    "title": "Do the Semiconductor Stocks Deserve the Benefit of the Doubt? - RealMoney Pro",
+    "desc": "Do the Semiconductor Stocks Deserve the Benefit of the Doubt? RealMoney Pro",
+    "src": "RealMoney Pro",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelFESXp0QkQyZ1MxWEt5ejROVGVSS1JNYTE3V2UxVUhQWm1wcTBVMGU4b0pwMDVKQy05RnR3SnF5MkpDeWFTNlEtMzMyVXpmMDd2c3NNX2JwUDFfRG9kOWt4czgzTGVicG1QSUxRSEJRLWQ2NFRScWNpaGlFdktNc2tWc2ZlYmtXamMweDJrREhUY0VHOTZFMGxmYnJfMHM?oc=5",
+    "pub": "Tue, 22 Dec 2026 23:17"
+   },
+   {
+    "title": "U.S. Congress Tightens Semiconductor Export Controls, Sparking Pushback From China, Allies - 조선일보",
+    "desc": "U.S. Congress Tightens Semiconductor Export Controls, Sparking Pushback From China, Allies 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanl1TmFUNlZuZWhPS0J6SUUydldERWZBSGpZdjI0MnhyVm0wTjVaM2RlYlZfN3p4a3c0d3E1cEVxeGRPNnpNVXZNNkRLdmpxVEFqcDdsbXZyZlJ2QzJXT2dtUUtrdzRpcldhQWwyMElaWUtNdmN5c0p1VExtWlhySm9WRXg1NjVO?oc=5",
+    "pub": "Wed, 23 Dec 2026 02:30"
+   },
+   {
+    "title": "Swiss Semiconductor Company Picks Dallas for U.S. Headquarters - D Magazine",
+    "desc": "Swiss Semiconductor Company Picks Dallas for U.S. Headquarters D Magazine",
+    "src": "D Magazine",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORVJyTmNPT3VUOUJvaEF0cXlVb3p0OW91bnVzVHdTRm93NkRXbGJkSUZpVEJWUkRUT3BONTYzZ3MzeXZ3cWRUZjRVNFlzTEE0c1JxeTN4Z3Z2OERkandxcmR5aWpsZ08tTlY5cUdEa1U4ZUJSdkM3MXg0b2phc0hzbmxrcER2Mnhqbng2WGdfTlBqY2UtZnFuNThSZHdrRW5MLU1QemFxSWdPTVdGT1JHdVJvMA?oc=5",
+    "pub": "Tue, 22 Dec 2026 17:23"
+   },
+   {
+    "title": "China chip industry body urges strong countermeasures against US export control bill - Global Times",
+    "desc": "China chip industry body urges strong countermeasures against US export control bill Global Times",
+    "src": "Global Times",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NbFpRZmpJOHZSbHBxOFE0SzNzSW1kZmdXUk5ESDN4S3Bub0h5ZkpYVWV0eXUxZm5MX3Q2QlRwN1VwNEVQN05WckFILVRaUmZlcmU4WlJVVTJSUEFSMFZMY2dR?oc=5",
+    "pub": "Wed, 23 Dec 2026 01:50"
+   },
+   {
+    "title": "Trump Declines to Commit to Signing AI Chip Export-Control Bill - Unite.AI",
+    "desc": "Trump Declines to Commit to Signing AI Chip Export-Control Bill Unite.AI",
+    "src": "Unite.AI",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmk1TkZrb2VhajRFM05EQm45QWJnUE05TGFldHVfdFcwdEZKcnZDSk9xalFkTUJpeGpvdlJNbXVoZS1wTE9sWnd0SjU4ejZ6ZlpYMW5OYXBJSHNvZU95UzRvLUhaS3Q1N1R2SW8zODNyMExlX3NQWWNJMzFfMTFMVkkyTHhYbWdGNWYzVGtn?oc=5",
+    "pub": "Tue, 22 Dec 2026 23:18"
+   }
+  ],
+  "telegram": [
+   "[신한 전략 12-23 10:49] 마켓레이더(12월 23일, 오전) 리서치본부 주식전략팀\n『반도체 노이즈에도 개선된 수급』\n투자전략부 김기백 ☎️02-3772-2649\nKOSPI는 0.7% 상승한 5,209.5p. Nvidia 발 신용 이슈에도 수출통제법 통과 여부 불확실성 속 반등\nKOSDAQ은 1.1% 하락한 736.5p. KOSPI 수급 쏠림에 대형주 전반 움직임 제한되며 지수 소폭 약세\nKOSPI는 0.7% 상승한 5,209.5p. Nvidia 발 신용 이슈에도 수출통제법 통과 여부 불확실성 속 반등\n:美 12월 CB 소비…",
+   "[글로벌마켓인사이트 12-23 10:43] 마켓 뷰 (12월 23일)\n▶ Summary: 외인·기관 순매수 출발\n- 코스피 5,277.97(+104.65p, +2.04%), 코스닥 743.41(-0.840p, -0.13%) \n- 美 반도체 수출 통제와 미중 갈등 부각에도 코스피 2% 상승 출발해 5,200선 돌파, 외인·기관 순매수 출발\n· 오르비텍: 원전주 강세 속 원전해체기술 경쟁력 재부각. 항공사업부 매각에 따른 원전 중심 사업재편 기대도 긍정적. 오르비텍(+22.08%)\n· LS에코에너지: 베트남 법인 매출 성장과 내년 1월 예정된…",
+   "[미래에셋 ETF(윤재홍) 12-23 08:35] 장시작 전 보는 코스닥 뉴스(12/23)∥미래에셋증권 윤재홍\n　\n[자료]\n'코스닥 Level-UP의 시그널' 점검(8/24)\nhttps://han.gl/jKhre\n　\n　\n<주요 뉴스/정책>\n　\n✅1. 반도체·방산·원전 코스닥 상장 지원…맞춤형 심사 도입\n• 한국거래소, 반도체·방산·원전 코스닥 상장 지원 위한 코스닥 상장규정 시행세칙 개정 예고\n• 가치사슬 협력관계와 수요처의 평가·인증·양산 승인, 공급망 입지나 수출 여부·가능성 등을 함께 평가할 예정\n[링크] https://www.yna.co.…",
+   "[신한 전략 12-23 08:30] ★ Daily Market Digest - 2026년 12월 23일\n투자전략부 김기백 ☎️?02-3772-2649\n▶️ Daily Review Summary\n- 미국 시장은 경기 지표 소화 가운데 수출통제에 신용 이슈 더해진 반도체 중심 하락. S&P500 -0.4%, NASDAQ -1.1%, Dow -0.04%\n- 美 12월 CB 소비자신뢰(92.2p) 예상치 크게 하회. 코로나19 이후 월간 최대 낙폭\n- 中 상무부, 반도체 수출통제법 통과 반발하며 대응 예고→무역 분쟁 확산 가능성\n- S&P…",
+   "[유안타 투자전략 12-23 08:20] 🧿 유안타 AI 미국 주식시장 마감시황(12/23)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n엔비디아 신용등급 강등과 반도체 수출 규제 강화가 AI 대장주를 일제히 끌어내린 가운데, 호르무즈 해협 긴장에 유가가 급등하고 비트코인만 홀로 6%대 상승한 차별화 장세였습니다.\n━━━━━━━━━━━━━━━\n🔥 [1] 오늘의 핵심 이슈 5가지\n1️⃣ 기술주 주도 하락, 4대 지수 동반 약세\n • 반도체·AI 대형주 매…",
+   "[한화 투자전략 12-23 08:03] ★ 주식 아침 시황 (12/23)\n- 다우지수 49,781.23pt -0.04%\n  S&P500지수 7,318.07pt -0.42%\n  나스닥지수 24,745.98pt -1.08%\n- 뉴욕 증시는 반도체 악재 겹치며 하락 마감. 미-중 반도체 수출 통제법 통과에 램리서치(-5.78%) 등 장비주 및 중국 매출 비중이 높은 기업 중심 낙폭 확대. 여기에 S&P가 엔비디아(-4.60%) 신용등급을 'AA-, 부정적'으로 하향 조정하며 반도체 업종 전반 투자심리 악화. 반면, 호르무즈 해협 유조선 공격…",
+   "[유진 전략(허재환) 12-23 07:53] 안녕하세요, 유진투자증권 시황 담당 이준영입니다. 자세한 내용은 자료 참고 부탁드립니다. 감사합니다!\n[美 반도체 수출통제에 다시 멀어진 5,300pt(12/23) - 유진 시황 이준영]\n📍간밤 해외 증시: 칩 수출통제법 의회 통과 & 엔비디아 등급 강등에 필 반도체 -4.6%\n- 뉴욕증시 3대 지수는 대중 칩 수출통제 강화 & 엔비디아 신용등급 강등에 5거래일 만에 하락 전환(다우 -0.04%·S&P500 -0.4%·나스닥 -1.1%·필 반도체 -4.6%). S&P500 섹터는 정보기술(-2.1…",
+   "[신한 전략 12-23 07:51] 『[국내주식전략] 2027년은 장부가 랠리의 시간』\n주식전략 노동길 ☎️02-3772-4455 \n- 반도체 업황을 의심하는 동안에도 기업의 자기자본은 축적\n- 2026~27년, 과거 8년분에 해당하는 장부가 증가 전망\n- 2019년 이익 침체를 대입한 KOSPI 수익성 추산\n- 이익 침체 수익성의 지속 기간을 좌우할 요인\n- 장부가 증가에 따라 KOSPI 하단도 완만히 우상향\n※ 원문 확인: http://bbs2.shinhansec.com/board/message/file.pdf.do?attach…",
+   "[유진 전략(허재환) 12-23 07:46] How the US Is Tightening Its Squeeze on China's Chip Access (12/23)\n- 미국은 수년간 최첨단 반도체에 대한 중국의 접근을 억제하기 위해 관련 기술의 수출을 제한해 왔음.\n- 중국이 최첨단 칩을 자체 생산하는 능력도 겨냥해, 실리콘 웨이퍼에 미세 회로를 새기는 데 필요한 고도로 특수한 장비의 판매를 제한하도록 동맹국들을 설득해 왔음.\n- 미국은 AI 발전이 중국의 군사력을 강화할 것이라며 수출 통제를 국가 안보 문제로 규정해 왔음.\n- 그럼에도 …",
+   "[글로벌마켓인사이트 12-23 07:28] 글로벌 마켓 브리핑(12월 23일)\n▶미국증시 5거래일만에 하락..반도체지수 4.5%↓\n*Key Indices\n1. 미국증시 주요지수\n-다우존스 산업평균: 49,781.23/ -0.04%\n- S&P500: 7,318.07/ -0.42%\n- 나스닥 종합: 24,745.98/ -1.08%\n- 나스닥100: 27,528.25/ -1.33%\n- 러셀2000: 2,676.86/ -0.70%\n- 필라델피아 반도체: 9,662.64/ -4.57%\n- VIX: 17.35/ +2.06%\n2. S&P500 업종지수…",
+   "[미래에셋 시황(서상영) 12-23 06:27] *한국 증시 관련 수치: 선반영 Vs. 외국인 수급 그리고 업종 차별화\nMSCI 한국 증시 ETF는 2.20% 하락. MSCI 신흥지수 ETF도 1.48% 하락. 필라델피아 반도체 지수는 4.57% 하락. 러셀2000지수는 0.70% 하락. 다우 운송지수는 0.10% 상승. KOSPI 야간 선물은 0.18% 하락. 전일 서울 환시에서 달러/원 환율은 1,339.30원을 기록. NDF 달러/원 환율 1개월물은 1,336.00원을 기록. \n미 증시의 하락 원인인 반도체 규제 법안 통과에 따른 미-중 …",
+   "[미래에셋 시황(서상영) 12-23 06:26] *특징 종목: 엔비디아, 마이크론, 브로드컴, AMD 하락 Vs. 메타, 아마존, 희토류, 비트코인 상승 \nAI 반도체: 미·중 갈등 재확산에 하락 후 옵션 수급 변화에 변동성 지속\n엔비디아(-4.60%)는 미 의회의 대중국 반도체 수출통제 법안 통과와 중국의 맞대응 예고에 하락. 여기에 장중 S&P가 신용등급을 AA에서 AA-로 하향 조정하고 전망도 부정적으로 제시하자 일시적으로 낙폭이 확대. 다만, 주가 하락에도 콜옵션이 더 많이 거래됐고 장중 낙폭 낙폭 축소되는 등 변화는 지속. AMD(-5…",
+   "[미래에셋 시황(서상영) 12-23 06:26] 중국 기업: 미국의 반도체 규제 강화에도 소비 관련 기업 차별화\n알리바바(-0.08%)와 바이두(-0.02%)는 미국의 첨단 AI 반도체 수출통제 강화로 향후 AI 인프라 구축 비용 증가와 고성능 반도체 확보에 대한 불확실성이 부각되며 하락. 샤오펑(-1.79%) 등 전기차 관련 기업도 부진. 반면 핀둬둬(+1.80%), 징둥닷컴(+2.29%) 등 소매유통기업, 트립닷컴(+1.63%) 등 여행주, KE홀딩스(+5.44%) 등 부동산 관련주 등 중국 내수 및 서비스 관련 기업들은 상승하는 업종별 차…",
+   "[미래에셋 시황(서상영) 12-23 06:26] 12/22 미 증시, 미-중 갈등과 중동 불안에 반도체 중심 하락 후 옵션 수급 변화에 낙폭 축소\n미 증시는 아시아 시장에 이어 미 하원의 대중국 반도체 수출통제 법안 통과와 중국의 맞대응 예고에 반도체 중심으로 하락 출발. 특히 중국 매출 감소와 핵심 소재 조달 불안이 부각되자 광통신 등 AI 인프라 관련 기업들로 매물이 확대. 여기에 중동 불안에 따른 국제유가 상승과 소비자신뢰지수 급락도 부담. 다만 실제 소비지표가 견조한 가운데 에너지, 필수소비재 등으로 매수세가 유입되는 등 차별화가 진행.…",
+   "[글로벌마켓인사이트 12-22 19:47] 한국&중국 마켓 클로징(12월 22일)\n \n외국인 13거래일 연속 '팔자'\n \n# 국내 마감\n▶️ Summary\n· 코스피 5,173.41(-2.21%), 코스닥 744.27(-1.97%)\n· 美 반도체 수출통제안 통과에 미중 공급망 갈등 우려 재부각. 반도체 등 대형주 중심 지수 하락 견인. 외국인은 코스피 13거래일 연속 순매도\n· IMF, 재정 우려에 따른 기간 프리미엄 확대로 글로벌 장기물 금리 상승세\n· 러시아, 11월 원유 생산량 848만 배럴/일, 우크라이나의 정유시설 공격 등에 23…"
+  ]
+ },
+ "usage": {
+  "in": 7615,
+  "out": 1226,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-23-us-chip-export-control",
+  "slug": "us-chip-export-control",
+  "name": "미국 대중 반도체 수출 통제 법안 가결",
+  "title": "미국 대중 반도체 수출 통제 법안 가결과 시장의 불확실성",
+  "one_liner": "미국 의회의 대중 반도체 수출 통제법 가결로 미중 갈등 고조 및 반도체 섹터 변동성 확대",
+  "severity": "높음",
+  "created_at": "2026-12-23T12:04+09:00",
+  "updated_at": "2026-12-23T12:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-22-us-china-chip-ban",
   "slug": "us-china-chip-ban",
   "name": "미국 대중 반도체 수출 통제법 통과",

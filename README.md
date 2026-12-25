@@ -2,16 +2,14 @@
 
 ## 🟢 유지 — 신규 매수 보류 및 포트폴리오 관망 유지
 
-**2026-12-25 12:00 KST** · 장중 · 레짐 🟡 중립 · 전술 🟡 **중립**  
-코스피 5,246 (+0.44%) · 코스닥 737.23 (-0.45%) · 원달러 1,334원 (-0.2%) · S&P500 7,431 (+0.71%) · 나스닥 25,187 (+0.63%) · VIX 14.82
+**2026-12-25 12:04 KST** · 장중 · 레짐 🟡 중립 · 전술 🟡 **중립**  
+코스피 5,246 (+0.44%) · 코스닥 737.23 (-0.45%) · 원달러 1,333원 (-0.24%) · S&P500 7,431 (+0.71%) · 나스닥 25,187 (+0.63%) · VIX 14.82
 
 _선행 신호 종합 라벨이 혼재 상태를 보이고 있으며, VIX 14.82와 크레딧 스프레드(+1.63%p)는 안정적이나 반도체 상대강도가 약세를 보여 방어와 공격이 교차하고 있습니다._
 
 > 🚩 **심각도 높음 이벤트 진행 중: 미국 대중 반도체 수출통제법 가결에 따른 시장 충격 — 보유 종목 영향 점검**
 
 > 🚩 **심각도 높음 이벤트 진행 중: 미국 대중 반도체 수출통제 법안 가결에 따른 시장 영향 분석 — 보유 종목 영향 점검**
-
-> 🚩 **심각도 높음 이벤트 진행 중: 미국 대중 반도체 수출 통제 법안 가결과 시장의 불확실성 — 보유 종목 영향 점검**
 
 > 🔎 **이벤트 심층 분석 (중간)** — [미중 무역휴전 6개월 연장 합의: 단기 불확실성 해소와 글로벌 증시 반등](https://kayla713.github.io/Market-Brain/events/?id=2026-12-24-us-china-trade-truce-extension) · 미중 무역휴전이 2026년 7월 10일까지 6개월 연장되며 글로벌 증시가 상승했습니다. _(2026-12-24 08:05, 1차)_
 
@@ -56,7 +54,7 @@ _선행 신호 종합 라벨이 혼재 상태를 보이고 있으며, VIX 14.82�
 | 달러지수 (20일) | +2.31% | 🔴 위험 | 달러 강세 가속은 신흥국·위험자산에 역풍 |
 | 구리/금 (20일 상대) | +0.25%p | 🟢 양호 | 구리>금이면 경기 기대 개선 |
 | 금리차 (10Y−5Y) | +0.17%p | 🟡 주의 | 정상 기울기 |
-| 원달러 속도 (5일) | -0.39% | 🟢 양호 | 원화 안정/강세: 외국인 유입 우호 |
+| 원달러 속도 (5일) | -0.43% | 🟢 양호 | 원화 안정/강세: 외국인 유입 우호 |
 | 반도체 상대강도 (5일, vs S&P) | -7.98%p | 🔴 위험 | 주도주가 먼저 꺾이면 지수가 따라감 |
 
 _지수 등락(후행)보다 먼저 움직이는 신호. 전술 자세는 이 신호와 일정으로 정합니다._
@@ -298,7 +296,7 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 |---|---:|---:|---:|---:|
 | KOSPI | 5246.43 | +0.44% | +1.8% | +11.36% |
 | KOSDAQ | 737.23 | -0.45% | -0.84% | +12.43% |
-| USD/KRW | 1333.56 | -0.2% | -0.39% | -0.74% |
+| USD/KRW | 1333.1 | -0.24% | -0.43% | -0.78% |
 | S&P 500 | 7430.93 | +0.71% | +3.26% | +3.45% |
 | NASDAQ | 25187.15 | +0.63% | +3.14% | +6.79% |
 | VIX | 14.82 | -5.48% | -27.28% | -44.7% |
@@ -344,20 +342,8 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - **[신한 전략 12-24 15:57]** 국내 주식 마감 시황 - 12월 24일 [↗](https://t.me/shStrategy/7310)
 - **[대신 전략 12-24 15:04]** [장 중 시황] 대외 정책 불확실성 완화, 외국인 매도세에 상승 탄력 제한 [FICC리서치부 전략/시황: 이경민] [↗](https://t.me/daishinstrategy/6512)
 
-## 참고한 뉴스 (57건)
+## 참고한 뉴스 (45건)
 
-- [[12.25] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37830&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
-- [[12.24] 미국, 對中 무역휴전 6개월 연장 합의. 11월 근원 PCE 물가는 3년 만에 최고 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37827&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
-- [[12.23] S&P, Nvidia 신용등급 강등. 美 12월 컨퍼런스보드 소비자신뢰는 큰 폭 하락 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37824&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
-- [[12.22] 미국 하원, 첨단 반도체 수출 통제 법안 가결. 중국은 반발 속 對美 갈륨 수출 재개 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37821&mn=001002&skey=&sval=&pg=1&pp=10) · 국제금융속보
-- [[12.25] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37830&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.24] 미국, 對中 무역휴전 6개월 연장 합의. 11월 근원 PCE 물가는 3년 만에 최고 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37827&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.23] S&P, Nvidia 신용등급 강등. 美 12월 컨퍼런스보드 소비자신뢰는 큰 폭 하락 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37824&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.22] 미국 하원, 첨단 반도체 수출 통제 법안 가결. 중국은 반발 속 對美 갈륨 수출 재개 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37821&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [[12.25] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37830&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
-- [[12.24] 미국, 對中 무역휴전 6개월 연장 합의. 11월 근원 PCE 물가는 3년 만에 최고 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37827&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
-- [[12.23] S&P, Nvidia 신용등급 강등. 美 12월 컨퍼런스보드 소비자신뢰는 큰 폭 하락 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37824&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
-- [[12.22] 미국 하원, 첨단 반도체 수출 통제 법안 가결. 중국은 반발 속 對美 갈륨 수출 재개 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37821&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 분석보고서
 - [국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓](https://www.yna.co.kr/view/AKR20261225006100072) · 연합뉴스 경제
 - [삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택](https://www.hankyung.com/article/202612241223i) · 한국경제 증권
 - [성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?](https://www.hankyung.com/article/202612240972i) · 한국경제 증권
@@ -376,10 +362,22 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) · CNBC Markets
 - [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html) · CNBC Markets
 - [Europe’s major central banks poised to follow the Fed with year-end rate hikes](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html) · CNBC Markets
+- [Is the stock market open on Christmas? Will the post office deliver mail?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories) · MarketWatch
+- [SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit](https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories) · MarketWatch
+- [[연합뉴스 이 시각 헤드라인] - 10:30](https://www.yna.co.kr/view/AKR20261225023200011) · 연합뉴스 경제
+- [HUG, 부정행위 방지경영시스템 인증…공기업 최초](https://www.yna.co.kr/view/AKR20261223125300051) · 연합뉴스 경제
+- [[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'](https://www.yna.co.kr/view/AKR20261224171300002) · 연합뉴스 경제
+- [올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞](https://www.yna.co.kr/view/AKR20261225016900009) · 연합뉴스 경제
+- [잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월](https://www.yna.co.kr/view/AKR20261224157700002) · 연합뉴스 경제
+- [4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화](https://www.yna.co.kr/view/AKR20261224174600002) · 연합뉴스 경제
+- [리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대](https://www.yna.co.kr/view/AKR20261224158800008) · 연합뉴스 경제
+- ["올해도 수고했어"…지인 선물 줄이고 '나'에게 지갑 여는 연말](https://www.yna.co.kr/view/AKR20261224132900030) · 연합뉴스 경제
+- ['버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다](https://www.yna.co.kr/view/AKR20261224149600030) · 연합뉴스 경제
+- [[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'](https://www.yna.co.kr/view/AKR20261223142600055) · 연합뉴스 경제
 
 ---
 _텔레그램 상태: 글로벌마켓인사이트 1, 미래에셋 ETF(윤재홍) 0, 유진 전략(허재환) 0, 미래에셋 투자전략 2, 미래에셋 시황(서상영) 5, 미래에셋 채권 0, 미래에셋 반도체 0, 키움 전략(한지영) 0, 대신 전략 1, 하나 매크로 0, 하나 주식전략 0, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 1, KB 시황(하인환) 0, 한화 투자전략 2, 유안타 투자전략 1, 현대차 투자전략 0_
-_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 4건(본문 0)_
+_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 실패 URLError, KCIF 이슈브리핑 실패 URLError, KCIF 분석보고서 실패 URLError_
 _이벤트 분석: 사건 없음_
 _캘린더: FOMC ok, CPI 실패 HTTPError, 고용 실패 HTTPError, 실적일 0건 · _
-_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 호출 (지수 변동 2.75%, Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 스킵 (변동 없음(새 뉴스 0건, 텔레그램 0건)) · 투자 권유가 아닌 참고 정보입니다._

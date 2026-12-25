@@ -2,7 +2,7 @@
 
 ## 🟢 유지 — 신규 매수 보류 및 포트폴리오 관망 유지
 
-**2026-12-25 14:04 KST** · 장중 · 레짐 🟡 중립 · 전술 🟡 **중립**  
+**2026-12-25 14:47 KST** · 장중 · 레짐 🟡 중립 · 전술 🟡 **중립**  
 코스피 5,246 (+0.44%) · 코스닥 737.23 (-0.45%) · 원달러 1,333원 (-0.24%) · S&P500 7,431 (+0.71%) · 나스닥 25,187 (+0.63%) · VIX 14.82
 
 _선행 신호 종합 라벨이 혼재 상태이고 달러 강세와 반도체 상대강도가 부담이지만 VIX와 크레딧이 안정세를 유지하고 있습니다._
@@ -291,7 +291,7 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 |---|---:|---:|---:|---:|
 | KOSPI | 5246.43 | +0.44% | +1.8% | +11.36% |
 | KOSDAQ | 737.23 | -0.45% | -0.84% | +12.43% |
-| USD/KRW | 1333.01 | -0.24% | -0.43% | -0.78% |
+| USD/KRW | 1333.07 | -0.24% | -0.43% | -0.78% |
 | S&P 500 | 7430.93 | +0.71% | +3.26% | +3.45% |
 | NASDAQ | 25187.15 | +0.63% | +3.14% | +6.79% |
 | VIX | 14.82 | -5.48% | -27.28% | -44.7% |
@@ -347,20 +347,21 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - [[12.24] 미국, 對中 무역휴전 6개월 연장 합의. 11월 근원 PCE 물가는 3년 만에 최고 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37827&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
 - [[12.23] S&P, Nvidia 신용등급 강등. 美 12월 컨퍼런스보드 소비자신뢰는 큰 폭 하락 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37824&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
 - [[12.22] 미국 하원, 첨단 반도체 수출 통제 법안 가결. 중국은 반발 속 對美 갈륨 수출 재개 등](https://www.kcif.or.kr/annual/reportView?rpt_no=37821&mn=001002&skey=&sval=&pg=1&pp=10) · KCIF 이슈브리핑
-- [국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓](https://www.yna.co.kr/view/AKR20261225006100072) · 연합뉴스 경제
+- [[속보] 관세청 "여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정"](https://www.yna.co.kr/view/AKR20261225038000002) · 연합뉴스 경제
+- ['개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]](https://www.hankyung.com/article/2026121133756) · 한국경제 증권
 - [삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택](https://www.hankyung.com/article/202612241223i) · 한국경제 증권
 - [성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?](https://www.hankyung.com/article/202612240972i) · 한국경제 증권
 - [트럼프 "수출통제법 서명"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]](https://www.hankyung.com/article/202612251783i) · 한국경제 증권
 - ['산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]](https://www.hankyung.com/article/2026122517667) · 한국경제 증권
 - [산타랠리 기대감…트럼프 "수출 규제 법안 서명" 발언에 반도체株 발목[월가 업&다운]](https://www.hankyung.com/article/202612251685i) · 한국경제 증권
-- [AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]](https://www.hankyung.com/article/202612251663i) · 한국경제 증권
 - [로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]](https://www.mk.co.kr/news/stock/12242782) · 매일경제 증권
 - [“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니](https://www.mk.co.kr/news/stock/12242729) · 매일경제 증권
 - [코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락](https://www.mk.co.kr/news/stock/12242371) · 매일경제 증권
+- [Why is Japan Tobacco stock rising today?](https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064) · Investing.com
+- [Why is Toyo Engineering stock surging today?](https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065) · Investing.com
+- [Investors eye Fed minutes to close out volatile US stocks year](https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739) · Investing.com
 - [Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk](https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061) · Investing.com
 - [Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat](https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059) · Investing.com
-- [Trump says he imposed 100% tariff on anthracite coal imports](https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055) · Investing.com
-- [Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates](https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054) · Investing.com
 - [Core inflation accelerated to a three-year high, Fed’s preferred measure shows](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) · CNBC Markets
 - [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) · CNBC Markets
 - [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html) · CNBC Markets
@@ -368,11 +369,10 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - [Is the stock market open on Christmas? Will the post office deliver mail?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories) · MarketWatch
 - [SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit](https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories) · MarketWatch
 - [[연합뉴스 이 시각 헤드라인] - 10:30](https://www.yna.co.kr/view/AKR20261225023200011) · 연합뉴스 경제
-- [HUG, 부정행위 방지경영시스템 인증…공기업 최초](https://www.yna.co.kr/view/AKR20261223125300051) · 연합뉴스 경제
 
 ---
 _텔레그램 상태: 글로벌마켓인사이트 1, 미래에셋 ETF(윤재홍) 0, 유진 전략(허재환) 0, 미래에셋 투자전략 2, 미래에셋 시황(서상영) 5, 미래에셋 채권 0, 미래에셋 반도체 0, 키움 전략(한지영) 0, 대신 전략 1, 하나 매크로 0, 하나 주식전략 0, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 1, KB 시황(하인환) 0, 한화 투자전략 2, 유안타 투자전략 1, 현대차 투자전략 0_
 _뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 실패 URLError_
 _이벤트 분석: 사건 없음_
 _캘린더: FOMC ok, CPI 실패 HTTPError, 고용 실패 HTTPError, 실적일 0건 · _
-_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 호출 (지수 변동 1.08%, Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 스킵 (변동 없음(새 뉴스 6건, 텔레그램 0건)) · 투자 권유가 아닌 참고 정보입니다._

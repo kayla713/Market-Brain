@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-29-us-china-semi-regulation-cuba-strike",
+  "slug": "us-china-semi-regulation-cuba-strike",
+  "name": "미국의 대중 반도체 규제 강화 및 쿠바 공습",
+  "title": "미국의 대중 반도체 규제 강화 및 쿠바 기습 공습에 따른 글로벌 금융시장 충격",
+  "one_liner": "트럼프의 쿠바 정밀 공습과 대중 반도체 수출통제법 예고로 지정학적 리스크 급증",
+  "severity": "높음",
+  "created_at": "2026-12-29T01:22+09:00",
+  "updated_at": "2026-12-29T01:22+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-28-us-china-semi-cuba-risk",
   "slug": "us-china-semi-cuba-risk",
   "name": "미중 반도체 규제 격화 및 쿠바 공습 지정학 리스크",

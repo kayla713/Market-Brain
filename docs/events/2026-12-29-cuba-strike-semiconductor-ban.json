@@ -1,0 +1,661 @@
+{
+ "id": "2026-12-29-cuba-strike-semiconductor-ban",
+ "slug": "cuba-strike-semiconductor-ban",
+ "name": "미국 쿠바 공습 및 반도체 규제",
+ "created_at": "2026-12-29T14:04+09:00",
+ "updated_at": "2026-12-29T14:04+09:00",
+ "as_of": "2026-12-29 14:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSDAQ +2.68%"
+ ],
+ "key_figures": [
+  "코스피 5,210 (+1.37%)",
+  "코스닥 757.48 (+2.68%)",
+  "원달러 1,329원 (-0.28%)",
+  "S&P500 7,419 (-0.16%)",
+  "나스닥 25,091 (-0.38%)",
+  "VIX 15.43",
+  "미10년물 5.04%",
+  "WTI 79.89$ (-1.29%)",
+  "금ETF 329.02 (-1.03%)",
+  "KODEX반도체 87,575 (+0.89%)",
+  "KODEX2차전지 13,305 (+4.48%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.15
+    },
+    {
+     "t": "09:30",
+     "p": 0.41
+    },
+    {
+     "t": "09:45",
+     "p": -0.19
+    },
+    {
+     "t": "10:00",
+     "p": -0.06
+    },
+    {
+     "t": "10:15",
+     "p": 0.13
+    },
+    {
+     "t": "10:30",
+     "p": 0.0
+    },
+    {
+     "t": "10:45",
+     "p": 0.13
+    },
+    {
+     "t": "11:00",
+     "p": 0.07
+    },
+    {
+     "t": "11:15",
+     "p": 0.48
+    },
+    {
+     "t": "11:30",
+     "p": 0.56
+    },
+    {
+     "t": "11:45",
+     "p": 0.47
+    },
+    {
+     "t": "12:00",
+     "p": 0.59
+    },
+    {
+     "t": "12:15",
+     "p": 0.54
+    },
+    {
+     "t": "12:30",
+     "p": 0.65
+    },
+    {
+     "t": "12:45",
+     "p": 0.47
+    },
+    {
+     "t": "13:00",
+     "p": 0.19
+    },
+    {
+     "t": "13:15",
+     "p": 0.08
+    },
+    {
+     "t": "13:30",
+     "p": 0.23
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.19
+   },
+   "high": {
+    "t": "12:30",
+    "p": 0.65
+   },
+   "last": {
+    "t": "13:30",
+    "p": 0.23
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.65
+    },
+    {
+     "t": "09:30",
+     "p": -0.46
+    },
+    {
+     "t": "09:45",
+     "p": -0.71
+    },
+    {
+     "t": "10:00",
+     "p": -0.14
+    },
+    {
+     "t": "10:15",
+     "p": -0.12
+    },
+    {
+     "t": "10:30",
+     "p": -0.02
+    },
+    {
+     "t": "10:45",
+     "p": -0.09
+    },
+    {
+     "t": "11:00",
+     "p": -0.0
+    },
+    {
+     "t": "11:15",
+     "p": 0.29
+    },
+    {
+     "t": "11:30",
+     "p": 0.31
+    },
+    {
+     "t": "11:45",
+     "p": 0.27
+    },
+    {
+     "t": "12:00",
+     "p": 0.58
+    },
+    {
+     "t": "12:15",
+     "p": 0.67
+    },
+    {
+     "t": "12:30",
+     "p": 0.88
+    },
+    {
+     "t": "12:45",
+     "p": 0.62
+    },
+    {
+     "t": "13:00",
+     "p": 0.7
+    },
+    {
+     "t": "13:15",
+     "p": 0.59
+    },
+    {
+     "t": "13:30",
+     "p": 1.17
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.71
+   },
+   "high": {
+    "t": "13:30",
+    "p": 1.17
+   },
+   "last": {
+    "t": "13:30",
+    "p": 1.17
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "18:15",
+     "p": 0.0
+    },
+    {
+     "t": "19:30",
+     "p": -0.04
+    },
+    {
+     "t": "20:45",
+     "p": -0.07
+    },
+    {
+     "t": "22:00",
+     "p": 0.12
+    },
+    {
+     "t": "23:15",
+     "p": 0.34
+    },
+    {
+     "t": "00:30",
+     "p": 0.1
+    },
+    {
+     "t": "01:45",
+     "p": 0.38
+    },
+    {
+     "t": "03:00",
+     "p": 0.3
+    },
+    {
+     "t": "04:15",
+     "p": 0.61
+    },
+    {
+     "t": "05:30",
+     "p": 0.55
+    },
+    {
+     "t": "06:45",
+     "p": 0.75
+    },
+    {
+     "t": "09:00",
+     "p": 0.71
+    },
+    {
+     "t": "10:15",
+     "p": 0.6
+    },
+    {
+     "t": "11:30",
+     "p": 0.79
+    },
+    {
+     "t": "12:45",
+     "p": 0.87
+    },
+    {
+     "t": "13:45",
+     "p": 0.81
+    }
+   ],
+   "low": {
+    "t": "23:30",
+    "p": -0.16
+   },
+   "high": {
+    "t": "12:30",
+    "p": 0.93
+   },
+   "last": {
+    "t": "13:45",
+    "p": 0.81
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "18:15",
+     "p": 0.0
+    },
+    {
+     "t": "19:30",
+     "p": -0.03
+    },
+    {
+     "t": "20:45",
+     "p": -0.07
+    },
+    {
+     "t": "22:00",
+     "p": -0.06
+    },
+    {
+     "t": "23:15",
+     "p": 0.03
+    },
+    {
+     "t": "00:30",
+     "p": -0.03
+    },
+    {
+     "t": "01:45",
+     "p": 0.17
+    },
+    {
+     "t": "03:00",
+     "p": 0.12
+    },
+    {
+     "t": "04:15",
+     "p": 0.32
+    },
+    {
+     "t": "05:30",
+     "p": 0.26
+    },
+    {
+     "t": "06:45",
+     "p": 0.33
+    },
+    {
+     "t": "09:00",
+     "p": 0.26
+    },
+    {
+     "t": "10:15",
+     "p": 0.18
+    },
+    {
+     "t": "11:30",
+     "p": 0.29
+    },
+    {
+     "t": "12:45",
+     "p": 0.34
+    },
+    {
+     "t": "13:45",
+     "p": 0.32
+    }
+   ],
+   "low": {
+    "t": "23:30",
+    "p": -0.2
+   },
+   "high": {
+    "t": "08:15",
+    "p": 0.36
+   },
+   "last": {
+    "t": "13:45",
+    "p": 0.32
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 22,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 32,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국 쿠바 공습 및 반도체 규제 리스크 분석",
+  "one_liner": "미국 쿠바 공습으로 인한 지정학적 긴장 고조와 반도체 규제 불확실성 지속",
+  "severity": "중간",
+  "what_happened": [
+   "12/28(현지시간) 트럼프 대통령, 쿠바에 대한 공습 단행 및 '1단계 작전'이라 언급",
+   "미국 정부, 반도체 수출 통제 강화 방침 발표하며 미중 기술 갈등 심화",
+   "트럼프 대통령, 공습 명분으로 드론 사진을 공개했으나 전문가들로부터 신뢰성 논란 제기",
+   "쿠바 정부, '미국을 공격하지 않을 것'이라며 확전 자제 의사 표명",
+   "뉴욕증시 하락 마감했으나, 한국 증시는 지정학적 리스크에도 불구하고 반등세 시현"
+  ],
+  "why_it_matters": "쿠바 공습은 서반구 내 지정학적 불안을 야기하여 에너지 공급망(플로리다 해협)에 대한 우려를 증폭시켰습니다. 반도체 수출 통제는 글로벌 공급망 재편을 가속화하며 관련 기업의 밸류에이션 불확실성을 높이는 요인입니다. 이러한 지정학적 리스크는 안전자산 선호 심리를 자극하나, 현재 시장은 단기 충격 이후 과도한 공포를 걷어내는 흐름을 보이고 있습니다.",
+  "market_reaction": "뉴욕증시는 쿠바 공습과 반도체 규제 여파로 나스닥이 0.38% 하락하는 등 약세를 보였습니다. 반면 한국 증시는 코스피 1.37%, 코스닥 2.68% 상승하며 강한 회복력을 보였습니다. 원달러 환율은 0.28% 하락하며 안정세를 찾았고, 비트코인 역시 초기 급락 후 낙폭의 80%를 만회했습니다.",
+  "broker_takes": [
+   "김학균(연합인포맥스): 국내 증시에 미치는 영향은 제한적이나, 장기적인 지정학적 리스크 추이를 면밀히 살펴야 함",
+   "외신(CNBC): 쿠바 공습, 반도체 규제 등 복합적인 악재가 투자자들의 심리를 압박하는 상황"
+  ],
+  "scenarios": [
+   {
+    "name": "지정학적 긴장 완화",
+    "likelihood": "중간",
+    "trigger": "쿠바의 추가 대응 부재 및 외교적 대화 재개",
+    "market": "위험자산 선호 심리 회복 및 증시 반등",
+    "portfolio": "주식 비중 유지 및 리스크 관리 강화"
+   },
+   {
+    "name": "갈등 장기화 및 규제 강화",
+    "likelihood": "중간",
+    "trigger": "미국의 추가 군사 행동 및 반도체 제재 대상 확대",
+    "market": "변동성 확대 및 안전자산(달러, 국채) 선호",
+    "portfolio": "현금 비중 확대 및 방어주 비중 조정"
+   }
+  ],
+  "historical_analogs": [
+   "과거 지정학적 위기 발생 시 초기 급락 후 시장이 빠르게 회복했던 패턴과 유사"
+  ],
+  "watch_next": [
+   "트럼프 대통령의 추가 성명 및 '2단계 작전' 언급 여부",
+   "미중 반도체 규제 관련 세부 가이드라인 발표",
+   "플로리다 해협 에너지 물류 흐름 모니터링",
+   "미국 10년물 국채 금리 5%대 안착 여부"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채(32%)와 미국 대형주(22%) 중심의 균형 잡힌 구성을 유지하고 있습니다. 지정학적 리스크가 상존하므로 현금 5%를 활용한 변동성 대응 전략을 유지하며, 반도체 비중(8%)은 규제 강도에 따라 유연하게 대응할 필요가 있습니다.",
+  "bottom_line": "지정학적 리스크가 시장을 흔들고 있으나, 한국 증시는 견조한 흐름을 보이고 있습니다. 당분간은 추가적인 군사적 긴장 고조 여부를 확인하며 보수적인 관점을 유지하십시오.",
+  "key_sources": [
+   "뉴욕증시, 美쿠바 공습·반도체 규제에 하락",
+   "트럼프 공개한 ‘조잡한 드론 사진’에 뜨악…쿠바 공습 명분 논란",
+   "미국 쿠바 공습에 흔들린 비트코인…낙폭 80% 만회",
+   "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+   "Trump’s Cuba Strike Stirs Taiwan Invasion Fears"
+  ],
+  "usage": {
+   "in": 4726,
+   "out": 1173,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) - 연합뉴스",
+    "desc": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:14"
+   },
+   {
+    "title": "쿠바 공습 명분 논란‥트럼프 \"아직 끝나지 않아\" - MBC 뉴스",
+    "desc": "쿠바 공습 명분 논란‥트럼프 \"아직 끝나지 않아\" MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lQXJfTDd1Z0RlbEtWbGVfOUdxZHd0X3RZaG1VVGIxVXd0bzV2OEE5b3dlRzVrVVJtVkNiYW0xQjllVE9Ha2RTTlJsMkNfc09zdEZCWGxvUjdTakhGVkJjVFNTUEpFZWZheUg0YWdQSEcxbExWWmF6LXlB0gF6QVVfeXFMTjU1MVZzN2hfbFc1M1VBZnc1MkQ0ZUNjckZPRFV4d181NE0zSTlZaFhsbzhzZWl0S252MmthZ1p3eG5mZFN2X1dFVEtySHBQQ05jajBaV0JGazlLa3dJRjRJRVJDNVU1emxIV0NMbmxObnh4RmI0RDlqTXc?oc=5",
+    "pub": "Tue, 29 Dec 2026 03:14"
+   },
+   {
+    "title": "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회 - 연합뉴스TV",
+    "desc": "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QajJQWVREZHZxb2E0Zmt1c3NxUXRXeVZFT3Zhc0N4aWxJMGZKZWtQWEJHSFFRZEtFaHpVbmt5U0xyd1FlSFlXX3VXTzlIVm45SXU5N2xjbjRsMUhTcGU5MGRWaVI1bEE?oc=5",
+    "pub": "Tue, 29 Dec 2026 04:15"
+   },
+   {
+    "title": "트럼프 공개한 ‘조잡한 드론 사진’에 뜨악…쿠바 공습 명분 논란 [지금뉴스] - KBS 뉴스",
+    "desc": "트럼프 공개한 ‘조잡한 드론 사진’에 뜨악…쿠바 공습 명분 논란 [지금뉴스] KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5V0dfaVAyMnI2MWF2Wk44cWJ0WVNlemMwRTlBRE5NNkxDdnhvZzlrejc4b083ajM3Ykp0SmJlS3M5ZkdOTzBDeHc5SjhBUEtoemowWUs3ckwwZVU?oc=5",
+    "pub": "Tue, 29 Dec 2026 02:15"
+   },
+   {
+    "title": "맘다니 뉴욕시장, 트럼프 쿠바 공습 규탄…군사행동 즉각 중단 촉구 - 전남일보|진일보",
+    "desc": "맘다니 뉴욕시장, 트럼프 쿠바 공습 규탄…군사행동 즉각 중단 촉구 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05MGhmV2VjdU9TWFZBa21jZmhaMjhBSEZsQldwbER1UzF1TklwbVVQcVBVblhkeWZ4Wlh0NTVQRmtYVG9lN0JUNkVlRU92c3FOQVF3Vm1NWF9Dd29BR1ZKR0pIWm1PQkw3TERWelN4UQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:21"
+   },
+   {
+    "title": "코스피 상승 출발...쿠바 공습·반도체 악재에도 반등 - YTN",
+    "desc": "코스피 상승 출발...쿠바 공습·반도체 악재에도 반등 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQmlPTXk5Vmc5UHBkY3N0WWpQanBLY1FENTBSWU8wY0NvT1E2bkxpd2JLUVZwYXI3Z0Z2b1B2bjByRlVJbGZnalpET082ZnRXeWYtSUY0Ym5IMkY3U2dWX0lDNXR6WTg4YUpvR1Vpa25SU3pxdHc?oc=5",
+    "pub": "Tue, 29 Dec 2026 03:05"
+   },
+   {
+    "title": "‘쿠바 공습’ 프랑스·멕시코 비판에…트럼프 “자기 일이나 신경 써라” - 채널A",
+    "desc": "‘쿠바 공습’ 프랑스·멕시코 비판에…트럼프 “자기 일이나 신경 써라” 채널A",
+    "src": "채널A",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTkd6aTR4MlNlMDlQb1JvMl9YQmo0YzJIZk9wdl9MbkNRbHZEVkZadDdpQ2I5WXRIbzRVVGZpSWFOQ1cxREltekYxTEQ5b1p3WHN3XzNxcnUwVzJibWfSAWNBVV95cUxQMHluZkJuNzRuZEtIQ1luUVhUc255eWFpdVFvbDlWOEJUX3NoZVJwc3p3OU41YnRra3BIU0pnWDJOSjFJTHFIeHRjbTRmVEJTTUZLZjF2ck5fekFIR1pzMHEyZnM?oc=5",
+    "pub": "Tue, 29 Dec 2026 02:40"
+   },
+   {
+    "title": "[美 쿠바공습] 김학균 \"국내증시 영향 제한적…장기 지정학리스크 살펴야\" - 연합인포맥스",
+    "desc": "[美 쿠바공습] 김학균 \"국내증시 영향 제한적…장기 지정학리스크 살펴야\" 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfbU44SkpNejhSSGJvNHNNMkZhcXlaWFVtblJiU21ma1doTUdiV2YycTkxMHRWbll3cmstUGZPdG4wUTFxMkpkSV9nSEpjZ2VRZzZoZnZFNUhfMHU2Y3p1bDVDMTVvLWFYZGJmcnZGOFE?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:25"
+   },
+   {
+    "title": "도널드 존 트럼프, 미국 쿠바 공습에 “보복하면 과거에 본 적 없는 무력에 직면하게 될 것” - 시사뉴스",
+    "desc": "도널드 존 트럼프, 미국 쿠바 공습에 “보복하면 과거에 본 적 없는 무력에 직면하게 될 것” 시사뉴스",
+    "src": "시사뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Od3lqdEdvV2ZzQ3VmZ2kzNVRLWmNtbGFQdTZnY01mNHQ5UUhSb0pDOU14LVlTMUVDNG5oM0ROUkpOa3ZNY2tCRkFETnZ5LXJQVG1QNHlzX3FZRVRBeUxMZ2Vraw?oc=5",
+    "pub": "Tue, 29 Dec 2026 02:40"
+   },
+   {
+    "title": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나 - 연합뉴스",
+    "desc": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZ01XcEJ1UFRJYnA5RmptWkNSUnhFTXlOVzVVanBHTmJNVFA0cTdhTzlHQ1VYWWx4a2EyWWtqQUptZnV0QmpfN18zMUZyZzhCcTJSMXNIUG1qM03SAWBBVV95cUxPVFNhdzBNRmR1UXRja0JwRHROTldUZV9oT2YwMDh6Z0FyWUg0ZjZlX2hWRVVrLVVpOE52X1BrcWQya0VocXhnU0NLWU43d3R0Nl8zd3BKWlNjU09Kdzg3dk4?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:15"
+   },
+   {
+    "title": "미국 쿠바 공습 충격 삼킨 비트코인, 4만9000달러 턱밑 복귀 - 전남일보|진일보",
+    "desc": "미국 쿠바 공습 충격 삼킨 비트코인, 4만9000달러 턱밑 복귀 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TU244bmxPMHFxd2s1VTF2R05UWklIbENPZnoyVk90bVFyaTBfa1NSRVFycjZGd2I2NkN4QnFPRzlrenpsNXMyWHZ5cDByY3Z3d3kyWU5QQlhlb3A0aExuVXJkekp2bVd1Z1M5cmJBYw?oc=5",
+    "pub": "Tue, 29 Dec 2026 02:00"
+   },
+   {
+    "title": "[뉴스특보] 트럼프, 쿠바 공습…쿠바 \"美 공격 않을 것\" - 연합뉴스TV",
+    "desc": "[뉴스특보] 트럼프, 쿠바 공습…쿠바 \"美 공격 않을 것\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mYjR1YmtucTJFZjBILXR5X2lOa3JCSlNyVlpfZVpDVndLeHR5RktfeDYxNXczV09fUU01X191bzNaX3Q1SzdtWVdnZVc1Q1N4Q1BjRk9BMU1lTThxWG5vemk4c0xVRkE?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:11"
+   },
+   {
+    "title": "맘다니 뉴욕시장 \"쿠바 공습, 명백한 국제법 위반\"‥트럼프 규탄 - MBC 뉴스",
+    "desc": "맘다니 뉴욕시장 \"쿠바 공습, 명백한 국제법 위반\"‥트럼프 규탄 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95dzc2SGpyUkJtZzZPajd0d1dWTW5MMzAwQVBVY0hJa3dvanRCQXB1blhYOXpJaXFLNmtCYUNjVkVxYk9fVjl1dTNKd3BDTU1ESTRvT193aHJ0TlBlNnliZkpzS3RQLWwxYjhEY2QzcGtEVS10aXfSAXZBVV95cUxQYXVuU0tlczJDNWlHYTNiS2tXMkdZUHFfYUFXTW9fZVBsNWhSekJCYTF2SzY2bG1vcUFyZGpuc0ZtVWNSdHdVdVdGSzE5LVN4SG1oZ1BEWW9Vdkd3eFJzVkx1Y3hNRDN1WVFKVUUtckZTTk1ac2t3?oc=5",
+    "pub": "Tue, 29 Dec 2026 00:51"
+   },
+   {
+    "title": "트럼프 “쿠바 공습 완벽한 성공…보복 땐 압도적 대응” - KBS 뉴스",
+    "desc": "트럼프 “쿠바 공습 완벽한 성공…보복 땐 압도적 대응” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52LTFBV20weGs4VU40U1lzMjF3Zmt3Z3JxTWo4cGdJbUJ3Sk5qbFNSWk8yOUVyeUhYbVhoZzFyUXRqdGx6UG5mRVBfR3JmX3NyOWhMaTI3dUJJdEk?oc=5",
+    "pub": "Tue, 29 Dec 2026 03:34"
+   },
+   {
+    "title": "미국 쿠바 공습에 흔들린 비트코인…낙폭 80% 만회 - 연합뉴스",
+    "desc": "미국 쿠바 공습에 흔들린 비트코인…낙폭 80% 만회 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80d2U1VVZOamlMX05wSWRJQ19wSDQzcXhDUnFXSlhQNVNyWHg3c0hWSTlmWklwTUZaQWluRndwVVA2LXlTWlZHSVdlbUg1TTVLY1p1YmR1ZnF1Y1HSAWBBVV95cUxQRmUzdmpqZDNORE5acU1fcHhKcXR3eUdSNV9OQUFoU3dIaUVOU3lycWdnVGVHQ01mVWRreUhYX1liQ0Z6VTNidmN4WjZ5S3JWT3hiVjBqU180OHhBRmlVSGo?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:47"
+   }
+  ],
+  "en": [
+   {
+    "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision - The New York Times",
+    "desc": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNU5KTTZsYm1EaEZheElkTG1Vc1J5bjJPaGlTbEZoRjJ4ejhZX21VWk9ZaDJuTVE0c2JheklOTXpCMjVqRmgtUkJDakFGTGRPUGpscGl4VWNNaHIzTEt4dHpRREhoTnBERUpiQUpHMVNBR1pDNzM3YUtTLXplLUpsa2p3RklRUQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 03:01"
+   },
+   {
+    "title": "For Miami-Dade’s Democratic mayor, Trump’s Cuba strike brings political hazards - Miami Herald",
+    "desc": "For Miami-Dade’s Democratic mayor, Trump’s Cuba strike brings political hazards Miami Herald",
+    "src": "Miami Herald",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEZzbkpXbHMxMFR5a05XSjNQQUZPa3l2S2dXYmNXNVRyQUJ4WC1RLS0wRXp1YjZHR3U3Y3YxT1BNQmd1VVZnWm8yN3dXU3d5cnFYTFFKRFA2aWVqZjl1c1QxTzVSVU1kWWlRR05WN25pUUc2U1hsbWNBb21nNzlkVmg4RGhoX2s00gGIAUFVX3lxTE9pdmVrd2N4N3F2MC1kTm9YaW12aExvREdpNXRXY0E2YnNiTUdsTlNwZXAwdVk1OEhjZTNtSEVPRkhJak5pc3d4eThXa29aOWFYM2Zab0FDeHAxS0xGVjhHSno2dmZiVHZBWUdWNzJVMmMxUVRFa3NQcElMQURSZ0xicTFMVHdBdHE?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:16"
+   },
+   {
+    "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale - WSJ",
+    "desc": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale WSJ",
+    "src": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDBPYWFIbUpseHNZdWhrbHZkUktISjJ1TVdtVktORzdWTExOOElITk16djlhWWcyWU1aZnJGZ0lpaGNYdlhjcUo2TGdJa3ZwNGNtREpKd1hRMEdCXy1HX1BNeUlEdmpDVHRBTlVYWG5yR1hjZEdwRTMzQ0VLVEFlZ3Mtcl9Kcl9tUW1PMnF6QlF5U1ptNVVudWN2Sm14RkVSNlo1bkhvZVBpbHNiMWJZ?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:14"
+   },
+   {
+    "title": "Nebraska politicians weigh in on Cuba strike - Nebraska Public Media",
+    "desc": "Nebraska politicians weigh in on Cuba strike Nebraska Public Media",
+    "src": "Nebraska Public Media",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNEhqWjFleW1PMFBhem5QS3pnSEwyUTZ6N3VodVJSNkhMSjU4aXliR0M3NGhja3pKWnpLRFZzVTVWei15eHdld2FYdHZULThKV28zUjJXNFdPQmV1Qm1XanBuQVFPSTBBdTlWZjFQMS1Ebl9WdEJuUnBTMzRhblJUeVdlTTZkUHpYNlhVWGNFTVRFdUlLaVd4cU41QzhySjNu?oc=5",
+    "pub": "Mon, 28 Dec 2026 20:56"
+   },
+   {
+    "title": "Cuba strike fuels uncertainty for Fort Bragg military families and area Cuban residents - ABC11 News",
+    "desc": "Cuba strike fuels uncertainty for Fort Bragg military families and area Cuban residents ABC11 News",
+    "src": "ABC11 News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaU0tVWJfUVFsSUhTZmhvN251eXRBMW1LOXdmX0FzTFVrZ0hwOUlMUTE5V2pFZTVSWGFRaHdnOWd5QTZidTNfYjlnTHBVR0JxR1gwd2V0NDE2V2UxWWR5aFpiZlVKekNNWFRnSFlNeUVRYkx4UHpTYlhRZ0V4MlFQLVhzdEJSakxvZVpxQm11WnZLUzU0WV92dDc1MmQ0RF9IVWZNNE5abTZsN00?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:25"
+   },
+   {
+    "title": "Trump’s Cuba Strike Justification Panned by Experts - Bloomberg.com",
+    "desc": "Trump’s Cuba Strike Justification Panned by Experts Bloomberg.com",
+    "src": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGQ4dmNEMmxabGVDSGxvNEdfOXk3YWZTcG9XOW0ta0VMVG0yWExZTmFoOUVGa3NzcWxvU2xmVU1OWjQ4RXZ4cjBfX05EZDY3cFBKRFVoSVZJcHZIYk5MUUtfTTlwME02d0sxM2M5cTdQYkFIRktfaGtQY2lsTzFVWExnMS0tM2I5a0VreFlwSG9uYW80R0UzUU5JZU9GbVZRdEU2VVd2ekRFYVh2M2dyeVpuRkNXTlk?oc=5",
+    "pub": "Tue, 29 Dec 2026 04:57"
+   },
+   {
+    "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears - The Information",
+    "desc": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears The Information",
+    "src": "The Information",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2w1SnpmSU1aRzE0TG5WRFFuWm9DT25saXNuS203RGpxY2JNR1dFaDAtdUNPMC1DNERNZVppNUhuMkVRWU5WU1diQ3Z1b1NjQldSSFBnTDgyTkFOSnI5LUUwN1l5U2FQbGxnYWlHNTBxSUJOOE1lMlZzSXMyT1gwblBTaHplU294Z1JTN3hTalhXcUZaSDduZk5kZWhZZUpDdzdoeQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:00"
+   },
+   {
+    "title": "Democrats divided over how to oppose Trump’s Cuba strike - Semafor",
+    "desc": "Democrats divided over how to oppose Trump’s Cuba strike Semafor",
+    "src": "Semafor",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTHBfSE9ud0gwX2xGSmUyN0ZBUHNXQmN2aHp1bXVNaHZfZ2ZiZTNNNU40WnBMVlBkNmY0T3FaN1ZJaHlIMXI2QmFUWkpRclVaZllVdnB3cGR4S0trMHktLXNSbEpLZ3ZNbWdSMzhXTzlCV2JRWENBNk9lQkNuU3dRMW5wWXdBRVc4bmxpWmh6eXR1S3Y5dW1jQ01BT3lKbjA?oc=5",
+    "pub": "Mon, 28 Dec 2026 21:40"
+   },
+   {
+    "title": "Florida officials show broad support for Cuba strike, but Democrats skeptical - Florida Phoenix",
+    "desc": "Florida officials show broad support for Cuba strike, but Democrats skeptical Florida Phoenix",
+    "src": "Florida Phoenix",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnV2SHdwTW1BbDhySzRWN2NiZG52M2JfbjZpLWRBbkk2SDJmdFpmMXFaQktiWjhFTkdoM0o3OV85Z2Q1by1KMmYyb0tPOEwwMmoyT2IxOXhDWDlQNW43ZjBoWXVvVGpkMjZWeEVVNHM2Q3kwN2JOMUY2eDhxWE5BYUt5MjJ3OUhiVmhTYlNqcUVGc3dRbkxEanZpOFg2eUxJTHpiYm8xdjZKUlEtUk1WZHpMMUhIQQ?oc=5",
+    "pub": "Mon, 28 Dec 2026 19:02"
+   },
+   {
+    "title": "‘We're only 90 miles away': Florida Keys sheriff monitoring after Cuba strike - NBC 6 South Florida",
+    "desc": "‘We're only 90 miles away': Florida Keys sheriff monitoring after Cuba strike NBC 6 South Florida",
+    "src": "NBC 6 South Florida",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX3hUUnI3ekRpWGIyZTFucFlJeWFTRVphczN3d3NJM1EzNzh1cURqWE5KMklqX0hxTERFLWhIdEUxTHZCY0hUMXpPenMybVBqUFc5RjlueTh0TGFNVUZFWGdWeDRkaWtZNG9CdkVHX0sxSVNCanZraUtIYWlFYjYydWpXanJKbTlFT0xrTW1IZFlHekh5SExRSngwTFVXQjFzeU4zUndKMlBEbDlsX0x3YmRmVmViaHpOYlHSAcIBQVVfeXFMUHBzRWlxX2RpSGt2Qk9ZTlVnb2dYV1V3cDRiQVEzX0g3VWF1Nmp3dEV1LThSUlhFaTNIT3F0cjZ3S1NIa3hKbnB1M1E5U2RaQU9qSExEOW44ZEZLc21uWGZSTDYtZzB0eDVLd2dxdXNzSkRmMFlJWU0zRm9wYWlTUGNYb2NFcGV2LXY0RFE3dFZZSEtYYWF2YTBjSldmWklyUG1Uc3VJY1pEc002LS1ySDRmdjd0cWoxbmNnbkxacGk2UUE?oc=5",
+    "pub": "Mon, 28 Dec 2026 21:33"
+   },
+   {
+    "title": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors - CNBC",
+    "desc": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakxGbURvZ1NPbGdWcU81VldhSXF3Tk5WN21ZWWNrM3RjWldkejQ0Tzl6U0poMndNWnVVa2ItelF3bVk4cWhDRjNKM19QczBLSk9Yd0xCQVB2U1YwTG5hYW43UGRYNy1URU1LbzU0Nlk0aGlZS0pOUEVaX2ltZHZwNEF1enpqdFh1MjdtVkFzdFRTR3ByZ3RhcmYzbFB6UFJsRUxwMDdKVm81RWpkOHVrYzFIbUpNZEVNQmVzZ21iaw?oc=5",
+    "pub": "Mon, 28 Dec 2026 16:54"
+   },
+   {
+    "title": "Trump, lawmakers clash over Cuba strike notifications - Axios",
+    "desc": "Trump, lawmakers clash over Cuba strike notifications Axios",
+    "src": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MHk5Mk9CUEg5WUFmSUM2ZkwxN1Y0WDlnUmdzUEUyclg0Znc0c0FBTFRwdnU3eFFyOWdwWF9VR2JLbnE1eDlyZ01kRzdTcEJBYnNaOXZfdGxvZldIVE5WN3RpVWJHdUZHQmNNZFljQko?oc=5",
+    "pub": "Mon, 28 Dec 2026 17:26"
+   },
+   {
+    "title": "Analyst: Cuba strike gives US leverage, but regime change not likely a direct result - WPLG Local 10",
+    "desc": "Analyst: Cuba strike gives US leverage, but regime change not likely a direct result WPLG Local 10",
+    "src": "WPLG Local 10",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0QyS1c1YjFPZVBjREJTMi16N0hta2E0TE9mMi02N2N0WmFjQzRHVFJTUzktV0JHUnBiRDBHTEJBRTZocTZYVzM3LWhYSkZkWkNtYTlyOWx0RnhtVXNpYUtXQVpCcXNWSUNqd2tQSHNvMnZuRXhKN002RlVDaUlfa01FcU9yYmpac3lvTHhkbFVkZ0RfZ3pjb2pqSWd5bWtZbjVOVFNvT0Z4UzhLUGgwYnB3blJKanREekdJeUxMR0JXT2EwM1JqUA?oc=5",
+    "pub": "Mon, 28 Dec 2026 21:14"
+   },
+   {
+    "title": "'Illegal and stupid': Massachusetts Democrats question Cuba strike - WCVB",
+    "desc": "'Illegal and stupid': Massachusetts Democrats question Cuba strike WCVB",
+    "src": "WCVB",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTm1tMWdfbjFYWndlMmY3ZjU4UVQwQ21BQXlTUzMzNW9PRk9Sa0lQTGc5M2R1M1B4eVpkR2g0WWJzU3JWYUxyd2N0WHQ1NjN4U3NFQmxEX0RxT1YtWTNweHp5cjBaUmcweV9hQVR1eU5NTXR2T2tkb0hpQ2FQS2VEOU9WMXQzc3M0X0E?oc=5",
+    "pub": "Mon, 28 Dec 2026 21:20"
+   },
+   {
+    "title": "First the Strait of Hormuz, now Straits of Florida: Cuba strike highlights another energy chokepoint - Fortune",
+    "desc": "First the Strait of Hormuz, now Straits of Florida: Cuba strike highlights another energy chokepoint Fortune",
+    "src": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazJabUhQaVJ0alduYzVCX0Q3UlFvYmRBc2FfZ0JKVHNPMTFUdVhIdU5WaFFrYmtPeVQwMkdEVzdtUWU3dkQ2YVFDWXNlQTk5ZERyRGFDM2R2N0ZHWnB3cjlKSHhTeXpyTEU3Q1JnXzhrNVhta2l6a1NMMUo5WmRoX2I2VnRBYm5LcXpjbmcyd0k4dEh5aHpZVG5fcF92NFhZZWtySWo5ZGpJN1JaUmtNRUVSOHFGS0pSOGxFMEJocHQ?oc=5",
+    "pub": "Mon, 28 Dec 2026 20:01"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 4726,
+  "out": 1173,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

@@ -1,5 +1,5 @@
 # ======================================================
-#  시황두뇌 v26 — 전략(월 1회 리뷰: 테제·촉매·플레이북) / 전술(매시 신호) 분리 + 선행 신호 + 이벤트 캘린더
+#  시황두뇌 v27 — 톤 원문 인용 검증 · 전략(월 1회 리뷰: 테제·촉매·플레이북) / 전술(매시 신호) 분리 + 선행 신호 + 이벤트 캘린더
 #  저장 위치: .github/workflows/market-brain.yml
 #  필요: GitHub Secret  GEMINI_API_KEY
 # ======================================================
@@ -172,11 +172,15 @@ jobs:
           TG_PER_CHANNEL = 5     # 채널당 최대
           TG_MAX_CHARS = 280     # 메시지당 글자 수 제한
           TG_TOTAL = 40          # AI에 넘길 총 메시지 수
+          TG_AI_CHARS = 700      # 시황 해석 AI에 넘길 글자 수
+          TONE_HOURS = 72        # 톤 유효 기간: 이보다 오래된 의견은 버림
+          TONE_CHARS = 3000      # 톤 판정에 읽는 메시지당 글자 수
+          TG_POOL = []           # 톤 판정용 전문 (저장·공개하지 않음)
 
           def fetch_telegram():
               """공개 채널 미리보기(HTML)에서 최근 메시지 추출"""
               out, status = [], {}
-              cutoff = NOW - timedelta(hours=TG_HOURS)
+              cutoff = NOW - timedelta(hours=TONE_HOURS); recent = NOW - timedelta(hours=TG_HOURS); TG_POOL.clear()
               for ch, label in TG_CHANNELS.items():
                   try:
                       req = Request(f"https://t.me/s/{ch}", headers={"User-Agent": "Mozilla/5.0 (market-brain)"})
@@ -193,9 +197,12 @@ jobs:
                           t = re.sub(r"<br\s*/?>", "\n", m_text.group(1)); t = re.sub(r"<[^>]+>", "", t)
                           t = html.unescape(t); t = re.sub(r"[ \t]+", " ", t); t = re.sub(r"\n{2,}", "\n", t).strip()
                           if len(t) < 15: continue
+                          link = "https://t.me/" + m_post.group(1)
+                          TG_POOL.append({"src": label, "time": ts.strftime("%m-%d %H:%M"), "ts": ts.isoformat(), "link": link, "full": t[:TONE_CHARS], "cut": len(t) > TONE_CHARS})
+                          if ts < recent: continue
                           msgs.append({"src": label, "time": ts.strftime("%m-%d %H:%M"), "ts": ts.isoformat(),
                                        "text": (t[:TG_MAX_CHARS] + "…") if len(t) > TG_MAX_CHARS else t,
-                                       "link": "https://t.me/" + m_post.group(1)})
+                                       "link": link})
                       msgs.sort(key=lambda x: x["ts"], reverse=True)
                       out += msgs[:TG_PER_CHANNEL]; status[label] = len(msgs[:TG_PER_CHANNEL])
                   except Exception as e:
@@ -335,7 +342,7 @@ jobs:
           - calendar: 앞으로 2주 일정. calendar_flags: 일정 기반 사전 규칙(예: 실적 D-2 → 신규 매수 보류).
           - strategy: 이번 달 전략(regime_view·weights·satellite(각 종목의 thesis/catalyst/invalidation)·playbook(조건부 규칙, status 대기/집행)).
           - news, kcif_reports(국제금융센터 보고서 제목; 출처를 "국제금융센터"로 밝힘), telegram_by_channel(증권사 채널 메시지; 검증되지 않은 의견).
-          - previous_broker_stances: 채널별 직전 톤과 5일 이력.
+          - broker_opinions: 증권사 채널별로 원문 인용이 확인된 방향 의견(stance·quote). 톤 판정은 이미 끝났으므로 네가 새로 매기거나 바꾸지 않는다. 여기에 없는 채널은 방향 의견이 없는 것이다.
 
           할 일:
           1) stance: 오늘의 전술 자세를 방어|중립|공격 중 하나로. 기준은 선행 신호(leading.label)와 일정이지 지수 등락이 아니다. stance_why에 선행 신호 수치를 들어 1~2문장.
@@ -343,14 +350,14 @@ jobs:
           3) overnight_us: 미국·글로벌 2~3문장(수치 포함). korea: 국내 장 2~3문장(수치·수급 포함).
           4) summary: 전체 흐름을 원인→영향으로 4~5문장. 선행 신호가 말하는 '다음 1~2주'를 한 문장 포함. 텔레그램에서만 나온 내용은 "증권사 채널에 따르면"으로 출처를 밝힌다.
           5) issues: 핵심 이슈 3~5개(detail에 수치·고유명사 필수).
-          6) broker_view: 증권사 채널의 '방향 의견' 집계. 톤(stance)은 전망·전략 문장에서만 매긴다. 그날 장을 묘사만 한 메시지는 근거가 아니다. 채널별 basis를 "전망"/"묘사"로 표시하고, "묘사"인 채널은 previous_broker_stances의 이전 톤을 유지(없으면 "중립"). "전망"이어도 방향이 분명히 달라졌을 때만 바꾸고 changed_why에 근거. point에 핵심 주장. consensus/divergence는 "전망" 채널 위주. 방향 의견이 있는 채널은 모두 by_channel에(가능하면 5개 이상).
+          6) broker_view: broker_opinions에 있는 채널과 quote만 근거로 consensus(공통 시각)와 divergence(갈리는 지점)를 각각 1~2문장으로 쓴다. 채널 이름을 정확히 밝히고, 한 채널의 말을 다른 채널의 말로 옮기지 않는다. 원문의 단서("다만 …")를 빼지 않는다. 2곳 미만이면 둘 다 빈 문자열. summary 등 다른 글에서 채널을 인용할 때도 같은 규칙을 지키고, 그날 등락을 설명한 글을 전망처럼 쓰지 않는다.
           7) playbook_check: strategy.playbook의 status가 "대기"인 규칙마다 {id, triggered(true/false), evidence}. triggered는 입력의 수치·뉴스로 '명백히' 조건이 충족된 경우에만 true. 애매하면 false. evidence에는 근거 수치/헤드라인을 그대로 인용.
           8) thesis_check: strategy.satellite 각 종목에 대해 {ticker, status: 유효|주의|훼손, why}. '훼손'은 invalidation 조건이 실제로 발생했을 때만. 오늘 주가가 빠졌다는 이유로 '주의'를 남발하지 않는다.
           9) watch: 앞으로 지켜볼 것 3개(일정·레벨·선행 신호 임계값을 구체적으로). telegram_takeaways: 증권사 채널에서만 포착된 포인트 0~3개.
           10) event: 지금 시장을 움직이는 '단일 핵심 사건'. is_major는 지수 2% 안팎 이상 또는 변동성 급등일 때만 true. name/slug/keywords_ko/keywords_en.
 
           규칙: 입력에 없는 사실·수치는 지어내지 않는다. 종목 매수 권유 문구는 옮기지 않는다. 투자 권유가 아닌 참고 정보. 한국어로, 반드시 아래 JSON만 출력(마크다운 금지):
-          {"stance":"방어|중립|공격","stance_why":"...","action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"bullish":0,"neutral":0,"bearish":0,"consensus":"...","divergence":"...","by_channel":[{"channel":"...","stance":"강세|중립|약세","basis":"전망|묘사","point":"...","changed_why":""}]},"playbook_check":[{"id":"PB1","triggered":false,"evidence":"..."}],"thesis_check":[{"ticker":"...","status":"유효|주의|훼손","why":"..."}],"watch":["...","...","..."],"telegram_takeaways":["..."],"event":{"is_major":false,"name":"...","slug":"...","keywords_ko":["..."],"keywords_en":["..."]}}"""
+          {"stance":"방어|중립|공격","stance_why":"...","action":"...","action_type":"유지|조정|주의","headline":"오늘 시황 한 줄 제목","overnight_us":"...","korea":"...","summary":"...","issues":[{"title":"...","detail":"...","impact":"긍정|부정|혼재"}],"broker_view":{"consensus":"...","divergence":"..."},"playbook_check":[{"id":"PB1","triggered":false,"evidence":"..."}],"thesis_check":[{"ticker":"...","status":"유효|주의|훼손","why":"..."}],"watch":["...","...","..."],"telegram_takeaways":["..."],"event":{"is_major":false,"name":"...","slug":"...","keywords_ko":["..."],"keywords_en":["..."]}}"""
 
           def parse_out(text, payload):
               text = text.strip(); text = text[text.find("{"): text.rfind("}") + 1]
@@ -363,28 +370,7 @@ jobs:
               out["thesis_check"] = [{"ticker": str(c.get("ticker")), "status": c.get("status") if c.get("status") in ("유효", "주의", "훼손") else "유효", "why": str(c.get("why", ""))[:200]} for c in tc]
               if out.get("action_type") not in ("유지", "조정", "주의"): out["action_type"] = "주의" if out["stance"] == "방어" else "유지"
               bv = out.get("broker_view") if isinstance(out.get("broker_view"), dict) else {}
-              bc = [c for c in (bv.get("by_channel") or []) if isinstance(c, dict)]
-              prev_st = payload.get("previous_broker_stances") or {}
-              def canon(name):   # AI가 쓴 채널명을 우리 채널 목록 이름으로 통일 ("키움" → "키움 전략(한지영)")
-                  n = re.sub(r"\s+|증권|투자증권", "", str(name or ""))
-                  for lab in TG_CHANNELS.values():
-                      l = re.sub(r"\s+|\(.*?\)", "", lab)
-                      if n and (n in l or l in n or n[:2] == l[:2] and len(n) >= 2): return lab
-                  return str(name or "").strip()
-              seen = set(); dedup = []
-              for c in bc:
-                  c["channel"] = canon(c.get("channel"))
-                  if c["channel"] in seen: continue
-                  seen.add(c["channel"]); dedup.append(c)
-              bc = dedup
-              for c in bc:   # 묘사만 있는 채널은 이전 톤 유지(코드로도 강제)
-                  if c.get("basis") not in ("전망", "묘사"): c["basis"] = "전망"
-                  p = (prev_st.get(c.get("channel")) or {}).get("stance")
-                  if c["basis"] == "묘사" and p: c["stance"] = p
-                  if c.get("stance") not in ("강세", "중립", "약세"): c["stance"] = p or "중립"
-                  c["prev_stance"] = p; c["changed"] = bool(p and p != c["stance"])
-              out["broker_view"] = {"bullish": sum(1 for c in bc if c.get("stance") == "강세"), "neutral": sum(1 for c in bc if c.get("stance") == "중립"),
-                                    "bearish": sum(1 for c in bc if c.get("stance") == "약세"), "consensus": bv.get("consensus", ""), "divergence": bv.get("divergence", ""), "by_channel": bc}
+              out["broker_view"] = {"consensus": str(bv.get("consensus") or ""), "divergence": str(bv.get("divergence") or "")}   # 채널별 톤은 tone 모듈이 채운다
               return out
 
           def normalize_satellite(sat, w, payload):
@@ -634,12 +620,16 @@ jobs:
                           days = {}
                           for x in th: days[x["t"][:5]] = x["idx"]
                           o += ["", "톤 지수(강세−약세 비율, -1~+1) 최근 추이: " + " → ".join(f"{d} {v:+.2f}" for d, v in list(days.items())[-5:])]
-                      dot = lambda st: {"강세": "🟢", "약세": "🔴"}.get(st, "🟡") if st else "·"
-                      o += ["", "| 채널 | 톤 | 5일 추이 | 핵심 포인트 |", "|---|:-:|:-:|---|"]
-                      for c in bv["by_channel"]:
-                          chg = f" (**{c.get('prev_stance')}→{c.get('stance')}**)" if c.get("changed") else ""
-                          basis = "" if c.get("basis", "전망") == "전망" else " _(묘사만, 이전 톤 유지)_"
-                          o += [f"| {c.get('channel','')} | {dot(c.get('stance'))} {c.get('stance','')}{chg} | {''.join(dot(x) for x in (c.get('trail') or []))} | {c.get('point','')}{basis} |"]
+                      dot = lambda st: {"강세": "🔴", "약세": "🔵", "중립": "🟡", "확인필요": "❓"}.get(st, "·")
+                      say = [c for c in bv["by_channel"] if c["stance"] in TONE_DIR]; ask = [c for c in bv["by_channel"] if c["stance"] == "확인필요"]; non = [c["channel"] for c in bv["by_channel"] if c["stance"] == "의견없음"]
+                      if say:
+                          o += ["", "| 채널 | 톤 | 5일 추이 | 근거 원문 |", "|---|:-:|:-:|---|"]
+                          for c in say:
+                              chg = f" (**{c['prev_stance']}→{c['stance']}**)" if c.get("changed") else ""; one = lambda t: re.sub(r"\s+", " ", t).replace("|", "/")
+                              o += [f"| {c['channel']} | {dot(c['stance'])} {c['stance']}{chg} | {''.join(dot(x) for x in c.get('trail') or [])} | \"{one(c['point'])}\"" + (f" / 단서: \"{one(c['caveat'])}\"" if c.get("caveat") else "") + f" [{c['date']} ↗]({c['link']}) |"]
+                      else: o += ["", "최근 3일 안에 방향 의견이 확인된 채널이 없습니다."]
+                      if ask: o += ["", "**❓ 확인 필요 (톤 집계에서 제외)**", ""] + [f"- **{c['channel']}** \"{re.sub(chr(10), ' ', c['point'])}\" — {c.get('why','')} [{c.get('date','')} ↗]({c.get('link','')})" for c in ask]
+                      if non: o += ["", f"_의견 없음(시황 전달만): {', '.join(non)}_"]
                       o += [""]
                   lead = L.get("leading") or {}
                   if lead.get("items"):
@@ -713,6 +703,7 @@ jobs:
               o += ["", f"## 참고한 뉴스 ({len(L['news'])}건)", ""]
               o += [f"- [{n['title']}]({n['link']}) · {n['src']}" if n.get("link") else f"- {n['title']} · {n['src']}" for n in L["news"][:30]]
               o += ["", "---", f"_텔레그램 상태: {', '.join(f'{k} {v}' for k, v in L.get('telegram_status', {}).items())}_",
+                    f"_톤 판정: {L.get('tone_status','-')}_",
                     f"_뉴스 소스 상태: {', '.join(f'{k} {v}' for k, v in L['news_status'].items())}_",
                     f"_이벤트 분석: {L.get('event_status','-')}_",
                     f"_캘린더: {', '.join(f'{k} {v}' for k, v in (L.get('calendar_status') or {}).items())} · {L.get('review_status','')}_",
@@ -778,7 +769,7 @@ jobs:
           .pf td{padding:9px 4px;border-bottom:1px solid var(--line);vertical-align:top}.pf td.g{color:var(--mute);font-size:12.5px;white-space:nowrap}.pf td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.pf td.b{font-weight:800}
           .pf tr.sum td{background:var(--card);font-weight:700}.pf tr.tot td{border-bottom:2px solid var(--ink)}
           .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:6px;border:1px solid;vertical-align:middle}.tag.new{color:#1f7a4a;border-color:#8fcfae}.tag.out{color:#b3261e;border-color:#e6a9a5}
-          .trail i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 1px;vertical-align:middle;background:#C9A227}.trail i.b{background:var(--up)}.trail i.s{background:var(--down)}
+          .trail i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 1px;vertical-align:middle;background:#C9A227}.trail i.b{background:var(--up)}.trail i.s{background:var(--down)}.trail i.x{background:var(--line)}
           .grp{margin:12px 0 16px}.gh{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:10px}.gh b{color:var(--ink)}
           .dt{margin:8px 0}.dt summary{cursor:pointer;padding:8px 0;font-size:14.5px}.dt ul{font-size:13.5px;color:var(--mute)}.dt table td{font-size:13.5px;vertical-align:top}
           .warn{background:#fff6d6;color:#6b5300;border-radius:10px;padding:10px 12px;font-size:13px;margin-top:12px}
@@ -824,13 +815,18 @@ jobs:
             ${(()=>{const cal=(d.calendar||[]).filter(e=>e.date>=d.as_of.slice(0,10)).slice(0,10);if(!cal.length)return"";const t0=new Date(d.as_of.slice(0,10));
               return `<section><h2>앞으로 2주 일정</h2><div class="cal">${cal.map(e=>{const dd=Math.round((new Date(e.date)-t0)/864e5);return `<div class="r"><span class="dd">${esc(e.date.slice(5))}<div style="font-size:11px;color:var(--mute);font-weight:500">${dd===0?"오늘":"D-"+dd}</div></span><span>${esc(e.name)}</span><span class="im">${esc(e.impact)}</span></div>`}).join("")}</div></section>`})()}
             ${(()=>{const b=d.broker_view||{};const bc=b.by_channel||[];if(!bc.length)return"";const n=b.bullish+b.neutral+b.bearish||1;
-              return `<section><h2>증권사 뷰 종합</h2><div class="tone"><i class="b" style="width:${b.bullish/n*100}%"></i><i class="n" style="width:${b.neutral/n*100}%"></i><i class="s" style="width:${b.bearish/n*100}%"></i></div>
-              <div class="tl"><span>🟥 강세 ${b.bullish}</span><span>🟨 중립 ${b.neutral}</span><span>🟦 약세 ${b.bearish}</span></div>
+              return `<section><h2>증권사 뷰 종합 <small style="font-weight:400;text-transform:none;letter-spacing:0">· 최근 3일, 원문 인용이 확인된 의견만</small></h2><div class="tone"><i class="b" style="width:${b.bullish/n*100}%"></i><i class="n" style="width:${b.neutral/n*100}%"></i><i class="s" style="width:${b.bearish/n*100}%"></i></div>
+              <div class="tl"><span>🟥 강세 ${b.bullish}</span><span>🟨 중립 ${b.neutral}</span><span>🟦 약세 ${b.bearish}</span>${b.unsure?`<span>❓ 확인 필요 ${b.unsure}</span>`:""}</div>
               ${b.consensus?`<div class="blk"><div class="lb">공통 시각</div>${esc(b.consensus)}</div>`:""}${b.divergence?`<div class="blk"><div class="lb">갈리는 지점</div>${esc(b.divergence)}</div>`:""}
               ${(()=>{const th=d.tone_history||[];if(th.length<2)return"";const days={};th.forEach(x=>days[x.t.slice(0,5)]=x.idx);const ks=Object.keys(days).slice(-7);const W=320,H=56,P=6;const sx=i=>P+i*(W-2*P)/Math.max(1,ks.length-1);const sy=v=>P+(1-v)*(H-2*P)/2;
                 const path=ks.map((k,i)=>(i?"L":"M")+sx(i).toFixed(1)+" "+sy(days[k]).toFixed(1)).join(" ");
                 return `<div class="blk"><div class="lb">톤 지수 추이 · 강세−약세 비율 (−1 약세 일색 ~ +1 강세 일색)</div><svg viewBox="0 0 ${W} ${H}" style="width:100%;height:56px;display:block"><line x1="0" x2="${W}" y1="${sy(0)}" y2="${sy(0)}" stroke="var(--line)"/><path d="${path}" fill="none" stroke="var(--ink)" stroke-width="2"/>${ks.map((k,i)=>`<circle cx="${sx(i)}" cy="${sy(days[k])}" r="3" fill="${days[k]>0.15?"var(--up)":days[k]<-0.15?"var(--down)":"#C9A227"}"/>`).join("")}</svg><div class="tl" style="justify-content:space-between;margin:2px 0 0">${ks.map(k=>`<span>${esc(k)} <b>${days[k]>0?"+":""}${days[k]}</b></span>`).join("")}</div></div>`})()}
-              ${bc.map(c=>`<div class="ch"><span class="st ${esc(c.stance)}">${esc(c.stance)}${c.changed?`<div style="font-size:10.5px;font-weight:500;color:var(--mute)">${esc(c.prev_stance)}→</div>`:""}</span><span><b>${esc(c.channel)}</b> <span class="trail">${(c.trail||[]).map(s=>`<i class="${s==="강세"?"b":s==="약세"?"s":"n"}"></i>`).join("")}</span>${c.basis==="묘사"?` <span class="chip" style="font-size:10.5px">묘사만·유지</span>`:""}<br>${esc(c.point)}${c.changed&&c.changed_why?`<div class="d" style="font-size:12.5px;color:var(--mute)">변경 이유: ${esc(c.changed_why)}</div>`:""}</span></div>`).join("")}</section>`})()}
+              ${(()=>{const say=bc.filter(c=>["강세","중립","약세"].includes(c.stance)),ask=bc.filter(c=>c.stance==="확인필요"),non=bc.filter(c=>c.stance==="의견없음");
+                const src=c=>/^https:\/\/t\.me\//.test(c.link||"")?` <a href="${esc(c.link)}" target="_blank" rel="noopener" style="color:var(--mute);font-size:12.5px;white-space:nowrap">${esc(c.date)} 원문 ↗</a>`:"";
+                const row=c=>`<div class="ch"><span class="st ${esc(c.stance)}">${c.stance==="확인필요"?"❓":esc(c.stance)}${c.changed?`<div style="font-size:10.5px;font-weight:500;color:var(--mute)">${esc(c.prev_stance)}→</div>`:""}</span><span><b>${esc(c.channel)}</b> <span class="trail">${(c.trail||[]).map(s=>`<i class="${s==="강세"?"b":s==="약세"?"s":s==="중립"?"n":"x"}"></i>`).join("")}</span><br>“${esc(c.point)}”${src(c)}${c.caveat?`<div style="font-size:12.5px;color:var(--mute)">단서: “${esc(c.caveat)}”</div>`:""}${c.why?`<div style="font-size:12.5px;color:var(--mute)">${esc(c.why)}</div>`:""}</span></div>`;
+                return `${say.length?say.map(row).join(""):`<p style="font-size:14px;color:var(--mute)">최근 3일 안에 방향 의견이 확인된 채널이 없습니다.</p>`}
+                ${ask.length?`<div class="blk"><div class="lb">확인 필요 · 톤 집계에서 제외</div>${ask.map(row).join("")}</div>`:""}
+                ${non.length?`<p style="font-size:13px;color:var(--mute);margin:10px 0 0">의견 없음(시황 전달만): ${non.map(c=>esc(c.channel)).join(", ")}</p>`:""}`})()}</section>`})()}
             <section><h2>이번 달 전략 포트폴리오 <small style="font-weight:400;text-transform:none;letter-spacing:0">· ${esc((d.strategy||{}).as_of||"")} 리뷰 · 다음 리뷰 ${esc((d.strategy||{}).next_review||"")}</small></h2>
               ${(d.strategy||{}).regime_view?`<div class="blk"><div class="lb">다음 한 달 시장 환경 (${esc(RK[(d.strategy||{}).regime]||"")})</div>${esc(d.strategy.regime_view)}</div>`:""}
               ${d.allocation_note?`<div class="blk" style="border-left:4px solid var(--ink)">${esc(d.allocation_note)}</div>`:""}
@@ -1214,7 +1210,7 @@ jobs:
           STRAT = DATA / "strategy.json"
           REVIEW_SYSTEM = """너는 중장기(6~12개월) 자산배분과 종목 선정을 담당하는 포트폴리오 매니저다. 이 리뷰는 한 달에 한 번만 열린다. 이번 달 결정은 다음 리뷰까지 그대로 유지되므로, 하루하루의 등락이 아니라 앞으로 1~3개월에 '무엇이 가격에 반영될 것인가'를 기준으로 판단한다. 후행 지표(지나간 수익률·이동평균)는 과열·침체 확인용으로만 쓴다.
 
-          입력: leading(선행 신호: VIX 기간구조·크레딧·달러·구리/금·금리차·원달러 속도·반도체 상대강도), long_trend, strategic_regime(선행+추세 종합), base_weights(레짐 기본 비중), house_view(자산배분 원칙), previous(직전 전략: 비중·보유 종목과 테제·편입 후 성과·플레이북 집행 기록), candidates(새틀라이트 후보: 티커·이름·메모·20일/60일 수익률), calendar(앞으로 한 달 일정), broker_trails(증권사 채널별 톤 5일 추이: 수준보다 '돌아서는 방향'을 본다), kcif(국제금융센터 보고서 제목), news, telegram_highlights.
+          입력: leading(선행 신호: VIX 기간구조·크레딧·달러·구리/금·금리차·원달러 속도·반도체 상대강도), long_trend, strategic_regime(선행+추세 종합), base_weights(레짐 기본 비중), house_view(자산배분 원칙), previous(직전 전략: 비중·보유 종목과 테제·편입 후 성과·플레이북 집행 기록), candidates(새틀라이트 후보: 티커·이름·메모·20일/60일 수익률), calendar(앞으로 한 달 일정), broker_trails(증권사 채널별 톤 5일 추이: 원문 인용이 확인된 의견만 강세/중립/약세. 의견없음·확인필요는 근거로 쓰지 않는다), kcif(국제금융센터 보고서 제목), news, telegram_highlights.
 
           할 일:
           1) regime_view: 다음 한 달 시장 환경을 3~4문장으로. 선행 신호가 무엇을 선반영하는지, 일정상 어떤 이벤트가 분기점인지.
@@ -1337,6 +1333,113 @@ jobs:
                         "분산은 수익동인 기준(달러 자산인 단기채가 원화 약세 완충)", "투자자 선호는 미국 중심: 국내 대형 10% 안팎 핵심 최소선, 국내 테마는 국내 대형이 상승 추세일 때만 확대",
                         "새틀라이트는 테제·촉매·훼손조건이 있는 종목만. 교체는 테제가 깨졌거나 더 나은 촉매가 있을 때만"]
 
+
+          # ========== 증권사 톤: 원문 인용 검증 방식 ==========
+          # 글 1건마다 한 번만 판정해 저장(tone_cache.json) → 채널 톤 = 72시간 안의 '확인된' 의견. 없으면 '의견 없음'. 애매하면 '확인 필요'로 남기고 톤 지수에서 제외
+          TONE_CACHE = DATA / "tone_cache.json"; TONE_OVERRIDE = DATA / "tone_overrides.json"   # overrides: {"글 링크": "강세|중립|약세|의견없음"} 사용자가 직접 정한 값
+          TONE_VER = 2; TONE_BATCH = 12; TONE_MAX_BATCH = 14
+          TONE_DIR = ("강세", "중립", "약세")
+          TONE_SYSTEM = """너는 증권사 텔레그램 글에서 '작성자 본인이 밝힌 앞으로의 주식시장 방향 의견'만 골라내는 검수자다. 대부분의 글은 의견이 없다. 의견없음이 기본값이고, 의견을 만들어 내는 것이 가장 나쁜 오류다.
+
+          messages의 각 글(id, channel, text)을 서로 독립적으로 읽는다. 다른 글의 내용을 절대 섞지 않는다.
+          label:
+          - 강세/약세: 작성자가 한국 또는 미국 주식시장 전체의 앞으로 방향이나 주식 비중에 대해 상승·확대 / 하락·축소 의견을 직접 밝혔다.
+          - 중립: 작성자가 박스권·관망·제한적 등락처럼 방향성이 없을 것이라고 직접 밝혔다. (의견이 안 보이는 것은 중립이 아니라 의견없음)
+          - 의견없음: 지수 등락·수급·마감 정리, 오르내린 이유 설명("~기대에 상승", "~우려에 하락"), 뉴스·타 기관 전망 전달, 개별 종목·업종·상품·채권·환율만의 의견, 일정 안내, 제목뿐인 글.
+          - 애매: 의견으로 볼 수도 있으나 확신이 서지 않는다. 상방과 하방을 함께 말해 어느 쪽인지 분명하지 않은 경우도 포함. 추측해서 고르지 말고 애매로 둔다.
+          quote: 근거 문장을 text에서 한 글자도 바꾸지 말고 그대로 복사(15~150자, 말줄임·요약 금지). 의견없음이면 빈 문자열.
+          caveat: 같은 글에 반대 방향의 단서("다만 …")가 있으면 원문 그대로 복사, 없으면 빈 문자열.
+          모든 id에 대해 JSON만 출력: {"items":[{"id":0,"label":"강세|중립|약세|의견없음|애매","quote":"","caveat":""}]}"""
+          TONE_CHECK_SYSTEM = """너는 독립 검증자다. 증권사 글의 인용문(quote)과 앞뒤 문맥(context)을 보고 다시 판정한다. 회의적으로 본다.
+          질문: 이 인용문은 '작성자 본인'이 '앞으로'의 '한국 또는 미국 주식시장 전체' 방향을 말한 것인가? 지나간 등락이나 그 이유 설명, 뉴스·타 기관 전달, 종목·업종만의 의견이면 의견없음이다. 상승·주식 확대는 강세, 하락·주식 축소는 약세, 방향성 없음은 중립. 단서까지 읽었을 때 방향이 분명하지 않으면 애매.
+          모든 id에 대해 JSON만 출력: {"items":[{"id":0,"label":"강세|중립|약세|의견없음|애매","why":"20자 내외"}]}"""
+
+          def _squash(t): return re.sub(r"[\s\u200b-\u200f\u2028-\u202f\u2060\ufeff\xad\u302e\u302f]+", "", str(t or ""))
+          def _load_json(path):
+              try: return json.loads(path.read_text(encoding="utf-8"))
+              except Exception: return {}
+          def _items(text, payload):
+              text = text.strip(); d = json.loads(text[text.find("{"): text.rfind("}") + 1]); ok = {m["id"] for m in payload["messages"]}
+              return {"items": [x for x in d["items"] if isinstance(x, dict) and x.get("id") in ok]}
+          def _context(full, quote, pad=300):
+              i = full.find(quote[:12]); return full[max(0, i - pad): i + len(quote) + pad] if i >= 0 else full[:900]
+
+          def judge_tones(pool, cache):
+              """새 글만 판정. 1차 판정 → 인용문이 그 글에 실제로 있는지 코드로 대조 → 2차 독립 검증. 하나라도 어긋나면 '확인필요'"""
+              todo = sorted([m for m in pool if m["link"] not in cache], key=lambda m: m["ts"], reverse=True); errs = []; done = 0
+              for b in range(0, min(len(todo), TONE_BATCH * TONE_MAX_BATCH), TONE_BATCH):
+                  part = todo[b:b + TONE_BATCH]
+                  try:
+                      r = call_ai({"messages": [{"id": i, "channel": m["src"], "text": m["full"]} for i, m in enumerate(part)]}, TONE_SYSTEM, _items)
+                      res = {}
+                      for x in r["items"]:
+                          m = part[x["id"]]; lab = x.get("label"); q = str(x.get("quote") or "").strip(); cv = str(x.get("caveat") or "").strip()
+                          if lab not in TONE_DIR + ("의견없음", "애매"): continue
+                          v = {"src": m["src"], "ts": m["ts"], "label": lab, "quote": "", "caveat": "", "why": ""}
+                          if lab != "의견없음":
+                              if len(_squash(q)) < 10 or _squash(q) not in _squash(m["full"]): v.update(label="의견없음", why="인용문이 원문에 없어 제외")
+                              else:
+                                  v["quote"] = q[:160]
+                                  if cv and _squash(cv) in _squash(m["full"]): v["caveat"] = cv[:160]
+                                  if lab == "애매": v.update(label="확인필요", why="방향이 분명하지 않음")
+                          res[x["id"]] = v
+                      chk = [i for i, v in res.items() if v["label"] in TONE_DIR]
+                      if chk:
+                          r2 = call_ai({"messages": [{"id": i, "channel": part[i]["src"], "quote": res[i]["quote"], "context": _context(part[i]["full"], res[i]["quote"])} for i in chk]}, TONE_CHECK_SYSTEM, _items)
+                          second = {x["id"]: x for x in r2["items"]}
+                          for i in chk:
+                              lab2 = (second.get(i) or {}).get("label")
+                              if lab2 != res[i]["label"]: res[i].update(why=f"1차 {res[i]['label']} / 2차 {lab2 or '무응답'}: {str((second.get(i) or {}).get('why', ''))[:60]}", label="확인필요")
+                      for i, v in res.items(): cache[part[i]["link"]] = v; done += 1
+                  except Exception as e:
+                      errs.append(f"{type(e).__name__} {str(e)[:120]}")
+                      if len(errs) >= 2: break
+              left = sum(1 for m in pool if m["link"] not in cache)
+              return f"새 글 {done}건 판정, 미판정 {left}건" + (f" · 오류 {errs[0]}" if errs else "")
+
+          def channel_tones(cache, overrides, at=None):
+              """채널별 톤: 72시간 안의 확인된 의견 중 최신. 같은 날 의견이 서로 다르면 확인필요. 근거가 없으면 의견없음"""
+              at = at or NOW; out = []
+              for ch in TG_CHANNELS.values():
+                  ms = []
+                  for link, v in cache.items():
+                      if v["src"] != ch: continue
+                      ts = datetime.fromisoformat(v["ts"])
+                      if not (at - timedelta(hours=TONE_HOURS) <= ts <= at): continue
+                      v = dict(v, link=link, dt=ts)
+                      if link in overrides: v["label"] = overrides[link]; v["user"] = True
+                      ms.append(v)
+                  ms.sort(key=lambda v: v["dt"], reverse=True)
+                  ok = [v for v in ms if v["label"] in TONE_DIR]; ask = [v for v in ms if v["label"] == "확인필요"]
+                  row = {"channel": ch, "stance": "의견없음", "point": "", "caveat": "", "n": len(ms)}
+                  pick = None
+                  if ok:
+                      pick = ok[0]; same = [v for v in ok if v["dt"].date() == pick["dt"].date()]; row["stance"] = pick["label"]
+                      if len({v["label"] for v in same}) > 1: row.update(stance="확인필요", why="같은 날 의견이 엇갈림: " + " / ".join(f"{v['label']} \"{v['quote'][:60]}\"" for v in same))
+                  elif ask: pick = ask[0]; row.update(stance="확인필요", why=pick.get("why", ""))
+                  if pick: row.update(point=pick["quote"], caveat=pick.get("caveat", ""), link=pick["link"], date=pick["dt"].strftime("%m-%d %H:%M"), user=bool(pick.get("user")))
+                  out.append(row)
+              order = {"강세": 0, "약세": 1, "중립": 2, "확인필요": 3, "의견없음": 4}
+              return sorted(out, key=lambda r: order[r["stance"]])
+
+          def update_tones(prev, has_key):
+              """→ (by_channel, broker_history, tone_history, 상태). 옛 방식 기록(tone_ver<2)은 버린다"""
+              pool = _load_json(Path("tone_pool.json")) or []; cache = _load_json(TONE_CACHE); ov = {k: v for k, v in _load_json(TONE_OVERRIDE).items() if v in TONE_DIR + ("의견없음",)}
+              status = judge_tones(pool, cache) if has_key else "AI 키 없음"
+              old = NOW - timedelta(days=14); cache = {k: v for k, v in cache.items() if datetime.fromisoformat(v["ts"]) >= old}
+              TONE_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+              rows = channel_tones(cache, ov); same = (prev or {}).get("tone_ver") == TONE_VER; today = NOW.strftime("%m-%d")
+              hist = {k: v for k, v in ((prev or {}).get("broker_history") or {}).items() if k in TG_CHANNELS.values()} if same else {}
+              for r in rows:
+                  arr = [x for x in hist.get(r["channel"], []) if x["d"] != today]; before = next((x["s"] for x in reversed(arr) if x["s"] in TONE_DIR), None)
+                  r["prev_stance"] = before; r["changed"] = bool(before and r["stance"] in TONE_DIR and before != r["stance"])
+                  hist[r["channel"]] = (arr + [{"d": today, "s": r["stance"]}])[-10:]; r["trail"] = [x["s"] for x in hist[r["channel"]]][-5:]
+              c = lambda k: sum(1 for r in rows if r["stance"] == k)
+              th = list((prev or {}).get("tone_history") or []) if same else []; n = sum(c(k) for k in TONE_DIR)
+              if n >= 3: th.append({"t": NOW.strftime("%m-%d %H:%M"), "idx": round((c("강세") - c("약세")) / n, 2), "n": n})   # 3곳 미만이면 지수로 만들지 않음
+              print("tone:", status, {k: c(k) for k in TONE_DIR + ("확인필요", "의견없음")})
+              return {"bullish": c("강세"), "neutral": c("중립"), "bearish": c("약세"), "unsure": c("확인필요"), "none": c("의견없음"), "by_channel": rows}, hist, th[-80:], status
+
           PEND = DATA / "pending.json"
 
           def apply(L, out, reason):
@@ -1370,7 +1473,7 @@ jobs:
               except Exception as e: kcif, kcif_status = [], {"KCIF": f"실패 {type(e).__name__}"}
               status.update(kcif_status)
               news = [{"src": k["src"], "title": k["title"], "link": k["link"]} for k in kcif] + news
-              tg, tg_status = fetch_telegram()
+              tg, tg_status = fetch_telegram(); Path("tone_pool.json").write_text(json.dumps(TG_POOL, ensure_ascii=False), encoding="utf-8"); full = {m["link"]: m["full"] for m in TG_POOL}
               session, guide = session_of(NOW)
               p = DATA / "latest.json"; prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
               strat = load_strategy()
@@ -1388,11 +1491,10 @@ jobs:
               use, reason = needs_llm(sig, prev, news); sig["ai_reason"] = reason; sig["need_ai"] = use or due
               PEND.write_text(json.dumps(sig, ensure_ascii=False), encoding="utf-8")
               by_ch = {}
-              for t in tg[:TG_TOTAL]: by_ch.setdefault(t["src"], []).append(f"({t['time']}) {t['text']}")
+              for t in tg[:TG_TOTAL]: by_ch.setdefault(t["src"], []).append(f"({t['time']}) {full.get(t['link'], t['text'])[:TG_AI_CHARS]}")
               payload = {"as_of": sig["as_of"], "session": session, "session_guide": guide, "rule_regime": regime, "rule_signals": why,
                          "leading": lead, "calendar": [e for e in cal if e["date"] <= (NOW + timedelta(days=14)).strftime("%Y-%m-%d")][:15],
                          "key_figures": key_figures(sig["headline_ind"]), "previous_action": (prev or {}).get("action"), "previous_stance": (prev or {}).get("stance"),
-                         "previous_broker_stances": {ch: {"stance": (arr[-1]["s"] if arr else None), "trail": "←".join(x["s"] for x in reversed(arr[-5:]))} for ch, arr in ((prev or {}).get("broker_history") or {}).items()},
                          "indicators": {k: {kk: v.get(kk) for kk in ("last", "d1", "d5", "d20")} for k, v in sig["headline_ind"].items()},
                          "news": [f"[{n['src']}] {n['title']}" for n in news], "telegram_by_channel": by_ch,
                          "kcif_reports": [f"[{k['src']}] {k['title']}" + (f" — {k['body']}" if k.get("body") else "") for k in kcif]}
@@ -1411,10 +1513,13 @@ jobs:
               p = DATA / "latest.json"; prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
               payload = json.loads(Path("ai_payload.json").read_text(encoding="utf-8"))
               has_key = bool(os.getenv("GEMINI_API_KEY") or os.getenv("ANTHROPIC_API_KEY"))
+              # --- 증권사 톤(원문 인용 검증) → 리뷰·전술 AI보다 먼저 ---
+              tones, tone_hist, tone_idx, tone_status = update_tones(prev, has_key)
+              payload["broker_opinions"] = [{k: r[k] for k in ("channel", "stance", "point", "caveat", "date")} for r in tones["by_channel"] if r["stance"] in TONE_DIR]
               # --- 월간 전략 리뷰 ---
               strat = load_strategy()
               if sig.get("review_due") and has_key:
-                  try: strat = run_review(sig, prev, sig.get("review_reason", "")); L["review_status"] = f"전략 리뷰 완료 ({sig.get('review_reason')})"
+                  try: strat = run_review(sig, dict(prev or {}, broker_history=tone_hist), sig.get("review_reason", "")); L["review_status"] = f"전략 리뷰 완료 ({sig.get('review_reason')})"
                   except Exception as e: L["review_status"] = f"전략 리뷰 실패: {type(e).__name__} {str(e)[:200]}"
               if not strat:   # 리뷰가 아직 없으면 규칙 기본 비중으로 임시 전략
                   sregime = sig["strategic_regime"]; base = BASE_WEIGHTS[sregime]
@@ -1457,17 +1562,10 @@ jobs:
               L["calendar_flags"] = payload["calendar_flags"]
               L["key_figures"] = key_figures(L["headline_ind"]); L["asset_desc"] = ASSET_DESC
               # --- 증권사 톤 이력 ---
-              hist = dict((prev or {}).get("broker_history") or {}); today = NOW.strftime("%m-%d")
-              for c in ((L.get("broker_view") or {}).get("by_channel") or []):
-                  ch = c.get("channel")
-                  if not ch: continue
-                  arr = [x for x in hist.get(ch, []) if x.get("d") != today]; arr.append({"d": today, "s": c.get("stance"), "b": c.get("basis", "전망")}); hist[ch] = arr[-10:]
-              L["broker_history"] = hist
-              bv = L.get("broker_view") or {}; n = (bv.get("bullish", 0) + bv.get("neutral", 0) + bv.get("bearish", 0)) or 0
-              th = list((prev or {}).get("tone_history") or [])
-              if n: th.append({"t": L["as_of"][5:16], "idx": round((bv.get("bullish", 0) - bv.get("bearish", 0)) / n, 2), "n": n})
-              L["tone_history"] = th[-80:]
-              for c in (bv.get("by_channel") or []): c["trail"] = [x["s"] for x in hist.get(c.get("channel"), [])][-5:]
+              today = NOW.strftime("%m-%d"); bv = L.get("broker_view") or {}; fresh = done or (prev or {}).get("tone_ver") == TONE_VER
+              two = len(payload["broker_opinions"]) >= 2 and fresh
+              L["broker_view"] = dict(tones, consensus=bv.get("consensus", "") if two else "", divergence=bv.get("divergence", "") if two else "")
+              L["broker_history"] = tone_hist; L["tone_history"] = tone_idx; L["tone_ver"] = TONE_VER; L["tone_status"] = tone_status
               # --- 선행 신호 이력(하루 1칸) ---
               lh = [x for x in ((prev or {}).get("leading_history") or []) if x.get("d") != today]; lh.append({"d": today, "c": L["leading"]["composite"]}); L["leading_history"] = lh[-30:]
               L["table"] = portfolio_table(L)
@@ -1501,7 +1599,7 @@ jobs:
 
       - name: 3) 결과 커밋
         run: |
-          rm -f brain.py ai_payload.json
+          rm -f brain.py ai_payload.json tone_pool.json
           git config user.name "market-brain[bot]"
           git config user.email "market-brain@users.noreply.github.com"
           git add README.md docs

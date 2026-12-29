@@ -1,0 +1,702 @@
+{
+ "id": "2026-12-30-cuba-strike-chip-ban",
+ "slug": "cuba-strike-chip-ban",
+ "name": "미국 쿠바 공습 및 반도체 수출 규제",
+ "created_at": "2026-12-30T00:45+09:00",
+ "updated_at": "2026-12-30T00:45+09:00",
+ "as_of": "2026-12-30 00:44 KST",
+ "versions": 1,
+ "shock": [
+  "KOSPI -2.05%"
+ ],
+ "key_figures": [
+  "코스피 5,139 (-2.05%)",
+  "코스닥 737.70 (+0.06%)",
+  "원달러 1,331원 (-0.14%)",
+  "S&P500 7,404 (-0.21%)",
+  "나스닥 25,077 (-0.05%)",
+  "VIX 15.59",
+  "미10년물 5.06%",
+  "WTI 80.14$ (+0.31%)",
+  "금ETF 326.38 (-0.8%)",
+  "KODEX반도체 87,950 (+1.32%)",
+  "KODEX2차전지 13,480 (+5.85%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.15
+    },
+    {
+     "t": "09:30",
+     "p": 0.41
+    },
+    {
+     "t": "09:45",
+     "p": -0.19
+    },
+    {
+     "t": "10:00",
+     "p": -0.06
+    },
+    {
+     "t": "10:15",
+     "p": 0.13
+    },
+    {
+     "t": "10:30",
+     "p": 0.0
+    },
+    {
+     "t": "10:45",
+     "p": 0.13
+    },
+    {
+     "t": "11:00",
+     "p": 0.07
+    },
+    {
+     "t": "11:15",
+     "p": 0.48
+    },
+    {
+     "t": "11:30",
+     "p": 0.56
+    },
+    {
+     "t": "11:45",
+     "p": 0.47
+    },
+    {
+     "t": "12:00",
+     "p": 0.59
+    },
+    {
+     "t": "12:15",
+     "p": 0.54
+    },
+    {
+     "t": "12:30",
+     "p": 0.65
+    },
+    {
+     "t": "12:45",
+     "p": 0.47
+    },
+    {
+     "t": "13:00",
+     "p": 0.19
+    },
+    {
+     "t": "13:15",
+     "p": 0.08
+    },
+    {
+     "t": "13:30",
+     "p": 0.23
+    },
+    {
+     "t": "13:45",
+     "p": 0.22
+    },
+    {
+     "t": "14:00",
+     "p": 0.72
+    },
+    {
+     "t": "14:15",
+     "p": 0.63
+    },
+    {
+     "t": "14:30",
+     "p": 0.56
+    },
+    {
+     "t": "14:45",
+     "p": 0.56
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.19
+   },
+   "high": {
+    "t": "14:00",
+    "p": 0.72
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.56
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.65
+    },
+    {
+     "t": "09:30",
+     "p": -0.46
+    },
+    {
+     "t": "09:45",
+     "p": -0.71
+    },
+    {
+     "t": "10:00",
+     "p": -0.14
+    },
+    {
+     "t": "10:15",
+     "p": -0.12
+    },
+    {
+     "t": "10:30",
+     "p": -0.02
+    },
+    {
+     "t": "10:45",
+     "p": -0.09
+    },
+    {
+     "t": "11:00",
+     "p": -0.0
+    },
+    {
+     "t": "11:15",
+     "p": 0.29
+    },
+    {
+     "t": "11:30",
+     "p": 0.31
+    },
+    {
+     "t": "11:45",
+     "p": 0.27
+    },
+    {
+     "t": "12:00",
+     "p": 0.58
+    },
+    {
+     "t": "12:15",
+     "p": 0.67
+    },
+    {
+     "t": "12:30",
+     "p": 0.88
+    },
+    {
+     "t": "12:45",
+     "p": 0.62
+    },
+    {
+     "t": "13:00",
+     "p": 0.7
+    },
+    {
+     "t": "13:15",
+     "p": 0.59
+    },
+    {
+     "t": "13:30",
+     "p": 1.17
+    },
+    {
+     "t": "13:45",
+     "p": 1.28
+    },
+    {
+     "t": "14:00",
+     "p": 1.45
+    },
+    {
+     "t": "14:15",
+     "p": 1.43
+    },
+    {
+     "t": "14:30",
+     "p": 1.37
+    },
+    {
+     "t": "14:45",
+     "p": 1.29
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.71
+   },
+   "high": {
+    "t": "14:00",
+    "p": 1.45
+   },
+   "last": {
+    "t": "14:45",
+    "p": 1.29
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "05:00",
+     "p": 0.0
+    },
+    {
+     "t": "06:15",
+     "p": 0.1
+    },
+    {
+     "t": "08:30",
+     "p": 0.16
+    },
+    {
+     "t": "09:45",
+     "p": 0.07
+    },
+    {
+     "t": "11:00",
+     "p": -0.06
+    },
+    {
+     "t": "12:15",
+     "p": 0.24
+    },
+    {
+     "t": "13:30",
+     "p": 0.17
+    },
+    {
+     "t": "14:45",
+     "p": 0.14
+    },
+    {
+     "t": "16:00",
+     "p": 0.24
+    },
+    {
+     "t": "17:15",
+     "p": 0.2
+    },
+    {
+     "t": "18:30",
+     "p": -0.17
+    },
+    {
+     "t": "19:45",
+     "p": -0.2
+    },
+    {
+     "t": "21:00",
+     "p": -0.31
+    },
+    {
+     "t": "22:15",
+     "p": -0.13
+    },
+    {
+     "t": "23:30",
+     "p": 0.02
+    },
+    {
+     "t": "00:30",
+     "p": -0.01
+    }
+   ],
+   "low": {
+    "t": "20:45",
+    "p": -0.32
+   },
+   "high": {
+    "t": "16:15",
+    "p": 0.29
+   },
+   "last": {
+    "t": "00:30",
+    "p": -0.01
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "05:00",
+     "p": 0.0
+    },
+    {
+     "t": "06:15",
+     "p": 0.02
+    },
+    {
+     "t": "08:30",
+     "p": 0.0
+    },
+    {
+     "t": "09:45",
+     "p": -0.08
+    },
+    {
+     "t": "11:00",
+     "p": -0.13
+    },
+    {
+     "t": "12:15",
+     "p": 0.01
+    },
+    {
+     "t": "13:30",
+     "p": 0.01
+    },
+    {
+     "t": "14:45",
+     "p": -0.02
+    },
+    {
+     "t": "16:00",
+     "p": 0.05
+    },
+    {
+     "t": "17:15",
+     "p": 0.02
+    },
+    {
+     "t": "18:30",
+     "p": -0.14
+    },
+    {
+     "t": "19:45",
+     "p": -0.13
+    },
+    {
+     "t": "21:00",
+     "p": -0.16
+    },
+    {
+     "t": "22:15",
+     "p": -0.06
+    },
+    {
+     "t": "23:30",
+     "p": -0.07
+    },
+    {
+     "t": "00:30",
+     "p": -0.22
+    }
+   ],
+   "low": {
+    "t": "00:00",
+    "p": -0.27
+   },
+   "high": {
+    "t": "16:15",
+    "p": 0.07
+   },
+   "last": {
+    "t": "00:30",
+    "p": -0.22
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 22,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 32,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국 쿠바 공습 및 반도체 규제에 따른 지정학적 리스크 점검",
+  "one_liner": "미국 쿠바 공습과 반도체 규제에도 국내 증시는 기술주 중심의 반등세 시현",
+  "severity": "중간",
+  "what_happened": [
+   "12/28: 미국 쿠바 공습 및 반도체 수출 규제 발표로 뉴욕 증시 하락",
+   "12/29 07:59: 쿠바 공습 리스크에도 코스피 5,200선 회복 및 상승 마감",
+   "12/29 09:03: 미국 유력 언론들, 의회 승인 없는 쿠바 공습의 불법성 및 명분 논란 제기",
+   "12/29 11:00: 유엔 안보리 긴급 회의 소집, 중·러 등 국제 사회의 규탄 확산",
+   "12/29 12:33: 러시아 크렘린궁, 공습 사전 통보 부재 및 푸틴-트럼프 통화 계획 없음 발표"
+  ],
+  "why_it_matters": "미국의 쿠바 공습은 중남미 지정학적 긴장을 고조시켜 글로벌 공급망과 안보 리스크를 자극했습니다. 반도체 수출 규제는 기술 패권 경쟁을 심화시켜 관련 섹터의 변동성을 키우는 요인입니다. 다만, 시장은 이러한 지정학적 악재를 단기적 노이즈로 해석하며 기술주 중심의 매수세가 유입되는 회복 탄력성을 보이고 있습니다.",
+  "market_reaction": "코스피는 장중 -0.19%까지 하락했으나, 오후 들어 상승 전환하며 0.56% 상승 마감했습니다. 코스닥은 장중 -0.71% 저점을 기록한 후 1.29% 상승하며 강한 반등을 보였습니다. 반면 미국 선물 시장은 S&P500이 -0.22% 하락하는 등 지정학적 불확실성을 반영 중이며, 원달러 환율은 1,331원으로 소폭 하락했습니다.",
+  "broker_takes": [
+   "연합인포맥스: 지정학적 리스크에도 불구하고 기술주 중심의 강세가 시장 하단을 지지함",
+   "매일경제: 전쟁 리스크 부각에 따라 드론 및 방산 관련 테마주로 수급이 쏠리는 현상 발생"
+  ],
+  "scenarios": [
+   {
+    "name": "지정학적 갈등 장기화",
+    "likelihood": "중간",
+    "trigger": "유엔 안보리 제재 논의 및 중·러의 군사적 대응 가시화",
+    "market": "안전 자산 선호 심리 강화 및 글로벌 증시 조정",
+    "portfolio": "미국 단기국채 비중 유지 및 방산·에너지 섹터 헤지 강화"
+   },
+   {
+    "name": "단기 노이즈 해소",
+    "likelihood": "높음",
+    "trigger": "미국 의회 내 공습 정당성 확보 및 외교적 대화 국면 전환",
+    "market": "지정학적 리스크 프리미엄 제거 및 기술주 중심의 연말 랠리 지속",
+    "portfolio": "현재의 미국 대형주 및 반도체 비중 유지"
+   }
+  ],
+  "historical_analogs": [
+   "2026년 초 지정학적 리스크 발생 시 기술주가 단기 조정 후 반등했던 사례"
+  ],
+  "watch_next": [
+   "유엔 안보리 긴급 회의 결과 및 후속 제재 여부",
+   "미국 의회의 쿠바 공습 관련 청문회 및 승인 절차",
+   "반도체 수출 규제에 따른 글로벌 공급망 영향 평가",
+   "미국 10년물 국채 금리(현재 5.06%)의 변동성",
+   "나스닥 선물 지수의 25,000선 지지 여부"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 대형주와 반도체 비중이 30%로 지정학적 리스크에 노출되어 있습니다. 단기 변동성 확대가 예상되므로, 32% 비중의 단기국채를 통한 방어력을 유지하며 시장의 추세적 회복을 관망할 것을 권고합니다.",
+  "bottom_line": "지정학적 리스크가 부각되었으나 시장은 기술주 중심으로 견조한 흐름을 보이고 있습니다. 당분간 외교적 대응과 규제 세부안을 확인하며 변동성에 대비해야 합니다.",
+  "key_sources": [
+   "러 크렘린궁 \"쿠바 공습 사전 통보 못 받아\"",
+   "美 쿠바 공습에도 기술주 강세에 상승",
+   "미국 주요 언론, 트럼프 쿠바 공습에 엇갈린 평가",
+   "유엔 안보리, 美 쿠바 공습에 긴급 회의",
+   "뉴욕증시, 美쿠바 공습·반도체 규제에 하락"
+  ],
+  "usage": {
+   "in": 4914,
+   "out": 1227,
+   "model": "gemini-3.1-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "러 크렘린궁 \"쿠바 공습 사전 통보 못 받아‥푸틴-트럼프 통화 계획 없어\" - MBC 뉴스",
+    "desc": "러 크렘린궁 \"쿠바 공습 사전 통보 못 받아‥푸틴-트럼프 통화 계획 없어\" MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFaEpvcU1rSVQzSzkzUDR2OXNMc0dkMXY0bFl6Rl9KcmRWZV9Ec2FDRnNqdC04U0QxRTQ3NlhzQVpJRGpxLUE1VHprQVE5bkY3MlEtU3pvRjdacVB6VG5IRTNYQ25OOURaejdaT0J0eUZYUjBlY2fSAXZBVV95cUxOUFNBYTg2S05PSFA4V01mUlVCd0tQdDlZZ1Zvc3VxSjNCSF81V1FGR0NFU1JYcVVsSjR6QjYwS0xaMlRiS3lBck9aYmZIc3JwRU9Oai1pRmt3ZFF5V3U1czdWOHE2ZGRyTnZpWHprYndjRjVBbWRR?oc=5",
+    "pub": "Tue, 29 Dec 2026 12:33"
+   },
+   {
+    "title": "[亞증시-종합] 美 쿠바 공습에도 기술주 강세에 상승 - 연합인포맥스",
+    "desc": "[亞증시-종합] 美 쿠바 공습에도 기술주 강세에 상승 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yR25VX2lGclF4aFJlV2ZyWEpJdlpab2pUeDZQY0Jqck80bng4R2tDUlJzR3NlczkxN2l4cU9hZHY3aGJZaDZnQjF6TW51SE1nX2NYc25Kclp0OHhLUDlDNFNaR19hdGtHZDdyb0VlQTk?oc=5",
+    "pub": "Tue, 29 Dec 2026 10:19"
+   },
+   {
+    "title": "“미 본토 위협” 내세웠지만…쿠바 공습 명분 논란 - KBS 뉴스",
+    "desc": "“미 본토 위협” 내세웠지만…쿠바 공습 명분 논란 KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81UmU0MXdCd2RQN3paR2pqS1huS1NITGpCNzZNVFVxUVFJVzMtVHVRMUdNM3hYQTBYdmVaRm1EUzA4ZVZNaEtuM0VYZXdlb2kwSmNCbW1CY0lQdzA?oc=5",
+    "pub": "Tue, 29 Dec 2026 12:09"
+   },
+   {
+    "title": "범여권 \"쿠바 공습 규탄\"…\" 野 \"한반도 안보 빈틈 없어야\" - 연합뉴스TV",
+    "desc": "범여권 \"쿠바 공습 규탄\"…\" 野 \"한반도 안보 빈틈 없어야\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zUTVKTkVjdmhfRUZDdFN5WHdfcHNtVzRUel93U3hRUndzN1hJbkdfd3BXZXk1WE5yUXFTMDR0czVTbzFsb0s3OVIwU1hjVDFwVWd5V0JQbUY2NEN2SkE4SjAtTEc4MEU?oc=5",
+    "pub": "Tue, 29 Dec 2026 08:34"
+   },
+   {
+    "title": "미국 주요 언론, 트럼프 쿠바 공습에 엇갈린 평가…의회 승인 쟁점 - 전남일보|진일보",
+    "desc": "미국 주요 언론, 트럼프 쿠바 공습에 엇갈린 평가…의회 승인 쟁점 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HTHRvd1BZam9XUXpjY1RSNjhWZ0tHUEpUSThWZ1R4eXo3ZHBVblAzcm92eWZpWlJlaDFyRlJFSnN2dTF1ZzdkYURpRTdPd3F5ZVozNlRkdDZRQWdTSFNnamgzMVZkc1pqcTNSTUhJRQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 08:52"
+   },
+   {
+    "title": "'쿠바 공습'에도 코스피 훈풍…코스닥도 상승 마감 - 연합뉴스",
+    "desc": "'쿠바 공습'에도 코스피 훈풍…코스닥도 상승 마감 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTYmVmTWJoN1JBcjZmQUdaVW9FTTA0b216LTZyMUY5eHJXdnZzY3UtWm5FTUREQUg0TlJtaktDaDF4SlRpRExqemUtZUNXbFlycXdRTEhiR05yRmPSAWBBVV95cUxNWXAxWXZMc0xuMDVEOVZVVUdRWjc3eC1FTmlFMllsZ19LeUdpVTBOX0htRXh5TmQwTHNRX3JCeE9mdkhDODZkdmgxTzVYMGtxbmNUcmJubDZjc1hKc040dDY?oc=5",
+    "pub": "Tue, 29 Dec 2026 07:59"
+   },
+   {
+    "title": "코스피, 미 쿠바 공습에도 상승 마감...5,200선 회복 - YTN",
+    "desc": "코스피, 미 쿠바 공습에도 상승 마감...5,200선 회복 YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aT0NCNFQ5RnNkT0xjLUtVZW1uUkJkUm1ZOEEwSlhXWjFwRTJBMWVidFJGWHIwMXdITVpmYTJWWldPdEYzNTJIR2RSLXlCOThqYXdiY1VuRzNSbEdSZWJMX1oyUlpUTTI2S0ZxQ3NhS3I3dllCY0E?oc=5",
+    "pub": "Tue, 29 Dec 2026 07:34"
+   },
+   {
+    "title": "“전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주 - 매일경제 마켓",
+    "desc": "“전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주 매일경제 마켓",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YUlF3OUVhNEQzS3NSRUJyd2s3RHB1SmVaczBDbWs4TU9xU1JoQzUtcHlXRVA1WERyNjc2Tmd3NER5cXY0UWVQbFlES0VKa0VzTnc?oc=5",
+    "pub": "Tue, 29 Dec 2026 09:02"
+   },
+   {
+    "title": "미 쿠바 공습 규탄 시위 세계 곳곳 '확산' - 세이프타임즈",
+    "desc": "미 쿠바 공습 규탄 시위 세계 곳곳 '확산' 세이프타임즈",
+    "src": "세이프타임즈",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZUUJQYXlxQzJVMGRrRU8wTm10eC1tTjZLemMyZkFfTlZPZklPMlhTaXgycmFRNld4R0tDNlh0S3d5YnFyVzdZWjNNYUZWdE9ISUItcGtvQ1BHNmhrQ1VxLUtFNHV5U0U5R0RqYzg0Z9IBc0FVX3lxTFB3LUMyck1WSHkxREtadWlpdzM5QS1TUDlMTU5Mdi1jQmF2ckVhY0JMaDEyXzV1RVJ5Q29zR2RuNHZfUGRMLTVocjZVZlFjRmgzalV3VTJPRzlMU0JSOUpkeE9MYkVHVTlub3liNmFnOWs0TjA?oc=5",
+    "pub": "Tue, 29 Dec 2026 11:49"
+   },
+   {
+    "title": "\"95세 카스트로 생포까지 검토\"…美 '쿠바 공습' 막전막후 - 한국경제",
+    "desc": "\"95세 카스트로 생포까지 검토\"…美 '쿠바 공습' 막전막후 한국경제",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wa1pqMi1RVXhjdkdEZWU5M1VlTHR5SUJRNnUtZFN6TUZrRHFxZ3d1Y25iQXBtcGYtbkdQSUlGbUxGZTI5Q1dSRVFteWNJQmphRExQUVRvc1ptUQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 12:06"
+   },
+   {
+    "title": "유엔 안보리, 美 쿠바 공습에 긴급 회의… 중·러는 '표정 관리' 왜? - 한국일보",
+    "desc": "유엔 안보리, 美 쿠바 공습에 긴급 회의… 중·러는 '표정 관리' 왜? 한국일보",
+    "src": "한국일보",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PLWh0MUdWWHRMUHlNS0VqbUZHWHRMbjctOW1NYWJGclNRRFVVYmhCcVA4QjhfSG9aR0o1eFdSSkZvWXBFQzQ3UmNISHhHb0RMU1FCRFQ0WXBnXzlZQ1lTU0pRbVpTWF9VSWZzYm9MYW44blXSAXNBVV95cUxPTy1odDFHVlh0TFB5TUtFam1GR1h0TG43LTltTWFiRnJTUURVVWJoQnFQOEI4X0hvWkdKNXhXUkpGb1lwRUM0N1JjSEh4R29ETFNRQkRUNFlwZ185WUNZU1NKUW1aU1hfVUlmc2JvTGFuOG5V?oc=5",
+    "pub": "Tue, 29 Dec 2026 11:00"
+   },
+   {
+    "title": "\"의회 승인 없는 불법 행위\"‥美 유력 언론들 트럼프 쿠바 공습 비판 - MBC 뉴스",
+    "desc": "\"의회 승인 없는 불법 행위\"‥美 유력 언론들 트럼프 쿠바 공습 비판 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10XzBYM3VOeVNMWnFvQ1V5T3hYTnI0dUlfVjVGbWZ1TWpjN3ZqZ1BwNjY5RFZCYWExbTNvdVFkNm5Hd0lIa2ZjVU1JLXp4UXNOSnF2R2lXTXlMYzBCbXlDeGRNVWxodWM1Q0xSV0FpOHVRbzByQ1HSAXZBVV95cUxQSTMxQm1USFFHOVdtRjdjMnpLbl9mN1YwbWp2b3ZMNDZhRXpENjkyZFh6Z2owbkpROUltc3ptQWJVY0FLNkQ2WEY0YzlhN1lHb1FpOFpzTE8zTUc1TEZiSkpXcGlLcV9KS1VnRFFLeHVSUkIwckhn?oc=5",
+    "pub": "Tue, 29 Dec 2026 09:03"
+   },
+   {
+    "title": "美언론들, ’쿠바 공습’ 비판…“승인 없는 불법“·“트럼프 일가 돈벌이?“ - 연합뉴스TV",
+    "desc": "美언론들, ’쿠바 공습’ 비판…“승인 없는 불법“·“트럼프 일가 돈벌이?“ 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYSEZRYlotSy10MEEwMk11R3VBRTEyemdSeUswcDdqWmtMaE1QM05Yam1pN0pndzR3RWZ3UjhHTUZXRjBvaU9HOERhTEM3ZGpzNzdlZVV5VklmVFdrYmEtSGd1YktkLXc?oc=5",
+    "pub": "Tue, 29 Dec 2026 08:12"
+   },
+   {
+    "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) - 연합뉴스",
+    "desc": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:14"
+   },
+   {
+    "title": "\"아이들 비명\" 쿠바 폭격 영상 공개‥ 줄줄이 '규탄' 안보리 긴급 소집 - MBC 뉴스",
+    "desc": "\"아이들 비명\" 쿠바 폭격 영상 공개‥ 줄줄이 '규탄' 안보리 긴급 소집 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBia2F0X0l0ck8zYzROczZzdWhmRkFBVXdyRE1DMnRwSk1JejZJVFZZakdCVzlvWUlLTGxOaldLZXZfQTQzR1BKY0IxSEVqT3k2bXdNcEtCd0JtYkxWTjJSZzJmYzdVYk9DUjN3ZlVuZGpHMVJmQXfSAXZBVV95cUxPSXJQd1lYQVRPRWI5NHBhUW0zTFhULXRKOHVQQzg2Y0s1UEg3WmNMdDFjOWF6MFdNaGpBYlJRdS0tdDR1ZnFCTW1DQ0ZPS3RDem4tVDNfQmU5WlZCV1JZNTBnY0NYWW5lYlJCcndiVFpzcFhiLTNR?oc=5",
+    "pub": "Tue, 29 Dec 2026 09:11"
+   }
+  ],
+  "en": [
+   {
+    "title": "Geopolitics: The Starting and Ending Square of 2026 - Funds Society",
+    "desc": "Geopolitics: The Starting and Ending Square of 2026 Funds Society",
+    "src": "Funds Society",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2RmUklISzJqUGxxeGFhbW9rLWVGWGlkMHp6N2FvRFZhNFktdEI4dV90U3hkV1NRRjZHS2k4Qm1kSFJEYTV0UUYtX1hYNDN5a3F3dXhhamt5aTRNWUJ2TkRkU0RRdlF5SjZzRGdpVHJFQXBoMkt2Z1luRUpnY1EtQnM3cXI5dkc3RWU3MGdWdHkzSHpOZWZGV05mbWE?oc=5",
+    "pub": "Tue, 29 Dec 2026 12:57"
+   },
+   {
+    "title": "The stock market's geopolitical blind spot may cost it a year-end rally - Yahoo Finance",
+    "desc": "The stock market's geopolitical blind spot may cost it a year-end rally Yahoo Finance",
+    "src": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWNCTXdKQV8xY0FmLU9QV0RnUUh5c2tIcERiM0t4RzZYZHhyTWhzNFg0MlJzbXhMR2ZUc1prRkFHLWxvNUJIOWdCU2lPMWZHelZTQVM4U0Y1V19SbmM1a1BSbjFkdzNiR2dGTVF1ZFd1c1lDY0xjdGdfUVJrWmJVUFlJU3JmMGlVaXdTU1ZRdm5PYW14ejN3OWtfU2paUlE4cGVYYUJBZTdOSi1oYmFFOFI0a18xdnlH?oc=5",
+    "pub": "Tue, 29 Dec 2026 14:45"
+   },
+   {
+    "title": "Kennington and His Armed Group Diplomacy Record in Relation to U.S. Strategy in Somalia - horn review",
+    "desc": "Kennington and His Armed Group Diplomacy Record in Relation to U.S. Strategy in Somalia horn review",
+    "src": "horn review",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUTVfT1BfV0FPMldIYWZwR3JBN1h4bFdIZk45WDctSkNCOEhiME5jekkwdHhKVEhvM2dTckplZGZTVzBVbDlSS0FDcTQtdm1peHA2SVJEcEdRbDVfRXNpek5CMk5WMXpHWFRUaGc0MmE2N1lmSGJobmtNbDBEekZ4azRlOEM4M0lwbWhLSmpkQUhwajdab0twSVY5TjhzbjB5RGtnVDNRWmxBVW9meVd6ZWpSSXZYMWdIQmxnMGtn?oc=5",
+    "pub": "Tue, 29 Dec 2026 12:33"
+   },
+   {
+    "title": "How geopolitics reshapes energy transition advantage - EY",
+    "desc": "How geopolitics reshapes energy transition advantage EY",
+    "src": "EY",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFJ2a2t5a0trT1U2X201UWdxbVZJYTdwamxpNjBOTUNEdlBFQmZtb21rSGZWenpycDgzMkFLSWs1Z1YtTmFMYWJSRUNlWTZCb2huT1ZsM1I5d3ZIelRCX1VCRC1tbmFsT2VEc3V0bmpXR1NhRjVMRVUtOEZmdFlrVm9EMUZSNXVFcHp4SXB0UHc2ejRSTlk4OUs3TQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 08:22"
+   },
+   {
+    "title": "AI colonialism, geopolitics will shape 2027. Is India prepared for the fallout? - The Indian Express",
+    "desc": "AI colonialism, geopolitics will shape 2027. Is India prepared for the fallout? The Indian Express",
+    "src": "The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3IxLVVCRno0ZVZ3NTJhZUZtVU1YMmRjZVp1U1E0TVpHbmNqYUM5dEtMcGd3NEdSdnNrWjY2bjV0em9va09CVWlEQ0lBU01fdExVbDVCS1hjQkkxZDhpb25ZbENGeUNxRk41ZWxvQlk0Sl85Ty1MQUlzSjJCQmlPQkNxeWNJU056NnJZcVdrMm5Qb0s2ZG1SU2tRWS1hOFliTXB4TVRld21lUng1TW90VXN6MmdpU2o3T2Jj0gHCAUFVX3lxTE5maUU1MklJdEZzSUJpdEU5b1g2NmppZzhnZmt3QVlibTlsS0dXUWVNRk9CUTNoamU5UFpXVGVMeXJWZGNhU2J5WTdvUUQ0M1I2RHBQT1pnUVdrTHBidU5OOUUwT25NX3NWMEh4N3ZGRFZZd1liTFBiYTA3TTZUQ1FpZC1scG9rcUJTM2lBbTd1ZXZOT3dKYnVFaXR2eGJLU2NvQzBVMkl1V3JVdVpoNnktTXUtdG5FaEVfT2d2eFAyQWZB?oc=5",
+    "pub": "Tue, 29 Dec 2026 10:49"
+   },
+   {
+    "title": "Azerbaijan’s Strategic Diversification and the New Geopolitics of the South Caucasus - trendsgroup.org",
+    "desc": "Azerbaijan’s Strategic Diversification and the New Geopolitics of the South Caucasus trendsgroup.org",
+    "src": "trendsgroup.org",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGNvNHFCdDhFcTJoemJzdUNQcXJHanVEc3lRZm10NF9xUVpjWXVNQkJudVluaUhBZldkcnZ3bjRKaXhlV252R3VLQVpiZWpMY1UwU2JSR29td0gyQWowY2R6QlUwdWJyX2gzQW5wWmNHODVJdUQ5Y3FEbTNlYWllblBhTE5CVEFDZEw5YW82a1hXX0w1MjMtR1FyQTlzdTF2eXFJN3RkVjcwNFR6SW5ZZEZsNXFKdVE?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:56"
+   },
+   {
+    "title": "Morning in New York: Geopolitics Won't Get in the Way of the \"Bulls\" - Oninvest",
+    "desc": "Morning in New York: Geopolitics Won't Get in the Way of the \"Bulls\" Oninvest",
+    "src": "Oninvest",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3hVSmNJQ01ySmVNWjBrdy1aSHd5T2ZaUzFmWGdfNWN5RlQzWGVrNmtvcnN2OGFFU3d1bEFlWmdTMlp5eWM0cTRGQnM2MXpTbXd0UURrbGcxLWxwemdubUU1T2JhMnp0a1BTX1hybHRNeGVGVm9tcTBBQVV3Zk02aWpZZnlNa2NncmhjQjQ4bVVEZnhlZ3J2VlFNUnJZdw?oc=5",
+    "pub": "Tue, 29 Dec 2026 10:13"
+   },
+   {
+    "title": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+    "desc": "Dollar pauses after rally as investors take Cuba strike in stride Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+    "pub": "Tue, 29 Dec 2026 12:33"
+   },
+   {
+    "title": "Triangle professors react to Cuba strike. What academics think about offensive - Raleigh News & Observer",
+    "desc": "Triangle professors react to Cuba strike. What academics think about offensive Raleigh News & Observer",
+    "src": "Raleigh News & Observer",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mMkFxZFk5Und5SS1fMjdCMHF3MzByWmd5dWdna0hoRmdmWWIteFVKcFN1S2pvSEo0SHF2Zm5Bc1ZBVk0tZ0JkV3BGZ1RBMXEwM1dLOG5CTjRwZ21yV28zdUdVRXR0NDZPR293MlhFZWVQdDE4dmNqTlpFNNIBe0FVX3lxTE8tT25QRXlDMUhvamVBLTRleVRubVNYQWpUWlVTLUpSaDRkUElIbkpsVm9mZUViWXJ4YmFqU1d6SVFiOXV2MkFwekZGdlBuMFlIVlc0STBhcWM2WGYxOGxXUENSaTVucl92VGVWQXBOWDJFZzA0NkcwRFhNTQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 10:00"
+   },
+   {
+    "title": "When Geopolitics Move Faster Than the Mossad - Algemeiner.com",
+    "desc": "When Geopolitics Move Faster Than the Mossad Algemeiner.com",
+    "src": "Algemeiner.com",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWUR2bGNLaWQ4T1ZpNzBISHZKdzE1TmJwb1J2Q0NEdk5LMmFqMDVPaDZqZ1VmOVVjV2dmdXVZTGE2YXBKZURGcVAyQlpzOXNha0NfRVBOcS11QmNKbVJ5NTY4aWdxRUtHWXFtUlVpU3pyUEJxSjRRUTdvdkhmMWJjWHYxbTd2Zw?oc=5",
+    "pub": "Mon, 28 Dec 2026 17:54"
+   },
+   {
+    "title": "The Geopolitics of Artificial Intelligence: Memory, Power, and Sovereignty - Geopolitical Monitor",
+    "desc": "The Geopolitics of Artificial Intelligence: Memory, Power, and Sovereignty Geopolitical Monitor",
+    "src": "Geopolitical Monitor",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLW92TU1jSU0teXpGcVdoQmY2WU5IeERhbDBFNmU3cVFEN2pzd09rajNsSUR0YVhXcHY1ZGtKQWxWWUFBTnBCaFFFVVhjM3BYaFluM2FOM1BRaXdlOTRENmljZU55Sy1YZlE1dXNDMXlDQ0pkelp5TlBubFhYTEJ6OE5vSF9NdUVfVWN5RTQxMzZEY1BlTzRrdER4dkNoMUpZVlRZY3E2VDI3aFky?oc=5",
+    "pub": "Mon, 28 Dec 2026 14:27"
+   },
+   {
+    "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision - The New York Times",
+    "desc": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNU5KTTZsYm1EaEZheElkTG1Vc1J5bjJPaGlTbEZoRjJ4ejhZX21VWk9ZaDJuTVE0c2JheklOTXpCMjVqRmgtUkJDakFGTGRPUGpscGl4VWNNaHIzTEt4dHpRREhoTnBERUpiQUpHMVNBR1pDNzM3YUtTLXplLUpsa2p3RklRUQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 03:01"
+   },
+   {
+    "title": "Cuba strike bet spotlights Arizona’s prediction market fight - AZ Family",
+    "desc": "Cuba strike bet spotlights Arizona’s prediction market fight AZ Family",
+    "src": "AZ Family",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzNZQkxOVTJLT2hhcEQwejk2dmdRdzQzRHp6YjQ2OEdWY0tlakVnRko5ckVfcXNQVE40dmZPaC1uTUhwa3hqZFlvZ1ZrSkpiM2NkMHJUR2dEandvT244clh3YzZhZE9yWXE3UkczNkxUM0Rua0MxXzZOYlhERVJRa3gxcFI1VGYya2cwcHdlSGFRcl9oRFVyOVRBTWTSAbABQVVfeXFMT0F6NkFxNjJnTlVBcl83WUp5X01qeHVWeTlVVm9nZmhCZXBSam5TUUk5cVVLVUlCbGZXOWVvZ2xoeXI2dEptVWROSzNrUEx0eU1QY3VBalVVeUNUbHNqRG5SOG1NLThDdnJyNkZjNWVneTdwYXR0Qi1uUjlNSTFBRlpLT0NwSkp2aGlrcl9XMlBjOVlSdTFXYU5qZ3FLMkVfTHlSQlhwSnFNS2Yya0R6dkw?oc=5",
+    "pub": "Tue, 29 Dec 2026 05:15"
+   },
+   {
+    "title": "For Miami-Dade’s Democratic mayor, Trump’s Cuba strike brings political hazards - Miami Herald",
+    "desc": "For Miami-Dade’s Democratic mayor, Trump’s Cuba strike brings political hazards Miami Herald",
+    "src": "Miami Herald",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEZzbkpXbHMxMFR5a05XSjNQQUZPa3l2S2dXYmNXNVRyQUJ4WC1RLS0wRXp1YjZHR3U3Y3YxT1BNQmd1VVZnWm8yN3dXU3d5cnFYTFFKRFA2aWVqZjl1c1QxTzVSVU1kWWlRR05WN25pUUc2U1hsbWNBb21nNzlkVmg4RGhoX2s00gGIAUFVX3lxTE9pdmVrd2N4N3F2MC1kTm9YaW12aExvREdpNXRXY0E2YnNiTUdsTlNwZXAwdVk1OEhjZTNtSEVPRkhJak5pc3d4eThXa29aOWFYM2Zab0FDeHAxS0xGVjhHSno2dmZiVHZBWUdWNzJVMmMxUVRFa3NQcElMQURSZ0xicTFMVHdBdHE?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:16"
+   },
+   {
+    "title": "The Unnamed Enemy in Somalia’s Security press Statement - horn review",
+    "desc": "The Unnamed Enemy in Somalia’s Security press Statement horn review",
+    "src": "horn review",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU1J2ampZakpsT0Q3bFhlR1RJVFJDaHQ5TlhkckI2ekdFS1hVUDRUX1pWekNHbUU0VXZqcjlrNG5FOVZqajN0R2UteGRNaXpMZm5NNGsyWkEtNVA3WnJtZjVlRVhST1NuYkRPUm9WbFVfb1VLLUxZRVFTb09MNkZGcERSTGU4ckp6bmVGdEU5M1B0MHc?oc=5",
+    "pub": "Tue, 29 Dec 2026 12:43"
+   }
+  ],
+  "telegram": []
+ },
+ "usage": {
+  "in": 4914,
+  "out": 1227,
+  "model": "gemini-3.1-flash-lite"
+ }
+}

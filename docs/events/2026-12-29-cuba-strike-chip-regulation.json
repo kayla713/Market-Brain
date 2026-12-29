@@ -1,0 +1,567 @@
+{
+ "id": "2026-12-29-cuba-strike-chip-regulation",
+ "slug": "cuba-strike-chip-regulation",
+ "name": "미국의 쿠바 공습 및 대중 반도체 규제 발효 임박",
+ "created_at": "2026-12-29T10:44+09:00",
+ "updated_at": "2026-12-29T10:44+09:00",
+ "as_of": "2026-12-29 10:44 KST",
+ "versions": 1,
+ "shock": [],
+ "key_figures": [
+  "코스피 5,204 (-0.8%)",
+  "코스닥 748.48 (+1.53%)",
+  "원달러 1,334원 (+0.05%)",
+  "S&P500 7,419 (-0.16%)",
+  "나스닥 25,091 (-0.38%)",
+  "VIX 15.43",
+  "미10년물 5.04%",
+  "WTI 80.76$ (-0.21%)",
+  "금ETF 332.44 (+0.34%)",
+  "KODEX반도체 87,720 (+1.06%)",
+  "KODEX2차전지 13,115 (+2.98%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.15
+    },
+    {
+     "t": "09:30",
+     "p": 0.41
+    },
+    {
+     "t": "09:45",
+     "p": -0.19
+    },
+    {
+     "t": "10:00",
+     "p": -0.06
+    },
+    {
+     "t": "10:15",
+     "p": 0.21
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.19
+   },
+   "high": {
+    "t": "09:30",
+    "p": 0.41
+   },
+   "last": {
+    "t": "10:15",
+    "p": 0.21
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "09:00",
+     "p": 0.0
+    },
+    {
+     "t": "09:15",
+     "p": -0.65
+    },
+    {
+     "t": "09:30",
+     "p": -0.46
+    },
+    {
+     "t": "09:45",
+     "p": -0.71
+    },
+    {
+     "t": "10:00",
+     "p": -0.14
+    },
+    {
+     "t": "10:15",
+     "p": -0.07
+    }
+   ],
+   "low": {
+    "t": "09:45",
+    "p": -0.71
+   },
+   "high": {
+    "t": "09:00",
+    "p": 0.0
+   },
+   "last": {
+    "t": "10:15",
+    "p": -0.07
+   }
+  },
+  "나스닥선물": {
+   "path": [
+    {
+     "t": "14:45",
+     "p": 0.0
+    },
+    {
+     "t": "16:00",
+     "p": -0.21
+    },
+    {
+     "t": "17:15",
+     "p": -0.3
+    },
+    {
+     "t": "18:30",
+     "p": -0.29
+    },
+    {
+     "t": "19:45",
+     "p": -0.16
+    },
+    {
+     "t": "21:00",
+     "p": -0.3
+    },
+    {
+     "t": "22:15",
+     "p": -0.05
+    },
+    {
+     "t": "23:30",
+     "p": -0.36
+    },
+    {
+     "t": "00:45",
+     "p": -0.09
+    },
+    {
+     "t": "02:00",
+     "p": 0.13
+    },
+    {
+     "t": "03:15",
+     "p": 0.22
+    },
+    {
+     "t": "04:30",
+     "p": 0.42
+    },
+    {
+     "t": "05:45",
+     "p": 0.5
+    },
+    {
+     "t": "08:00",
+     "p": 0.49
+    },
+    {
+     "t": "09:15",
+     "p": 0.46
+    },
+    {
+     "t": "10:30",
+     "p": 0.43
+    }
+   ],
+   "low": {
+    "t": "16:45",
+    "p": -0.49
+   },
+   "high": {
+    "t": "08:15",
+    "p": 0.64
+   },
+   "last": {
+    "t": "10:30",
+    "p": 0.43
+   }
+  },
+  "S&P선물": {
+   "path": [
+    {
+     "t": "14:45",
+     "p": 0.0
+    },
+    {
+     "t": "16:00",
+     "p": -0.12
+    },
+    {
+     "t": "17:15",
+     "p": -0.14
+    },
+    {
+     "t": "18:30",
+     "p": -0.15
+    },
+    {
+     "t": "19:45",
+     "p": -0.11
+    },
+    {
+     "t": "21:00",
+     "p": -0.22
+    },
+    {
+     "t": "22:15",
+     "p": -0.15
+    },
+    {
+     "t": "23:30",
+     "p": -0.29
+    },
+    {
+     "t": "00:45",
+     "p": -0.14
+    },
+    {
+     "t": "02:00",
+     "p": 0.04
+    },
+    {
+     "t": "03:15",
+     "p": 0.11
+    },
+    {
+     "t": "04:30",
+     "p": 0.23
+    },
+    {
+     "t": "05:45",
+     "p": 0.23
+    },
+    {
+     "t": "08:00",
+     "p": 0.2
+    },
+    {
+     "t": "09:15",
+     "p": 0.12
+    },
+    {
+     "t": "10:30",
+     "p": 0.08
+    }
+   ],
+   "low": {
+    "t": "23:30",
+    "p": -0.29
+   },
+   "high": {
+    "t": "08:15",
+    "p": 0.27
+   },
+   "last": {
+    "t": "10:30",
+    "p": 0.08
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 22,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 32,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국의 쿠바 공습 및 대중 반도체 규제 발효 임박 리서치",
+  "one_liner": "미국의 쿠바 정밀 공습과 대중 반도체 수출통제법 발효 임박에 따른 지정학·반도체 노이즈 점검",
+  "severity": "중간",
+  "what_happened": [
+   "12월 28일 (현지시간) 미국 트럼프 대통령은 쿠바 아바나의 군사시설 및 해군 조선소에 대한 정밀 공습을 단행하고 '완벽한 성공'이라고 발표함",
+   "트럼프 대통령은 쿠바의 무기와 공격용 드론이 미 본토를 위협한다고 주장하며, 쿠바가 보복할 경우 더욱 강력한 군사행동에 나설 것이라고 경고함",
+   "트럼프 대통령은 대중 반도체 수출통제법에 대해 서명은 하지 않되 거부권도 행사하지 않기로 입장을 번복하여, 1월 1일 법안의 자동 발효가 유력해짐",
+   "유럽 주요국과 뉴욕시장(맘다니 뉴욕시장 등)이 쿠바 공습을 국제법 위반이라며 규탄하고 항의 시위가 잇따름",
+   "12월 29일 오전 기준 국내 증시(코스피 5,204선, 코스닥 748선) 및 뉴욕증시(S&P500 -0.16%, 나스닥 -0.38%)는 초기 충격 이후 낙폭을 상당 부분 만회하며 혼조세를 보임"
+  ],
+  "why_it_matters": "미국의 쿠바 공습은 베네수엘라에 이은 서반구 영향력 강화 및 군사적 압박 확대 조치로 지정학적 리스크를 급격히 고도시켰습니다. 동시에 엔비디아 '블랙웰' 등 최고 성능 AI 반도체 수출을 금지하는 대중 반도체 수출통제법이 1월 1일 자동 발효를 앞두게 되면서 미중 반도체 공급망 전운이 짙어졌습니다. 이러한 지정학적 불안과 기술 통제 강화는 글로벌 위험선호 심리를 위축시키고, 반도체 업종 전반의 불확실성을 가중시키는 메커니즘으로 작용합니다.",
+  "market_reaction": "뉴욕증시는 장초반 쿠바 공습과 반도체 규제 우려로 하락 출발했으나 S&P500 200일 이동평균선 부근에서 반발 매수세가 유입되며 나스닥 -0.38%, S&P500 -0.16%로 낙폭을 축소했습니다. 코스피는 전일 -2.05% 급락 마감 후, 당일 장중 09:45(-0.19%) 저점을 찍은 뒤 반발 매수세가 유입되며 10:15 기준 +0.21% 소폭 반등세를 기록했습니다. 원/달러 환율은 1,334원(+0.05%), 미 10년물 금리는 5.04% 수준에서 등락 중이며, KODEX 반도체(+1.06%)와 KODEX 2차전지(+2.98%)는 낙폭 과대 인식 속 반발 매수 유입으로 강세를 보였습니다.",
+  "broker_takes": [
+   "키움 전략(한지영): 미국 증시는 불안하게 출발했으나 낙폭은 대부분 돌려놓고 마감했으며, 쿠바 공습 및 반도체 규제 노이즈를 소화하는 복원력을 보임",
+   "대신 전략(이경민): 트럼프 대통령이 대중 반도체 수출통제법 거부권을 행사하지 않기로 하면서 1월 1일 자동 발효가 확실시되어 관련 업종의 부담 요인으로 작용",
+   "미래에셋 시황(서상영): 미 증시는 지정학적 불안과 OpenAI 매출 성장 둔화 우려가 겹쳤으나 S&P500 200일선 지지력을 바탕으로 낙폭을 축소함"
+  ],
+  "scenarios": [
+   {
+    "name": "지정학적 갈등의 국지적 안정 및 반도체 규제 소화",
+    "likelihood": "중간",
+    "trigger": "쿠바의 추가 군사 보복 부재 및 반도체 규제 선반영 확인",
+    "market": "글로벌 증시가 노이즈를 소화하며 점진적 회복세 전개",
+    "portfolio": "기존 주식 및 반도체 비중 유지"
+   },
+   {
+    "name": "지정학적 리스크 확전 및 미중 갈등 심화",
+    "likelihood": "낮음",
+    "trigger": "쿠바의 친위 세력 반격 또는 중국의 대미 강경 대응 조치 가시화",
+    "market": "안전자산 선호 심리 강화, 유가 및 금 가격 급등, 주식시장 변동성 확대",
+    "portfolio": "현금 및 단기채 비중 확대, 방어적 포트폴리오 구축"
+   }
+  ],
+  "historical_analogs": [
+   "과거 미 행정부의 중남미 군사 개입 사례 당시 단기 지정학적 충격 이후 시장이 빠르게 안정을 찾았던 패턴"
+  ],
+  "watch_next": [
+   "쿠바 정권의 공식 대응 및 추가 보복 여부",
+   "2026년 1월 1일 대중 반도체 수출통제법 자동 발효 관련 세부 지침",
+   "미 10년물 국채 금리 5.0% 상회 추세 지속 여부",
+   "외국인 수급의 패시브 리밸런싱 종료 시점"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 대형(22%), 미국 단기국채(32%), 국내외 채권 및 현금성 자산 비중이 높아 지정학적 충격과 반도체 노이즈에 대한 방어력이 일정 부분 갖춰져 있습니다. 쿠바 공습 및 반도체 규제 발효에 따른 단기 변동성 확대 국면에서는 무리한 추가 매수보다는 현금 및 단기채 비중을 유지하며 지수 저점 다지기를 관망하는 것이 타당합니다.",
+  "bottom_line": "미국의 쿠바 공습과 반도체 수출통제법 발효 임박은 단기 시장 변동성을 높이는 요인이나, 증시의 하방 경직성도 확인되고 있어 과도한 공포보다는 리스크 관리에 집중해야 합니다.",
+  "key_sources": [
+   "트럼프 \"쿠바 무기, 美 위협\"…쿠바 \"공격 안 해\" (연합뉴스TV)",
+   "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 (한겨레)",
+   "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓ (연합뉴스)",
+   "미국의 쿠바 공습… 군사적 압박으로 확대되는 서반구 전략 (하나 매크로)",
+   "미국, 쿠바 군사시설 공습 및 반도체 수출통제법 자동 발효 유력 (대신 전략)"
+  ],
+  "usage": {
+   "in": 6000,
+   "out": 1735,
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "트럼프 \"쿠바 무기, 美 위협\"…쿠바 \"공격 안 해\" - 연합뉴스TV",
+    "desc": "트럼프 \"쿠바 무기, 美 위협\"…쿠바 \"공격 안 해\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM2dvd1hLVzVrWjVqMXN2V0N3ZjZSWUQ5QjFLbnhodkt4UDRPeGxxdm5uS3hpSzBlTk9LOFJiU2ZLdkpYTUw5N1h3NnZkdEg4LWhqNUk2OG10TzR0cmphUHJ1b0lNd1k?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:33"
+   },
+   {
+    "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 - 한겨레",
+    "desc": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 한겨레",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:31"
+   },
+   {
+    "title": "트럼프 \"공습 끝 아니다\" 경고에…쿠바 \"강경 대응\" 맞불 - JTBC",
+    "desc": "트럼프 \"공습 끝 아니다\" 경고에…쿠바 \"강경 대응\" 맞불 JTBC",
+    "src": "JTBC",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBRS1JNE8tN0N3aGVHYkZnTHhFWExVNkxhSDZwUHliWWNWMk9jQ2JzbDBkdFBZVGU1ZUNXUmZJMDlfOWJiZkQ3VHd1T2M1Q28zOE1kVA?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:44"
+   },
+   {
+    "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) - 연합뉴스",
+    "desc": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:14"
+   },
+   {
+    "title": "트럼프 \"중·러 아닌 연준이 가장 크고 위험한 적\" - MBC 뉴스",
+    "desc": "트럼프 \"중·러 아닌 연준이 가장 크고 위험한 적\" MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42bmFMSHVwUGRpUVZGQlBsNEJhcFdLdlMycVEzSjFBYkdIV3Y4UGVyQnE0TEo3bDNpa094Q1I3T3hjMHhqYklHa2ZCM19wa0V1bmlHODhMMjFlMDhNa243SF84a2MwNUpPcVFXWjRwMTZSUUJpMVHSAXZBVV95cUxQM1hIS0o5RDBKeTJ5NmhyS0VkX0dlWkNXMHc1VDFhclJNNlRyUDRIUXl2SExEc2JGUnZfVkVoVHN4V093UnAteXdTc1B1M2puV0xsYVRZQkVaS0JyTk9xX1dTYkFiTFozd2VzOW5zcUk5VHRDU3hB?oc=5",
+    "pub": "Tue, 29 Dec 2026 00:14"
+   },
+   {
+    "title": "맘다니 뉴욕시장, 트럼프 쿠바 공습 규탄…군사행동 즉각 중단 촉구 - 전남일보|진일보",
+    "desc": "맘다니 뉴욕시장, 트럼프 쿠바 공습 규탄…군사행동 즉각 중단 촉구 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05MGhmV2VjdU9TWFZBa21jZmhaMjhBSEZsQldwbER1UzF1TklwbVVQcVBVblhkeWZ4Wlh0NTVQRmtYVG9lN0JUNkVlRU92c3FOQVF3Vm1NWF9Dd29BR1ZKR0pIWm1PQkw3TERWelN4UQ?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:21"
+   },
+   {
+    "title": "트럼프 “쿠바 공습 완벽한 성공…보복 땐 압도적 대응” - KBS 뉴스",
+    "desc": "트럼프 “쿠바 공습 완벽한 성공…보복 땐 압도적 대응” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5dGtYYXd5YkpsMnVhT1FMYVdRMTdFRDJoX05NU2JxVXc4NlcxaldEd2gxd2dicEZROXg4QV9PcnJPQ2pOdFF1QjF2bHdweThvUmdfQnZkN2trdlQyanpDUU8tZ3dEQQ?oc=5",
+    "pub": "Mon, 28 Dec 2026 21:44"
+   },
+   {
+    "title": "트럼프, ‘쿠바 공습’ 비판한 마크롱·셰인바움에 “자기 나라 일이나 신경써라” 발끈···‘국제법 위반’ 일축 - 경향신문",
+    "desc": "트럼프, ‘쿠바 공습’ 비판한 마크롱·셰인바움에 “자기 나라 일이나 신경써라” 발끈···‘국제법 위반’ 일축 경향신문",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhYXBwU0F0TUV1ak9UWXZmLV9CMi0waElKSk5YZTBMWkZ5bExfaGtxU3QwR1hkbTVWVW1wNEtjbUl6SndWdVFWUE1wMzJ1Ylh2cDFBZTdzUU1FZ9IBX0FVX3lxTE5raW9JLXlsZ3ljX1JzNFBMSjJEV3RIYlI1MWR2UThfRjBQeXZUVW9ZMElDTWVuMm9Pc1EtRjZqbG9YdnRtRWIxOFI5aXFwYW9UbGw4WXY2LW5ZYjA0d3FV?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:52"
+   },
+   {
+    "title": "트럼프 대통령, “쿠바 공습은 완벽한 성공” - VOA 한국어 홈페이지",
+    "desc": "트럼프 대통령, “쿠바 공습은 완벽한 성공” VOA 한국어 홈페이지",
+    "src": "VOA 한국어 홈페이지",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuSW1aRzRFX0NnMThocUQzbDFVdS1kTXF0R2dna1ZZbEZ1ZjZLZmE4RVlHNk9JODRULUJNX2VHdmNpRHFhc0c5TUFhcDVWRFZu0gFTQVVfeXFMUEJRYTBUWXFFQlhVWG9sMUJ6eEV4OFNNZzdRelN4eExQdW9yNlQ1NTctU0QzSkNpV0NsYS1aUnN6TXNSbjk5X2NFTXdZZ1o2OGhSV28?oc=5",
+    "pub": "Mon, 28 Dec 2026 21:30"
+   },
+   {
+    "title": "[뉴스초점] 트럼프 \"쿠바 보복시 강력대응\"…협상압박 나서나 - 연합뉴스TV",
+    "desc": "[뉴스초점] 트럼프 \"쿠바 보복시 강력대응\"…협상압박 나서나 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zdktLWXVNSUIteE9fUG4zQWpQeF9WNkJ5V0t5LW1wMVZMQXkxOTVXU0Q3MUVOeFhnZGJMSFNLTDM3dGN4RkNVVnQxSTlYbVU4Um5YWkJTSDEyck5ManYxNE9ZOFdiZzg?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:52"
+   },
+   {
+    "title": "[美 쿠바 공격] \"트럼프 전쟁 멈춰라\"…유럽서 항의 시위 잇따라(종합) - 연합뉴스",
+    "desc": "[美 쿠바 공격] \"트럼프 전쟁 멈춰라\"…유럽서 항의 시위 잇따라(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3ZONzk3aDNleGE1Tm4zaHB3YTctZm56NkU1aXQ4eldjbVBOVFZCZUZaaXF0U3pCWE10bGNzNV9Jby1UMkp6NW82eDBfcWx6anA5TGM1R1BQVWPSAWBBVV95cUxORDNzYktNTmhmdFRZWmpUWHNadUlMNjE4WWZSVnZhMEprbEFINGszNU9EQldzVG1GcGgtNnYyeDc5elpIcWdOS01nRTh5cFItUVA1a19vWlhla3dSMEs2Tlo?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:39"
+   },
+   {
+    "title": "맘다니 뉴욕시장 \"쿠바 공습, 명백한 국제법 위반\"‥트럼프 규탄 - MBC 뉴스",
+    "desc": "맘다니 뉴욕시장 \"쿠바 공습, 명백한 국제법 위반\"‥트럼프 규탄 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95dzc2SGpyUkJtZzZPajd0d1dWTW5MMzAwQVBVY0hJa3dvanRCQXB1blhYOXpJaXFLNmtCYUNjVkVxYk9fVjl1dTNKd3BDTU1ESTRvT193aHJ0TlBlNnliZkpzS3RQLWwxYjhEY2QzcGtEVS10aXfSAXZBVV95cUxQYXVuU0tlczJDNWlHYTNiS2tXMkdZUHFfYUFXTW9fZVBsNWhSekJCYTF2SzY2bG1vcUFyZGpuc0ZtVWNSdHdVdVdGSzE5LVN4SG1oZ1BEWW9Vdkd3eFJzVkx1Y3hNRDN1WVFKVUUtckZTTk1ac2t3?oc=5",
+    "pub": "Tue, 29 Dec 2026 00:51"
+   },
+   {
+    "title": "[뉴스특보] 트럼프, 쿠바 공습…쿠바 \"美 공격 않을 것\" - 연합뉴스TV",
+    "desc": "[뉴스특보] 트럼프, 쿠바 공습…쿠바 \"美 공격 않을 것\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mYjR1YmtucTJFZjBILXR5X2lOa3JCSlNyVlpfZVpDVndLeHR5RktfeDYxNXczV09fUU01X191bzNaX3Q1SzdtWVdnZVc1Q1N4Q1BjRk9BMU1lTThxWG5vemk4c0xVRkE?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:11"
+   },
+   {
+    "title": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나 - 연합뉴스",
+    "desc": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZ01XcEJ1UFRJYnA5RmptWkNSUnhFTXlOVzVVanBHTmJNVFA0cTdhTzlHQ1VYWWx4a2EyWWtqQUptZnV0QmpfN18zMUZyZzhCcTJSMXNIUG1qM03SAWBBVV95cUxPVFNhdzBNRmR1UXRja0JwRHROTldUZV9oT2YwMDh6Z0FyWUg0ZjZlX2hWRVVrLVVpOE52X1BrcWQya0VocXhnU0NLWU43d3R0Nl8zd3BKWlNjU09Kdzg3dk4?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:15"
+   },
+   {
+    "title": "트럼프 “1단계가 끝 아니다”…쿠바 정권 교체 가능성 열어둬 - KBS 뉴스",
+    "desc": "트럼프 “1단계가 끝 아니다”…쿠바 정권 교체 가능성 열어둬 KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kVnduTGoyQkQzVFhlMFN2NnRESUN3cVB1R0N4Rlpva2R0RGRxY0xhWWVUYk5zRkg0aWJKWWRUVW1NS0s5d0NENGVzZXc0eXpud3A1WmQwNmh1NTE4dXBTOERDcnFrVUNFVk9ELTNB?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:08"
+   }
+  ],
+  "en": [
+   {
+    "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+    "desc": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+    "pub": "Tue, 29 Dec 2026 01:41"
+   },
+   {
+    "title": "Trump administration asks Supreme Court to intervene in homelessness funding dispute - SCOTUSblog",
+    "desc": "Trump administration asks Supreme Court to intervene in homelessness funding dispute SCOTUSblog",
+    "src": "SCOTUSblog",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDF6eGJrMWt3Rmp2cVZDNm5HelhDRUxQaU9STU40c0dLSHBBdUR5OXd0OWswYXdxaXI5LWRVRXJTNEcwaE9IVnp0WHdCVXZiY05YNXdLd0oxamNvdU8wM0JjcXJzck9lVllSQzlYRlVXM2JaNGwwano0bTNDWTAxUjVwUVhBYjFCZ1BSSWx5WTVteGNyd214OW0zQmdBMUFQVnhMNDQwazNuTWZYTk5LWEw0Ni02TFRXQ0pYYQ?oc=5",
+    "pub": "Mon, 28 Dec 2026 21:55"
+   },
+   {
+    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history - NPR",
+    "desc": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92T3lkZWV1Qm8wTGdUQkNENHJfSDJvd01IdTg2dTg2OV9WQWZvLWhkWm5USDJWSUJPNDhvWVZjMHRsTlFWUVAtVXB5T09RRTRZZzctb2ZFTDN1eXVMVUtkV3JMS0xkem1Cd05aSWstOUdxVWE1dTl4NW9OMA?oc=5",
+    "pub": "Mon, 28 Dec 2026 19:34"
+   },
+   {
+    "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be ‘foolish’ to retaliate - PBS",
+    "desc": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be ‘foolish’ to retaliate PBS",
+    "src": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSV9uOVkxRXJKcHMtQ3pOMGVKcXIyanV3cUhqR011Y2pEQ3RlRjVKbTZFNmdPZ0VLUGxhdGtJZDg4TE9qZWNBQURkWGxFZzlQTy1BSlFwYlpITWZKd3R5NV9JeGhodTFQcnJkZkY3dUpSQ3pkaW80d0VEV3N2UFYtMXJ1TWRsUDM4OFFyRmRSV1FfWnBHdGh4UWlGLWo5b1RzTktjd3BtUndaVUhyN2w2NnQyZHdtTVN5VkJoMS1B?oc=5",
+    "pub": "Mon, 28 Dec 2026 19:56"
+   },
+   {
+    "title": "Trump bombs Cuba, warns could go 'all the way' - AFP.com",
+    "desc": "Trump bombs Cuba, warns could go 'all the way' AFP.com",
+    "src": "AFP.com",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lZmRDamREaXhtZWliNUJzRjJNZlZhUGJzR0NCNFZpeDBOMmdabnhhWVY4TUpKb2sxUGpYSjlXXzFLZExDaXV4Y1lDZmNmcmlQbHlmWG1RMkRuTzNLZDg1LXRLRWpzd3FIeURMS0RCSQ?oc=5",
+    "pub": "Mon, 28 Dec 2026 20:02"
+   },
+   {
+    "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat - U.S. Department of War (.gov)",
+    "desc": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat U.S. Department of War (.gov)",
+    "src": "U.S. Department of War (.gov)",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRaZnQzM0gzXzhaMXEtN2dIT0JPa1pLdDFsQm9NdUZubUVOZE1EVldKWml1VGdJaS1MT0tLODU0azJ3ZVFMQmw4TF8tMlBsWDNRRWRpelZQalpYMFRzNUVkWVJPNk81NGt4aWpONVQ0ZDI4Y1pxTDIxbGY0WWhqYzV0SS0ybEZBaVJBeDFBZ1BxeHVPdUtVSE1iaVVxbE5TUlpMLUw5V0QwN0VLQjZKMEN6RHdpdlBwZFdaZHcwalc?oc=5",
+    "pub": "Mon, 28 Dec 2026 17:54"
+   },
+   {
+    "title": "Why did Trump strike Cuba now? - Al Jazeera",
+    "desc": "Why did Trump strike Cuba now? Al Jazeera",
+    "src": "Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sWDVodDJYUVNsQ0dWVXpzU2g5UF9ZOTl2UmJ1SXNPWHQ2N3MzdFNERjM1dXpEM1plcU1vUkQtamJJQk9zUUszOHQ5Y2M1NFpMdTdnd21vRlVrWW1nSzMtMzZMcTdRVzFLaFV1RjhscVRIcVFfNXFfV0Fub9IBgAFBVV95cUxPajNPa3RnZkQzOU96WU45STlNbDM3MGM3TFBOMnFqSkhkcEY1S29XdEdpYnRmT2wwZUZMeHNGcUl6a29xc0hkT1owTTRURWRTUDVDTkJRZ1FDVWlLOFNnWDhIb2hfWXFVZ0lEWThwcHBPT3FOV2tmOE9GLXJYX2MxZg?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:40"
+   },
+   {
+    "title": "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited - Time Magazine",
+    "desc": "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited Time Magazine",
+    "src": "Time Magazine",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTlFTzY0RU9MTWJfM0laaTA2bWkxMUwyWGpVczJVMG5Rc3lldXByZ2hldklYNWRXTklLQW1QS2JOTmI2TkNIQkNSeXBIdmc1RG55WDNPYmllR29xVUx0TmpFblhQTGFmeE05N2dFRkZTa2tTZnpiWTA5b3dMUUJiUHZ4ZzFXZ1V3RFB0aHBlTlRBMTI2ZjNkLXFuZndKd0NZRTVEcFV2S00xRTQ?oc=5",
+    "pub": "Mon, 28 Dec 2026 19:39"
+   },
+   {
+    "title": "Trump’s One Moment of Inadvertent Candor - The Atlantic",
+    "desc": "Trump’s One Moment of Inadvertent Candor The Atlantic",
+    "src": "The Atlantic",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenRzX29Vb0tHcjVxVW5Wb05YREdpX2xQRTZBMkk3enNTTjR0VzA1d1Nval9IaW1QY1lzalQ5OFB4eU5LN3g2a0dJM21oRXRlLXl1YlNkNXFybXY2Vk5Ua3V2M3VFYmdRNUJBb1NVMS1TYUtyVHZtU1dBY3VrTW40dXU0QQ?oc=5",
+    "pub": "Mon, 28 Dec 2026 20:18"
+   },
+   {
+    "title": "Trump is talking about Cuba like he talked about Iran - Axios",
+    "desc": "Trump is talking about Cuba like he talked about Iran Axios",
+    "src": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yLV82cHJhcnEyeGtYSldva08wYW90a0hsMUJ3bUZmajVHUUxEbHk0WXEzNjd6UDVLc2tqRkFPNVdxTXlZdVJuaXh3bGRaN25fX2g1V21KRURrdnJCRXlaZGd5MXpfYWdUaEY5VkMzdEtndUpvZ0NPbg?oc=5",
+    "pub": "Mon, 28 Dec 2026 20:00"
+   },
+   {
+    "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat - The New York Times",
+    "desc": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkdvUGUxZlFjaFVsYmVteUdiaDR4S3MyQWJfb1RSRHAwSFhiYzQ1TVliUDRnMXFSem5QUTAwMzFtQlJqSnpiU3Z3ZkQ4N19ibkEzdlVYdmZrTzFsaWZQQzJ1R2lObVprN0J4ckN2Q2lzTkxkZEZTbzdIbHVlMkU3UUdsb09KOHY1Y1psb1g1eVFTSUk?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:30"
+   },
+   {
+    "title": "Cuban leaders vow no surrender after US bombing - AFP.com",
+    "desc": "Cuban leaders vow no surrender after US bombing AFP.com",
+    "src": "AFP.com",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fS3BzNXJ1MnB6eVB0eUkwSk9iSWs2ZlBEempYNXJ1UnBrM1NGUDhlQ3VGSWxqOGhSUU9kZlBRYm9wRHpneHlzdDBVYm1DSXVHOUNyOEl4dDAxUHFtOV9NNl9HVXJ3NXVNODN5MldLb0ZCTkhyOU5uZnNR?oc=5",
+    "pub": "Mon, 28 Dec 2026 23:02"
+   },
+   {
+    "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba - Al Jazeera",
+    "desc": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba Al Jazeera",
+    "src": "Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWFYazEyOW1qZmpkeUlZanRmWUdFYUpVWVF4Y0h6MUlycnlpb3VabjNfMThMWFo0S0YyOEVpX19Ca1RzajB5RDFoTWpPNEJoVGNaMVhCV3VsMkRjdDNZNV96akVmY2xqU2ZDYTUyRkVXQ1RFTzVVd2lRM3VmaFNQMmNCVno5VkJZWmd0cHFkcHdiVjBHdTRRZXRqbm12SUNPb0dGdDI5NE1iYXlWMWpUVFZaYVh2QdIBuwFBVV95cUxNZ2FtY3lsbkFEWGQzMG5wcVpFdkpEMWtyYXBMamhFVU1MSmlkRy0xejZ5ZXVoeHpxdHlodUNFTVBGaDAyUVBSWXFYbEdBZHo3QWNrb1NYNFE1Tkl4YW83QkJYV2MzOW11U2FPU19kNGVKZjgwSlZQNW1kVng1MENVZnh4LVFqNnVkRk1tVDVnRVJ4MlVOd0pDaml2dnQxdkh4ZGJYa2M1Z0gtUW1fdWJSM29qd1R1T0RGVlRz?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:12"
+   },
+   {
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear - BBC",
+    "desc": "Trump chose a limited strike on Cuba - but what comes next is unclear BBC",
+    "src": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs?oc=5",
+    "pub": "Mon, 28 Dec 2026 20:12"
+   },
+   {
+    "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change - The New York Times",
+    "desc": "Trump’s Remarks on Taiwan Hint at Major Policy Change The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16WV84T0VNV1RrdmVZbzFtNlBmRVZhYXVMSmdZdm5GTmswWmFJU3FoS3Y3NnpjNGxXYkp6WlhFY05tVjlJNWVsNWNKaVBiYTVPd3FKTE5jM1VyenV5TVdsMlZWLW44QkgxN3lzM1Y2OGlTbF9KOTZNLTZn?oc=5",
+    "pub": "Mon, 28 Dec 2026 22:50"
+   }
+  ],
+  "telegram": [
+   "[키움 전략(한지영) 12-29 07:45] [12/29, 장 시작 전 생각: 복원모드와 파생모드, 키움 한지영]\n- 다우 -0.1%, S&P500 -0.2%, 나스닥 -0.4%\n- 엔비디아 +0.01%, 마이크론 -1.81%, ASML +4.28%\n- WTI 80.1달러, 미 10년물 금리 5.02%, 달러 인덱스 106.2달러\n1.\n미국 증시는 불안하게 출발했지만, 낙폭은 대부분 돌려놓고 마감했네요.\n장 초반에는 1) 미국의 쿠바 공습 사태, 2) 트럼프의 대중 반도체 수출 규제 법안 수용, 3) CMXT에 대한 미 국방부의 군사기업 명…",
+   "[하나 매크로 12-29 07:33] 🍎🍎 미국의 쿠바 공습… 군사적 압박으로 확대되는 서반구 전략\n1. 미국, 쿠바 군사시설 공습 (12/28)\n- 미국은 쿠바 아바나의 군사시설과 해군 조선소를 공습. 베네수엘라 마두로 정권 축출 이후 쿠바에 대한 경제제재와 원유 공급 차단이 직접적인 군사행동으로 확대\n- 트럼프는 이번 군사작전이 성공적으로 완료됐으며, 쿠바가 보복에 나설 경우 더욱 강력한 군사행동에 나설 것이라고 경고\n2. 백악관이 밝힌 공식 목적\n- 미국 본토와 선박, 항공기, 주요 해상운송로를 위협할 수 있는 쿠바의 공격용 드…",
+   "[대신 전략 12-29 07:31] 안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다.\n[12월 29일 주요국 이슈] 보내드립니다.\n# 미국\n도널드 트럼프 미 대통령, 대중 반도체 수출통제법에 서명하지 않되 거부권도 행사하지 않아 1월 1일 자동 발효. 트럼프 대통령은 트루스소셜에 이 법이 중국과의 관계에 심각한 피해를 준다며 서명하지 않겠다고 썼으며, 이는 24일 서명하겠다고 한 지 사흘 만의 입장 번복. 법은 엔비디아 '블랙웰' 등 최고 성능 AI 반도체의 대중국 수출을 금지하고, 규제 대상 칩의 …",
+   "[미래에셋 시황(서상영) 12-29 06:20] *특징 종목: 마이크론, 오라클, 테슬라, 모더나, 아이온큐 하락 Vs. 브로드컴, 램리서치 상승\n반도체: 트럼프의 수출통제 법안 거부권 행사 포기에 하락 후 낙폭 축소하거나 상승 전환\n엔비디아(+0.01%)는 트럼프가 반도체 수출규제 법안에 서명은 하지 않겠지만 거부권도 행사하지 않겠다고 발표하자 장중 하락. 여기에 싱가포르 검찰이 엔비디아 반도체가 탑재된 1억 6천만 달러 이상의 서버를 불법 이전한 혐의로 클라우드 업체 메가스피드를 기소한 점도 부담. 다만 당일 만기 콜옵션 추정 프리미엄이 풋…",
+   "[미래에셋 시황(서상영) 12-29 06:19] 12/28 미 증시, 반도체 규제와 OpenAI 우려, 쿠바 공습에 하락 후 낙폭 축소\n미 증시는 트럼프가 대중국 반도체 수출규제 법안에 거부권을 행사하지 않겠다고 발표한 가운데 미국의 쿠바 공습에 따른 지정학적 불안까지 확대되자 하락 출발. 여기에 OpenAI의 매출 성장 둔화 소식에 AI 투자 대비 수익화 우려가 부각됐으며 미 국방부의 중국 창신메모리 군사기업 명단 제외 소식에 메모리 기업들의 낙폭이 확대. 다만 S&P500의 200일 이동평균선 부근에서 반발 매수세가 유입되며 낙폭 축소. 더…",
+   "[미래에셋 투자전략 12-28 17:13] -트럼프 대통령은 쿠바에 대한 성공적 공격을 발표. 공격용 드론과 미사일 시설을 공습\n-쿠바는 이란과는 달리 주요 원자재를 보유하고 있지는 않으나 중국의 반응에 주목할 필요. 중국은 이번달 쿠바를 공격하지 말라고 미국에 경고한바 있음",
+   "[글로벌마켓인사이트 12-28 16:44] 한국 마켓 클로징(12월 28일)\n \n개인 투매와 외국인 패시브 순매수\n \n# 국내 마감\n▶️ Summary\n· 코스피 5,139.09(-2.05%), 코스닥 737.70(+0.06%)\n· 개인 양 시장에서 약 2.6조원 이상 순매도. 연말 세제 회피성 매도 추정\n· 외국인, 장 막판 약 6천억원 순매수 유입. 배당 막차 및 패시브 리밸런싱 추정.\n· 미중 반도체 갈등 격화. 대중 반도체 수출통제법(MATCH Act 포함), 내년 1월 1일 자동 발효 유력\n· 트럼프 대통령 \"쿠바 정밀 공습 성공…",
+   "[미래에셋 채권 12-28 16:11] *트럼프, “쿠바 공습, 완전히 성공적”",
+   "[신한 전략 12-28 16:03] 국내 주식 마감 시황 - 12월 28일\n『반도체 노이즈와 연말 수급 이슈』\n투자전략부 김기백 ☎️02-3772-2649\n코스피 5,139.09 (-2.05%), 코스닥 737.70 (+0.06%)\n반도체 대형주 약세 속 5,200p 하회\n금일 KOSPI, KOSDAQ은 각각 -2.1%, +0.1% 등락했습니다. 지난주 연휴 앞두고 미국은 빅테크(Microsoft +1.4%)에 더해 금융·필수소비재 등 방어주까지 대부분 업종 강세였습니다. 다만 Trump가 반도체 수출통제법 서명을 시사하며 반도체는…",
+   "[하나 매크로 12-28 15:03] 🍎🍎 베네수엘라에 이어 쿠바…미국의 서반구 영향력 강화\n1. 미국, 쿠바에 대한 군사·외교적 압박 강화\n- 미국 남부사령부(SOUTHCOM)는 쿠바 관타나모만 미 해군기지 인근에서 해상 차단 및 상륙훈련을 실시 중이라고 확인 (12/23). \n- 미 당국은 중남미 마약 밀매 대응의 일환이라는 입장이나, 쿠바 인근 군사력 증강으로 군사개입 가능성이 부각\n- 트럼프 대통령은 쿠바가 약화된 상태이며, 루비오 국무장관이 쿠바 측과 접촉하고 있다고 밝힘 (12/24). \n- 미국을 위협할 수 있는 군사적 …"
+  ]
+ },
+ "usage": {
+  "in": 6000,
+  "out": 1735,
+  "model": "gemini-3.5-flash-lite"
+ }
+}

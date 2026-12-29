@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-30-us-7y-auction",
+  "slug": "us-7y-auction",
+  "name": "미국 7년물 국채 입찰",
+  "title": "미국 국채금리 급등과 AI 악재가 겹친 시장 조정",
+  "one_liner": "미 국채금리 5% 돌파 및 AI 기업 악재로 기술주 중심의 투자심리 위축",
+  "severity": "중간",
+  "created_at": "2026-12-30T08:05+09:00",
+  "updated_at": "2026-12-30T08:05+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-30-cuba-strike-chip-ban",
   "slug": "cuba-strike-chip-ban",
   "name": "미국 쿠바 공습 및 반도체 수출 규제",

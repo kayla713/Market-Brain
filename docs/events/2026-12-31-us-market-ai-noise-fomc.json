@@ -1,0 +1,439 @@
+{
+ "id": "2026-12-31-us-market-ai-noise-fomc",
+ "slug": "us-market-ai-noise-fomc",
+ "name": "미국 증시 AI 노이즈 및 매파적 FOMC 여파 하락",
+ "created_at": "2026-12-31T08:04+09:00",
+ "updated_at": "2026-12-31T08:04+09:00",
+ "as_of": "2026-12-31 08:04 KST",
+ "versions": 1,
+ "shock": [
+  "KOSDAQ +3.27%"
+ ],
+ "key_figures": [
+  "코스피 5,238 (+1.93%)",
+  "코스닥 761.80 (+3.27%)",
+  "원달러 1,335원 (-0.18%)",
+  "S&P500 7,331 (-0.84%)",
+  "나스닥 24,730 (-0.83%)",
+  "VIX 16.82",
+  "미10년물 5.06%",
+  "WTI 77.43$ (-1.9%)",
+  "금ETF 322.23 (-0.62%)",
+  "KODEX반도체 87,275 (-0.77%)",
+  "KODEX2차전지 14,030 (+4.08%)"
+ ],
+ "intraday": {
+  "KOSPI": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": -0.17
+    },
+    {
+     "t": "12:45",
+     "p": -0.43
+    },
+    {
+     "t": "13:00",
+     "p": -0.26
+    },
+    {
+     "t": "13:15",
+     "p": -0.28
+    },
+    {
+     "t": "13:30",
+     "p": -0.34
+    },
+    {
+     "t": "13:45",
+     "p": -0.25
+    },
+    {
+     "t": "14:00",
+     "p": 0.18
+    },
+    {
+     "t": "14:15",
+     "p": 0.18
+    },
+    {
+     "t": "14:30",
+     "p": 0.14
+    },
+    {
+     "t": "14:45",
+     "p": 0.05
+    }
+   ],
+   "low": {
+    "t": "12:45",
+    "p": -0.43
+   },
+   "high": {
+    "t": "14:00",
+    "p": 0.18
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.05
+   }
+  },
+  "KOSDAQ": {
+   "path": [
+    {
+     "t": "12:15",
+     "p": 0.0
+    },
+    {
+     "t": "12:30",
+     "p": -0.07
+    },
+    {
+     "t": "12:45",
+     "p": -0.46
+    },
+    {
+     "t": "13:00",
+     "p": -0.16
+    },
+    {
+     "t": "13:15",
+     "p": -0.36
+    },
+    {
+     "t": "13:30",
+     "p": -0.61
+    },
+    {
+     "t": "13:45",
+     "p": -0.1
+    },
+    {
+     "t": "14:00",
+     "p": 0.25
+    },
+    {
+     "t": "14:15",
+     "p": 0.32
+    },
+    {
+     "t": "14:30",
+     "p": 0.43
+    },
+    {
+     "t": "14:45",
+     "p": 0.26
+    }
+   ],
+   "low": {
+    "t": "13:30",
+    "p": -0.61
+   },
+   "high": {
+    "t": "14:30",
+    "p": 0.43
+   },
+   "last": {
+    "t": "14:45",
+    "p": 0.26
+   }
+  }
+ },
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 17,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 37,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국 증시 AI 노이즈 및 매파적 FOMC 여파 하락",
+  "one_liner": "매파적 FOMC 의사록과 5%대 국채금리 영향으로 뉴욕증시가 하락 마감했습니다.",
+  "severity": "중간",
+  "what_happened": [
+   "12:15~13:30 (KST 기준) 국내 증시 중 코스닥 지수는 한때 -0.61%까지 하락하는 등 장중 변동성을 보임",
+   "Wed, 30 Dec 2026 14:55 뉴욕증시, FOMC 의사록 대기하며 상승 출발 (연합뉴스)",
+   "Wed, 30 Dec 2026 19:41 미 10년물 국채금리가 2001년 이후 처음으로 5%를 상회하며 연말 마감 트렌드 형성 (MarketWatch)",
+   "Wed, 30 Dec 2026 21:48 12월 FOMC 의사록에서 인플레이션 고착화 우려로 금리 추가 인상 거의 전원 지지, 일부 위원의 빅스텝(0.5%p↑) 언급 공개 (중앙일보, 뉴시스)",
+   "Wed, 30 Dec 2026 22:30 뉴욕증시 사흘 연속 하락 마감, 다우존스 1% 하락 및 나스닥 등 주요 지수 약세 기록 (매일경제 마켓)"
+  ],
+  "why_it_matters": "12월 FOMC 의사록을 통해 연준이 인플레이션 고착화를 우려하며 2027년 추가 인상과 심지어 빅스텝 가능성까지 열어둔 것이 확인되었습니다. 동시에 미 10년물 국채금리가 5%를 돌파하면서 고금리 장기화 우려가 커졌습니다. 이는 할인율 상승 압력으로 작용해 기술주와 AI 관련 노이즈가 겹친 자산시장에 하방 압력을 가했습니다.",
+  "market_reaction": "S&P500은 0.84%, 나스닥은 0.83% 하락하며 사흘 연속 약세를 보였습니다. 미 10년물 국채금리는 5.06%를 기록했고, 달러화는 유로 대비 22개월 만에 최고치를 기록했습니다. 반면 국내 시장에서는 코스피가 1.93%, 코스닥이 3.27% 상승하며 차별화된 흐름을 보였으나, 장중 13:30경 코스닥이 -0.61%까지 밀렸다가 오후 들어 반등하는 등 변동성을 나타냈습니다.",
+  "broker_takes": [
+   "유안타증권: 연말 거래 공백 속 국채금리(10년물 5.06%) 상승과 마이크론발 메모리 가격 우려가 기술주를 눌렀으나 쿠바·중동발 지정학 긴장으로 정유주가 방어함",
+   "모건스탠리(24/7 Wall St. 인용): 10년물 국채금리 5% 상회 국면에서 주식 투자자들에 대한 경계 리포트 제시"
+  ],
+  "scenarios": [
+   {
+    "name": "고금리 장기화 및 인플레이션 경계 지속",
+    "likelihood": "높음",
+    "trigger": "추가 경제 지표 호조 및 연준 위원들의 매파적 발언 연속",
+    "market": "미국 성장주 및 기술주 중심의 추가 변동성 확대, 국채금리 고점 유지",
+    "portfolio": "미국 단기국채 및 국내 단기채·CD 비중을 유지하며 방어적 태세 구축"
+   },
+   {
+    "name": "기술주 및 AI 노이즈 해소에 따른 저가 매수 유입",
+    "likelihood": "중간",
+    "trigger": "금리 상승세 안정화 및 주요 반도체 기업 실적 가시화",
+    "market": "나스닥 및 반도체 업종 중심의 빠른 회복세",
+    "portfolio": "미국 반도체 및 AI 응용·보안 비중 점진적 모니터링"
+   }
+  ],
+  "historical_analogs": [
+   "2001년: 미 10년물 국채금리가 5%를 상회하며 마감했던 시기의 주가 흐름"
+  ],
+  "watch_next": [
+   "미 10년물 국채금리 5%선 안착 여부",
+   "2027년 연준 추가 금리 인상 관련 시장 기대치 변화",
+   "마이크론 등 메모리 가격 관련 추가 뉴스 및 AI 섹터 노이즈 추이",
+   "원/달러 환율 (현재 1,335원 선) 변동성"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채(37%)와 현금(5%), 단기채·CD(10%) 등 안전자산 및 단기성 자산 비중이 높게 구성되어 있어, 5%대 국채금리와 매파적 FOMC에 따른 변동성 장세에서 상대적으로 완충력을 가집니다. 미국 대형(17%)과 반도체(8%), AI 응용·보안(8%) 비중은 향후 금리 안정화 시그널을 확인하며 대응하는 것이 적절합니다.",
+  "bottom_line": "매파적 FOMC 의사록과 5%를 넘는 국채금리가 증시의 상단을 누르고 있으므로, 단기 변동성 관리에 집중해야 합니다.",
+  "key_sources": [
+   "12월 FOMC의사록 “금리 추가인상 거의 전원 지지…‘0.5%p↑’ 언급도” (중앙일보)",
+   "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로 (매일경제 마켓)",
+   "All Fed Officials Supported December Rate Hike, FOMC Minutes Show (Bloomberg)",
+   "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001 (MarketWatch)",
+   "유안타 AI 미국 주식시장 마감시황 (유안타증권 텔레그램)"
+  ],
+  "usage": {
+   "in": 4188,
+   "out": 1510,
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "뉴욕증시, FOMC 의사록 대기하며 상승 출발 - 연합뉴스",
+    "desc": "뉴욕증시, FOMC 의사록 대기하며 상승 출발 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xR0RvYW5mTWxNeGgxLThMa1V6dXlGQ2lyeEplRG5oNW9tdWNrQS1BWm8wTk16dmtkVkJOVk04ZnBha0F0TXZ1RGkwUUNUU21YMGdkVElzOTZEU03SAWBBVV95cUxNTUJTRDVJTDA5bkhCTVRiVlVmTlJHOU10N3pZZ05nckctVWhkSHdjZExhR2hWS2RnNTdyamJHUlVncGZOUk1xVERLeGFmYjR3Q2lUMmlBSzZhUlpfOTVfS0Q?oc=5",
+    "pub": "Wed, 30 Dec 2026 14:55"
+   },
+   {
+    "title": "연준 “2027년 추가 인상 필요”…12월 FOMC 의사록 - 경북매일",
+    "desc": "연준 “2027년 추가 인상 필요”…12월 FOMC 의사록 경북매일",
+    "src": "경북매일",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qTllZYlZqLUhVNXg2Y2RUYU1zaVJpZXFiMVFlbmVKM0k2MkJwLTd6UmVLOFhfZXdkMXZyMWlvVWZqRHU1bG1oNW5sbkRTLUlQOUM2azd0VWFzdw?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:14"
+   },
+   {
+    "title": "미 국채가 하락…FOMC 의사록 경계감 - 연합인포맥스",
+    "desc": "미 국채가 하락…FOMC 의사록 경계감 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LVFhsMVJzOWN6VUZQM0dkS1NrSjAwMFIyXzRLczJGRGVjUFpxMlpic3JmVTlmekRkeWp6aGR0M0Zid0dkZUZWRUFjcmZVSnFRTWZiaUNuZjd6UTg3VGdXcE9WVlY1RTdYcEFGZ0lDbEE?oc=5",
+    "pub": "Wed, 30 Dec 2026 15:54"
+   },
+   {
+    "title": "12월 FOMC의사록 “금리 추가인상 거의 전원 지지…‘0.5%p↑’ 언급도” - 중앙일보",
+    "desc": "12월 FOMC의사록 “금리 추가인상 거의 전원 지지…‘0.5%p↑’ 언급도” 중앙일보",
+    "src": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcE1wVDdoRGxwXzd2ZXRqbEotcnpMMU1Kczc3c3ZILUxTWEpUMTRHMnJqckdXOGJoQ0QwV1RLR1h3OUFnX1BlUERxMDRmTHBVd0tIM2JR?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:48"
+   },
+   {
+    "title": "[채권/외환] 연준 '빅스텝' 가능성에도 美 국채금리 혼조…달러, 유로 대비 22개월 만에 최고 - 뉴스핌",
+    "desc": "[채권/외환] 연준 '빅스텝' 가능성에도 美 국채금리 혼조…달러, 유로 대비 22개월 만에 최고 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40ajNsTldDR19KZmpDNTgydGZ4ejhNVHB0YzBfUmREaEJpRlkxdjJWQm03N2U1ZkNhdVJ6eXZjWWhpUUdIcUEzWFd3aGt5LVlmVGkzdWE3VjZ6bkFS?oc=5",
+    "pub": "Wed, 30 Dec 2026 22:28"
+   },
+   {
+    "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게 - 파이낸셜뉴스",
+    "desc": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게 파이낸셜뉴스",
+    "src": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zM1lOMExFdmVRbUV5RmdxeFpFNkdEcWc1YUNWOWJjQjYtcWw5LXdUcHZpWXplV0dtYkdFakJ2VGM0NU11dk03ZjRjN05qYndZY1Rmck9JZ1ZCUQ?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:43"
+   },
+   {
+    "title": "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도\" - 뉴시스",
+    "desc": "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도\" 뉴시스",
+    "src": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWVo0bTc1WVBjWG0yeWJxSFVRbjNJVDA3ZTlhZTk1a1B4WXQ5VXpmbmJNREVOZm8xVUpiWmRLUmFMR05RUV9UaXZOMFZ3SUtVa1U0cGdGTzY1c0NINkJWbNIBeEFVX3lxTFBHdkZDcE5CeGFQWTZtck51RS04SmcwZVFNZ09fa1A0SW9wTElGSWpQQkdydGFvd2duZVlvbmQ4Sy1LcGNtWk9nVGJCZ3dpYW5hcmowTy1wTlFYcVdVUVVtSjBqV3cxTm1CWWl1VERxR1hacmVBWWliTw?oc=5",
+    "pub": "Wed, 30 Dec 2026 20:06"
+   },
+   {
+    "title": "美연준 FOMC 회의록, \"일부 위원, 빅스텝(0.50%p) 주장\"도 나와 - 비욘드포스트",
+    "desc": "美연준 FOMC 회의록, \"일부 위원, 빅스텝(0.50%p) 주장\"도 나와 비욘드포스트",
+    "src": "비욘드포스트",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4Rkx4Skk4QXhGT2Z4QUxEQnlkclRPU3BNZlc4dVBjbjNrNVhYMXJBbGxoUEpVaXk0UXRmRjJuZXh4Z0pWc0tTMzZoVTJNZjk3WjZzLXVkTmFtTDJOY2Eyek83S2x3aGludWdONnQzeHE0SXpSalRoWnF4UkM?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:20"
+   },
+   {
+    "title": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락 - 뉴스1",
+    "desc": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락 뉴스1",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WbWRTaTBiM1ctUHhUNmJkclhNVng0ekdyV1NObHdxbnQxY3ZGeUE3eVBtV285bUtITmFXUWlXUWVkV2xrc1UtMWoxVUZzcHVMeFRpdnFfQVBDWmV2OTZPQ081RjRNNFU?oc=5",
+    "pub": "Wed, 30 Dec 2026 20:49"
+   },
+   {
+    "title": "日 10년물 국채금리 연말 기준 31년 만에 최고 - 글로벌이코노믹",
+    "desc": "日 10년물 국채금리 연말 기준 31년 만에 최고 글로벌이코노믹",
+    "src": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0ZZSXRDbzdJWU9Vc3MyNFJhX0d0cWlFTC1wek1kaDVydm1jTU5FUlE5ZzdtVzhNTXI4WUFFY1V3X3ZCY3FoUUdmWHhwTjVBcGlCMVVmRkhSczlteEtOUnRuN1BxUW01VnkwX1lkN1lBaG4tU21idklGcWk3UzR2RXFn?oc=5",
+    "pub": "Wed, 30 Dec 2026 18:00"
+   },
+   {
+    "title": "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합) - 매일경제 마켓",
+    "desc": "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합) 매일경제 마켓",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41by1YemtoeVcySmVtNjhiNGN6MXZIZGtfSnpOMUhBWWZDdEN6OWNzZXZmT1EzTjBGdzhSU0QwUEJNS2xBaFVNaU1nbE1uRnpHX1E?oc=5",
+    "pub": "Wed, 30 Dec 2026 22:30"
+   },
+   {
+    "title": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합 - OBC 뉴스",
+    "desc": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합 OBC 뉴스",
+    "src": "OBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcmhWalFBZXpFdUhQenNFVTBCbWx4RmViYlBmaEd4bXl0dFNzendpZi14dDBCLWFGYjAyTG1CWTZwNUhzZ3VZUm9FdHRSX2oyOEFIdDN1S1hJTDVtdE9vR2JVdUdGRGg1bmc?oc=5",
+    "pub": "Wed, 30 Dec 2026 15:57"
+   },
+   {
+    "title": "[뉴욕채권] 단기물 강세 속 스팁…위험회피에 놀랍지 않았던 의사록 - KB Think",
+    "desc": "[뉴욕채권] 단기물 강세 속 스팁…위험회피에 놀랍지 않았던 의사록 KB Think",
+    "src": "KB Think",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZWFxUDIyeUVtYVY3SU1GSWN2QWRKY3V3Mi1lYm5yUllHYWF4TUhDLTQ2ZkFsTHRDbVZ4NkFZRkI3Qy1kNlY0V1hZdmpFLTdEVDhTU0I0UjV5b3piaXNTN0p0a1JSczVjN2dRSktWQ1NqQQ?oc=5",
+    "pub": "Wed, 30 Dec 2026 20:49"
+   },
+   {
+    "title": "뉴욕증시, FOMC 의사록 앞두고 혼조…나스닥 0.11%↑ - 뉴시안",
+    "desc": "뉴욕증시, FOMC 의사록 앞두고 혼조…나스닥 0.11%↑ 뉴시안",
+    "src": "뉴시안",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNm9veTdmSkFsOEF3RHd1U1d2MlFlWkQ1aEpqNW9QODV1NmNZTi1oQXNXSGtkNk5vbk5Na3RXMlptUUx5TUdVeUhMb1JuSXZUV0FIMkhicmxZeEMtR1Q5b0daVzUtU2lXZHZLdg?oc=5",
+    "pub": "Wed, 30 Dec 2026 15:33"
+   },
+   {
+    "title": "뉴욕증시 장 초반 보합권…FOMC 의사록 대기 - 경북매일",
+    "desc": "뉴욕증시 장 초반 보합권…FOMC 의사록 대기 경북매일",
+    "src": "경북매일",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xOFN0cVZwYzJsYU1vREdxQ3VLWmRkd0RPSmMtQmJJRGZiZDVMcF9oZGFXQ2w5Wk1vZXhkaHNKWmcwOUZabkZMbURweDk0VmxzTlNvS2l1d1U2Zw?oc=5",
+    "pub": "Wed, 30 Dec 2026 20:28"
+   }
+  ],
+  "en": [
+   {
+    "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show - Bloomberg",
+    "desc": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show Bloomberg",
+    "src": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM29YblNwSkZZdmJQSlhXUU1HRTNKWlg2c3Mtd25PUkdtVU1Oa3F1RFhoYkIxNm13dWh3MkIxTFozLTl2UGRyXzROdjFPdG5VZ1ZoVTlUUXk2RHE3Z2dXTzVtUG1ZRU9xSTdqNTROeFZYdVpEUVR6d2JNMXlXUUhJR2lwcDBNd3RTeFM0OEtPVHkzRFN2QVlYUGRyMWQwZzZrTGdIMnVGV1l3WkRweU1N?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:32"
+   },
+   {
+    "title": "December 30, 2026: 2Y US Treasury yield on Dec 31, 2026 Financial Prediction Market - Robinhood",
+    "desc": "December 30, 2026: 2Y US Treasury yield on Dec 31, 2026 Financial Prediction Market Robinhood",
+    "src": "Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWDZ5V0cwc0prTHdieWZ4aVQ1bEk2N0JfcnVVd0dUeGdQRGdWeE96QmZlM1h1S3I3WUlCQmg5ek12WnBzWi00LUNLWUd4dGtJTDBJdnExMURERnZ4X0x1MmZtT2RQd0J6ay1iTEVxV21TZlEwd0lNb2lZX2NjY3NWRjczcWZaLWQtTFFKdmJpREdaMjExb1VNZE5EOXdpT2xPdUtSQ1lzV1FIRGZoNWZRZU9B?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:22"
+   },
+   {
+    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed",
+    "desc": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. MarketWatch",
+    "src": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS0JqLVlfMm5IYWFQeTQwYXZDQnpEaFhyanFhVlpIQjhYNnFpaVF3ZnBZOTZJZlhvSFlCVUFzZWI3R19pTURHMzNhblJNa0p5RDhBYWNzUS04MU8tQ1o5dlNJWmhMbEJxZHBNajZqNU1oVnJVVTB1RkZ3WFc0VXZYMWlXSEtMN2dGODdUdjhXZjFBano0Z3VPbkZ3bFBkb3l4Z2FXVWFNWkNsWXNrZFZnaHFTMXlkSVRobG1TQXNBOUg2ejQtUk5GSWRpajQxSU5DRjRKSE4wWEdhazVkMFRMR2dZOGVUd3BNZFl2V1hyTjlrd2dLRjJDS2lFZnE5VS14d1JtYkdHWndUeU1v?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:41"
+   },
+   {
+    "title": "Wall Street ends lower after FOMC minutes land (DJI) - Seeking Alpha",
+    "desc": "Wall Street ends lower after FOMC minutes land (DJI) Seeking Alpha",
+    "src": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2J2aUN3cl9LMmROQlRrOGRKM3A1TWw4dUdSY0N1cjJLbWVKdEZMZENCR1VYRkUxWVlCVWE5OW5hMS1QNGR3U1ExbVI3MmdEOVRzc1FaM2wxUlJpZzNNeFJ6THNMd25HSl9wU3dlNUk5LUR6OXEzOXh0Z05oMWVSVWhaTHNrVXQ1eEdKag?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:05"
+   },
+   {
+    "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors - 24/7 Wall St.",
+    "desc": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors 24/7 Wall St.",
+    "src": "24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTBqbmd3Ml9uR1ZQM2ZxWFFSaGxFMlZSU0pGRFFFc0t3Rk44anZqV2o5NXBiWGNQUlNfbWtrb0xXWFNybEw4R3FCUDlTbnZhVU9sVjEtVThUTnBLR2JoT2QzVGtvTlhlUkxoanlrREN3U3E4TmdvRnBSMlRTWndtdWZGX21WWkNKb2RxUUc4Z29IbThmWW94WVJSQXdjMXhndUFPTUJ3MWdGTUJyVlI1Q3BfNnVrakRYdU5EQnNYdjRrLU1HMnV0Ql9ENUoyQTg?oc=5",
+    "pub": "Wed, 30 Dec 2026 18:17"
+   },
+   {
+    "title": "FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December - Kitco",
+    "desc": "FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December Kitco",
+    "src": "Kitco",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDlIb3VpVmZuM3VNMlhzV3pNVU03Y193bzd1dUI5cmFFVjRhWE16dG4yS0ZVeDgwdk40amNZM2VqdllHb1F6STBEcnZLNGkwNWtkSDhsQjRRZWxVRmdzMlBKd1ZmdXZnbWNuQ0FuNllTTnprcFg5VXJxMHZ6VWpfd0UxbDQ4LUNlZVN3MUc1NGd2bWp2ekNnX0JYbHc5azNsMUNOX0RwMHJ1SldCc1hDdG0tV0ZURWZFVzAtcFB3?oc=5",
+    "pub": "Wed, 30 Dec 2026 20:00"
+   },
+   {
+    "title": "Breaking: FOMC minutes show progress on lowering inflation stalled - FXStreet",
+    "desc": "Breaking: FOMC minutes show progress on lowering inflation stalled FXStreet",
+    "src": "FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSndydnhzRXBCOUEyVUFsMXMzeWFEY0liM1ZKN2ItMU0xY0E3ZkFiTU5fZlBBTmxYRjlNa0RrS3h5cEdtSGo0dTRZWGNiNVluNUFHaHlDZmpYOXRhSXNza3NrT0NSVDU4MjluNzNFenlMVDg2VVB6MkVjcjlEMzM0clRnVlQ5ZHJuT19taTNDa2hFczllaXlkUld4SzNqZw?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:15"
+   },
+   {
+    "title": "The 10-Year Treasury Yield Could End 2026 Above 5%. What Should Gold Owners Watch? - GoldSilver",
+    "desc": "The 10-Year Treasury Yield Could End 2026 Above 5%. What Should Gold Owners Watch? GoldSilver",
+    "src": "GoldSilver",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLTZhbVdyZ3dkakh3STl2Tmd5T3Y1LVFHMEdnUF8yN2ptdHBmSnQ0RW1sNlV2dm94RldTdGtSZ1F5WUd6NHk0UnlITzN5cE1wdzVWeGNqOTE3TFlMU0JqaWlxaW5JbkdWTnlHajRyeWpHbzF1R2tDT1F1bFNYNTdYODcyRjNqcmtDSVE?oc=5",
+    "pub": "Wed, 30 Dec 2026 17:25"
+   },
+   {
+    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low - CoinDesk",
+    "desc": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low CoinDesk",
+    "src": "CoinDesk",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXdjSTBieGN6WXJybzJUSmZuVXVKdzBaOE10N0dPbDhCMjg5bmYwUjhIQ0llZVpfUUt1dW9XWXBCOHR5OGw1dkp1ZGNzQ1U5ZUM5MnBWZHVHX2pSZGt3MHhfQVFKM3czbDd0bHlReGtUOExYOHRaM1M2Q1RXRUZGYXB2dF9RWElud3JmRU5XU2xVT0VmREtXVDdBa3RkRzdvTWg1dDd3YXJtY3FpcGc?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:37"
+   },
+   {
+    "title": "Mortgage Rates Could Rise as 10-Year Treasury Yield Hits 5.087% | Today, December 30, 2026 - The Mortgage Reports",
+    "desc": "Mortgage Rates Could Rise as 10-Year Treasury Yield Hits 5.087% | Today, December 30, 2026 The Mortgage Reports",
+    "src": "The Mortgage Reports",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUE3a2ZPMWktY0VlMC1KWllTUW1NdE5OOWdXQTNKSV9zTHBLOVBRemNhNlRJVjlOSjZpTUdQYnZRSWdyWXB6YVdOblJlWnRiYU15aWN0cG5UWXEwNWVPVG9weks2eEZIMlBPMkFNN1lFOFJ6aHp5U0E3eFB1TWxDRHVacV9BVjBzQnJYc216SVU?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:03"
+   },
+   {
+    "title": "Crude gives back gains as FOMC minutes loom. - CME Group",
+    "desc": "Crude gives back gains as FOMC minutes loom. CME Group",
+    "src": "CME Group",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcF9VeDFvUmhHbXFwaG9uQ0hRemUySXBPbnZNTEIwdWhhX2pZcDNFeDNER2ZRZHhodGEwMFEzajV0X09iYkpMQ2RHYjZkN3gyWEVYVGFJSG1iYi1DVjFKaW1LY0F6SEVZQTVFcUgyRlJEa1ZNaW42YUZSVDkyR1RVU2t2QUhmUUpvQzFXdEFVRDF6WVEwZFZRYzVRMjQ4QVRvX0E?oc=5",
+    "pub": "Tue, 29 Dec 2026 22:04"
+   },
+   {
+    "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside - TradingView",
+    "desc": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOFBNNnczZXVyX3RpbmlUdHNQVGROMHRyQVBlZU9wWU1Bam94Mm9JN1dOR3pKLXU1YTBLX2JEWXQ4SmNOOEFGWk9qS3RSOEpoVHFVd2VON0dERkRqbzloMVBtMWZVdWJEYWVWdzRGMzI2TDJabm8xQnpiMFFhQURvNzFHZ1RsNGRGNV9IM2hFZ0RnNE52T2hURHVNOU9Ic3ltYTVIVWdmOTRUN0hzUjRweDFJRW04Wk4yRVhEZ3pBU1lYenpodXpYRXpEY3hseTAtbTNDb05jZ09SNHpyZGFydlh4WWE?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:26"
+   },
+   {
+    "title": "The 10-year Treasury Yield Is on Track to Finish the Year Above 5% for the First Time Since 2001. Here's How Stocks Have Typically Performed",
+    "desc": "The 10-year Treasury Yield Is on Track to Finish the Year Above 5% for the First Time Since 2001. Here's How Stocks Have Typically Performed. Moomoo",
+    "src": "Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMkwxOE0yZVljOHRYX3FjZG9aam9nRjFMYlM4bkM4UmNqM1FPdzV5R2RRSjZrSG81MnBsWXNNNlVPWWREZFpKeF9Fam9CNm5hR1EzZlotOS1mY1BsTmhuNElaWUNPMzZGb2dtRk5La2lIS3pXUlNUaWg0SnM5eXppenBYNlpCaG5SUmNlck1pVTJoQmxWX0RF?oc=5",
+    "pub": "Wed, 30 Dec 2026 18:51"
+   },
+   {
+    "title": "MORE FOMC MINUTES: 'ALMOST ALL PARTICIPANTS VIEWED INFLATION RISKS AS ELEVATED AND TILTED TO THE UPSIDE;' CLOSE TO MAXIMUM EMPLOYMENT - Trad",
+    "desc": "MORE FOMC MINUTES: 'ALMOST ALL PARTICIPANTS VIEWED INFLATION RISKS AS ELEVATED AND TILTED TO THE UPSIDE;' CLOSE TO MAXIMUM EMPLOYMENT TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZm0yZmFpSEJ3N25vX3Q3dmZWZzFHbUVCSXdjV0l2T09oUzhKeWIzRFM1eWc3MnlZWEE4a0dsTE1jWHcxY3BWQkJaVjdocTB4SWpOaHhnNXJ5aHpOQkMtSDU4YXVQbmlUamZSZnlFaklUdHRLSlhOTGhfX05xWUs2QVlVdTZPU2M4cWFMLXN0ZGllaVVBS0NTLXVHbmJjRjhyUEJ2ZS0zMFlVN0J5Z1ZZM2RUTWpGclBmRTRmQzNCTGVsWkN0SXBkVVRhMEM2Y0FVUWU4WGg4aDByanFJck1xQS16dGRsY295VTZOSHEwdHdPaVRTN0N1U09RR0IzWk0wU1dhVDBuc2tuTUZJNUF6ZHNLNHVlSFk?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:10"
+   },
+   {
+    "title": "MORE FOMC MINUTES: 'MANY PARTICIPANTS WORRIED THAT ELEVATED INFLATION MAY BE BECOMING ENTRENCHED;' GLOBAL ENERY 'STILL NOT NORMALIZED' - Tra",
+    "desc": "MORE FOMC MINUTES: 'MANY PARTICIPANTS WORRIED THAT ELEVATED INFLATION MAY BE BECOMING ENTRENCHED;' GLOBAL ENERY 'STILL NOT NORMALIZED' TradingView",
+    "src": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOM0lKNk82Vk54ZXBKN3JCY1dvYTV1cG9RYW9LRndIam1oTmlmb3ZIN3VFNV91N2pkNUFOYUwwSUJFNW0zUFMxeklhWUMzU2JFb1MzNmhXZVhkamdNekxSYnF2VWx5OTNnaTBzYXVhR2c0Zjk1ZTF6ZW5ZT0Z5WUxMN2Z2U0RtM3FGUUpGU1pTZS1ySEg4QmZnellwOUE1Z0duSHpWSTZNam1aeHd1NURDMzVhaUFtN1NVMmhaTVdOQVhKQXl3R21VQ3kyajlxM1lOWF8tZXJhcHpWNEk5bjFpZzgwUkkyR0NGMi1WdWZVOG5xTVVOcVpnRk1vS2RoTWxEdVlqMmFpQi1GLURsYTdHZDNnTmVSQQ?oc=5",
+    "pub": "Wed, 30 Dec 2026 19:07"
+   }
+  ],
+  "telegram": [
+   "[유안타 투자전략 12-30 08:27] 🧿 유안타 AI 미국 주식시장 마감시황(12/30)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n연말 거래 공백 속 국채금리(10년물 5.06%)가 다시 뛰고 마이크론발 메모리 가격 우려가 기술주를 눌렀지만, 쿠바·중동발 지정학 긴장에 정유주가 홀로 버텨낸 하루였습니다.\n━━━━━━━━━━━━━━━\n🔥 [1] 오늘의 핵심 이슈 5가지\n1️⃣ 연말 거래 공백 속 4대 지수 동반 약세\n • 국채금리 상승과 AI 관련…"
+  ]
+ },
+ "usage": {
+  "in": 4188,
+  "out": 1510,
+  "model": "gemini-3.5-flash-lite"
+ }
+}

@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-31-us-market-ai-noise-fomc",
+  "slug": "us-market-ai-noise-fomc",
+  "name": "미국 증시 AI 노이즈 및 매파적 FOMC 여파 하락",
+  "title": "미국 증시 AI 노이즈 및 매파적 FOMC 여파 하락",
+  "one_liner": "매파적 FOMC 의사록과 5%대 국채금리 영향으로 뉴욕증시가 하락 마감했습니다.",
+  "severity": "중간",
+  "created_at": "2026-12-31T08:04+09:00",
+  "updated_at": "2026-12-31T08:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2026-12-30-year-end-volatility",
   "slug": "year-end-volatility",
   "name": "연말 거래 공백 및 반도체 업황 전망 하향",
@@ -647,16 +658,5 @@
   "created_at": "2026-12-04T22:32+09:00",
   "updated_at": "2026-12-04T22:32+09:00",
   "versions": 1
- },
- {
-  "id": "2026-12-04-openai-revenue-slowdown",
-  "slug": "openai-revenue-slowdown",
-  "name": "오픈AI 매출 성장 둔화 보도 및 매도 사이드카",
-  "title": "오픈AI 매출 성장 둔화 쇼크 및 국내 증시 급락 분석",
-  "one_liner": "오픈AI 매출 정체 보도에 따른 AI 투자 심리 위축으로 국내 증시 매도 사이드카 발동",
-  "severity": "높음",
-  "created_at": "2026-12-04T17:30+09:00",
-  "updated_at": "2026-12-04T20:31+09:00",
-  "versions": 2
  }
 ]

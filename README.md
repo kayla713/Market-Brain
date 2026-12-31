@@ -2,10 +2,10 @@
 
 ## 🟢 유지 — 신규 매수 보류 및 현금 유지
 
-**2026-12-31 12:04 KST** · 장중 · 레짐 🟡 중립 · 전술 🔵 **방어**  
-코스피 5,178 (-1.16%) · 코스닥 779.11 (+2.27%) · 원달러 1,330원 (-0.02%) · S&P500 7,331 (-0.84%) · 나스닥 24,730 (-0.83%) · VIX 16.82
+**2026-12-31 12:39 KST** · 장중 · 레짐 🟡 중립 · 전술 🔵 **방어**  
+코스피 5,178 (-1.16%) · 코스닥 779.11 (+2.27%) · 원달러 1,328원 (-0.21%) · S&P500 7,331 (-0.84%) · 나스닥 24,730 (-0.83%) · VIX 16.82
 
-_선행 신호 종합 라벨이 '혼재'인 가운데 달러지수(+2.14%) 강세와 반도체 상대강도(-2.16%p) 부진이 위험 요소로 작용하고 있습니다._
+_선행 신호 종합 라벨이 혼재 상태인 가운데, 달러지수 강세(+2.14%)와 반도체 상대강도 부진(-2.16%p)이 위험 요인으로 작용하고 있습니다._
 
 > 🔎 **이벤트 심층 분석 (중간)** — [연말 미 증시 AI 노이즈 및 매파적 FOMC 경계에 따른 하락](https://kayla713.github.io/Market-Brain/events/?id=2026-12-31-us-market-ai-noise-rate-caution) · 연준의 추가 금리인상 시사 및 AI 노이즈로 미 증시가 하락 마감했습니다. _(2026-12-31 11:05, 1차)_
 
@@ -13,13 +13,13 @@ _선행 신호 종합 라벨이 '혼재'인 가운데 달러지수(+2.14%) 강�
 
 > 🔎 **이벤트 심층 분석 (중간)** — [미국 FOMC 의사록 매파적 확인 및 AI 보안 노이즈](https://kayla713.github.io/Market-Brain/events/?id=2026-12-31-fomc-minutes-and-ai-noise) · 12월 FOMC 추가 인상 시사 및 AI 보안 노이즈로 뉴욕증시 하락 _(2026-12-31 09:05, 1차)_
 
-### 연준 매파 의사록과 AI 노이즈에 짓눌린 연말 장세
+### 매파적 FOMC 의사록과 AI 노이즈에 짓눌린 연말 장세
 
-**🇺🇸 미국·글로벌** — 미국 증시는 12월 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 유력하다고 판단한 매파적 기조를 확인하며 다우지수(-0.98%)와 S&P500(-0.84%) 등이 사흘째 하락 마감했습니다. 스페이스X가 앤트로픽 모델을 무단 활용했다는 논란과 오라클의 대규모 칩 구매 자금 조달 소식 등 AI 생태계 내 얽힌 이해관계와 노이즈가 기술주 전반의 투자심리를 위축시켰습니다.
+**🇺🇸 미국·글로벌** — 미국 증시는 12월 FOMC 의사록에서 대다수 위원이 추가 금리 인상이 적절하다고 평가하며 매파적 기조를 확인한 점이 부담으로 작용했습니다. 여기에 스페이스X의 앤트로픽 AI 모델 무단 활용 논란과 오라클의 대규모 자금 조달 소식 등 AI 생태계 내 경쟁 심화 노이즈가 겹치며 3대 지수가 일제히 하락 마감했습니다.
 
-**🇰🇷 국내** — 국내 증시는 연말 휴장을 앞둔 가운데 미국 기술주 약세와 반도체 업황 둔화 우려가 겹치며 코스피가 5,178선(-1.16%)으로 밀렸습니다. 다만 코스닥은 2차전지와 바이오 중심으로 외국인 순매수가 유입되며 779.11(+2.27%)로 강세를 보이며 업종별 차별화 장세를 나타냈습니다.
+**🇰🇷 국내** — 국내 증시는 휴장 중인 가운데, 전일 코스피는 반도체 대형주 약세 영향으로 5,178선(-1.16%)으로 마감했습니다. 2차전지와 바이오 업종이 저가 매수세에 힘입어 선전했으나, 연말 거래가 한산한 가운데 외국인과 기관의 매물 출회가 지수 상단을 제한했습니다.
 
-글로벌 시장은 연준의 12월 FOMC 의사록에서 드러난 매파적 긴축 장기화 시사와 AI 관련 규제·보안 이슈라는 이중고를 겪었습니다. 원달러 환율은 1,330원대에서 등락하며 달러 강세 압력을 받았고, 국내 증시는 반도체 대형주 중심의 매물 소화가 이어졌습니다. 향후 1~2주간은 연초 주요 경제지표 발표와 실적 시즌을 앞두고 선행 신호의 방향성을 확인하며 관망세를 유지할 전망입니다.
+미 연준의 12월 FOMC 의사록에서 추가 금리 인상 가능성이 시사되고 미 10년물 국채 금리가 5.06%를 기록하는 등 긴축 경계감이 고조되었습니다. 이와 함께 구글의 제미나이 코드 유출 및 AI 기업 간 지식재산권 분쟁 등 AI 산업 내 노이즈가 확산되며 글로벌 위험회피 심리를 자극했습니다. 국내 증시 역시 반도체 수출 둔화 우려와 맞물려 변동성을 소화하는 흐름을 보였습니다. 선행 신호의 혼재와 매크로 불확실성을 감안할 때 향후 1~2주간은 보수적인 관점에서 시장 방향성을 확인하는 전략이 유효합니다.
 
 ## 증권사 뷰 종합 — 강세 0 · 중립 2 · 약세 0
 
@@ -43,16 +43,16 @@ _선행 신호 종합 라벨이 '혼재'인 가운데 달러지수(+2.14%) 강�
 
 _의견 없음(시황 전달만): 글로벌마켓인사이트, 미래에셋 ETF(윤재홍), 미래에셋 투자전략, 미래에셋 채권, 미래에셋 반도체, 메리츠 투자전략, KB 시황(하인환), 한화 투자전략, 현대차 투자전략_
 
-## 선행 신호 — 종합 혼재 (-0.04)
+## 선행 신호 — 종합 혼재 (+0.03)
 
 | 신호 | 값 | 상태 | 해석 |
 |---|---:|:-:|---|
 | VIX 기간구조 (9일/3개월) | 0.77 | 🟢 양호 | 정상(콘탱고): 단기 공포 낮음 |
 | 크레딧 (하이일드−국채, 20일) | -0.05%p | 🟢 양호 | 하이일드가 국채보다 약하면 위험회피 선행 |
 | 달러지수 (20일) | +2.14% | 🔴 위험 | 달러 강세 가속은 신흥국·위험자산에 역풍 |
-| 구리/금 (20일 상대) | +2.79%p | 🟢 양호 | 구리>금이면 경기 기대 개선 |
+| 구리/금 (20일 상대) | +12.16%p | 🟢 양호 | 구리>금이면 경기 기대 개선 |
 | 금리차 (10Y−5Y) | +0.19%p | 🟡 주의 | 정상 기울기 |
-| 원달러 속도 (5일) | -0.45% | 🟢 양호 | 원화 안정/강세: 외국인 유입 우호 |
+| 원달러 속도 (5일) | -0.65% | 🟢 양호 | 원화 안정/강세: 외국인 유입 우호 |
 | 반도체 상대강도 (5일, vs S&P) | -2.16%p | 🔴 위험 | 주도주가 먼저 꺾이면 지수가 따라감 |
 
 _지수 등락(후행)보다 먼저 움직이는 신호. 전술 자세는 이 신호와 일정으로 정합니다._
@@ -98,27 +98,27 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
   - 테제: HBM 메모리 수요의 구조적 성장과 AI 인프라 투자 지속으로 인한 실적 회복이 기대됩니다.
   - 촉매: 내년 1분기 전후 반도체 업황 반등 및 실적 가이던스 상향
   - 훼손 조건: 데이터센터 AI 투자 축소 발표 및 HBM 점유율 하락
-  - 점검 메모: 메모리 업황 변동성이 있으나 HBM 수요의 구조적 성장 가이던스는 유효함.
+  - 점검 메모: 데이터센터 AI 투자 축소 발표나 HBM 점유율 하락 등 훼손 조건이 발생하지 않음.
 - **브로드컴** (AVGO) 4% · 편입가 389.05 · 오늘 점검 **유효**
   - 테제: 맞춤형 AI 칩 설계 분야의 독보적 지위로 AI 인프라 확대의 직접적 수혜가 예상됩니다.
   - 촉매: 차세대 AI 가속기 칩 공급 계약 체결 및 실적 발표
   - 훼손 조건: 주요 고객사의 자체 칩 개발 가속화로 인한 매출 감소
-  - 점검 메모: 맞춤형 AI 반도체 설계 분야의 독보적 지위와 공급 기대감 지속.
+  - 점검 메모: 주요 고객사 자체 칩 개발로 인한 매출 감소 등 훼손 조건이 발생하지 않음.
 - **팔로알토** (PANW) 4% · 편입가 465.99 · 오늘 점검 **유효**
   - 테제: AI 도입 확산에 따른 사이버 보안 수요 증가로 플랫폼 매출 성장이 지속될 전망입니다.
   - 촉매: 기업 보안 예산 증액 및 신규 AI 보안 솔루션 채택률 상승
   - 훼손 조건: 보안 시장 경쟁 심화로 인한 영업이익률 하락
-  - 점검 메모: AI 도입 확산에 따른 사이버 보안 솔루션 수요 증가 추세 지속.
+  - 점검 메모: 보안 시장 경쟁 심화로 인한 영업이익률 하락 등 훼손 조건이 발생하지 않음.
 - **삼성SDS** (018260) 4% · 편입가 283000.0 · 오늘 점검 **유효**
   - 테제: 국내 기업들의 AX(AI 전환) 수요 증가에 따른 클라우드 및 솔루션 매출 확대가 기대됩니다.
   - 촉매: 정부의 AI·반도체 정책금융 지원 및 기업향 AI 솔루션 수주
   - 훼손 조건: 국내 기업들의 IT 투자 예산 삭감
-  - 점검 메모: 국내 기업들의 AX(AI 전환) 및 클라우드 솔루션 수요 기반 유지.
+  - 점검 메모: 국내 기업 IT 투자 예산 삭감 등 훼손 조건이 발생하지 않음.
 - **LS ELECTRIC** (010120) 5% · 편입가 154800.0 · 오늘 점검 **유효**
   - 테제: AI 데이터센터 전력 수요 급증에 따른 초고압 변압기 및 배전 설비의 장기 호황이 예상됩니다.
   - 촉매: 미국 및 국내 데이터센터 전력 인프라 수주 잔고 증가
   - 훼손 조건: 글로벌 전력망 투자 지연 및 원자재 가격 급등으로 인한 마진 훼손
-  - 점검 메모: AI 데이터센터 전력 수요에 따른 초고압 변압기 수주 잔고 유효.
+  - 점검 메모: 글로벌 전력망 투자 지연이나 원자재 가격 급등으로 인한 마진 훼손 조건이 발생하지 않음.
 
 ### 이번 달 플레이북 (조건이 충족되면 그때만 비중이 움직입니다)
 
@@ -273,20 +273,20 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 
 ## 핵심 이슈
 
-- 🔴 **연준 12월 FOMC 의사록, 추가 금리 인상 시사** — 12월 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 적절하다고 판단했으며, 일부는 0.50%p 인상 주장도 제기하며 매파적 시각을 재확인했습니다.
-- 🔴 **AI 생태계 노이즈 및 기술주 약세** — 스페이스X의 앤트로픽 AI 모델 무단 활용 논란과 오라클의 오픈AI 칩 구매 목적 157억 달러 차입 보도 등이 겹치며 엔비디아(-2.46%) 등 기술주가 하락했습니다.
-- 🔴 **달러 강세 및 미 국채 금리 상승 압력** — 미 10년물 국채 금리가 5.06%를 기록하고 달러인덱스가 106.96pt를 유지하며 신흥국 자산과 위험자산에 역풍으로 작용했습니다.
+- 🔴 **연준 12월 FOMC 의사록 매파적 기조 재확인** — 12월 FOMC 의사록에서 거의 모든 위원이 인플레이션 억제 정체에 대응하기 위한 추가 금리 인상이 유력하다고 판단했으며, 일부 위원은 0.50%p 인상 주장을 제기하기도 함.
+- 🔴 **AI 생태계 내 잡음 및 규제 우려 부각** — 스페이스X가 AI 모델 학습에 앤트로픽 모델을 무단 활용했다는 의혹이 제기된 데 이어, 알파벳의 제미나이 코드 유출 및 미 하원의 AI 청문회 개최 예고로 규제 리스크가 확대됨.
+- 🔴 **반도체 업황 둔화 우려 지속** — 트렌드포스가 1분기 범용 D램 가격 QoQ 상승률이 3~8%로 둔화되고 낸드 가격은 하락할 것으로 전망하면서 글로벌 반도체 대형주들의 약세가 연동됨.
 
 ## 앞으로 지켜볼 것
 
-- 1월 8일 미국 고용보고서 발표
-- 1월 12일 미국 CPI 발표
-- 반도체 상대강도(vs S&P) 및 미국 IG Tech 신용스프레드 추이
+- 2027년 1월 8일 예정된 미국 고용보고서 결과
+- 미 10년물 국채 금리 5.1% 돌파 여부 및 달러지수 추이
+- 반도체 업종의 단기 바닥 확인 및 외국인 수급 개선 여부
 
 ## 증권사 채널에서만 포착된 포인트 (검증되지 않은 정보)
 
-- 국내 20개 증권사의 2027년 코스피 전망치 밴드 하단 4,000~6,000pt, 상단 6,500~9,300pt 분포 (키움증권 한지영)
-- 내년 1월 66개사 총 2억 7692만 주 의무보유등록 해제 예정 (한국경제 증권)
+- 스페이스X의 앤트로픽 AI 모델 무단 활용 논란 등 AI 생태계 내 얽힌 이해관계가 잠재적 위협으로 부각
+- 원/달러 환율은 수급과 달러 강세 영향으로 1,335원 부근에서 상승 압력 지속
 
 ## 주요 지표
 
@@ -294,12 +294,12 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 |---|---:|---:|---:|---:|
 | KOSPI | 5177.8 | -1.16% | +0.08% | -2.02% |
 | KOSDAQ | 779.11 | +2.27% | +4.68% | +6.48% |
-| USD/KRW | 1330.28 | -0.02% | -0.45% | +0.21% |
+| USD/KRW | 1327.71 | -0.21% | -0.65% | +0.02% |
 | S&P 500 | 7331.44 | -0.84% | +0.18% | -0.98% |
 | NASDAQ | 24729.82 | -0.83% | -0.07% | -0.28% |
 | VIX | 16.82 | +8.17% | -3.05% | -12.67% |
 | US 10Y | 5.06 | -0.16% | +0.9% | +0.04% |
-| WTI 유가 | 78.49 | -0.56% | -6.94% | -9.17% |
+| WTI 유가 | 78.88 | -0.06% | -6.47% | -8.71% |
 | 금 | 322.23 | -0.62% | -2.26% | -2.54% |
 | 미국 장기채 | 79.17 | -0.35% | -0.89% | -0.49% |
 | 미국 단기국채 | 100.4 | +0.01% | +0.1% | +0.33% |
@@ -309,8 +309,8 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 | 하이일드채 | 76.08 | -0.26% | -0.05% | +0.34% |
 | 美 중기국채 | 90.54 | +0.03% | -0.24% | +0.39% |
 | 달러지수 | 106.96 | +0.14% | +0.8% | +2.14% |
-| 구리 | 5.53 | +2.77% | +2.57% | +0.42% |
-| 금선물 | 3541.7 | -0.63% | -1.82% | -2.37% |
+| 구리 | 6.1 | +13.44% | +13.22% | +10.85% |
+| 금선물 | 3580.3 | +0.45% | -0.75% | -1.31% |
 | US 5Y | 4.87 | -0.53% | +0.35% | -0.35% |
 | KODEX 200 | 79720.0 | -1.72% | +0.62% | -2.93% |
 | KODEX 코스닥150 | 12595.0 | +2.65% | +6.27% | +4.03% |
@@ -374,21 +374,21 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - [‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]](https://www.mk.co.kr/news/stock/12246674) · 매일경제 증권
 - [5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”](https://www.mk.co.kr/news/stock/12246468) · 매일경제 증권
 - [“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘](https://www.mk.co.kr/news/economy/12246608) · 매일경제 경제
+- [China extends tariff suspensions on Canadian farm, seafood goods through 2028](https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448) · Investing.com
+- [Stocks dip, dollar stands tall as AI worries loom over 2027](https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446) · Investing.com
+- [Trump imposes 15% tariff on refined copper imports from January 1](https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443) · Investing.com
 - [ConocoPhillips director sells $3.2M in common stock](https://www.investing.com/news/insider-trading-news/conocophillips-director-sells-32m-in-common-stock-93CH-5108431) · Investing.com
-- [China state investment firms pledge to help stabilise stock market](https://www.investing.com/news/stock-market-news/china-state-investment-firms-pledge-to-help-stabilise-stock-market-5108424) · Investing.com
-- [Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop](https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418) · Investing.com
 - [Core inflation accelerated to a three-year high, Fed’s preferred measure shows](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) · CNBC Markets
 - [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) · CNBC Markets
 - [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html) · CNBC Markets
 - [Europe’s major central banks poised to follow the Fed with year-end rate hikes](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html) · CNBC Markets
 - [Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’](https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories) · MarketWatch
 - [Stocks got cheaper in 2026 without falling. But don’t get too excited yet.](https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories) · MarketWatch
-- [Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories) · MarketWatch
 
 ---
 _텔레그램 상태: 글로벌마켓인사이트 5, 미래에셋 ETF(윤재홍) 3, 유진 전략(허재환) 0, 미래에셋 투자전략 1, 미래에셋 시황(서상영) 4, 미래에셋 채권 1, 미래에셋 반도체 0, 키움 전략(한지영) 2, 대신 전략 2, 하나 매크로 0, 하나 주식전략 2, 메리츠 투자전략 0, 한투 매크로 1, 신한 전략 1, KB 시황(하인환) 0, 한화 투자전략 5, 유안타 투자전략 2, 현대차 투자전략 0_
-_톤 판정: 새 글 1건 판정, 미판정 0건_
+_톤 판정: 새 글 0건 판정, 미판정 0건_
 _뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 4건(본문 0)_
 _이벤트 분석: 사건 없음_
 _캘린더: FOMC ok, CPI 실패 HTTPError, 고용 실패 HTTPError, 실적일 0건 · _
-_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 호출 (새 뉴스 30건, Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 호출 (지수 변동 10.67%, Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._

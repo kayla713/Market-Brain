@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31 12:04 KST",
+ "as_of": "2026-12-31 12:39 KST",
  "regime": "neutral",
  "score": -1,
  "reasons": [
@@ -35,8 +35,8 @@
    {
     "key": "cu_au",
     "name": "구리/금 (20일 상대)",
-    "value": "+2.79%p",
-    "score": 0.2,
+    "value": "+12.16%p",
+    "score": 0.7,
     "note": "구리>금이면 경기 기대 개선",
     "status": "양호"
    },
@@ -51,7 +51,7 @@
    {
     "key": "krw",
     "name": "원달러 속도 (5일)",
-    "value": "-0.45%",
+    "value": "-0.65%",
     "score": 0.1,
     "note": "원화 안정/강세: 외국인 유입 우호",
     "status": "양호"
@@ -65,7 +65,7 @@
     "status": "위험"
    }
   ],
-  "composite": -0.04,
+  "composite": 0.03,
   "label": "혼재"
  },
  "long_trend": {
@@ -86,7 +86,7 @@
   }
  },
  "strategic_regime": "risk_off",
- "strategic_score": -0.42,
+ "strategic_score": -0.38,
  "calendar": [
   {
    "date": "2027-01-08",
@@ -151,7 +151,7 @@
   "장기채": 10,
   "현금": 5
  },
- "prev_as_of": "2026-12-31 11:03 KST",
+ "prev_as_of": "2026-12-31 12:04 KST",
  "headline_ind": {
   "KOSPI": {
    "last": 5177.8,
@@ -172,13 +172,13 @@
    "vs_ma60": 5.92
   },
   "USD/KRW": {
-   "last": 1330.28,
-   "d1": -0.02,
-   "d5": -0.45,
-   "d20": 0.21,
-   "d60": -0.71,
-   "vs_ma20": 0.07,
-   "vs_ma60": -0.29
+   "last": 1327.71,
+   "d1": -0.21,
+   "d5": -0.65,
+   "d20": 0.02,
+   "d60": -0.9,
+   "vs_ma20": -0.11,
+   "vs_ma60": -0.48
   },
   "S&P 500": {
    "last": 7331.44,
@@ -217,13 +217,13 @@
    "vs_ma60": 0.71
   },
   "WTI 유가": {
-   "last": 78.49,
-   "d1": -0.56,
-   "d5": -6.94,
-   "d20": -9.17,
-   "d60": -12.23,
-   "vs_ma20": -3.1,
-   "vs_ma60": -11.11
+   "last": 78.88,
+   "d1": -0.06,
+   "d5": -6.47,
+   "d20": -8.71,
+   "d60": -11.8,
+   "vs_ma20": -2.64,
+   "vs_ma60": -10.68
   },
   "금": {
    "last": 322.23,
@@ -304,25 +304,25 @@
    "d20": 2.14,
    "d60": 4.69,
    "vs_ma20": 1.12,
-   "vs_ma60": 3.17
+   "vs_ma60": 3.18
   },
   "구리": {
-   "last": 5.53,
-   "d1": 2.77,
-   "d5": 2.57,
-   "d20": 0.42,
-   "d60": -16.07,
-   "vs_ma20": 1.73,
-   "vs_ma60": -7.31
+   "last": 6.1,
+   "d1": 13.44,
+   "d5": 13.22,
+   "d20": 10.85,
+   "d60": -7.36,
+   "vs_ma20": 11.7,
+   "vs_ma60": 2.16
   },
   "금선물": {
-   "last": 3541.7,
-   "d1": -0.63,
-   "d5": -1.82,
-   "d20": -2.37,
-   "d60": -14.8,
-   "vs_ma20": -4.02,
-   "vs_ma60": -8.55
+   "last": 3580.3,
+   "d1": 0.45,
+   "d5": -0.75,
+   "d20": -1.31,
+   "d60": -13.87,
+   "vs_ma20": -3.03,
+   "vs_ma60": -7.57
   },
   "US 5Y": {
    "last": 4.87,
@@ -500,18 +500,23 @@
   },
   {
    "src": "Investing.com",
+   "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "link": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+   "link": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+  },
+  {
+   "src": "Investing.com",
    "title": "ConocoPhillips director sells $3.2M in common stock",
    "link": "https://www.investing.com/news/insider-trading-news/conocophillips-director-sells-32m-in-common-stock-93CH-5108431"
-  },
-  {
-   "src": "Investing.com",
-   "title": "China state investment firms pledge to help stabilise stock market",
-   "link": "https://www.investing.com/news/stock-market-news/china-state-investment-firms-pledge-to-help-stabilise-stock-market-5108424"
-  },
-  {
-   "src": "Investing.com",
-   "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
-   "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418"
   },
   {
    "src": "CNBC Markets",
@@ -547,6 +552,11 @@
    "src": "MarketWatch",
    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "요기요, AI 에이전트 '피클' 협력…대화형 주문·결제 연동 추진",
+   "link": "https://www.yna.co.kr/view/AKR20261231081800030"
   },
   {
    "src": "연합뉴스 경제",
@@ -602,11 +612,6 @@
    "src": "연합뉴스 경제",
    "title": "곡성군, 햇빛·바람 연금 시동…재생에너지 업무협약",
    "link": "https://www.yna.co.kr/view/AKR20261231071600054"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "[인사] 일동제약",
-   "link": "https://www.yna.co.kr/view/AKR20261231069800017"
   },
   {
    "src": "한국경제 증권",
@@ -677,11 +682,6 @@
    "src": "매일경제 증권",
    "title": "“주식계좌만 봐도 웃음났는데” 9천피 누린 개미들…결국 피눈물 엔딩",
    "link": "https://www.mk.co.kr/news/stock/12246463"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
-   "link": "https://www.mk.co.kr/news/stock/12246351"
   }
  ],
  "news_status": {
@@ -1647,38 +1647,38 @@
   "AI 응용·보안",
   "국내 테마"
  ],
- "headline_title": "연준 매파 의사록과 AI 노이즈에 짓눌린 연말 장세",
- "summary": "글로벌 시장은 연준의 12월 FOMC 의사록에서 드러난 매파적 긴축 장기화 시사와 AI 관련 규제·보안 이슈라는 이중고를 겪었습니다. 원달러 환율은 1,330원대에서 등락하며 달러 강세 압력을 받았고, 국내 증시는 반도체 대형주 중심의 매물 소화가 이어졌습니다. 향후 1~2주간은 연초 주요 경제지표 발표와 실적 시즌을 앞두고 선행 신호의 방향성을 확인하며 관망세를 유지할 전망입니다.",
+ "headline_title": "매파적 FOMC 의사록과 AI 노이즈에 짓눌린 연말 장세",
+ "summary": "미 연준의 12월 FOMC 의사록에서 추가 금리 인상 가능성이 시사되고 미 10년물 국채 금리가 5.06%를 기록하는 등 긴축 경계감이 고조되었습니다. 이와 함께 구글의 제미나이 코드 유출 및 AI 기업 간 지식재산권 분쟁 등 AI 산업 내 노이즈가 확산되며 글로벌 위험회피 심리를 자극했습니다. 국내 증시 역시 반도체 수출 둔화 우려와 맞물려 변동성을 소화하는 흐름을 보였습니다. 선행 신호의 혼재와 매크로 불확실성을 감안할 때 향후 1~2주간은 보수적인 관점에서 시장 방향성을 확인하는 전략이 유효합니다.",
  "issues": [
   {
-   "title": "연준 12월 FOMC 의사록, 추가 금리 인상 시사",
-   "detail": "12월 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 적절하다고 판단했으며, 일부는 0.50%p 인상 주장도 제기하며 매파적 시각을 재확인했습니다.",
+   "title": "연준 12월 FOMC 의사록 매파적 기조 재확인",
+   "detail": "12월 FOMC 의사록에서 거의 모든 위원이 인플레이션 억제 정체에 대응하기 위한 추가 금리 인상이 유력하다고 판단했으며, 일부 위원은 0.50%p 인상 주장을 제기하기도 함.",
    "impact": "부정"
   },
   {
-   "title": "AI 생태계 노이즈 및 기술주 약세",
-   "detail": "스페이스X의 앤트로픽 AI 모델 무단 활용 논란과 오라클의 오픈AI 칩 구매 목적 157억 달러 차입 보도 등이 겹치며 엔비디아(-2.46%) 등 기술주가 하락했습니다.",
+   "title": "AI 생태계 내 잡음 및 규제 우려 부각",
+   "detail": "스페이스X가 AI 모델 학습에 앤트로픽 모델을 무단 활용했다는 의혹이 제기된 데 이어, 알파벳의 제미나이 코드 유출 및 미 하원의 AI 청문회 개최 예고로 규제 리스크가 확대됨.",
    "impact": "부정"
   },
   {
-   "title": "달러 강세 및 미 국채 금리 상승 압력",
-   "detail": "미 10년물 국채 금리가 5.06%를 기록하고 달러인덱스가 106.96pt를 유지하며 신흥국 자산과 위험자산에 역풍으로 작용했습니다.",
+   "title": "반도체 업황 둔화 우려 지속",
+   "detail": "트렌드포스가 1분기 범용 D램 가격 QoQ 상승률이 3~8%로 둔화되고 낸드 가격은 하락할 것으로 전망하면서 글로벌 반도체 대형주들의 약세가 연동됨.",
    "impact": "부정"
   }
  ],
  "watch": [
-  "1월 8일 미국 고용보고서 발표",
-  "1월 12일 미국 CPI 발표",
-  "반도체 상대강도(vs S&P) 및 미국 IG Tech 신용스프레드 추이"
+  "2027년 1월 8일 예정된 미국 고용보고서 결과",
+  "미 10년물 국채 금리 5.1% 돌파 여부 및 달러지수 추이",
+  "반도체 업종의 단기 바닥 확인 및 외국인 수급 개선 여부"
  ],
  "telegram_takeaways": [
-  "국내 20개 증권사의 2027년 코스피 전망치 밴드 하단 4,000~6,000pt, 상단 6,500~9,300pt 분포 (키움증권 한지영)",
-  "내년 1월 66개사 총 2억 7692만 주 의무보유등록 해제 예정 (한국경제 증권)"
+  "스페이스X의 앤트로픽 AI 모델 무단 활용 논란 등 AI 생태계 내 얽힌 이해관계가 잠재적 위협으로 부각",
+  "원/달러 환율은 수급과 달러 강세 영향으로 1,335원 부근에서 상승 압력 지속"
  ],
  "action": "신규 매수 보류 및 현금 유지",
  "action_type": "유지",
- "overnight_us": "미국 증시는 12월 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 유력하다고 판단한 매파적 기조를 확인하며 다우지수(-0.98%)와 S&P500(-0.84%) 등이 사흘째 하락 마감했습니다. 스페이스X가 앤트로픽 모델을 무단 활용했다는 논란과 오라클의 대규모 칩 구매 자금 조달 소식 등 AI 생태계 내 얽힌 이해관계와 노이즈가 기술주 전반의 투자심리를 위축시켰습니다.",
- "korea": "국내 증시는 연말 휴장을 앞둔 가운데 미국 기술주 약세와 반도체 업황 둔화 우려가 겹치며 코스피가 5,178선(-1.16%)으로 밀렸습니다. 다만 코스닥은 2차전지와 바이오 중심으로 외국인 순매수가 유입되며 779.11(+2.27%)로 강세를 보이며 업종별 차별화 장세를 나타냈습니다.",
+ "overnight_us": "미국 증시는 12월 FOMC 의사록에서 대다수 위원이 추가 금리 인상이 적절하다고 평가하며 매파적 기조를 확인한 점이 부담으로 작용했습니다. 여기에 스페이스X의 앤트로픽 AI 모델 무단 활용 논란과 오라클의 대규모 자금 조달 소식 등 AI 생태계 내 경쟁 심화 노이즈가 겹치며 3대 지수가 일제히 하락 마감했습니다.",
+ "korea": "국내 증시는 휴장 중인 가운데, 전일 코스피는 반도체 대형주 약세 영향으로 5,178선(-1.16%)으로 마감했습니다. 2차전지와 바이오 업종이 저가 매수세에 힘입어 선전했으나, 연말 거래가 한산한 가운데 외국인과 기관의 매물 출회가 지수 상단을 제한했습니다.",
  "broker_view": {
   "bullish": 0,
   "neutral": 2,
@@ -1978,63 +1978,63 @@
  },
  "event": {
   "is_major": false,
-  "name": "12월 FOMC 의사록 공개 및 연준 긴축 경계",
-  "slug": "december-fomc-minutes",
+  "name": "연준 12월 FOMC 의사록 공개 및 AI 노이즈 확산",
+  "slug": "fomc-minutes-ai-noise",
   "keywords_ko": [
-   "FOMC",
+   "FOMC의사록",
    "금리인상",
-   "연준",
-   "매파"
+   "AI노이즈",
+   "반도체약세"
   ],
   "keywords_en": [
-   "FOMC",
+   "FOMC minutes",
    "rate hike",
-   "Fed",
-   "hawkish"
+   "AI noise",
+   "semiconductor weakness"
   ]
  },
  "stance": "방어",
- "stance_why": "선행 신호 종합 라벨이 '혼재'인 가운데 달러지수(+2.14%) 강세와 반도체 상대강도(-2.16%p) 부진이 위험 요소로 작용하고 있습니다.",
+ "stance_why": "선행 신호 종합 라벨이 혼재 상태인 가운데, 달러지수 강세(+2.14%)와 반도체 상대강도 부진(-2.16%p)이 위험 요인으로 작용하고 있습니다.",
  "playbook_check": [
   {
    "id": "PB2",
    "triggered": false,
-   "evidence": "현재 원달러 환율은 1,330원으로 1,300원 이하 하향 안정화 조건을 충족하지 못함."
+   "evidence": "원달러 환율 1,327.71원으로 1,300원 상회"
   }
  ],
  "thesis_check": [
   {
    "ticker": "MU",
    "status": "유효",
-   "why": "메모리 업황 변동성이 있으나 HBM 수요의 구조적 성장 가이던스는 유효함."
+   "why": "데이터센터 AI 투자 축소 발표나 HBM 점유율 하락 등 훼손 조건이 발생하지 않음."
   },
   {
    "ticker": "AVGO",
    "status": "유효",
-   "why": "맞춤형 AI 반도체 설계 분야의 독보적 지위와 공급 기대감 지속."
+   "why": "주요 고객사 자체 칩 개발로 인한 매출 감소 등 훼손 조건이 발생하지 않음."
   },
   {
    "ticker": "PANW",
    "status": "유효",
-   "why": "AI 도입 확산에 따른 사이버 보안 솔루션 수요 증가 추세 지속."
+   "why": "보안 시장 경쟁 심화로 인한 영업이익률 하락 등 훼손 조건이 발생하지 않음."
   },
   {
    "ticker": "018260",
    "status": "유효",
-   "why": "국내 기업들의 AX(AI 전환) 및 클라우드 솔루션 수요 기반 유지."
+   "why": "국내 기업 IT 투자 예산 삭감 등 훼손 조건이 발생하지 않음."
   },
   {
    "ticker": "010120",
    "status": "유효",
-   "why": "AI 데이터센터 전력 수요에 따른 초고압 변압기 수주 잔고 유효."
+   "why": "글로벌 전력망 투자 지연이나 원자재 가격 급등으로 인한 마진 훼손 조건이 발생하지 않음."
   }
  ],
  "usage": {
-  "in": 18441,
-  "out": 1291,
+  "in": 18443,
+  "out": 1307,
   "model": "gemini-3.5-flash-lite"
  },
- "llm_reason": "호출 (새 뉴스 30건, Gemini gemini-3.5-flash-lite)",
+ "llm_reason": "호출 (지수 변동 10.67%, Gemini gemini-3.5-flash-lite)",
  "satellite": [
   {
    "asset": "미국 반도체",
@@ -2199,12 +2199,12 @@
  "key_figures": [
   "코스피 5,178 (-1.16%)",
   "코스닥 779.11 (+2.27%)",
-  "원달러 1,330원 (-0.02%)",
+  "원달러 1,328원 (-0.21%)",
   "S&P500 7,331 (-0.84%)",
   "나스닥 24,730 (-0.83%)",
   "VIX 16.82",
   "미10년물 5.06%",
-  "WTI 78.49$ (-0.56%)",
+  "WTI 78.88$ (-0.06%)",
   "금ETF 322.23 (-0.62%)",
   "KODEX반도체 87,275 (-0.77%)",
   "KODEX2차전지 14,030 (+4.08%)"
@@ -2557,7 +2557,7 @@
   }
  ],
  "tone_ver": 2,
- "tone_status": "새 글 1건 판정, 미판정 0건",
+ "tone_status": "새 글 0건 판정, 미판정 0건",
  "leading_history": [
   {
    "d": "12-18",
@@ -2605,7 +2605,7 @@
   },
   {
    "d": "12-31",
-   "c": -0.04
+   "c": 0.03
   }
  ],
  "table": {

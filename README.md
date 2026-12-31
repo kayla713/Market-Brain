@@ -2,8 +2,8 @@
 
 ## 🟢 유지 — 신규 매수 보류 및 현금 유지
 
-**2026-12-31 12:39 KST** · 장중 · 레짐 🟡 중립 · 전술 🔵 **방어**  
-코스피 5,178 (-1.16%) · 코스닥 779.11 (+2.27%) · 원달러 1,328원 (-0.21%) · S&P500 7,331 (-0.84%) · 나스닥 24,730 (-0.83%) · VIX 16.82
+**2026-12-31 13:04 KST** · 장중 · 레짐 🟡 중립 · 전술 🔵 **방어**  
+코스피 5,178 (-1.16%) · 코스닥 779.11 (+2.27%) · 원달러 1,329원 (-0.13%) · S&P500 7,331 (-0.84%) · 나스닥 24,730 (-0.83%) · VIX 16.82
 
 _선행 신호 종합 라벨이 혼재 상태인 가운데, 달러지수 강세(+2.14%)와 반도체 상대강도 부진(-2.16%p)이 위험 요인으로 작용하고 있습니다._
 
@@ -49,10 +49,10 @@ _의견 없음(시황 전달만): 글로벌마켓인사이트, 미래에셋 ETF(
 |---|---:|:-:|---|
 | VIX 기간구조 (9일/3개월) | 0.77 | 🟢 양호 | 정상(콘탱고): 단기 공포 낮음 |
 | 크레딧 (하이일드−국채, 20일) | -0.05%p | 🟢 양호 | 하이일드가 국채보다 약하면 위험회피 선행 |
-| 달러지수 (20일) | +2.14% | 🔴 위험 | 달러 강세 가속은 신흥국·위험자산에 역풍 |
+| 달러지수 (20일) | +2.19% | 🔴 위험 | 달러 강세 가속은 신흥국·위험자산에 역풍 |
 | 구리/금 (20일 상대) | +12.16%p | 🟢 양호 | 구리>금이면 경기 기대 개선 |
 | 금리차 (10Y−5Y) | +0.19%p | 🟡 주의 | 정상 기울기 |
-| 원달러 속도 (5일) | -0.65% | 🟢 양호 | 원화 안정/강세: 외국인 유입 우호 |
+| 원달러 속도 (5일) | -0.56% | 🟢 양호 | 원화 안정/강세: 외국인 유입 우호 |
 | 반도체 상대강도 (5일, vs S&P) | -2.16%p | 🔴 위험 | 주도주가 먼저 꺾이면 지수가 따라감 |
 
 _지수 등락(후행)보다 먼저 움직이는 신호. 전술 자세는 이 신호와 일정으로 정합니다._
@@ -294,7 +294,7 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 |---|---:|---:|---:|---:|
 | KOSPI | 5177.8 | -1.16% | +0.08% | -2.02% |
 | KOSDAQ | 779.11 | +2.27% | +4.68% | +6.48% |
-| USD/KRW | 1327.71 | -0.21% | -0.65% | +0.02% |
+| USD/KRW | 1328.8 | -0.13% | -0.56% | +0.1% |
 | S&P 500 | 7331.44 | -0.84% | +0.18% | -0.98% |
 | NASDAQ | 24729.82 | -0.83% | -0.07% | -0.28% |
 | VIX | 16.82 | +8.17% | -3.05% | -12.67% |
@@ -308,7 +308,7 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 | VIX 3개월 | 19.12 | +3.63% | -5.02% | -7.99% |
 | 하이일드채 | 76.08 | -0.26% | -0.05% | +0.34% |
 | 美 중기국채 | 90.54 | +0.03% | -0.24% | +0.39% |
-| 달러지수 | 106.96 | +0.14% | +0.8% | +2.14% |
+| 달러지수 | 107.02 | +0.19% | +0.85% | +2.19% |
 | 구리 | 6.1 | +13.44% | +13.22% | +10.85% |
 | 금선물 | 3580.3 | +0.45% | -0.75% | -1.31% |
 | US 5Y | 4.87 | -0.53% | +0.35% | -0.35% |
@@ -374,10 +374,10 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - [‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]](https://www.mk.co.kr/news/stock/12246674) · 매일경제 증권
 - [5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”](https://www.mk.co.kr/news/stock/12246468) · 매일경제 증권
 - [“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘](https://www.mk.co.kr/news/economy/12246608) · 매일경제 경제
+- [Trump imposes 15% tariff on refined copper imports from January 1](https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443) · Investing.com
+- [Asia stocks ease on AI worries, Fed tightening outlook; annual gains intact](https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449) · Investing.com
 - [China extends tariff suspensions on Canadian farm, seafood goods through 2028](https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448) · Investing.com
 - [Stocks dip, dollar stands tall as AI worries loom over 2027](https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446) · Investing.com
-- [Trump imposes 15% tariff on refined copper imports from January 1](https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443) · Investing.com
-- [ConocoPhillips director sells $3.2M in common stock](https://www.investing.com/news/insider-trading-news/conocophillips-director-sells-32m-in-common-stock-93CH-5108431) · Investing.com
 - [Core inflation accelerated to a three-year high, Fed’s preferred measure shows](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) · CNBC Markets
 - [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) · CNBC Markets
 - [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html) · CNBC Markets
@@ -391,4 +391,4 @@ _톤 판정: 새 글 0건 판정, 미판정 0건_
 _뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 4건(본문 0)_
 _이벤트 분석: 사건 없음_
 _캘린더: FOMC ok, CPI 실패 HTTPError, 고용 실패 HTTPError, 실적일 0건 · _
-_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 호출 (지수 변동 10.67%, Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 스킵 (변동 없음(새 뉴스 2건, 텔레그램 0건)) · 투자 권유가 아닌 참고 정보입니다._

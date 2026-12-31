@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-31 17:04 KST",
+ "as_of": "2026-12-31 23:20 KST",
  "regime": "neutral",
  "score": -1,
  "reasons": [
   "KOSPI 하락추세(20/60일선 아래)"
  ],
- "session": "마감 후",
+ "session": "야간",
  "leading": {
   "items": [
    {
@@ -27,7 +27,7 @@
    {
     "key": "dollar",
     "name": "달러지수 (20일)",
-    "value": "+2.23%",
+    "value": "+2.13%",
     "score": -0.8,
     "note": "달러 강세 가속은 신흥국·위험자산에 역풍",
     "status": "위험"
@@ -35,7 +35,7 @@
    {
     "key": "cu_au",
     "name": "구리/금 (20일 상대)",
-    "value": "+14.89%p",
+    "value": "+10.04%p",
     "score": 0.7,
     "note": "구리>금이면 경기 기대 개선",
     "status": "양호"
@@ -51,7 +51,7 @@
    {
     "key": "krw",
     "name": "원달러 속도 (5일)",
-    "value": "-0.50%",
+    "value": "-0.65%",
     "score": 0.1,
     "note": "원화 안정/강세: 외국인 유입 우호",
     "status": "양호"
@@ -151,7 +151,7 @@
   "장기채": 10,
   "현금": 5
  },
- "prev_as_of": "2026-12-31 16:04 KST",
+ "prev_as_of": "2026-12-31 17:04 KST",
  "headline_ind": {
   "KOSPI": {
    "last": 5177.8,
@@ -172,13 +172,13 @@
    "vs_ma60": 5.92
   },
   "USD/KRW": {
-   "last": 1329.59,
-   "d1": -0.07,
-   "d5": -0.5,
-   "d20": 0.16,
-   "d60": -0.76,
-   "vs_ma20": 0.02,
-   "vs_ma60": -0.34
+   "last": 1327.58,
+   "d1": -0.22,
+   "d5": -0.65,
+   "d20": 0.01,
+   "d60": -0.91,
+   "vs_ma20": -0.12,
+   "vs_ma60": -0.49
   },
   "S&P 500": {
    "last": 7331.44,
@@ -199,31 +199,31 @@
    "vs_ma60": -1.64
   },
   "VIX": {
-   "last": 16.82,
-   "d1": 8.17,
-   "d5": -3.05,
-   "d20": -12.67,
-   "d60": 12.06,
-   "vs_ma20": -15.48,
-   "vs_ma60": -17.63
+   "last": 17.6,
+   "d1": 4.64,
+   "d5": 12.24,
+   "d20": -4.24,
+   "d60": 16.71,
+   "vs_ma20": -11.39,
+   "vs_ma60": -13.98
   },
   "US 10Y": {
-   "last": 5.06,
-   "d1": -0.16,
-   "d5": 0.9,
-   "d20": 0.04,
-   "d60": -4.8,
-   "vs_ma20": 1.42,
-   "vs_ma60": 0.71
+   "last": 5.15,
+   "d1": 1.78,
+   "d5": 2.35,
+   "d20": 1.38,
+   "d60": -2.33,
+   "vs_ma20": 3.15,
+   "vs_ma60": 2.55
   },
   "WTI 유가": {
-   "last": 79.72,
-   "d1": 4.4,
-   "d5": -1.93,
-   "d20": -8.36,
-   "d60": -10.87,
-   "vs_ma20": -1.01,
-   "vs_ma60": -9.51
+   "last": 80.39,
+   "d1": 5.28,
+   "d5": -1.11,
+   "d20": -7.59,
+   "d60": -10.12,
+   "vs_ma20": -0.22,
+   "vs_ma60": -8.77
   },
   "금": {
    "last": 322.23,
@@ -298,40 +298,40 @@
    "vs_ma60": 0.29
   },
   "달러지수": {
-   "last": 107.18,
-   "d1": 0.17,
-   "d5": 0.76,
-   "d20": 2.23,
-   "d60": 5.25,
-   "vs_ma20": 1.22,
-   "vs_ma60": 3.3
+   "last": 107.07,
+   "d1": 0.06,
+   "d5": 0.66,
+   "d20": 2.13,
+   "d60": 5.14,
+   "vs_ma20": 1.12,
+   "vs_ma60": 3.19
   },
   "구리": {
-   "last": 6.27,
-   "d1": 15.45,
-   "d5": 15.91,
-   "d20": 12.22,
-   "d60": -4.89,
-   "vs_ma20": 14.82,
-   "vs_ma60": 5.31
+   "last": 6.0,
+   "d1": 10.53,
+   "d5": 10.97,
+   "d20": 7.43,
+   "d60": -8.95,
+   "vs_ma20": 10.19,
+   "vs_ma60": 0.89
   },
   "금선물": {
-   "last": 3581.4,
-   "d1": 1.35,
-   "d5": -1.03,
-   "d20": -2.67,
-   "d60": -14.47,
-   "vs_ma20": -2.81,
-   "vs_ma60": -7.28
+   "last": 3583.6,
+   "d1": 1.41,
+   "d5": -0.97,
+   "d20": -2.61,
+   "d60": -14.41,
+   "vs_ma20": -2.75,
+   "vs_ma60": -7.23
   },
   "US 5Y": {
-   "last": 4.87,
-   "d1": -0.53,
-   "d5": 0.35,
-   "d20": -0.35,
-   "d60": -3.87,
-   "vs_ma20": 0.96,
-   "vs_ma60": 0.69
+   "last": 4.96,
+   "d1": 1.87,
+   "d5": 1.89,
+   "d20": 0.85,
+   "d60": -1.33,
+   "vs_ma20": 2.8,
+   "vs_ma60": 2.6
   },
   "KODEX 200": {
    "last": 79720.0,
@@ -378,6 +378,15 @@
    "vs_ma20": 2.04,
    "vs_ma60": -3.94
   },
+  "美 금융": {
+   "last": 55.43,
+   "d1": -0.96,
+   "d5": 0.33,
+   "d20": -2.1,
+   "d60": 3.28,
+   "vs_ma20": 0.48,
+   "vs_ma60": -0.68
+  },
   "美 에너지": {
    "last": 62.67,
    "d1": -0.7,
@@ -390,84 +399,29 @@
  },
  "news": [
   {
-   "src": "국제금융속보",
-   "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "국제금융속보",
-   "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37840&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "국제금융속보",
-   "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "국제금융속보",
-   "title": "[12.28] 12월 FOMC 의사록 공개 예정, 연준의 매파적 시각 확인될 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37833&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37840&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37840&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10"
+   "src": "연합뉴스 경제",
+   "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
+   "link": "https://www.yna.co.kr/view/AKR20261231162700530"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "국고채 금리 일제히 보합 …3년물 올해 56bp 상승",
-   "link": "https://www.yna.co.kr/view/AKR20261231135551008"
+   "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
+   "link": "https://www.yna.co.kr/view/AKR20261231152800002"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
+   "link": "https://www.yna.co.kr/view/AKR20261231151100009"
   },
   {
    "src": "한국경제 증권",
-   "title": "조방원·반도체 다음은…내년 증시 키울 주도주는 어디?",
-   "link": "https://www.hankyung.com/article/202612313712i"
+   "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
+   "link": "https://www.hankyung.com/article/2026123139701"
   },
   {
    "src": "한국경제 증권",
-   "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
-   "link": "https://www.hankyung.com/article/202612313684i"
-  },
-  {
-   "src": "한국경제 증권",
-   "title": "\"신라면 펄펄 끓는데 주가는 싱겁네\"…농심, 내년엔 달라질까",
-   "link": "https://www.hankyung.com/article/202612301272i"
+   "title": "AI 신용위험·美금리상승 부담…엔캐리 트레이드 청산도 변수",
+   "link": "https://www.hankyung.com/article/2026123139691"
   },
   {
    "src": "매일경제 증권",
@@ -485,9 +439,29 @@
    "link": "https://www.mk.co.kr/news/stock/12246674"
   },
   {
+   "src": "매일경제 경제",
+   "title": "[표] 외국환율고시표",
+   "link": "https://www.mk.co.kr/news/economy/12247191"
+  },
+  {
    "src": "Investing.com",
-   "title": "Iochpe-Maxion stock rated Overweight by JPMorgan after India acquisition",
-   "link": "https://www.investing.com/news/analyst-ratings/iochpemaxion-stock-rated-overweight-by-jpmorgan-after-india-acquisition-93CH-5108474"
+   "title": "McDonald’s CMO sells $514,460 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/mcdonalds-cmo-sells-514460-in-company-stock-93CH-5108756"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Japan Post sells $1.26 million of Aflac stock",
+   "link": "https://www.investing.com/news/insider-trading-news/japan-post-sells-126-million-of-aflac-stock-93CH-5108755"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Jefferies on Copper Tariffs: ’Bottom line: buy FCX’",
+   "link": "https://www.investing.com/news/stock-market-news/jefferies-on-copper-tariffs-bottom-line-buy-fcx-93CH-5108750"
+  },
+  {
+   "src": "Investing.com",
+   "title": "Nauticus Robotics converts $2.5 million in debt to preferred stock",
+   "link": "https://www.investing.com/news/sec-filings/nauticus-robotics-converts-25-million-in-debt-to-preferred-stock-93CH-5108749"
   },
   {
    "src": "CNBC Markets",
@@ -511,118 +485,113 @@
   },
   {
    "src": "MarketWatch",
-   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories"
+   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs cl",
+   "link": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+   "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
+   "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories"
   },
   {
    "src": "MarketWatch",
-   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories"
+   "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+   "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[신년사] 이형일 부총리 \"양극화 극복 정조준…격차 줄이는 변곡점으로\"",
-   "link": "https://www.yna.co.kr/view/AKR20261231134800002"
+   "title": "\"수협중앙회 여수로\" 1천500명 여수 시민 총궐기대회",
+   "link": "https://www.yna.co.kr/view/AKR20261231157300054"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[인사] 부산은행",
-   "link": "https://www.yna.co.kr/view/AKR20261231136500051"
+   "title": "[속보] 국힘 \"오후 8시 필버 중단…지방세기본법·지방세법 처리 협조\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231156300001"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[인사] 현대해상",
-   "link": "https://www.yna.co.kr/view/AKR20261231136200002"
+   "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261231082051003"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[인사] BNK금융지주",
-   "link": "https://www.yna.co.kr/view/AKR20261231135700051"
+   "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261231135451003"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
-   "link": "https://www.yna.co.kr/view/AKR20261231123500003"
+   "title": "PC용 D램 가격 9개월 만에 상승세 멈춰…낸드는 두달새 21% 하락",
+   "link": "https://www.yna.co.kr/view/AKR20261231150300003"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "연말연시 해킹 경계령…금감원, 전 금융권 대비태세 강화 주문",
-   "link": "https://www.yna.co.kr/view/AKR20261231131200002"
+   "title": "[인사] 국가데이터처",
+   "link": "https://www.yna.co.kr/view/AKR20261231142900002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[신년사] 황종우 해수장관 \"북극항로 시범운항 다양화…해양수도권 육성\"",
-   "link": "https://www.yna.co.kr/view/AKR20261231127900051"
+   "title": "김철회 농협손보 신임 대표 취임…\"현장경영 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231149100002"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "산업장관, 알래스카 주지사 면담…LNG 사업성 제고방안 논의",
-   "link": "https://www.yna.co.kr/view/AKR20261231123000003"
+   "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261231146551030"
   },
   {
    "src": "연합뉴스 경제",
-   "title": "[코인인사이트] 올해 비트코인 성적표는…하락 길어지고 낙폭 작아져",
-   "link": "https://www.yna.co.kr/view/AKR20261231124600002"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "[인사] 우리투자증권",
-   "link": "https://www.yna.co.kr/view/AKR20261231128800008"
-  },
-  {
-   "src": "연합뉴스 경제",
-   "title": "농식품부, 한파·강설 상황 점검…충남·호남·제주 집중 관리",
-   "link": "https://www.yna.co.kr/view/AKR20261231126300030"
+   "title": "기름값 급등 막아준 방패 최고가격제…손실보전은 해결할 과제",
+   "link": "https://www.yna.co.kr/view/AKR20261231127700003"
   },
   {
    "src": "한국경제 증권",
-   "title": "AI株에 밀리고 양자컴 위협까지…비트코인 눈높이 낮춘 전문가들",
-   "link": "https://www.hankyung.com/article/202612313563i"
+   "title": "다시 '7천피' 간다는데…투자 고수들의 전망은 달랐다",
+   "link": "https://www.hankyung.com/article/2026123139631"
   },
   {
    "src": "한국경제 증권",
-   "title": "황성엽 금투협회장 \"'줄탁동시'로 기업 성장·국민 자산 증식 선순환\"",
-   "link": "https://www.hankyung.com/article/2026123137216"
+   "title": "'삼전닉스 다음은 뭘까?'…돈 굴리는 고수 106명의 선택",
+   "link": "https://www.hankyung.com/article/2026123139731"
   },
   {
    "src": "한국경제 증권",
-   "title": "외국인들, 올해 마지막주에 2차전지 종목 대거 매수…삼성SDI '픽'",
-   "link": "https://www.hankyung.com/article/202612313654i"
+   "title": "1월 수익률 '2등 업종'에 주목 [한경 프리미엄9 TODAY]",
+   "link": "https://www.hankyung.com/article/2026123139841"
   },
   {
    "src": "한국경제 증권",
-   "title": "새해 주도주 찾으려면 1월 수익률 '2등 업종'에 주목하라",
-   "link": "https://www.hankyung.com/article/202612313624i"
+   "title": "1억 넣고도 수익은 6.7만원…여기저기 찔러본 개미가 웃었다",
+   "link": "https://www.hankyung.com/article/2026123139711"
   },
   {
    "src": "한국경제 증권",
-   "title": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략",
-   "link": "https://www.hankyung.com/article/2026123135256"
+   "title": "\"AI로 돈 버는 기업이 승자…자본 쟁탈전 더 격화\"",
+   "link": "https://www.hankyung.com/article/2026123139751"
   },
   {
    "src": "한국경제 증권",
-   "title": "1월 자금이 가를 상반기… 'AI'는 이제 선별의 시간",
-   "link": "https://www.hankyung.com/article/202612312917i"
+   "title": "노후자금 불리려 뛰어들었다가…직장인들 깊어지는 '속앓이'",
+   "link": "https://www.hankyung.com/article/2026123139781"
   },
   {
    "src": "한국경제 증권",
-   "title": "다음 달, 고려아연·심팩 등 의무보유등록 2.7억주 해제",
-   "link": "https://www.hankyung.com/article/202612313074i"
+   "title": "15세~34세가 IRP에 넣는 돈…소득 관계없이 15% 세액공제",
+   "link": "https://www.hankyung.com/article/2026123139801"
   },
   {
    "src": "한국경제 증권",
-   "title": "2027년 첫 거래일에도 담을 듯…개미들 '삼전닉스' 사랑",
-   "link": "https://www.hankyung.com/article/202612312797i"
+   "title": "\"원금 보전하고 이자까지\"…IMA·발행어음 인기몰이",
+   "link": "https://www.hankyung.com/article/2026123139791"
   },
   {
    "src": "한국경제 증권",
-   "title": "'이순채' 열풍이 보여준 반전…증권가 주목한 '이 종목' [분석+]",
-   "link": "https://www.hankyung.com/article/2026123129206"
+   "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+   "link": "https://www.hankyung.com/article/2026123139641"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "\"MS·알파벳·AMD·스페이스X, 글로벌 AI주 강세 계속될 것\"",
+   "link": "https://www.hankyung.com/article/2026123139661"
   },
   {
    "src": "매일경제 증권",
@@ -653,26 +622,6 @@
    "src": "매일경제 증권",
    "title": "[단독] ‘백상예술대상 주관’ HLL중앙, 하이브 품으로…우협 선정",
    "link": "https://www.mk.co.kr/news/stock/12246798"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“자녀에게 이왕 물려줄 돈, 더 불려볼까”…유진證, 증여 특화 상품 출시",
-   "link": "https://www.mk.co.kr/news/stock/12246771"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "[MK시그널] 손해보험 기업 트레블러스, 매수신호 발생",
-   "link": "https://www.mk.co.kr/news/stock/12246725"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
-   "link": "https://www.mk.co.kr/news/stock/12246663"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "공공기관 1차 지방이전 빚만 5천억 … 2차 땐 어쩌나",
-   "link": "https://www.mk.co.kr/news/economy/12247132"
   }
  ],
  "news_status": {
@@ -684,11 +633,25 @@
   "Investing.com": 10,
   "CNBC Markets": 12,
   "MarketWatch": 10,
-  "국제금융속보": "4건(본문 0)",
-  "KCIF 이슈브리핑": "4건(본문 0)",
-  "KCIF 분석보고서": "4건(본문 0)"
+  "국제금융속보": "실패 URLError",
+  "KCIF 이슈브리핑": "실패 URLError",
+  "KCIF 분석보고서": "실패 URLError"
  },
  "telegram": [
+  {
+   "src": "미래에셋 채권",
+   "time": "12-31 22:36",
+   "ts": "2026-12-31T22:36:37+09:00",
+   "text": "올 한 해 보내주신 관심과 배려에 진심으로 감사드립니다. 덕분에 많이 배우고 성장할 수 있었습니다. 새해에도 더욱 정진하여 보내주신 신뢰에 보답할 수 있도록 최선을 다하겠습니다. 앞으로도 많은 관심 부탁드립니다. 새해에는 늘 건강하시고 가정에 행복과 평안이 가득하시기를 기원합니다. 새해 복 많이 받으십시오.",
+   "link": "https://t.me/miraebond/3704"
+  },
+  {
+   "src": "유안타 투자전략",
+   "time": "12-31 17:12",
+   "ts": "2026-12-31T17:12:07+09:00",
+   "text": "🧿 [12/31, 1월 주식시장 전망과 전략] Red Dawn\n유안타 주식전략 김용구(02-3770-3521)\n유안타 퀀트 신현용(02-3770-3634)\n유안타 시황 이재원(02-3770-5719)\n텔레그램: < https://t.me/ConvictionCall >\nKey Takeaways:\n- 1월 KOSPI 4,800~5,600Pt, 5,500Pt선 안착 모색\n- 4Q 실적, 내부 수급력 강화, 모멘텀 이벤트 릴레이가 국내증시 부활 견인\n- Moment of Momentum, 1월 효과 및 …",
+   "link": "https://t.me/yuantais/14175"
+  },
   {
    "src": "유안타 투자전략",
    "time": "12-31 14:57",
@@ -821,13 +784,6 @@
    "ts": "2026-12-31T06:26:40+09:00",
    "text": "12/30 미 증시, AI 산업 내 경쟁 심화와 스페이스X 논란에 하락 후 옵션 수급에 낙폭 축소\n미 증시는 국제유가 하락에 따른 물가 부담 완화 등에 힘입어 보합권에서 견조한 모습을 보이며 출발. 그러나 오라클의 OpenAI 맞춤형 반도체 확보를 위한 대규모 자금조달 보도와 구글의 자체 AI 반도체 생산 확대 가능성에 엔비디아를 비롯한 반도체 기업들이 부진. 여기에 장중 스페이스X의 앤트로픽 AI 모델 무단 활용 의혹이 보도되자 AI 기업 간 경쟁 심화와 지식재산권 분쟁, 대규모 컴퓨팅 공급계약…",
    "link": "https://t.me/ehdwl/11449"
-  },
-  {
-   "src": "유안타 투자전략",
-   "time": "12-30 17:34",
-   "ts": "2026-12-30T17:34:25+09:00",
-   "text": "[국내주식 마감시황] 아듀, 다사다난 2026 (12/30)\n🧿유안타 [시황 이재원 (02-3770-5719)]\nKOSPI 5,178pt(-1.2%), KOSDAQ 779pt(+2.3%)\n① 해외 시황 : 마지막까지 시장을 괴롭히는 AI와 금리\n-간밤 미국 주식시장은 다우 -0.1%, S&P500 -0.3%, 나스닥 -0.6%로 동반 하락(필라델피아 반도체지수 -1.9%, 마이크론 -4.5%). 트렌드포스는 내년 1분기 범용 D램 계약가격이 전분기 대비 3 ~ 8% 상승하는 데 그칠 것으로 전망.…",
-   "link": "https://t.me/yuantais/14171"
   }
  ],
  "telegram_status": {
@@ -836,7 +792,7 @@
   "유진 전략(허재환)": 0,
   "미래에셋 투자전략": 0,
   "미래에셋 시황(서상영)": 4,
-  "미래에셋 채권": 2,
+  "미래에셋 채권": 3,
   "미래에셋 반도체": 0,
   "키움 전략(한지영)": 2,
   "대신 전략": 1,
@@ -1488,80 +1444,7 @@
    "현금"
   ]
  },
- "kcif": [
-  {
-   "src": "국제금융속보",
-   "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "국제금융속보",
-   "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37840&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "국제금융속보",
-   "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "국제금융속보",
-   "title": "[12.28] 12월 FOMC 의사록 공개 예정, 연준의 매파적 시각 확인될 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37833&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37840&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 이슈브리핑",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37840&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  }
- ],
+ "kcif": [],
  "core": [
   "미국 대형",
   "국내 대형",
@@ -1575,42 +1458,43 @@
   "AI 응용·보안",
   "국내 테마"
  ],
- "headline_title": "연준 매파 의사록과 AI 잡음 속 위험관리 우선",
- "summary": "미 연방준비제도(Fed)의 12월 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 적절하다고 판단한 점과 인플레이션 상방 위험이 부각되면서 글로벌 긴축 경계감이 고조되었습니다. 여기에 스페이스X와 앤트로픽 간의 지식재산권 분쟁 등 AI 생태계 내 잡음이 더해져 위험회피 심리가 확산되었습니다. 반도체 상대강도 하락과 달러 강세 압력이 맞물려 있어 향후 1~2주간 보수적인 관점의 자산 관리가 필요합니다.",
+ "headline_title": "매파적 FOMC 의사록과 AI 잡음에 미국증시 약세, 국내 휴장 속 방어적 관망",
+ "summary": "연준 12월 의사록에서 거의 모든 위원이 추가 금리 인상 필요성을 시사하면서 글로벌 긴축 경계감이 고조되었습니다. 여기에 스페이스X의 AI 모델 무단 활용 논란과 오라클의 대규모 자금 조달 소식이 맞물려 뉴욕증시 대형 기술주가 일제히 밀렸습니다. 달러 강세와 반도체 상대강도 부진 등 선행 신호가 여전히 위험 요인을 가리키고 있어 향후 1~2주간 보수적인 대응이 요구됩니다. 증권사 채널에 따르면 1월 KOSPI는 4,800~5,600선 안착을 모색하며 반도체 실적과 주요 이벤트 모멘텀에 주목할 전망입니다.",
  "issues": [
   {
-   "title": "12월 FOMC 의사록, 추가 금리 인상 시사",
-   "detail": "12월 8~9일 FOMC 의사록에서 거의 모든 참가자가 인플레이션 둔화세 정체와 상방 위험을 이유로 추가 금리 인상이 유력하다고 판단했으며, 일부는 0.50%p 인상 필요성도 제기했습니다.",
+   "title": "연준 12월 FOMC 의사록, 추가 금리 인상 시사",
+   "detail": "12월 8~9일 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 적절하다고 판단했으며, 인플레이션 억제 노력이 정체되었다는 평가가 우세했습니다.",
    "impact": "부정"
   },
   {
-   "title": "AI 생태계 내 지식재산권 및 보안 잡음 부각",
-   "detail": "스페이스X가 앤트로픽 모델을 무단으로 활용했다는 의혹과 알파벳의 AI 모델 코드 유출 피해 소식이 전해지며 AI 규제 강화 및 경쟁 심화 우려가 커졌습니다.",
+   "title": "AI 산업 내 경쟁 심화 및 지식재산권 논란",
+   "detail": "스페이스X가 앤트로픽의 클로드 모델을 그록 학습에 무단 활용했다는 보도와 오라클의 오픈AI 맞춤형 칩 구매를 위한 157억 달러 자금 조달 소식이 겹쳤습니다.",
    "impact": "부정"
   },
   {
-   "title": "미 10년물 국채 금리 5% 상회 및 달러 강세",
-   "detail": "미 10년물 국채 금리가 5.06%를 기록하며 연말 기준 2001년 이후 처음으로 5%를 웃돌았고, 달러인덱스도 107.18(+0.17%)로 강세를 이어갔습니다.",
+   "title": "미 10년물 국채 금리 5% 상회 및 달러 강세 지속",
+   "detail": "미 10년물 국채 금리가 5.06%를 기록하며 연말 기준 2001년 이후 처음으로 5%를 상회했고, 달러인덱스는 106.98포인트를 나타냈습니다.",
    "impact": "혼재"
   }
  ],
  "watch": [
-  "2027년 1월 8일 미국 고용보고서 발표",
-  "2027년 1월 12일 미국 CPI 발표",
-  "반도체 상대강도 및 달러지수(20일 +2.23%) 추이 임계값 점검"
+  "1월 8일 예정된 미국 고용보고서 결과",
+  "1월 12일 미국 CPI 발표 및 인플레이션 둔화 여부",
+  "달러지수 107포인트 및 10년물 국채 금리 5% 선 안착 여부"
  ],
  "telegram_takeaways": [
-  "유안타증권: 연준 의사록의 매파적 기조와 AI 불확실성에도 비트코인(+4.00%)과 사이버보안주 등 일부 자산은 역주행함."
+  "유안타증권: 1월 KOSPI 4,800~5,600 밴드 내 진바닥 5,500선 안착 모색 예상",
+  "미래에셋증권: 정부 내년 GPU 3만 3,000장 배분 및 스타트업 자부담 인하 정책 시행"
  ],
  "action": "신규 매수 보류 및 현금 유지",
  "action_type": "유지",
- "overnight_us": "뉴욕 증시는 12월 FOMC 의사록에서 추가 금리 인상 필요성이 강조된 점과 스페이스X의 앤트로픽 모델 무단 활용 논란 등 AI 잡음이 겹치며 다우(-0.98%), S&P500(-0.84%), 나스닥(-0.83%)이 동반 하락했습니다. 미 10년물 국채 금리는 5.06%로 연말 기준 5%를 상회했고, 달러인덱스는 107.18을 기록했습니다.",
- "korea": "국내 증시는 휴장으로 마감한 가운데, 연말 마지막 거래일 코스피는 5,178(-1.16%), 코스닥은 779.11(+2.27%)을 기록했습니다. 원달러 환율은 1,330원(-0.07%)으로 보합권에서 마감했습니다.",
+ "overnight_us": "미국 증시는 AI 산업 내 경쟁 심화 우려와 연준의 추가 금리 인상 시사로 S&P500(-0.84%), 나스닥(-0.83%) 등 주요 지수가 동반 하락했습니다. 오라클이 오픈AI 칩 구매를 위해 대규모 차입에 나섰고, 스페이스X의 앤트로픽 모델 무단 활용 논란이 겹치며 AI 섹터 전반에 매물이 출회되었습니다.",
+ "korea": "국내 증시는 휴장한 가운데, MSCI 한국 ETF는 0.91% 하락했고 NDF 환율은 1,334원 선에서 등락하며 하향 압력을 받았습니다. 연말 거래가 한산한 상황에서 미국 장의 긴축 경계감과 AI 관련 노이즈가 내년 개장 초반 수급에 부담으로 작용할 전망입니다.",
  "broker_view": {
   "bullish": 0,
-  "neutral": 2,
+  "neutral": 1,
   "bearish": 0,
-  "unsure": 7,
+  "unsure": 8,
   "none": 9,
   "by_channel": [
    {
@@ -1621,23 +1505,6 @@
     "n": 8,
     "link": "https://t.me/shStrategy/7323",
     "date": "12-30 11:07",
-    "user": false,
-    "prev_stance": "중립",
-    "changed": false,
-    "trail": [
-     "중립",
-     "중립",
-     "중립"
-    ]
-   },
-   {
-    "channel": "유안타 투자전략",
-    "stance": "중립",
-    "point": "전일 하락과 금일 반등을 거쳤으나 필자의 기존 시장 전망에도 변화 없음. AI와 금리라는 두 가지 불확실성이 여전히 해소되지 못했기에 지수 상단을 열어줄 모멘텀은 부족. 다만 국내 반도체 기업들의 이익 전망과 주주환원 규모를 감안하면 지수가 크게 더 빠질 이유도 많지 않다는 판단.",
-    "caveat": "다만 국내 반도체 기업들의 이익 전망과 주주환원 규모를 감안하면 지수가 크게 더 빠질 이유도 많지 않다는 판단.",
-    "n": 7,
-    "link": "https://t.me/yuantais/14168",
-    "date": "12-29 17:11",
     "user": false,
     "prev_stance": "중립",
     "changed": false,
@@ -1724,8 +1591,8 @@
     "stance": "확인필요",
     "point": "주택시장 부진은 고금리 장기화에 따른 내수 둔화 가능성을 높이는 요인. 다만 지역별 가격 차이가 크고, 전국 주택가격의 본격적인 하락 추세로 판단하기는 어려움",
     "caveat": "다만 지역별 가격 차이가 크고, 전국 주택가격의 본격적인 하락 추세로 판단하기는 어려움",
-    "n": 4,
-    "why": "이전 확인된 의견은 중립(12-28), 새 글은 1차 중립 / 2차 의견없음: 주택시장 현황 분석일 뿐 주식시장 전망이 아님",
+    "n": 3,
+    "why": "1차 중립 / 2차 의견없음: 주택시장 현황 분석일 뿐 주식시장 전망이 아님",
     "link": "https://t.me/HANA_Macro/2201",
     "date": "12-30 08:48",
     "user": false,
@@ -1774,6 +1641,24 @@
     ]
    },
    {
+    "channel": "유안타 투자전략",
+    "stance": "확인필요",
+    "point": "",
+    "caveat": "",
+    "n": 7,
+    "why": "이전 확인된 의견은 중립(12-29), 새 글은 의견이 있어 보이지만 근거 문장을 원문에서 그대로 찾지 못함",
+    "link": "https://t.me/yuantais/14175",
+    "date": "12-31 17:12",
+    "user": false,
+    "prev_stance": "중립",
+    "changed": false,
+    "trail": [
+     "중립",
+     "중립",
+     "확인필요"
+    ]
+   },
+   {
     "channel": "글로벌마켓인사이트",
     "stance": "의견없음",
     "point": "",
@@ -1806,7 +1691,7 @@
     "stance": "의견없음",
     "point": "",
     "caveat": "",
-    "n": 4,
+    "n": 3,
     "prev_stance": null,
     "changed": false,
     "trail": [
@@ -1820,7 +1705,7 @@
     "stance": "의견없음",
     "point": "",
     "caveat": "",
-    "n": 3,
+    "n": 4,
     "prev_stance": null,
     "changed": false,
     "trail": [
@@ -1905,63 +1790,63 @@
  },
  "event": {
   "is_major": false,
-  "name": "12월 FOMC 의사록 발표 및 AI 잡음",
-  "slug": "dec-fomc-minutes-and-ai-issues",
+  "name": "연준 12월 의사록 매파적 해석 및 AI 섹터 조정",
+  "slug": "fed-minutes-ai-pullback",
   "keywords_ko": [
    "FOMC의사록",
    "금리인상",
-   "AI잡음",
+   "AI경쟁",
    "스페이스X"
   ],
   "keywords_en": [
    "FOMC",
-   "ratehike",
+   "RateHike",
    "AI",
-   "spacex"
+   "SpaceX"
   ]
  },
  "stance": "방어",
- "stance_why": "선행 신호 종합 라벨이 혼재 상태인 가운데, 달러지수(20일 +2.23%) 강세와 반도체 상대강도(5일 -2.16%p) 부진이 위험 요소로 작용하고 있습니다.",
+ "stance_why": "선행 신호 라벨이 혼재인 가운데 달러지수(+2.13%)와 반도체 상대강도(-2.16%p)가 위험 신호를 나타내고 있습니다.",
  "playbook_check": [
   {
    "id": "PB1",
    "triggered": false,
-   "evidence": "1월 FOMC 금리 인상 확률 관련 정량 데이터가 아직 50%를 상회하지 않았습니다."
+   "evidence": "12월 FOMC 의사록에서 추가 인상 공감대가 확인되었으나 1월 FOMC 금리 인상 확률 수치가 50%를 상회한다는 명백한 조건 충족 근거는 아직 없음."
   }
  ],
  "thesis_check": [
   {
    "ticker": "MU",
    "status": "유효",
-   "why": "내년 1분기 업황 반등 및 HBM 구조적 성장 테시스가 아직 훼손되지 않았습니다."
+   "why": "데이터센터 AI 투자 축소 및 HBM 점유율 하락 등 훼손 조건 발생 없음."
   },
   {
    "ticker": "AVGO",
    "status": "유효",
-   "why": "맞춤형 AI 칩 설계 분야의 독보적 지위와 공급 계약 기대감이 유효합니다."
+   "why": "주요 고객사의 자체 칩 개발 가속화로 인한 매출 감소 조건 미발생."
   },
   {
    "ticker": "PANW",
    "status": "유효",
-   "why": "AI 도입 확산에 따른 사이버 보안 수요 증가 추세가 유지되고 있습니다."
+   "why": "보안 시장 경쟁 심화로 인한 영업이익률 하락 징후 없음."
   },
   {
    "ticker": "018260",
    "status": "유효",
-   "why": "국내 기업들의 AX(AI 전환) 수요와 클라우드 솔루션 매출 확대 기조가 지속 중입니다."
+   "why": "국내 기업 IT 투자 예산 삭감 등의 훼손 사유 없음."
   },
   {
    "ticker": "010120",
    "status": "유효",
-   "why": "AI 데이터센터 전력 수요 급증에 따른 초고압 변압기 및 배전 설비 호황이 유효합니다."
+   "why": "글로벌 전력망 투자 지연이나 원자재 가격 급등에 따른 마진 훼손 없음."
   }
  ],
  "usage": {
-  "in": 14969,
-  "out": 1189,
+  "in": 13966,
+  "out": 1310,
   "model": "gemini-3.5-flash-lite"
  },
- "llm_reason": "호출 (새 뉴스 21건, Gemini gemini-3.5-flash-lite)",
+ "llm_reason": "호출 (시간대 전환(야간), Gemini gemini-3.5-flash-lite)",
  "satellite": [
   {
    "asset": "미국 반도체",
@@ -2126,12 +2011,12 @@
  "key_figures": [
   "코스피 5,178 (-1.16%)",
   "코스닥 779.11 (+2.27%)",
-  "원달러 1,330원 (-0.07%)",
+  "원달러 1,328원 (-0.22%)",
   "S&P500 7,331 (-0.84%)",
   "나스닥 24,730 (-0.83%)",
-  "VIX 16.82",
-  "미10년물 5.06%",
-  "WTI 79.72$ (+4.4%)",
+  "VIX 17.60",
+  "미10년물 5.15%",
+  "WTI 80.39$ (+5.28%)",
   "금ETF 322.23 (-0.62%)",
   "KODEX반도체 87,275 (-0.77%)",
   "KODEX2차전지 14,030 (+4.08%)"
@@ -2383,7 +2268,7 @@
    },
    {
     "d": "12-31",
-    "s": "중립"
+    "s": "확인필요"
    }
   ],
   "현대차 투자전략": [
@@ -2484,7 +2369,7 @@
   }
  ],
  "tone_ver": 2,
- "tone_status": "새 글 0건 판정, 미판정 0건",
+ "tone_status": "새 글 2건 판정, 미판정 0건",
  "leading_history": [
   {
    "d": "12-18",

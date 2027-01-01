@@ -1,0 +1,329 @@
+{
+ "id": "2027-01-01-us-rate-spike-copper-tariff",
+ "slug": "us-rate-spike-copper-tariff",
+ "name": "미국 국채금리 급등 및 구리 관세 부과",
+ "created_at": "2027-01-01T11:04+09:00",
+ "updated_at": "2027-01-01T11:04+09:00",
+ "as_of": "2027-01-01 11:04 KST",
+ "versions": 1,
+ "shock": [],
+ "key_figures": [
+  "코스피 5,178 (-1.16%)",
+  "코스닥 779.11 (+2.27%)",
+  "원달러 1,334원 (+0.23%)",
+  "S&P500 7,266 (-0.9%)",
+  "나스닥 24,493 (-0.96%)",
+  "VIX 17.69",
+  "미10년물 5.20%",
+  "WTI 80.64$ (+5.61%)",
+  "금ETF 322.23 (-0.62%)",
+  "KODEX반도체 87,275 (-0.77%)",
+  "KODEX2차전지 14,030 (+4.08%)"
+ ],
+ "intraday": {},
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 5,
+  "미국 대형": 17,
+  "미국 반도체": 8,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 37,
+  "국내 단기채·CD": 10,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미국 국채금리 5.2% 급등 및 정제 구리 15% 관세 부과 충격",
+  "one_liner": "트럼프의 이란 공격 검토와 구리 관세 발표로 미국 국채금리가 급등하고 글로벌 증시가 하락 마감했습니다.",
+  "severity": "높음",
+  "what_happened": [
+   "12월 31일 18:03, 트럼프 미국 대통령이 악시오스 등과의 인터뷰에서 이란에 대한 신규 군사 공격(대규모 공격)을 검토 중이라고 밝힘",
+   "12월 31일 18:51, 트럼프 행정부가 정제 구리 수입품에 15% 관세를 부과한다고 공식 발표함",
+   "12월 31일 장 마감 기준, 트럼프 대통령이 캐나다산 자동차 관세를 35%로 인상하고 한국 등 대미 흑자국을 거론하며 통상 압박을 강화함",
+   "12월 31일 뉴욕 채권시장 마감, 유가 상승과 관세 여파로 미국 10년물 국채금리가 5.2%를 기록하며 연말 종가 기준 1999년 이후 최고치 경신",
+   "2027년 1월 1일 KST 기준, 국내 증시는 코스피가 5,178로 1.16% 하락한 반면 코스닥은 779.11로 2.27% 상승 마감함"
+  ],
+  "why_it_matters": "트럼프 대통령의 이란 공격 검토와 정제 구리 15% 관세 부과 발표는 지정학적 리스크를 고조시키고 원자재 가격(유가 80.64달러로 +5.61% 상승)을 밀어 올렸다. 이는 인플레이션 압력을 자극하여 미국 10년물 국채금리를 1999년 이후 최고치인 5.2%로 급등시켰고, 결과적으로 할인율 상승과 데이터센터·AI 인프라 투자 비용 증가 우려로 이어져 뉴욕 3대 지수와 국내 대형주 및 반도체 섹터의 하락을 유발했다.",
+  "market_reaction": "S&P500은 0.9%, 나스닥은 0.96% 하락하며 4개월 연속 하락세를 기록했고, 코스피는 1.16% 하락한 반면 코스닥은 2.27% 상승했다. 원달러 환율은 1,334원으로 0.23% 상승했으며, 국제유가(WTI)는 5.61% 급등했고 미국 10년물 국채금리는 5.20%를 기록했다. 반면 미국 금속·광산주(프리포트맥모란 +12.53% 등)와 국내 2차전지(KODEX 2차전지 +4.08%)는 강세를 보인 반면 반도체(KODEX 반도체 -0.77%)는 약세를 나타냈다.",
+  "broker_takes": [
+   "유진투자증권(허재환): 올해 마지막 거래일 미국 10년물 금리가 5.2%까지 상승해 1999년 이후 연말 종가 기준 최고치를 기록했으며, 구리 관세로 인해 제조업체 비용 증가와 물가 상승 우려가 커졌다고 분석",
+   "미래에셋증권(서상영): 트럼프의 이란 공격 검토와 정제 구리 관세 부과로 금리가 급등하면서 엔비디아 등 AI 인프라 투자 기업들의 자금조달 비용 부담이 커져 기술주 매물이 출회되었다고 진단"
+  ],
+  "scenarios": [
+   {
+    "name": "금리 고점 통과 및 인프라 비용 우려 완화",
+    "likelihood": "중간",
+    "trigger": "미국 ISM 제조업/서비스업 지수의 물가 압력 진정 및 1월 8일 고용보고서에서 고용 둔화 확인",
+    "market": "국채금리가 하락 안정되며 기술주와 반도체 섹터가 반등 시도",
+    "portfolio": "미국 대형주 및 미국 반도체 비중 유지, 장기채 편입 검토"
+   },
+   {
+    "name": "인플레이션 고착화 및 지정학적 전면전 심화",
+    "likelihood": "중간",
+    "trigger": "이란과의 실제 군사 충돌 발발 및 추가 관세 품목 확대 발표",
+    "market": "국채금리 5.2% 상회 지속, 유가 추가 급등 및 증시 하향 압력 확대",
+    "portfolio": "단기채 및 현금 비중 확대, 원자재 관련주 방어력 점검"
+   },
+   {
+    "name": "관세 충격 및 수급 변동성 장기화",
+    "likelihood": "높음",
+    "trigger": "트럼프 행정부의 한국 등 주요 흑자국 대상 통상 압박 본격화",
+    "market": "환율 상승 압력 및 업종별 차별화(소부장·2차전지 vs 대형 수출주) 심화",
+    "portfolio": "국내 대형주 비중 조절 및 분산 투자 유지"
+   }
+  ],
+  "historical_analogs": [
+   "1999년 연말 금리 급등기: 연방준비제도의 긴축 기조 속에서 국채 금리가 고점을 경신하며 시장 변동성이 확대되었던 시기"
+  ],
+  "watch_next": [
+   "미국 ISM 제조업 및 서비스업 지수의 신규주문 및 가격지수 발표",
+   "1월 8일 발표되는 미국의 12월 비농업 고용자수 및 실업률 지표",
+   "트럼프 행정부의 대외 관세(캐나다 자동차 및 한국 등 추가 흑자국 타겟) 후속 조치",
+   "중동 지역(이란) 군사적 긴장감 고조 여부"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채(37%)와 현금(5%), 국내 단기채·CD(10%) 등 안전자산 및 단기 유동성이 과반(52%)을 차지하여 금리 급등과 지정학적 충격에 대한 방어력을 갖추고 있다. 다만 미국 반도체(8%)와 국내 대형(10%), 미국 대형(17%) 등 위험자산은 고금리 및 인프라 비용 부담에 노출되어 있으므로 추가 금리 추이를 지켜보며 대응해야 한다.",
+  "bottom_line": "트럼프의 이란 공격 검토와 정제 구리 관세 부과가 촉발한 국채금리 5.2% 급등은 기술주와 반도체에 부담을 주고 있으므로, 고용 지표와 물가 압력의 향방을 주시하며 유연한 리스크 관리가 필요하다.",
+  "key_sources": [
+   "[연합뉴스] 이란 공격설·관세에 美국채금리 급등…27년만 연말 최고치 전망",
+   "[Reuters] Trump hits refined copper imports with 15% tariff",
+   "[유진 전략] US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+   "[미래에셋 시황] 12/31 미 증시, 트럼프의 이란 공격 검토와 구리 관세에 금리 급등하며 하락 후 낙폭 일부 축소"
+  ],
+  "usage": {
+   "in": 4556,
+   "out": 1625,
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "트럼프 \"쿠바 연계세력 조사하라\"…매카시즘 '반공법' 부활 - 연합뉴스",
+    "desc": "트럼프 \"쿠바 연계세력 조사하라\"…매카시즘 '반공법' 부활 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yM3ZIMmxidXdhRGlZWHE5Qjd0SnIza19JVE1tQmFkdGRlOEdiNnBuaTlUY2E5VFgtRWlISjU0bkE0MHF6MmN4SFZpUGViWm1JazRfMXNBN0hkT1XSAWBBVV95cUxPMEVfRzlKbm9DQl9xLW05Mm40Sm1BYkpEbWdCanNpOXhvRGt5cG9STWVDSnhwVldDSFhpN3lZekFRSEVuWmJlSnNkQjVsenVRVG9zTnBJd1pqUTVkdmNPQzU?oc=5",
+    "pub": "Fri, 01 Jan 2027 00:28"
+   },
+   {
+    "title": "트럼프, 캐나다 차 관세 35%로 인상‥\"한국도 막대한 흑자국\" 거론 - MBC 뉴스",
+    "desc": "트럼프, 캐나다 차 관세 35%로 인상‥\"한국도 막대한 흑자국\" 거론 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzWkFiQ0dqNldZendBY2VFX3VsRmlZdGNHdUo5S2hQVzJUaWYtZnRhRkdYNjFkSkQ2bGJTRGh1elI4aXczU1lnaHBrS0pMc3l4aXQwX3NOSHhyY1NuVlI3OEFTaVFHekViZ0pXbDV0QWp2WVdKZnfSAXZBVV95cUxPWVFPYWZsYUNoWGd3NDlXLS1zck1KVFlldTYxbTV0dFBTRXVTWHVLTUJWYXd6ZF9LRVJGcjRzNUdneXBOMGZDd2JVNE1ndTZWeDR4cDNoYjQwNjJLbVIyRzQxTTMxNEJ4eVVTYkpRRE5KVFBTdkd3?oc=5",
+    "pub": "Thu, 31 Dec 2026 23:27"
+   },
+   {
+    "title": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있어…위험하진 않아\" - 연합뉴스TV",
+    "desc": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있어…위험하진 않아\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvZUd1MjRXUXhfTWtYemJxckVoQ2Zpel9xYkxEbzc4ZFFZTFlaRVVxcDQ0S293cGlucXVTODZBdDhjRXJBRFFOTHc4TkZ1Wkk5c3laQnk3dXFDNHZxV3dBSDZhaEp0ZDA?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:30"
+   },
+   {
+    "title": "트럼프 “이란 폭격 아직 결정 안 해”…이란 “전면전 각오해야” - KBS 뉴스",
+    "desc": "트럼프 “이란 폭격 아직 결정 안 해”…이란 “전면전 각오해야” KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wS3drTW92N0dCYnJ4VjNSMVBTTlNGYjhoSEd1VWxPQ2xNTHZyQ2pPNmJYU1Awc1QxcEdfSVVhUXhvaU1jTVhuU3hhV2EtVm1yR1U1aWVYR255cVpPdnBab2x6VnNQZw?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:31"
+   },
+   {
+    "title": "트럼프, 새해에도 '미국 우선주의'...\"이란 공격, 아직 결정 안 해\" - YTN",
+    "desc": "트럼프, 새해에도 '미국 우선주의'...\"이란 공격, 아직 결정 안 해\" YTN",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IaGN5MFNTa0V0WHhvbGhfYi1jemhpaFhPdUQ0VENaZ2tkSU4tbXVHVlpma2h6dm1QZkpPVXRjanFlTGtYZTFoaXExUnI0YU0tNXNETU83UnNMWk1NYjl4ZHJwbWlwX09lU096U3c4N1BqWldaOEE?oc=5",
+    "pub": "Thu, 31 Dec 2026 22:46"
+   },
+   {
+    "title": "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓ - 연합인포맥스",
+    "desc": "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓ 연합인포맥스",
+    "src": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DUGRDVDhfRVBFMDFnb2c1QVdxS3JadHNnZ1ZfampBbFppZUx3Xzc4N0Q1RTBvSkNXVkNiNHU2S1lDQnRLcE9jdUpuQjh2bFBZdmNwal9NSm5DWFpyV2lhakNyN3JCdjd1aE9xREJRRWM?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:27"
+   },
+   {
+    "title": "트럼프 관세·수입금지 발표 유가·금리 급등으로 새해 시작 - 코리아리포트",
+    "desc": "트럼프 관세·수입금지 발표 유가·금리 급등으로 새해 시작 코리아리포트",
+    "src": "코리아리포트",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwNXpIZzhVd3M4Qy1xMFdnZFY2bnh6STN0WmpURnhCanJ5RVhNTDlibXl0bkY0WTlJNm9MbmM4TWtRal9FOENlaU9MVUREQnVSVzktTkpEcDlZTWR4VVY3eDhrNGhUeHQyVnFlYXpBU3I?oc=5",
+    "pub": "Fri, 01 Jan 2027 00:17"
+   },
+   {
+    "title": "이란 공격설·관세에 美국채금리 급등…27년만 연말 최고치 전망 - 연합뉴스",
+    "desc": "이란 공격설·관세에 美국채금리 급등…27년만 연말 최고치 전망 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ub0pFd2hjNzVwd1dvWHdtTkRMZ3puOUU5M2lsaGUySGR2NW43T3lFVWFxNVVBWExhT2ExZkFhMmswZlVwZmJ6OUlReXZ6SHhtR2FFLVdUSThMNEHSAWBBVV95cUxNcjFEcWV4M2NlaEhjZU84Ym5LT2xDRzBzLXZNWm5lVFVYOEpONmxtVW1Od0RneWpha1hFcUpBdExwd3pEelR5UXNBRDc1ektQWl90cUo3eXNQcmQ1N2tpeGQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 18:46"
+   },
+   {
+    "title": "트럼프 “쿠바 연계 세력 조사“…’반공법’으로 진보 단체 겨냥? - 연합뉴스TV",
+    "desc": "트럼프 “쿠바 연계 세력 조사“…’반공법’으로 진보 단체 겨냥? 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WX3JTUk5hcWxWTHMwellEQ2Y4Unl3VDFWNm1zZkE3Nlc1T2xUQk94UHVXMHNyWTJHVG9KdEpVVUxaS1VWZ3czYlIyWUNwYnFtWUF4dE1tY01QTF9NRVJycXNaSUVaTkU?oc=5",
+    "pub": "Fri, 01 Jan 2027 00:32"
+   },
+   {
+    "title": "집권 후반기 트럼프…더 거세지는 ‘미국 우선주의’ - KBS 뉴스",
+    "desc": "집권 후반기 트럼프…더 거세지는 ‘미국 우선주의’ KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OR1cxSERMTW1uMDNybFVYYnFDOVlzRmJjY3l6QkVtQUlma05MV2EyaUY3Wkh2aWp2d05ieVFSaUtyajAtVDFYR2VKUUtnYjZOX01XRU5LR0lVMHJjVnJhVFViMkV2dw?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:33"
+   },
+   {
+    "title": "트럼프 \"이란 폭격 결정 안 해\"‥시장은 흔들 - MBC 뉴스",
+    "desc": "트럼프 \"이란 폭격 결정 안 해\"‥시장은 흔들 MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvSFZ6TGRkS21mT3c4YmJNUGh6dUljVl9mb2oyMm45QTBtamt0WENLbmhsSGFXOWYycEt2OWF1MFo5aldkYW1tMUlmRHpEdE5pT2dEVG1OODdpZUI5QnhMekNyTlBZbXdXZjVWUnpnS0xBRWlEY216MVp1a9IBe0FVX3lxTE94ekQ2c3QtZnNXWTBsclFfcWhVTmx1V1lTTUVzWG85ZU84anNLZHpFMVhJaWxzUm5hQ09Kcm1MTl9sZEpTcmhtU3Y5U3o5TmxmVFVVaEN0WFRpR2gwWmJVUWFYZDVCUEViUDJ0VlhkYmN0Ulo3Z1NiT0I2TQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:12"
+   },
+   {
+    "title": "트럼프, 캐나다 車관세 35%로 인상…\"韓도 막대한 흑자국\" 거론 - 연합뉴스",
+    "desc": "트럼프, 캐나다 車관세 35%로 인상…\"韓도 막대한 흑자국\" 거론 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nOE1wS2lwdWtOVnEybFdYOWJIVEZiSEZnamc3eHJoM3o4cko1ekpHczNNVFFjRUZrZFZjR2h5MUFjVHpNY2lfRVVKcUtWMm5KUlQyTHlLWEN0RlnSAWBBVV95cUxNY0p4dXdrUzdiZHhadDc5Y3M3NlhWRWZKRnFNT0NMWjBfRHlrZFBqMDl0MnptUG9BQ1l3OFF0Z2ZyRlE2clFZZEpnZWRrMzJrS2xHNzNCN2hDZk9sbFlQdWE?oc=5",
+    "pub": "Thu, 31 Dec 2026 22:21"
+   },
+   {
+    "title": "트럼프 \"한국, 美와 교역에서 막대한 흑자\" - 연합뉴스TV",
+    "desc": "트럼프 \"한국, 美와 교역에서 막대한 흑자\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aQ2pQUXIta0ZyXzJPRXhrOFZPRTdKbGhiczNiNTB2RnJxaFRjQVhJSGFjdWc0U3VRQVVoTWUzSElGSkJsUEZ1N2FfWVRidnF0OXdQZkoycHNmZDJIMjY3a1BsNXRLSE0?oc=5",
+    "pub": "Fri, 01 Jan 2027 01:53"
+   },
+   {
+    "title": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있어…위험하진 않아\" - 연합뉴스",
+    "desc": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있어…위험하진 않아\" 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZZDlVV2pBU2ZDYy0zdFpOeHRXRjZLWGRKcVJlMFB6SVVHaFVpZFF6ZkxNaGZ1LWtwVWN0REpKWDZtU0wtU3laU0JuRE91bDcybGVRVHQxUzVJTHPSAWBBVV95cUxQRUNiQlZ3eEM3SjZ0NDNKbm4wZHI5RFZvTng0UkNRLUlLYzFBWW1qVG9SRUl4VGZYMEdfTlE4eUx1cTN1NklsdmRvSGtHeHdaQmthcXVrR3dmTmthRFBMQy0?oc=5",
+    "pub": "Thu, 31 Dec 2026 20:36"
+   },
+   {
+    "title": "쿠바 다음은 이란?…트럼프, 대규모 공격 칼 뽑나 - 연합뉴스TV",
+    "desc": "쿠바 다음은 이란?…트럼프, 대규모 공격 칼 뽑나 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16VWdhQVdXRFI5YXZ4NjFiMDRDZ1F0X2N4dWo0RnBfU21XVXlxalhkNDRIY3JNMjVTVVB0UXlHRF9WdzVYaTZDeXlETkJhamVabjJ5U2tzUmNBSWpFdHRfZ3J5WHdkSVk?oc=5",
+    "pub": "Fri, 01 Jan 2027 00:03"
+   }
+  ],
+  "en": [
+   {
+    "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes - Axios",
+    "desc": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes Axios",
+    "src": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
+    "pub": "Thu, 31 Dec 2026 18:03"
+   },
+   {
+    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain - NPR",
+    "desc": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain NPR",
+    "src": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUs1Q2huSGxWb1FWb29qMmJwWUdqREZpSkVqaUlCUEFIeDI2MzJJbnBiZUpTN043UTE1T2wwYV9XTTE1VHhsQ2U1c2U2X3dHbm1fRDkwczBzYWdUZmY5T3dBNFNYR0xYY0tHalRSTm8wbHdBWGhHeFZsZjdDX3NkemhQRHdpcy12WmswWVJweHNCWE9OaVNIUm5B?oc=5",
+    "pub": "Thu, 31 Dec 2026 23:16"
+   },
+   {
+    "title": "Trump hikes Canada auto tariffs to 35% - CNBC",
+    "desc": "Trump hikes Canada auto tariffs to 35% CNBC",
+    "src": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
+    "pub": "Thu, 31 Dec 2026 22:06"
+   },
+   {
+    "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism - PBS",
+    "desc": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism PBS",
+    "src": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjQ2STNsamZITElRR2Nsbk0wdUNVTWhzMWJLR0dkS1JFTGhoNDk2RmdtWDRZNG92RmpydWdMNS1kSnNocFRPMUpJY05nY2Uzd2Ixa09mdmloVGlaOFVLRXhtVGlYNU5PVjZDTWRXTU5BeXdXbS1Ma0FySG1EMEc5cnFPUGRNdWxESU9nX2JpNkJKUXVhR2xuRTRDeXJOU0FqYXo3LU5pOFdUeWV3NnZwNmRsZWdRWGJS?oc=5",
+    "pub": "Fri, 01 Jan 2027 01:48"
+   },
+   {
+    "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+    "desc": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+    "pub": "Fri, 01 Jan 2027 01:16"
+   },
+   {
+    "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition - The Guardian",
+    "desc": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition The Guardian",
+    "src": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmFZUDQ4RnhvVl9MX2EzMXRlSGwyUkhZZGdyQWNON2pQNlh2eHpta1VnX251dndRQXFOWmdSVS1JbVNUTEswVHR4MW1uM0l5TmdyaWFLUUdGRTVZTGlRRVRqaXB2UmU2Yk9DVHBnMkZyRVdRSHc5Nkt1a1NPUVlaODg1MXFEVTdQblZFNjRFMkpaQ2swTGM4?oc=5",
+    "pub": "Thu, 31 Dec 2026 23:52"
+   },
+   {
+    "title": "Trump to slap 35% tariff on Canadian cars and auto parts - NBC News",
+    "desc": "Trump to slap 35% tariff on Canadian cars and auto parts NBC News",
+    "src": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
+    "pub": "Thu, 31 Dec 2026 23:07"
+   },
+   {
+    "title": "Trump-backed golf course wins approval as allies rush to reshape Washington - Reuters",
+    "desc": "Trump-backed golf course wins approval as allies rush to reshape Washington Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
+    "pub": "Thu, 31 Dec 2026 23:39"
+   },
+   {
+    "title": "Trump increases tariffs on Canadian autos and auto parts - Politico",
+    "desc": "Trump increases tariffs on Canadian autos and auto parts Politico",
+    "src": "Politico",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3M1OXBuTUctQU9TX0dFZzU2MUJZcWZ6b2J0OWYyYlRHNlpaXzNmVks5SmxhUE1rRFpmM3pxNTljYXV6dW1aVzR0SUJ5Z1dEejFvVkVwLXlSenROLWtpUV9aend3ai1ycVRYOUN4dkpadUdDREJyV2hrT0M0WnE1dHdCZw?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:51"
+   },
+   {
+    "title": "Trump’s allies hold New Year’s Eve session to rush president’s projects - The Washington Post",
+    "desc": "Trump’s allies hold New Year’s Eve session to rush president’s projects The Washington Post",
+    "src": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUJ5c3Q3dnlZeXVWeU5wenpFYmUyYXVQa19YMk1vbVhkMHpWa2RZY3JhX2Z0YXI2N1BtNklfZlJGbDB0eWVzM2JRMW12UXh2RHFWd2dVd2dfU05qRk5IcW1Ddjk5bExVU2Z2ODJSYmV4UjlpcDlOeUx4YVYtbUM5QXdBYWtBVEh1VDlKck1XRDJ6czRTSGZUY0M2c1lNMFVYbGJETUJtaFlfUXVaSFk3V3RHQVZxeUhsUmNpNA?oc=5",
+    "pub": "Fri, 01 Jan 2027 01:57"
+   },
+   {
+    "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - CNN",
+    "desc": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price CNN",
+    "src": "CNN",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
+    "pub": "Thu, 31 Dec 2026 22:08"
+   },
+   {
+    "title": "S&P stock index ends year on four-month losing streak for first time since 1941 - NBC News",
+    "desc": "S&P stock index ends year on four-month losing streak for first time since 1941 NBC News",
+    "src": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:36"
+   },
+   {
+    "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
+    "desc": "Trump Weighs New Round of Major Strikes Against Iran The New York Times",
+    "src": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
+    "pub": "Thu, 31 Dec 2026 00:13"
+   },
+   {
+    "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers - PBS",
+    "desc": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers PBS",
+    "src": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTJ4OGM3Tm5KalZwWGRRczVPYmJZOFk0LXdVTEtrQkZ4UkI0SEs4UHRHb004Rm1PYUlZRDdPQXVTMVNBNDFQSzNtYlgxMFBMQXdOb2tORG92MGZ6T3VZWkdFcGVfTnRreVVXWVBqeEJEdkZIc3FwZ2dLS2hIRU14ODFPYndsWlBVZWRadEdJUDl6YW94LTFRNlp6XzlfbVF0eTFvb1hJU0x2Q1V5d0tUQVQ2U1VFbU1DR2pHcldORTdvZlVMTEY0RGNxV3pvUjhCUzNNUnNn?oc=5",
+    "pub": "Thu, 31 Dec 2026 17:46"
+   },
+   {
+    "title": "Trump hits refined copper imports with 15% tariff - Reuters",
+    "desc": "Trump hits refined copper imports with 15% tariff Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+    "pub": "Thu, 31 Dec 2026 18:51"
+   }
+  ],
+  "telegram": [
+   "[유진 전략(허재환) 01-01 10:53] US Treasury Benchmark Ends the Year at Highest Level Since 1999\n- 올해 마지막 거래일 미국 국채 금리가 급등함. 10년물 금리는 거의 30년 만에 가장 높은 수준에서 한 해를 마감\n- 목요일(12월 31일) 주요 만기의 미국 국채 금리는 유가 상승과 트럼프 행정부의 신규 구리 관세 여파로 모두 10bp 이상 올랐음\n- 블룸버그 집계에 따르면 10년물 금리는 5.2%까지 상승해, 연말 마지막 거래일 종가 기준으로 1999년 이후 가장 높았음\n- F…",
+   "[유진 전략(허재환) 01-01 10:53] Trump Jolts Metal Markets With 15% Tariff on Refined Copper (12/31)\n- 트럼프 행정부가 1월 1일부터 정제 구리refined copper) 수입품(에 15% 관세를 부과한다고 발표\n- 이로써 1년 넘게 전 세계 금속 흐름을 뒤흔든 불확실성은 끝났지만, 미국 밖에서 구리 확보 쟁탈전이 다시 벌어질 가능성이 커졌음.\n- 발표 직후 뉴욕상품거래소(Comex) 구리 선물은 최대 18% 뛰었고 런던금속거래소(LME) 구리도 9% 올랐으나, 트레이더들이 …",
+   "[유진 전략(허재환) 01-01 10:53] - 트럼프 대통령은 미국이 핵심 광물의 공급 안보를 강화하고 중국 의존도를 낮추려는 가운데, 자국 광산업과 제련업(domestic mining and smelting)을 키우려면 관세가 필요하다고 주장해 왔음.\n- 그러나 새 관세는 제조업체의 비용을 높이고 물가 상승 우려를 키울 전망\n- 물가는 이미 미국인들의 핵심 관심사가 됐으며, 민주당이 중간선거에서 압승한 이유로도 널리 꼽힘\n- 구리는 주로 전기 배선과 케이블(electrical wiring and cabling )에 쓰이며, 데이터센터 붐…",
+   "[유진 전략(허재환) 01-01 10:53] - 미국은 수십 년간 광산업, 제련업, 정련업이 쇠퇴한 탓에 통상 구리 수요의 40% 이상을 수입함\n- 트럼프 대통령이 관세에 대해 아무런 언급을 하지 않은 채 2026년이 흘러가자, 구리 시장의 관심은 점점 늘어나는 약세 신호로 옮겨가기 시작했음\n- 특히 최대 구매국인 중국의 수요 전망이 약해졌고, 금융 투자자들을 구리로 대거 끌어들였던 AI 투자 열기도 흔들렸음.\n- 그럼에도 미국 밖의 공급 압박이 계속되면서, 어두운 전망과는 별개로 주요 시장의 공급 경색은 심해졌음\n- 애리조나에서 구리 광산…",
+   "[미래에셋 시황(서상영) 01-01 06:45] 1/4~1/8 주간 변화요인: 국채 금리, CES와 니덤 컨퍼런스, 연초 수급\n이번 주 주식시장은 급등한 미국 국채금리의 하향 안정 여부에 따라 변화가 예상. 특히 트럼프발 정책 불확실성에 미국 10년물 금리가 5.2%를 기록했고 2년물 금리도 5%에 근접. 이를 감안 ISM 제조업과 서비스업지수의 신규주문 및 가격지수, 8일 고용보고서가 중요. 12월 비농업 고용자수는 전월 6천 명 감소에서 6만 7천 명 증가로 전환하겠지만 실업률은 4.0%에서 4.1%로 높아질 것으로 시장은 전망. 이러한 경…",
+   "[미래에셋 시황(서상영) 01-01 06:34] *특징 종목: 테슬라, 에너지, 구리, 금 광산 기업 강세 Vs. 그 외 대부분 하락\n반도체: 엔비디아, 국채금리 급등과 AI 인프라 투자 비용 증가 우려에 하락\n엔비디아(-1.33%)는 연초 CES를 앞두고 AI 산업 성장에 대한 긍정적인 전망이 지속됐음에도 국채금리 급등과 구리 가격 상승에 따른 데이터센터 건설 비용 증가 우려에 하락. 특히 AI 인프라 투자를 진행하고 있는 기업들의 자금조달 비용까지 증가할 수 있다는 점이 부담. 브로드컴(-1.74%), AMD(-1.41%), 인텔(-1.86…",
+   "[미래에셋 시황(서상영) 01-01 06:34] 구리, 금, 은, 알루미늄 기업: 트럼프의 정제 구리 관세 부과에 급등\n프리포트맥모란(+12.53%)은 트럼프의 정제 구리 관세 부과로 미국 내 구리 가격이 급등하자 강세. 특히 미국 내 구리 판매가격은 뉴욕상품거래소 가격에 연동되는 반면 남미와 인도네시아 생산 물량은 주로 런던금속거래소 가격에 연동된다는 점에 주목. 올해 예상 구리 판매량 중 미국 사업부 비중이 약 43%에 달해 미국 내 구리 가격 프리미엄 확대에 따른 수익성 개선 기대가 부각. 허드베이미네랄스(+13.05%)는 애리조나 구리 …",
+   "[미래에셋 시황(서상영) 01-01 06:33] 12/31 미 증시, 트럼프의 이란 공격 검토와 구리 관세에 금리 급등하며 하락 후 낙폭 일부 축소\n미 증시는 연말 연기금의 주식 매수 등 수급 개선 기대에도 불구하고 트럼프 미 대통령의 이란에 대한 대규모 군사 공격 재개 검토 소식과 정제 구리 관세 부과 발표에 하락 출발. 특히 국제유가가 6%, 미국 구리 가격이 10% 넘게 급등하자 물가 상승 압력 확대에 대한 우려로 10년물 국채금리가 5.2%를 상회하며 기술주 중심으로 매물 출회. 여기에 AI 기술 경쟁력 유지에 대한 불확실성이 부각된 앤…"
+  ]
+ },
+ "usage": {
+  "in": 4556,
+  "out": 1625,
+  "model": "gemini-3.5-flash-lite"
+ }
+}

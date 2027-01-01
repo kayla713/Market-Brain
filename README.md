@@ -2,24 +2,26 @@
 
 ## 🟢 유지 — 신규 매수 보류 및 현금 유지
 
-**2027-01-01 10:03 KST** · 장중 · 레짐 🟡 중립 · 전술 🔵 **방어**  
+**2027-01-01 11:04 KST** · 장중 · 레짐 🟡 중립 · 전술 🔵 **방어**  
 코스피 5,178 (-1.16%) · 코스닥 779.11 (+2.27%) · 원달러 1,334원 (+0.23%) · S&P500 7,266 (-0.9%) · 나스닥 24,493 (-0.96%) · VIX 17.69
 
-_선행 신호 종합 라벨이 '혼재'인 가운데 달러지수(+2.49%)의 강세 압력과 미 10년물 금리(5.20%) 급등이 이어지며 위험회피 기조가 우세합니다._
+_선행 신호 종합 라벨이 '혼재'를 나타내고 달러지수 상승(+2.49%) 등 매크로 노이즈가 상단을 제한하고 있습니다._
+
+> 🚩 **심각도 높음 이벤트 진행 중: 미국 국채금리 5.2% 급등 및 정제 구리 15% 관세 부과 충격 — 보유 종목 영향 점검**
+
+> 🔎 **이벤트 심층 분석 (높음)** — [미국 국채금리 5.2% 급등 및 정제 구리 15% 관세 부과 충격](https://kayla713.github.io/Market-Brain/events/?id=2027-01-01-us-rate-spike-copper-tariff) · 트럼프의 이란 공격 검토와 구리 관세 발표로 미국 국채금리가 급등하고 글로벌 증시가 하락 마감했습니다. _(2027-01-01 11:04, 1차)_
 
 > 🔎 **이벤트 심층 분석 (중간)** — [연말 미 증시 AI 노이즈 및 매파적 FOMC 경계에 따른 하락](https://kayla713.github.io/Market-Brain/events/?id=2026-12-31-us-market-ai-noise-rate-caution) · 연준의 추가 금리인상 시사 및 AI 노이즈로 미 증시가 하락 마감했습니다. _(2026-12-31 11:05, 1차)_
 
 > 🔎 **이벤트 심층 분석 (중간)** — [12월 FOMC 의사록 매파적 공개 및 AI 노이즈](https://kayla713.github.io/Market-Brain/events/?id=2026-12-31-december-fomc-minutes-and-ai-noise) · 연준의 추가 금리인상 시사 및 AI 불확실성으로 뉴욕증시 하락, 국내증시는 혼조세 _(2026-12-31 10:05, 1차)_
 
-> 🔎 **이벤트 심층 분석 (중간)** — [미국 FOMC 의사록 매파적 확인 및 AI 보안 노이즈](https://kayla713.github.io/Market-Brain/events/?id=2026-12-31-fomc-minutes-and-ai-noise) · 12월 FOMC 추가 인상 시사 및 AI 보안 노이즈로 뉴욕증시 하락 _(2026-12-31 09:05, 1차)_
+### 미 금리 급등과 구리 관세 여파 속 신중한 관망
 
-### 트럼프 정책 불확실성과 금리 급등에 미 증시 나흘 연속 하락
+**🇺🇸 미국·글로벌** — 미국 증시는 트럼프 대통령의 이란 공격 재개 검토와 정제 구리 관세(15%) 발표 여파로 국채금리가 급등하며 하락 마감했습니다. 10년물 국채금리가 5.20%를 기록하며 1999년 이후 연말 기준 최고 수준으로 치솟았습니다.
 
-**🇺🇸 미국·글로벌** — 미국 증시는 트럼프 대통령의 이란 군사 공격 재개 검토 및 정제 구리 관세 15% 부과 발표로 인플레이션 우려가 고조되며 S&P500이 0.90%, 나스닥이 0.96% 하락하여 나흘 연속 약세를 기록했습니다. 이 여파로 10년물 국채금리가 5.20%를 상회했고 WTI 유가(+5.61%)와 구리 가격이 급등했습니다.
+**🇰🇷 국내** — 국내 증시는 코스피가 5,178(-1.16%)로 하락한 반면, 코스닥은 779.11(+2.27%)로 차별화된 흐름을 보였습니다. 12월 반도체 수출이 월간 최초로 700억 달러를 돌파하며 역대 최대를 기록했으나 미 금리 상승과 환율 압력이 부담으로 작용하고 있습니다.
 
-**🇰🇷 국내** — 국내 장은 코스피가 5,178(-1.16%)로 하락한 반면, 코스닥은 779.11(+2.27%)로 상대적 강세를 보였습니다. 수급 측면에서는 미 금리 급등에 따른 외국인 자금 이탈 우려가 상단을 제한하고 있습니다.
-
-미국 증시는 트럼프 행정부의 대외 강경 정책과 구리 관세 부과 여파로 인플레이션 압력이 확대되며 10년물 국채금리가 5.20%로 급등했고, 주요 지수는 나흘 연속 하락 마감했습니다. 이로 인해 AI 인프라 투자 비용 증가 우려가 부각되며 반도체 및 기술주 중심으로 매물이 출회되었습니다. 국내 증시는 코스피가 1.16% 하락하며 약세를 보였으나, 코스닥과 2차전지 등 일부 테마주는 반등을 시도했습니다. 증권사 채널에 따르면 연초 금리 안정 여부와 8일 고용보고서가 향후 방향성을 결정할 핵심 변수로 지목됩니다. 선행 신호가 가리키는 향후 1~2주는 매크로 노이즈와 금리 변동성에 대응한 보수적인 관망세가 이어질 전망입니다.
+트럼프 행정부의 정제 구리 15% 관세 부과와 이란 관련 지정학적 리스크가 부각되면서 미국 국채금리가 5.20%로 급등했고, 증시는 기술주 중심으로 매물이 출회되었습니다. 유진 전략에 따르면 미 국채 10년물 금리는 연말 종가 기준 1999년 이후 가장 높은 수준을 기록하며 금리 5% 환경이 지속되고 있습니다. 이러한 글로벌 긴축 발작과 인플레이션 우려가 국내 증시의 외국인 수급과 투자 심리를 제약하고 있습니다. 선행 신호가 혼재된 국면인 만큼 향후 1~2주간은 변동성 확대에 대비한 방어적 태세가 필요합니다.
 
 ## 증권사 뷰 종합 — 강세 0 · 중립 1 · 약세 0
 
@@ -99,27 +101,27 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
   - 테제: HBM 메모리 수요의 구조적 성장과 AI 인프라 투자 지속으로 인한 실적 회복이 기대됩니다.
   - 촉매: 내년 1분기 전후 반도체 업황 반등 및 실적 가이던스 상향
   - 훼손 조건: 데이터센터 AI 투자 축소 발표 및 HBM 점유율 하락
-  - 점검 메모: 트렌드포스의 PC용 DRAM 가격 전망 하향 조정 소식 등이 있었으나, HBM 메모리 수요의 구조적 성장이라는 기존 투자 논거는 아직 유효합니다.
+  - 점검 메모: HBM 메모리 수요의 구조적 성장과 AI 인프라 투자 지속 전망이 유지되고 있습니다.
 - **브로드컴** (AVGO) 4% · 편입가 389.05 · 오늘 점검 **유효**
   - 테제: 맞춤형 AI 칩 설계 분야의 독보적 지위로 AI 인프라 확대의 직접적 수혜가 예상됩니다.
   - 촉매: 차세대 AI 가속기 칩 공급 계약 체결 및 실적 발표
   - 훼손 조건: 주요 고객사의 자체 칩 개발 가속화로 인한 매출 감소
-  - 점검 메모: 맞춤형 AI 칩 설계 분야의 독보적 지위와 인프라 확대 수혜라는 핵심 thesis가 유지되고 있습니다.
+  - 점검 메모: 맞춤형 AI 칩 설계 분야의 독보적 지위가 유효합니다.
 - **팔로알토** (PANW) 4% · 편입가 465.99 · 오늘 점검 **유효**
   - 테제: AI 도입 확산에 따른 사이버 보안 수요 증가로 플랫폼 매출 성장이 지속될 전망입니다.
   - 촉매: 기업 보안 예산 증액 및 신규 AI 보안 솔루션 채택률 상승
   - 훼손 조건: 보안 시장 경쟁 심화로 인한 영업이익률 하락
-  - 점검 메모: AI 도입 확산에 따른 사이버 보안 수요 증가세에 변동이 없습니다.
+  - 점검 메모: AI 도입 확산에 따른 사이버 보안 수요가 지속되고 있습니다.
 - **삼성SDS** (018260) 4% · 편입가 283000.0 · 오늘 점검 **유효**
   - 테제: 국내 기업들의 AX(AI 전환) 수요 증가에 따른 클라우드 및 솔루션 매출 확대가 기대됩니다.
   - 촉매: 정부의 AI·반도체 정책금융 지원 및 기업향 AI 솔루션 수주
   - 훼손 조건: 국내 기업들의 IT 투자 예산 삭감
-  - 점검 메모: 국내 기업들의 클라우드 및 AX 전환 수요가 지속되고 있습니다.
+  - 점검 메모: 기업들의 클라우드 및 솔루션 매출 확대 기대감이 유효합니다.
 - **LS ELECTRIC** (010120) 5% · 편입가 154800.0 · 오늘 점검 **유효**
   - 테제: AI 데이터센터 전력 수요 급증에 따른 초고압 변압기 및 배전 설비의 장기 호황이 예상됩니다.
   - 촉매: 미국 및 국내 데이터센터 전력 인프라 수주 잔고 증가
   - 훼손 조건: 글로벌 전력망 투자 지연 및 원자재 가격 급등으로 인한 마진 훼손
-  - 점검 메모: AI 데이터센터 전력 수요 급증에 따른 초고압 변압기 등 전력 인프라 호황 기조가 유지 중입니다.
+  - 점검 메모: AI 데이터센터 전력 수요 급증에 따른 초고압 변압기 호황이 이어지고 있습니다.
 
 ### 이번 달 플레이북 (조건이 충족되면 그때만 비중이 움직입니다)
 
@@ -274,20 +276,20 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 
 ## 핵심 이슈
 
-- 🔴 **트럼프 이란 공격 검토 및 구리 관세 부과** — 미국 트럼프 대통령의 이란 군사 공격 재개 검토와 정제 구리 관세 15% 부과 발표로 WTI 유가가 80.64달러(+5.61%)로 급등하며 인플레 압력을 자극했습니다.
-- 🔴 **미국 국채금리 5.20% 상회 및 긴축 경계감** — 12월 FOMC 의사록에서 추가 인상 필요성이 제기된 가운데, 미 10년물 국채금리가 5.20%를 기록하며 기술주 밸류에이션 부담을 가중시켰습니다.
-- 🟢 **작년 수출 사상 최대 기록** — 지난해 연간 수출이 1조 1,931억 달러로 68% 증가하며 사상 최대를 기록했고, 12월 반도체 수출도 월간 최초로 700억 달러를 돌파했습니다.
+- 🔴 **미국 10년물 국채금리 5.20% 급등** — 유진 전략 및 시장 지표에 따르면 트럼프 행정부의 구리 관세와 유가 상승 여파로 10년물 국채금리가 5.20%를 기록하며 1999년 이후 최고 수준으로 마감했습니다.
+- 🟡 **미국 정제 구리 15% 관세 부과** — 국제금융속보와 증권사 채널에 따르면 트럼프 대통령이 1월 1일부터 정제 구리 수입품에 15% 관세를 부과한다고 발표하여 원자재 시장 변동성이 확대되었습니다.
+- 🟢 **12월 반도체 수출 역대 최대 돌파** — 연합뉴스 경제에 따르면 12월 반도체 수출이 745억 달러를 기록해 월간 최초로 700억 달러를 돌파하며 연간 기준 사상 최대를 경신했습니다.
 
 ## 앞으로 지켜볼 것
 
-- 1월 8일 미국 고용보고서 발표 및 실업률 변화
-- 미국 10년물 국채금리의 5.20% 안정 여부
-- 원/달러 환율의 1,300원대 등락 및 외국인 수급 추이
+- 1월 8일 미국 고용보고서 발표 전후 고용 지표 확인
+- 미국 10년물 국채금리 5.20% 상단 안착 여부
+- 원달러 환율 1,334원대의 안정화 속도 지켜보기
 
 ## 증권사 채널에서만 포착된 포인트 (검증되지 않은 정보)
 
-- 미래에셋 서상영: 연초 국채금리 하향 안정 여부와 CES 및 니덤 컨퍼런스에서 AI 투자 수익성 우려 완화가 관건
-- 미래에셋 윤재홍: 정부의 GPU 3만 3천 장 배분 및 스타트업 자부담 인하 정책 시행
+- 미국 10년물 국채금리가 연말 기준 1999년 이후 최고 수준인 5.20%를 기록함
+- 트럼프 행정부의 정제 구리 15% 관세 부과로 원자재 및 글로벌 공급망 불확실성 증대
 
 ## 주요 지표
 
@@ -325,8 +327,13 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 
 - KOSPI 하락추세(20/60일선 아래)
 
-## 텔레그램 최근 메시지 (12건)
+## 텔레그램 최근 메시지 (16건)
 
+- **[유진 전략(허재환) 01-01 10:53]** US Treasury Benchmark Ends the Year at Highest Level Since 1999 [↗](https://t.me/huhjae/4878)
+- **[유진 전략(허재환) 01-01 10:53]** Looking Ahead [↗](https://t.me/huhjae/4879)
+- **[유진 전략(허재환) 01-01 10:53]** Trump Jolts Metal Markets With 15% Tariff on Refined Copper (12/31) [↗](https://t.me/huhjae/4880)
+- **[유진 전략(허재환) 01-01 10:53]** - 트럼프 대통령은 미국이 핵심 광물의 공급 안보를 강화하고 중국 의존도를 낮추려는 가운데, 자국 광산업과 제련업(domestic mining and smelting)을 키우려면  [↗](https://t.me/huhjae/4882)
+- **[유진 전략(허재환) 01-01 10:53]** - 미국은 수십 년간 광산업, 제련업, 정련업이 쇠퇴한 탓에 통상 구리 수요의 40% 이상을 수입함 [↗](https://t.me/huhjae/4884)
 - **[미래에셋 시황(서상영) 01-01 06:45]** 1/4~1/8 주간 변화요인: 국채 금리, CES와 니덤 컨퍼런스, 연초 수급 [↗](https://t.me/ehdwl/11460)
 - **[미래에셋 시황(서상영) 01-01 06:34]** *한국 증시 관련 수치: 미 금리 급등에 따른 외국인 수급 불안 Vs. 연초 수급 기대 [↗](https://t.me/ehdwl/11459)
 - **[미래에셋 시황(서상영) 01-01 06:34]** *특징 종목: 테슬라, 에너지, 구리, 금 광산 기업 강세 Vs. 그 외 대부분 하락 [↗](https://t.me/ehdwl/11457)
@@ -338,7 +345,6 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - **[유안타 투자전략 12-31 14:57]** 어느덧 2026년의 마지막 날입니다. [↗](https://t.me/yuantais/14173)
 - **[미래에셋 채권 12-31 13:23]** 12월 FOMC 의사록 주요내용 요약 [↗](https://t.me/miraebond/3703)
 - **[글로벌마켓인사이트 12-31 11:29]** 어느덧 2026년의 마지막 날입니다. [↗](https://t.me/globalmktinsight/8168)
-- **[미래에셋 ETF(윤재홍) 12-31 10:09]** 코스닥 뉴스(12/31)∥미래에셋증권 윤재홍 [↗](https://t.me/qooowooo/6231)
 
 ## 참고한 뉴스 (57건)
 
@@ -357,14 +363,10 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - [올해 국제유가 82달러로 하락 전망…공급과잉 예고](https://www.yna.co.kr/view/AKR20270101028100009) · 연합뉴스 경제
 - [[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파](https://www.yna.co.kr/view/AKR20270101024900003) · 연합뉴스 경제
 - [[속보] 작년 반도체 수출 5천342억달러로 208％↑…역대 최대](https://www.yna.co.kr/view/AKR20270101025400003) · 연합뉴스 경제
-- [CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]](https://www.hankyung.com/article/202612313947i) · 한국경제 증권
-- [3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑]](https://www.hankyung.com/article/2027010146247) · 한국경제 증권
-- [코스피 7000 찍어도 안착은 글쎄…삼전·하이닉스 전고점 회복도 난망 [2027 주식투자 가이드]](https://www.hankyung.com/article/202612286773i) · 한국경제 증권
-- [“AI 주가 변동성 일시적…올해는 美주식·금·원자재〔AB 분석〕](https://www.hankyung.com/article/202612252479i) · 한국경제 증권
-- ['9천피' 찍고 반토막 났는데…투자 대가 7인이 본 새해 증시](https://www.hankyung.com/article/2026123139591) · 한국경제 증권
-- [트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]](https://www.hankyung.com/article/202701014463i) · 한국경제 증권
 - [“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망](https://www.mk.co.kr/news/stock/12246858) · 매일경제 증권
 - [[표] 외국환율고시표](https://www.mk.co.kr/news/economy/12247191) · 매일경제 경제
+- [Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase](https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606) · Investing.com
+- [Glenbrook Capital buys $41,454 in SenesTech stock](https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605) · Investing.com
 - [US stocks stumble to end 2026, down for fourth straight day](https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661) · Investing.com
 - [Nirmal Bastola buys $20,000 in SRX Global stock](https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590) · Investing.com
 - [US raises tariff on Canadian autos, intensifying trade war](https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303) · Investing.com
@@ -372,11 +374,15 @@ _이전 = 지난 리뷰(없음) · 비중·종목은 매월 첫 영업일 개장
 - [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) · CNBC Markets
 - [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html) · CNBC Markets
 - [Europe’s major central banks poised to follow the Fed with year-end rate hikes](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html) · CNBC Markets
+- [Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.](https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories) · MarketWatch
+- [Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.](https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories) · MarketWatch
+- [The bond market is flashing a 5% warning for stocks and the economy ahead of 2027](https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories) · MarketWatch
+- [How the stock market has been transformed heading into 2027](https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories) · MarketWatch
 
 ---
-_텔레그램 상태: 글로벌마켓인사이트 1, 미래에셋 ETF(윤재홍) 2, 유진 전략(허재환) 0, 미래에셋 투자전략 0, 미래에셋 시황(서상영) 5, 미래에셋 채권 2, 미래에셋 반도체 0, 키움 전략(한지영) 0, 대신 전략 0, 하나 매크로 0, 하나 주식전략 0, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 0, KB 시황(하인환) 0, 한화 투자전략 0, 유안타 투자전략 2, 현대차 투자전략 0_
-_톤 판정: 새 글 0건 판정, 미판정 0건_
-_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 12, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 4건(본문 0)_
-_이벤트 분석: 사건 없음_
+_텔레그램 상태: 글로벌마켓인사이트 1, 미래에셋 ETF(윤재홍) 1, 유진 전략(허재환) 5, 미래에셋 투자전략 0, 미래에셋 시황(서상영) 5, 미래에셋 채권 2, 미래에셋 반도체 0, 키움 전략(한지영) 0, 대신 전략 0, 하나 매크로 0, 하나 주식전략 0, 메리츠 투자전략 0, 한투 매크로 0, 신한 전략 0, KB 시황(하인환) 0, 한화 투자전략 0, 유안타 투자전략 2, 현대차 투자전략 0_
+_톤 판정: 새 글 6건 판정, 미판정 0건_
+_뉴스 소스 상태: 연합뉴스 경제 12, 한국경제 증권 실패 HTTPError, 매일경제 증권 12, 매일경제 경제 12, Yahoo Finance 실패 HTTPError, Investing.com 10, CNBC Markets 12, MarketWatch 10, 국제금융속보 4건(본문 0), KCIF 이슈브리핑 4건(본문 0), KCIF 분석보고서 4건(본문 0)_
+_이벤트 분석: 신규 (gemini-3.5-flash-lite)_
 _캘린더: FOMC ok, CPI 실패 HTTPError, 고용 실패 HTTPError, 실적일 0건 · _
-_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 호출 (새 뉴스 21건, Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._
+_전략 리뷰 매월 첫 영업일 · 전술 신호 평일 08~17시(KST) 매시 · 작성 gemini-3.5-flash-lite · AI 호출 (새 뉴스 17건, Gemini gemini-3.5-flash-lite) · 투자 권유가 아닌 참고 정보입니다._

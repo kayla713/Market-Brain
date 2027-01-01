@@ -1,11 +1,11 @@
 {
- "as_of": "2027-01-01 08:04 KST",
+ "as_of": "2027-01-01 09:04 KST",
  "regime": "neutral",
  "score": -1,
  "reasons": [
   "KOSPI 하락추세(20/60일선 아래)"
  ],
- "session": "개장 전",
+ "session": "장중",
  "leading": {
   "items": [
    {
@@ -51,7 +51,7 @@
    {
     "key": "krw",
     "name": "원달러 속도 (5일)",
-    "value": "-0.45%",
+    "value": "-0.20%",
     "score": 0.1,
     "note": "원화 안정/강세: 외국인 유입 우호",
     "status": "양호"
@@ -158,7 +158,7 @@
   "장기채": 10,
   "현금": 5
  },
- "prev_as_of": "2026-12-31 23:20 KST",
+ "prev_as_of": "2027-01-01 08:04 KST",
  "headline_ind": {
   "KOSPI": {
    "last": 5177.8,
@@ -169,23 +169,14 @@
    "vs_ma20": -0.72,
    "vs_ma60": -4.37
   },
-  "KOSDAQ": {
-   "last": 779.11,
-   "d1": 2.27,
-   "d5": 4.68,
-   "d20": 6.48,
-   "d60": -12.78,
-   "vs_ma20": 5.57,
-   "vs_ma60": 5.92
-  },
   "USD/KRW": {
-   "last": 1330.31,
-   "d1": -0.02,
-   "d5": -0.45,
-   "d20": 0.21,
-   "d60": -0.7,
-   "vs_ma20": 0.07,
-   "vs_ma60": -0.29
+   "last": 1333.61,
+   "d1": 0.23,
+   "d5": -0.2,
+   "d20": 0.46,
+   "d60": -0.46,
+   "vs_ma20": 0.31,
+   "vs_ma60": -0.04
   },
   "S&P 500": {
    "last": 7265.61,
@@ -407,6 +398,11 @@
  "news": [
   {
    "src": "국제금융속보",
+   "title": "[1.1] 미국 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37846&mn=001002&skey=&sval=&pg=1&pp=10"
+  },
+  {
+   "src": "국제금융속보",
    "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10"
   },
@@ -421,9 +417,9 @@
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "국제금융속보",
-   "title": "[12.28] 12월 FOMC 의사록 공개 예정, 연준의 매파적 시각 확인될 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37833&mn=001002&skey=&sval=&pg=1&pp=10"
+   "src": "KCIF 이슈브리핑",
+   "title": "[1.1] 미국 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37846&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
    "src": "KCIF 이슈브리핑",
@@ -441,9 +437,9 @@
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
-   "src": "KCIF 이슈브리핑",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10"
+   "src": "KCIF 분석보고서",
+   "title": "[1.1] 미국 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37846&mn=001002&skey=&sval=&pg=1&pp=10"
   },
   {
    "src": "KCIF 분석보고서",
@@ -459,11 +455,6 @@
    "src": "KCIF 분석보고서",
    "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10"
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10"
   },
   {
    "src": "연합뉴스 경제",
@@ -471,14 +462,34 @@
    "link": "https://www.yna.co.kr/view/AKR20261230108600051"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
-   "link": "https://www.yna.co.kr/view/AKR20270101010800072"
+   "src": "한국경제 증권",
+   "title": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑]",
+   "link": "https://www.hankyung.com/article/2027010146247"
   },
   {
-   "src": "연합뉴스 경제",
-   "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
-   "link": "https://www.yna.co.kr/view/AKR20261231077600008"
+   "src": "한국경제 증권",
+   "title": "코스피 7000 찍어도 안착은 글쎄…삼전·하이닉스 전고점 회복도 난망 [2027 주식투자 가이드]",
+   "link": "https://www.hankyung.com/article/202612286773i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "“AI 주가 변동성 일시적…올해는 美주식·금·원자재〔AB 분석〕",
+   "link": "https://www.hankyung.com/article/202612252479i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "'9천피' 찍고 반토막 났는데…투자 대가 7인이 본 새해 증시",
+   "link": "https://www.hankyung.com/article/2026123139591"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202701014463i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
+   "link": "https://www.hankyung.com/article/2026123139701"
   },
   {
    "src": "매일경제 증권",
@@ -492,28 +503,33 @@
   },
   {
    "src": "Investing.com",
-   "title": "Ooma CFO sells $309,853 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/ooma-cfo-sells-309853-in-company-stock-93CH-5109488"
+   "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+   "link": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546"
   },
   {
    "src": "Investing.com",
-   "title": "Sports Entertainment Gaming Global receives Nasdaq delisting notice, enacts reverse stock split",
-   "link": "https://www.investing.com/news/sec-filings/sports-entertainment-gaming-global-receives-nasdaq-delisting-notice-enacts-reverse-stock-split-93CH-5109487"
+   "title": "Beta Technologies CEO Kyle Clark sells $669,831 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/beta-technologies-ceo-kyle-clark-sells-669831-in-company-stock-93CH-5109563"
   },
   {
    "src": "Investing.com",
-   "title": "Major holder buys $22,650 in CV Sciences stock",
-   "link": "https://www.investing.com/news/insider-trading-news/major-holder-buys-22650-in-cv-sciences-stock-93CH-5109486"
+   "title": "Saba Capital buys $16,668 in BNY Mellon Strategic Municipals",
+   "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-16668-in-bny-mellon-strategic-municipals-93CH-5109562"
   },
   {
    "src": "Investing.com",
-   "title": "Alphabet director Frances Arnold sells $22,733 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/alphabet-director-frances-arnold-sells-22733-in-stock-93CH-5109479"
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
   },
   {
    "src": "Investing.com",
-   "title": "Sama Resources names new CFO, grants stock options",
-   "link": "https://www.investing.com/news/company-news/sama-resources-names-new-cfo-grants-stock-options-93CH-5109447"
+   "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544"
+  },
+  {
+   "src": "Investing.com",
+   "title": "iSpecimen stockholders approve director election, reverse split, and move to Nevada",
+   "link": "https://www.investing.com/news/sec-filings/ispecimen-stockholders-approve-director-election-reverse-split-and-move-to-nevada-93CH-5109543"
   },
   {
    "src": "CNBC Markets",
@@ -554,6 +570,16 @@
    "src": "MarketWatch",
    "title": "How the stock market has been transformed heading into 2027",
    "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "경산시, 일자리 종합계획 마련…\"2030년까지 고용률 64% 달성\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231128900053"
+  },
+  {
+   "src": "연합뉴스 경제",
+   "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
+   "link": "https://www.yna.co.kr/view/AKR20261231103900052"
   },
   {
    "src": "연합뉴스 경제",
@@ -601,6 +627,36 @@
    "link": "https://www.yna.co.kr/view/AKR20261230022800030"
   },
   {
+   "src": "한국경제 증권",
+   "title": "한국은 로봇, 미국 성장주…큰손들이 찍은 새해 투자처는[2027 주식투자 가이드]",
+   "link": "https://www.hankyung.com/article/202612286657i"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "다시 '7천피' 간다는데…투자 고수들의 전망은 달랐다",
+   "link": "https://www.hankyung.com/article/2026123139631"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "'삼전닉스 다음은 뭘까?'…돈 굴리는 고수 106명의 선택",
+   "link": "https://www.hankyung.com/article/2026123139731"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "1월 수익률 '2등 업종'에 주목 [한경 프리미엄9 TODAY]",
+   "link": "https://www.hankyung.com/article/2026123139841"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "1억 넣고도 수익은 6.7만원…여기저기 찔러본 개미가 웃었다",
+   "link": "https://www.hankyung.com/article/2026123139711"
+  },
+  {
+   "src": "한국경제 증권",
+   "title": "\"AI로 돈 버는 기업이 승자…바이오도 주도주 부상\"",
+   "link": "https://www.hankyung.com/article/2026123139751"
+  },
+  {
    "src": "매일경제 증권",
    "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
    "link": "https://www.mk.co.kr/news/stock/12247586"
@@ -624,76 +680,11 @@
    "src": "매일경제 증권",
    "title": "황성엽 “내년 대한민국 자본시장 ‘코리아 프리미엄’ 시대 열 것”",
    "link": "https://www.mk.co.kr/news/stock/12246897"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“중국에 절이라도 하고 싶습니다”…피눈물 코인족들 반색한 이유",
-   "link": "https://www.mk.co.kr/news/stock/12246869"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "[인사] 한양증권",
-   "link": "https://www.mk.co.kr/news/society/12246855"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 샀네",
-   "link": "https://www.mk.co.kr/news/stock/12246838"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
-   "link": "https://www.mk.co.kr/news/stock/12246830"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "[단독] ‘백상예술대상 주관’ HLL중앙, 하이브 품으로…우협 선정",
-   "link": "https://www.mk.co.kr/news/stock/12246798"
-  },
-  {
-   "src": "매일경제 증권",
-   "title": "“자녀에게 이왕 물려줄 돈, 더 불려볼까”…유진證, 증여 특화 상품 출시",
-   "link": "https://www.mk.co.kr/news/stock/12246771"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "은퇴 코앞인데 ‘한달 310만원’ 어디서 나오나…적정 생활비라는데",
-   "link": "https://www.mk.co.kr/news/economy/12247571"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
-   "link": "https://www.mk.co.kr/news/economy/12247195"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "“생활비 월 78만원 줄어 좋아했더니”…자녀 떠난 집 저축액은 32% ‘뚝’ [데이터로 읽는 머니 무브]",
-   "link": "https://www.mk.co.kr/news/economy/12247257"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "'전세의 월세화' 가속 … 서울 오피스텔 가격은 나홀로 상승",
-   "link": "https://www.mk.co.kr/news/economy/12247199"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "[표] 당좌거래정지",
-   "link": "https://www.mk.co.kr/news/economy/12247192"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "[포토] 산은·기은, 서금원에 상록수 수익금 기부",
-   "link": "https://www.mk.co.kr/news/economy/12247190"
-  },
-  {
-   "src": "매일경제 경제",
-   "title": "50대 이상 부부 \"한달 생활비, 310만원이 적당\"",
-   "link": "https://www.mk.co.kr/news/economy/12247187"
   }
  ],
  "news_status": {
   "연합뉴스 경제": 12,
-  "한국경제 증권": "실패 HTTPError",
+  "한국경제 증권": 12,
   "매일경제 증권": 12,
   "매일경제 경제": 12,
   "Yahoo Finance": "실패 HTTPError",
@@ -802,27 +793,6 @@
    "ts": "2026-12-31T09:38:02+09:00",
    "text": "🧿 유안타 AI 미국 주식시장 마감시황(12/31)\n［퀀트 신현용 (02-3770-3634)］\n［시황 이재원 (02-3770-5719)］\n━━━━━━━━━━━━━━━\n🤖 AI 한줄평\n연준 12월 의사록이 추가 금리인상 쪽으로 기운 데다 AI 불확실성까지 번지며 대형 블루칩과 성장주가 일제히 밀렸지만, 디지털 자산(비트코인 +4.00%)과 사이버보안주만은 홀로 역주행한 하루였습니다.\n━━━━━━━━━━━━━━━\n🔥 [1] 오늘의 핵심 이슈 5가지\n1️⃣ 연준 매파 의사록·AI 불확실성에 4대 지수 …",
    "link": "https://t.me/yuantais/14172"
-  },
-  {
-   "src": "한화 투자전략",
-   "time": "12-31 08:20",
-   "ts": "2026-12-31T08:20:59+09:00",
-   "text": "★ 환율 아침 시황 (12/31)\n- 원/달러 환율 1,335.9원 +3.9원\n 달러인덱스 106.97pt +0.16pt\n- 원/달러 환율은 수급과 달러 영향 이어지며 상승 마감. 연말 거래가 한산한 가운데 수출업체 네고 물량 출회 영향이 줄어들고, SK하이닉스 배당 역송금 등을 반영한 커스터디 매수세 등에 따라 환율은 반등 압력. 매파적인 FOMC 의사록으로 달러인덱스 강세도 이어지며 환율 상승 지지. 한편, 트럼프 대통령은 푸틴 대통령과 통화한 사실을 공개하며 러시아-우크라이나 전쟁 종전 기대…",
-   "link": "https://t.me/hanwhastrategy/29565"
-  },
-  {
-   "src": "한화 투자전략",
-   "time": "12-31 08:20",
-   "ts": "2026-12-31T08:20:37+09:00",
-   "text": "★ 주식 아침 시황 (12/31)\n- 다우지수 49,962.51pt -0.98%\n  S&P500지수 7,331.44pt -0.84%\n  나스닥지수 24,729.82pt -0.83%\n- 뉴욕 증시는 AI 관련 악재와 긴축 우려가 겹치며 하락 마감. 오라클이 브로드컴 자금으로 오픈AI용 맞춤형 칩을 구매한다는 소식에 엔비디아(-2.46%) 약세. 스페이스X(-2.27%)는 그록 학습에 앤트로픽 모델을 무단 사용했다는 의혹이 보도되며 주가 하락. FOMC 의사록에서 추가 금리 인상 의지가 확인된 것도 …",
-   "link": "https://t.me/hanwhastrategy/29564"
-  },
-  {
-   "src": "한화 투자전략",
-   "time": "12-31 08:20",
-   "ts": "2026-12-31T08:20:14+09:00",
-   "text": "★ 채권 아침 시황 (12/31)\n- 미 국채 2년물 4.852% -1.0bp\n  미 국채 10년물 5.074% +1.0bp\n- 미 국채 시장은 경제지표와 유가를 살피며 혼조 마감. FOMC 의사록 경계감으로 장 초반 금리 상승. 이후 12월 시카고 PMI가 예상치를 밑돌고 유가가 하락하며 시장 강세 압력. FOMC 의사록에서 대부분의 참가자가 추가 금리 인상이 적절하다고 판단했으나 시장 영향은 제한적. 두 명의 위원은 빅 스텝 가능성도 제기",
-   "link": "https://t.me/hanwhastrategy/29563"
   }
  ],
  "telegram_status": {
@@ -841,7 +811,7 @@
   "한투 매크로": 0,
   "신한 전략": 0,
   "KB 시황(하인환)": 0,
-  "한화 투자전략": 3,
+  "한화 투자전략": 0,
   "유안타 투자전략": 3,
   "현대차 투자전략": 0
  },
@@ -1486,6 +1456,12 @@
  "kcif": [
   {
    "src": "국제금융속보",
+   "title": "[1.1] 미국 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37846&mn=001002&skey=&sval=&pg=1&pp=10",
+   "body": ""
+  },
+  {
+   "src": "국제금융속보",
    "title": "[12.31] 12월 FOMC 의사록, 추가 인상 적절하다는 의견 다수. 0.50%p 인상 주장도 제기 등",
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37842&mn=001002&skey=&sval=&pg=1&pp=10",
    "body": ""
@@ -1503,9 +1479,9 @@
    "body": ""
   },
   {
-   "src": "국제금융속보",
-   "title": "[12.28] 12월 FOMC 의사록 공개 예정, 연준의 매파적 시각 확인될 가능성 등",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37833&mn=001002&skey=&sval=&pg=1&pp=10",
+   "src": "KCIF 이슈브리핑",
+   "title": "[1.1] 미국 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37846&mn=001002&skey=&sval=&pg=1&pp=10",
    "body": ""
   },
   {
@@ -1527,9 +1503,9 @@
    "body": ""
   },
   {
-   "src": "KCIF 이슈브리핑",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10",
+   "src": "KCIF 분석보고서",
+   "title": "[1.1] 미국 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 등",
+   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37846&mn=001002&skey=&sval=&pg=1&pp=10",
    "body": ""
   },
   {
@@ -1548,12 +1524,6 @@
    "src": "KCIF 분석보고서",
    "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
    "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37839&mn=001002&skey=&sval=&pg=1&pp=10",
-   "body": ""
-  },
-  {
-   "src": "KCIF 분석보고서",
-   "title": "[은행] 글로벌 은행산업 트렌드(12.28)",
-   "link": "https://www.kcif.or.kr/annual/reportView?rpt_no=37836&mn=001003&pe=003005&skey=&sval=&pg=1&pp=10",
    "body": ""
   }
  ],
@@ -1570,38 +1540,43 @@
   "AI 응용·보안",
   "국내 테마"
  ],
- "headline_title": "매파적 연준 의사록과 지정학 노이즈 속 관망",
- "summary": "연말 뉴욕증시는 12월 FOMC 의사록에서 추가 인상 가능성이 제기되고 지정학적 불안이 겹치면서 국채금리와 유가가 급등하여 기술주 중심의 조정을 겪었습니다. 달러 강세 가속과 반도체 상대강도 약화라는 선행 신호가 위험자산에 부담을 주는 혼재 국면입니다. 국내 증시는 연말 휴장 이후 글로벌 금리 상승과 지정학 노이즈를 반영하며 출발할 것으로 예상됩니다. 향후 1~2주는 고용보고서와 CPI 등 주요 매크로 지표 발표를 앞두고 변동성 장세가 이어질 전망입니다. 증권사 채널에 따르면 금리 안정 여부와 연초 수급 되돌림이 지수의 향방을 결정할 핵심 요인입니다.",
+ "headline_title": "트럼프 정책 불확실성과 금리 급등 여파 속 신규 매수 보류 및 관망",
+ "summary": "미국에서 트럼프 대통령의 이란 공격 검토 및 정제 구리 관세 부과 등 대외 정책 불확실성이 불거지며 물가 및 국채금리(10년물 5.20%)가 급등했고, 이는 뉴욕증시 3대 지수의 나흘 연속 하락과 기술주 매물 출회로 이어졌습니다. 이 여파로 국내 증시 역시 코스피가 1.16% 하락하고 원달러 환율이 상승하는 등 위험회피 심리가 확산되었습니다. 국제금융센터 보고서에 따르면 12월 FOMC 의사록에서 추가 인상 필요성이 대다수 제기되는 등 글로벌 재긴축 우려가 상단을 제한하고 있습니다. 미래에셋증권 서상영 시황에 따르면 향후 1월 8일 고용보고서 발표 전까지 미 국채금리의 하향 안정 여부와 지정학적 이슈에 따른 변동성에 유의할 필요가 있습니다.",
  "issues": [
   {
-   "title": "12월 FOMC 의사록 매파적 기조 확인",
-   "detail": "국제금융센터 보고서에 따르면 12월 FOMC 의사록에서 대부분의 참가자가 인플레이션 둔화 정체를 지적하며 추가 금리 인상이 적절하다고 판단했고 일부는 0.50%p 인상 주장도 제기했습니다.",
+   "title": "트럼프, 정제 구리 관세 15% 부과 및 이란 공격 검토",
+   "detail": "미국 트럼프 대통령이 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법에 서명하고 이란 재공습 검토 보도가 나오며 WTI 유가가 5.61% 급등하고 구리 가격이 폭등함.",
    "impact": "부정"
   },
   {
-   "title": "트럼프 지정학 리스크 및 원자재 가격 급등",
-   "detail": "트럼프 미 대통령의 이란 공격 재개 검토 및 정제 구리 관세 부과 발표로 WTI가 80.64달러(+5.61%)로 급등하고 구리 가격이 치솟으며 물가 압력을 높였습니다.",
+   "title": "12월 FOMC 의사록 매파적 색채 확인",
+   "detail": "12월 FOMC 의사록에서 인플레이션 둔화세 정체 평가와 함께 추가 인상 적절하다는 의견이 다수 제기되었으며 0.50%p 인상 주장도 포함됨.",
    "impact": "부정"
   },
   {
-   "title": "글로벌 중앙은행 긴축 및 금리 급등",
-   "detail": "미국 10년물 국채 금리가 5.20%를 기록하고 일본이 31년 내 최고 수준으로 금리를 인상하는 등 글로벌 유동성 축소 우려가 커졌습니다.",
+   "title": "미국 10년물 국채금리 5.2% 상회 및 달러 강세",
+   "detail": "지정학적 리스크와 긴축 우려로 미국 10년물 국채금리가 5.20%를 기록했고, 달러지수는 20일 기준 +2.49% 상승하며 위험자산에 역풍으로 작용함.",
+   "impact": "부정"
+  },
+  {
+   "title": "반도체 상대강도 약화 및 AI 투자 비용 우려",
+   "detail": "미국 반도체 상대강도가 -3.68%p를 기록한 가운데, 데이터센터 건설 및 자금조달 비용 증가 우려로 엔비디아(-1.33%) 등 대형 기술주가 부진함.",
    "impact": "부정"
   }
  ],
  "watch": [
-  "1월 8일 미국 고용보고서 발표 및 비농업 고용자수 변화",
-  "1월 12일 미국 CPI 발표 및 인플레이션 정체 여부",
-  "미국 10년물 국채 금리의 5.2% 상회 안착 여부 및 달러지수 동향"
+  "1월 8일 미국 고용보고서 발표 전후의 고용 지표 및 실업률 변화",
+  "미국 10년물 국채금리의 5.2%선 안착 및 하향 안정 여부",
+  "원달러 환율의 1,330원대 등락 및 외국인 수급 방향성"
  ],
  "telegram_takeaways": [
-  "미래에셋 시황: 연초 미 국채 금리의 하향 안정 여부와 CES(6일~), 니덤 컨퍼런스(7일~9일) 계기 AI 투자 수익성 점검 필요",
-  "한화 투자전략: 연말 한산한 거래 속 커스터디 매수세와 매파적 FOMC 의사록이 원/달러 환율 상승 지지"
+  "미래에셋 서상영: 연초 국채금리 하향 안정 여부와 8일 고용보고서, CES 및 니덤 컨퍼런스에서의 AI 투자 수익성 우려 완화가 관건",
+  "유안타 신현용: 연준 12월 의사록의 추가 금리인상 시사 및 AI 불확실성으로 대형 블루칩과 성장주가 약세"
  ],
  "action": "신규 매수 보류 및 현금 유지",
  "action_type": "유지",
- "overnight_us": "미국 증시는 12월 FOMC 의사록의 매파적 기조 확인과 트럼프의 이란 공격 재개 검토설에 따른 국제유가(WTI +5.61%) 급등, 국채 금리 상승(10년물 5.20%)이 겹치며 나스닥(-0.96%) 등 주요 지수가 하락 마감했습니다. 특히 구리 관세 부과 우려로 원자재 가격이 요동치고 AI 인프라 투자 비용 부담이 부각되며 기술주 매물이 출회되었습니다.",
- "korea": "국내 증시는 코스피가 5,178선(-1.16%)으로 하락 마감한 가운데, 연말 휴장 기간 발생한 미 증시 하락과 금리 급등 여파가 연초 투자심리에 부담으로 작용할 전망입니다. 미래에셋증권 시황에 따르면 미 금리 급등에 따른 외국인 수급 불안과 연초 수급 기대가 혼재된 가운데 반도체 및 AI 관련 종목군의 변동성 확대가 불가피합니다.",
+ "overnight_us": "미국 증시는 트럼프의 이란 군사 공격 검토와 정제 구리 관세(15%) 부과 발표에 따른 물가 압력 우려로 10년물 국채금리가 5.2%를 상회하며 다우(-0.88%), 나스닥(-0.96%), S&P500(-0.90%) 등 3대 지수가 나흘 연속 하락 마감했습니다. 국제유가(WTI 80.64달러, +5.61%)와 뉴욕 구리 가격이 급등한 반면, 엔비디아(-1.33%) 등 AI 인프라 투자 비용 증가 우려가 부각된 반도체주는 약세를 보였습니다.",
+ "korea": "국내 증시는 코스피가 5,178(-1.16%)로 하락세를 보인 가운데, 원달러 환율은 1,334원(+0.23%)으로 상승 압력을 받았습니다. 미 국채 금리 급등에 따른 외국인 수급 불안과 연초 수급 기대가 혼재된 가운데, 반도체 업종은 약세를 보인 반면 KODEX 2차전지(+4.08%) 등 일부 테마는 차별화된 흐름을 나타냈습니다.",
  "broker_view": {
   "bullish": 0,
   "neutral": 1,
@@ -1614,7 +1589,7 @@
     "stance": "중립",
     "point": "저점은 높이고 있으나 50일선 저항 돌파 시도 재차 무산. 중·단기 이평선 수렴 가운데 방향성 결정은 이연",
     "caveat": "",
-    "n": 7,
+    "n": 6,
     "link": "https://t.me/shStrategy/7323",
     "date": "12-30 11:07",
     "user": false,
@@ -1765,7 +1740,7 @@
     "stance": "확인필요",
     "point": "",
     "caveat": "",
-    "n": 7,
+    "n": 6,
     "why": "이전 확인된 의견은 중립(12-29), 새 글은 의견이 있어 보이지만 근거 문장을 원문에서 그대로 찾지 못함",
     "link": "https://t.me/yuantais/14175",
     "date": "12-31 17:12",
@@ -1799,7 +1774,7 @@
     "stance": "의견없음",
     "point": "",
     "caveat": "",
-    "n": 10,
+    "n": 9,
     "prev_stance": null,
     "changed": false,
     "trail": [
@@ -1814,7 +1789,7 @@
     "stance": "의견없음",
     "point": "",
     "caveat": "",
-    "n": 3,
+    "n": 2,
     "prev_stance": null,
     "changed": false,
     "trail": [
@@ -1889,7 +1864,7 @@
     "stance": "의견없음",
     "point": "",
     "caveat": "",
-    "n": 13,
+    "n": 10,
     "prev_stance": null,
     "changed": false,
     "trail": [
@@ -1920,63 +1895,63 @@
  },
  "event": {
   "is_major": false,
-  "name": "12월 FOMC 의사록 공개 및 지정학 긴장 고조",
-  "slug": "fomc-minutes-and-geopolitics",
+  "name": "트럼프 지정학 리스크 및 구리 관세 부과",
+  "slug": "trump-geopolitics-copper-tariff",
   "keywords_ko": [
-   "FOMC의사록",
-   "금리인상",
-   "이란공습",
-   "구리관세"
+   "트럼프",
+   "구리관세",
+   "이란공격",
+   "국채금리급등"
   ],
   "keywords_en": [
-   "FOMC",
-   "rate hike",
-   "geopolitics",
-   "copper tariff"
+   "Trump",
+   "Copper Tariff",
+   "Iran",
+   "Bond Yield"
   ]
  },
  "stance": "방어",
- "stance_why": "달러지수 강세(+2.49%)와 반도체 상대강도 부진(-3.68%p)이 동시에 겹쳐 위험자산 상방을 제한하고 있습니다.",
+ "stance_why": "선행 신호 종합 라벨이 '혼재'인 가운데 달러지수(+2.49%)와 반도체 상대강도(-3.68%p)가 위험 영역에 머물러 있어 방어적 자세가 필요합니다.",
  "playbook_check": [
   {
    "id": "PB1",
    "triggered": false,
-   "evidence": "12월 FOMC 의사록에서 추가 인상 의견이 다수 제기되었으나 1월 FOMC 금리 인상 확률 50% 상회 조건은 아직 명백히 충족되지 않음."
+   "evidence": "전략 리뷰 시 이미 집행된 상태임"
   }
  ],
  "thesis_check": [
   {
    "ticker": "MU",
    "status": "유효",
-   "why": "트렌드포스의 PC용 DRAM 가격 전망 하향 조정 등 단기 노이즈가 있으나 HBM 구조적 성장 thesis는 유지됨."
+   "why": "HBM 메모리 수요의 구조적 성장 전망은 유지되나 단기 매크로 노이즈 모니터링 필요"
   },
   {
    "ticker": "AVGO",
    "status": "유효",
-   "why": "AI 가속기 및 맞춤형 칩 수요 지속으로 invalidation 조건인 고객사 자체 칩 개발 가속화는 발생하지 않음."
+   "why": "맞춤형 AI 칩 설계 독보적 지위 유효"
   },
   {
    "ticker": "PANW",
    "status": "유효",
-   "why": "사이버 보안 수요 증가 기조가 이어지고 있어 invalidation 조건 미발생."
+   "why": "AI 도입 확산에 따른 사이버 보안 수요 증가세 지속"
   },
   {
    "ticker": "018260",
    "status": "유효",
-   "why": "기업 AX 전환 수요와 클라우드 솔루션 매출 확대 기대감 유지."
+   "why": "국내 기업 AX 수요에 따른 클라우드 및 솔루션 매출 확대 기대"
   },
   {
    "ticker": "010120",
    "status": "유효",
-   "why": "미국 및 국내 데이터센터 전력 인프라 수주 잔고 증가세 지속."
+   "why": "AI 데이터센터 전력 수요 급증에 따른 초고압 변압기 호황 지속"
   }
  ],
  "usage": {
-  "in": 12871,
-  "out": 1378,
+  "in": 12295,
+  "out": 1530,
   "model": "gemini-3.5-flash-lite"
  },
- "llm_reason": "호출 (시간대 전환(개장 전), Gemini gemini-3.5-flash-lite)",
+ "llm_reason": "호출 (시간대 전환(장중), Gemini gemini-3.5-flash-lite)",
  "satellite": [
   {
    "asset": "미국 반도체",
@@ -2140,8 +2115,7 @@
  "calendar_flags": [],
  "key_figures": [
   "코스피 5,178 (-1.16%)",
-  "코스닥 779.11 (+2.27%)",
-  "원달러 1,330원 (-0.02%)",
+  "원달러 1,334원 (+0.23%)",
   "S&P500 7,266 (-0.9%)",
   "나스닥 24,493 (-0.96%)",
   "VIX 17.69",
@@ -2571,7 +2545,7 @@
   }
  ],
  "tone_ver": 2,
- "tone_status": "새 글 6건 판정, 미판정 0건",
+ "tone_status": "새 글 0건 판정, 미판정 0건",
  "leading_history": [
   {
    "d": "12-18",
@@ -2844,17 +2818,6 @@
    "severity": "중간",
    "created_at": "2026-12-30T10:05+09:00",
    "updated_at": "2026-12-30T10:05+09:00",
-   "versions": 1
-  },
-  {
-   "id": "2026-12-30-year-end-rebalancing",
-   "slug": "year-end-rebalancing",
-   "name": "연말 거래 공백 및 포트폴리오 재편",
-   "title": "연말 배당락 효과를 압도한 수급 장세와 포트폴리오 재편",
-   "one_liner": "배당락 악재에도 개인 매수세와 정책 기대감으로 코스피 5,200선 회복 및 반등 성공",
-   "severity": "중간",
-   "created_at": "2026-12-30T09:04+09:00",
-   "updated_at": "2026-12-30T09:04+09:00",
    "versions": 1
   }
  ],

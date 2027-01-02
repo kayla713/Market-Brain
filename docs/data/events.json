@@ -1,5 +1,16 @@
 [
  {
+  "id": "2027-01-02-iran-airstrike-2027",
+  "slug": "iran-airstrike-2027",
+  "name": "미국·이스라엘 이란 공습 재개",
+  "title": "미국·이스라엘의 이란 공습 재개에 따른 글로벌 금융시장 충격 리서치",
+  "one_liner": "미국·이스라엘의 이란 공습 재개로 WTI 유가 5.91% 급등 및 글로벌 증시 하락",
+  "severity": "높음",
+  "created_at": "2027-01-02T17:04+09:00",
+  "updated_at": "2027-01-02T17:04+09:00",
+  "versions": 1
+ },
+ {
   "id": "2027-01-02-iran-airstrike-oil-surge",
   "slug": "iran-airstrike-oil-surge",
   "name": "미·이스라엘 이란 공습 재개 및 유가 급등",
@@ -646,17 +657,6 @@
   "severity": "중간",
   "created_at": "2026-12-09T16:38+09:00",
   "updated_at": "2026-12-09T16:38+09:00",
-  "versions": 1
- },
- {
-  "id": "2026-12-08-dec-fomc-and-tech-correction",
-  "slug": "dec-fomc-and-tech-correction",
-  "name": "미국 12월 FOMC 회의 및 기술주 조정",
-  "title": "미국 12월 FOMC 경계감과 기술주 조정: 국내 증시의 차별화 반등",
-  "one_liner": "미 FOMC와 기술주 약세에도 국내 코스닥은 저가 매수세에 힘입어 강세 마감",
-  "severity": "중간",
-  "created_at": "2026-12-08T15:47+09:00",
-  "updated_at": "2026-12-08T15:47+09:00",
   "versions": 1
  }
 ]

@@ -1,5 +1,16 @@
 [
  {
+  "id": "2027-01-02-us-israel-iran-airstrike-oil-surge",
+  "slug": "us-israel-iran-airstrike-oil-surge",
+  "name": "미국·이스라엘 이란 공습 재개 및 유가 급등",
+  "title": "미국·이스라엘의 이란 공습 재개 및 글로벌 유가 급등 리서치 보고서",
+  "one_liner": "미·이스라엘 이란 공습 재개와 WTI 급등, 인플레이션 및 고금리 우려 확산",
+  "severity": "높음",
+  "created_at": "2027-01-02T13:37+09:00",
+  "updated_at": "2027-01-02T13:37+09:00",
+  "versions": 1
+ },
+ {
   "id": "2027-01-01-us-rate-spike-copper-tariff",
   "slug": "us-rate-spike-copper-tariff",
   "name": "미국 국채금리 급등 및 구리 관세 부과",
@@ -646,17 +657,6 @@
   "severity": "중간",
   "created_at": "2026-12-08T15:36+09:00",
   "updated_at": "2026-12-08T15:36+09:00",
-  "versions": 1
- },
- {
-  "id": "2026-12-08-us-tech-noise-fomc",
-  "slug": "us-tech-noise-fomc",
-  "name": "미국 기술주 노이즈 및 FOMC 경계감",
-  "title": "미국 기술주 노이즈 및 FOMC 경계감 속 국내 증시 반등",
-  "one_liner": "미국 대형 기술주 악재와 FOMC 경계감에도 국내 증시는 견조한 흐름을 보이며 상승 마감했습니다.",
-  "severity": "중간",
-  "created_at": "2026-12-08T15:23+09:00",
-  "updated_at": "2026-12-08T15:23+09:00",
   "versions": 1
  }
 ]

@@ -106,7 +106,12 @@
     "국내 대형": 5
    },
    "why": "원화 강세 전환에 따른 국내 자산 매력도 상승 반영",
-   "status": "대기"
+   "status": "대기",
+   "trigger": {
+    "metric": "USD/KRW",
+    "op": "<=",
+    "level": 1300.0
+   }
   }
  ],
  "playbook_log": [

@@ -1,0 +1,323 @@
+{
+ "id": "2027-01-02-iran-airstrikes-oil-surge",
+ "slug": "iran-airstrikes-oil-surge",
+ "name": "미·이스라엘 이란 공습 재개 및 국제유가 급등",
+ "created_at": "2027-01-02T13:45+09:00",
+ "updated_at": "2027-01-02T13:45+09:00",
+ "as_of": "2027-01-02 13:44 KST",
+ "versions": 1,
+ "shock": [],
+ "key_figures": [
+  "코스피 5,178 (-1.16%)",
+  "코스닥 779.11 (+2.27%)",
+  "원달러 1,327원 (-0.51%)",
+  "S&P500 7,266 (-0.9%)",
+  "나스닥 24,493 (-0.96%)",
+  "VIX 17.69",
+  "미10년물 5.20%",
+  "WTI 80.87$ (+5.91%)",
+  "금ETF 326.88 (+1.44%)",
+  "KODEX반도체 87,275 (-0.77%)",
+  "KODEX2차전지 14,030 (+4.08%)"
+ ],
+ "intraday": {},
+ "portfolio": {
+  "국내 대형": 10,
+  "국내 테마": 0,
+  "미국 대형": 22,
+  "미국 반도체": 4,
+  "AI 응용·보안": 8,
+  "미국 단기국채": 36,
+  "국내 단기채·CD": 15,
+  "장기채": 0,
+  "현금": 5
+ },
+ "report": {
+  "title": "미·이스라엘 이란 공습 재개에 따른 지정학적 리스크 및 국제유가 급등 리서치 보고서",
+  "one_liner": "미·이스라엘의 이란 공습 재개로 WTI 유가가 5.9% 급등하며 인플레이션 우려와 글로벌 증시 하방 압력이 확대됨.",
+  "severity": "높음",
+  "what_happened": [
+   "(2026년 12월 31일~2027년 1월 1일) 미국과 이스라엘이 이란에 대한 공습을 재개하였으며, 테헤란 등 주요 도시에 폭발음이 발생하고 미군은 초대형 비핵폭탄(MOAB)을 동원함.",
+   "(2027년 1월 1일~2일) 이란 측도 미사일로 반격에 나섰으며, 트럼프 미국 대통령은 공습이 매우 성공적인 결과를 거두고 있다고 언급함.",
+   "(2027년 1월 2일 02:23) 대한민국 산업통상자원부는 이란 공습 재개에 따른 원유 수급 비상 점검 및 모니터링에 착수함.",
+   "(2027년 1월 2일 기준) 국제유가(WTI)가 80.87달러로 5.91% 급등하였고, 글로벌 증시 및 비트코인 등 위험자산이 동반 약세를 보임."
+  ],
+  "why_it_matters": "미국과 이스라엘의 이란 공습 재개는 단순한 지정학적 갈등을 넘어 원유 공급 차질 우려를 자극하여 국제유가 급등(WTI 80.87달러)을 야기했다. 유가 급등은 인플레이션 압력을 재부각시키며 연방준비제도(Fed)의 고금리 장기화 내지 추가 금리 인상 전망으로 이어져 위험자산 선호 심리를 위축시키고 자산 가격 전반에 하방 압력을 가한다.",
+  "market_reaction": "국제유가(WTI)는 5.91% 급등한 80.87달러를 기록했으며, 안전자산 선호와 인플레이션 우려 속에서 미 10년물 국채 금리는 5.20%로, 금 ETF는 1.44% 상승했다. 반면 미국 증시는 S&P500(-0.9%)과 나스닥(-0.96%)이 하락 마감했고, 국내 코스피 역시 5,178선으로 1.16% 하락했다. 암호화폐 시장에서는 비트코인이 공습 소식에 4% 급락세를 보였다.",
+  "broker_takes": [
+   "하나증권 이재만: 미국·이스라엘의 이란 공습으로 인한 금융시장의 향후 방향성은 국제유가의 상승 폭과 지속 기간에 달렸으며, 초기에는 인플레이션 우려와 통화정책 완화 기대 약화로 주식시장 PER 하락이 예상되고 고유가 장기화 시 기업 EPS 하향 조정으로 이어질 수 있음.",
+   "하나증권 리서치센터: 이번 사태는 단순한 지정학적 위험 확대를 넘어 원유 공급 충격으로 이어질 수 있다는 점에서 주목해야 하며, 채권시장은 안전자산 선호와 인플레이션 압력의 충돌 국면에 진입함."
+  ],
+  "scenarios": [
+   {
+    "name": "단기 국지적 충돌 그침",
+    "likelihood": "중간",
+    "trigger": "추가 확전 없이 외교적 타협 모멘텀 발생 및 유가 안정",
+    "market": "유가 상승분 반납 및 위험자산 반등",
+    "portfolio": "현 비중 유지 및 낙폭 과대 자산 매수 고려"
+   },
+   {
+    "name": "고유가 장기화 및 공급망 차질",
+    "likelihood": "높음",
+    "trigger": "호르무즈 해협 봉쇄 및 산유국 시설 피해 확대",
+    "market": "인플레이션 재발, 고금리 장기화로 주식시장 PER 및 EPS 동반 하락",
+    "portfolio": "단기국채 및 원자재·에너지 관련 방어적 비중 확대"
+   },
+   {
+    "name": "전면전으로 확전",
+    "likelihood": "낮음",
+    "trigger": "중동 전역으로 전쟁 확산 및 글로벌 공급망 마비",
+    "market": "글로벌 증시 서킷브레이커 수준의 폭락 및 안전자산(달러, 금) 급등",
+    "portfolio": "현금 및 안전자산 비중 극대화"
+   }
+  ],
+  "historical_analogs": [
+   "과거 중동 지정학적 위기 발생 시기 원유 공급 차질 우려로 인한 단기 유가 급등 및 글로벌 증시 일시 조정 사례"
+  ],
+  "watch_next": [
+   "호르무즈 해협 운항 차질 및 주변 산유국 에너지 시설 피해 여부",
+   "한국 산업부의 원유 수급 및 비상대응 조치 결과",
+   "미국 채권시장(미 10년물 5.20% 상회 여부) 및 연준 통화정책 경로 전망",
+   "국제유가(WTI 80달러선 안착 여부) 추가 추이"
+  ],
+  "portfolio_note": "현재 포트폴리오는 미국 단기국채(36%), 국내 단기채·CD(15%) 등 현금성 및 단기 안전자산 비중이 과반을 차지하고 있어 지정학적 충격에 대한 방어력이 양호하다. 다만 유가 급등에 따른 고금리 장기화 리스크가 커지고 있으므로 위험자산(미국 대형 22%, 국내 대형 10% 등)의 변동성 확대에 유의할 필요가 있다.",
+  "bottom_line": "이란 공습 재개에 따른 유가 급등은 인플레이션과 고금리 우려를 자극하므로, 유가의 상승 지속성과 채권금리 추이를 면밀히 모니터링하며 방어적 태세를 유지해야 한다.",
+  "key_sources": [
+   "이란 공습 재개에 산업부 원유 수급 긴급 점검 (연합뉴스TV)",
+   "트럼프, 새해 첫날 이란 공습 재개…테헤란 등 주요도시 폭발음 (연합뉴스)",
+   "“국제유가 다시 100달러”…트럼프 이란 공습, ‘고유가 악몽’ 재현되나 (에너지경제신문)",
+   "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑ (문화일보)",
+   "미국·이스라엘의 이란 공습과 금융시장 영향 (하나증권 주식전략)"
+  ],
+  "usage": {
+   "in": 3589,
+   "out": 1516,
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
+ "sources": {
+  "ko": [
+   {
+    "title": "이란 공습 재개에 산업부 \"원유 수급 긴급 점검\" - 연합뉴스TV",
+    "desc": "이란 공습 재개에 산업부 \"원유 수급 긴급 점검\" 연합뉴스TV",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13V1g2eElrN2Nfd3FVbWl6OGc3YTRkWGdKNHBEaEV3T0FsazRYU1R4U1RuMEFMTlItaFpoamxCOXdGbThMYlFrVTBQN0FCT2dRQ2xjNWVaYVNGNnEzUzFDcTZHaThLV1k?oc=5",
+    "pub": "Sat, 02 Jan 2027 02:23"
+   },
+   {
+    "title": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불안↑ - 뉴스핌",
+    "desc": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불안↑ 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lMGJuNnRfdjNWMGlQczdQLU85US05V0lrUUUtUmcxZ2x5U0ZCdTRmWC01dXZFMnBpOTlrMTNncmhYRTliLWE3eVQ0ekpuY1ZNeXNrUmNXaXR2MThZ?oc=5",
+    "pub": "Sat, 02 Jan 2027 03:28"
+   },
+   {
+    "title": "트럼프, 새해 첫날 이란 공습 재개…테헤란 등 주요도시 폭발음(종합) - 연합뉴스",
+    "desc": "트럼프, 새해 첫날 이란 공습 재개…테헤란 등 주요도시 폭발음(종합) 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhSzhPc2IxcHBLZGhMUDdVeldGcnhpNFY1bXhEaG1vYnlFaU9SUEFSRDhCTFlFODBnM2RGUzRTWUlqRF9UbDVYLTJpb01JX2hwX0xLSXM3Vi1rVknSAWBBVV95cUxPdjZTUkhtVlBSS3hlYjBTM250ZFc4M2luVkJmVjBvSjlocGpERFRZSS1DYjVmdV9xRE9BMXVZZGVFSkViREdVTzJVZmtwM0VEamZpOXNpRjl3VjU3R01uR3Y?oc=5",
+    "pub": "Fri, 01 Jan 2027 23:29"
+   },
+   {
+    "title": "진보당, 美 이란 공습 규탄…“청해부대 확대 배치 즉각 중단해야” - 해사신문",
+    "desc": "진보당, 美 이란 공습 규탄…“청해부대 확대 배치 즉각 중단해야” 해사신문",
+    "src": "해사신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aczlobjh6TWZ1enNhMkdIQk8tcU5LcU12WFZFQm4yTXhpX3A4TnJ2TnpBTzQ4NTNzRTVDNWE5VG5TRmVfLW1MTXZqMjl4OTVzcjNlR2RXem5zVHNzVFpBN2s0UjhiaGVjOXNR?oc=5",
+    "pub": "Sat, 02 Jan 2027 03:29"
+   },
+   {
+    "title": "미국·이스라엘, 이란 공습 재개‥\"이스라엘서도 폭발음\" - MBC 뉴스",
+    "desc": "미국·이스라엘, 이란 공습 재개‥\"이스라엘서도 폭발음\" MBC 뉴스",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PcnhyT0JOazRmSUxhZWQ4cF9SSmF0RXJXR0M4U3hCcEhnVF9Zb3ZCV0VQMS1aQkFUbllBbHFIYnRZcFh6dkd6WGhralRqSTVuWHlwX3pERlRvR2lfNWF2WjlPTlFQcDJKM01uRkIyemtHU1hjYXfSAXZBVV95cUxNb19hRHlRNTg5UEdwWV9aR21rNmI4SDhUcmxRYnVWM3ZrNHl1TW1rUTVFX25UUDUySzBRUHRKUXU0Tmc3djZSY0xVbDNJdUZmNF9nVWZFQ2s2dEV3V2JTTlhaMHp6ZWJGMXpuN0NhZ1ZfSHRBcVdB?oc=5",
+    "pub": "Fri, 01 Jan 2027 23:45"
+   },
+   {
+    "title": "[뉴스특보] 트럼프, 새해 첫날 이란 공습 재개…명분과 타깃은? - 연합뉴스 한민족센터",
+    "desc": "[뉴스특보] 트럼프, 새해 첫날 이란 공습 재개…명분과 타깃은? 연합뉴스 한민족센터",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nbU9KVEZYTmNLWDI1UUFLaTNWLXJ3bjdaVzR4V3oyaDFfV2pEVVB1TDZaMlJ6Yy13aFo3d0tkRFVVVVItRlZWQURwSzRMZzFaWFlXaHlKdEc0am80dERYelA4TU1fMEplWUpkeTZsMkc3akJt?oc=5",
+    "pub": "Sat, 02 Jan 2027 04:20"
+   },
+   {
+    "title": "“국제유가 다시 100달러”…트럼프 이란 공습, ‘고유가 악몽’ 재현되나 [이슈+] - 에너지경제신문",
+    "desc": "“국제유가 다시 100달러”…트럼프 이란 공습, ‘고유가 악몽’ 재현되나 [이슈+] 에너지경제신문",
+    "src": "에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hckdZS2hCdzRZbm10X0NacFpYX3ZGaktuMXJTQkpua2djUzZWbEFCWVN3elgybldlTWswLURnRXB0eTNnbE95amRGWkdrMncwazhiRVNvd1dTWnRTM2FEZ2tEQQ?oc=5",
+    "pub": "Sat, 02 Jan 2027 03:30"
+   },
+   {
+    "title": "휘발유 최고가격제 해제된 날 美 이란 공습… 산업부 “원유 수급 모니터링… 비상시 모든 수단\" - Chosunbiz",
+    "desc": "휘발유 최고가격제 해제된 날 美 이란 공습… 산업부 “원유 수급 모니터링… 비상시 모든 수단\" Chosunbiz",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZUtCN0NkUGVHV090TVo5S3NMenZESnZWUzR3NzRNdlVCTWNDRXpvbUFma0xvTlFOWWYtTVdMMnBmNTY3X2JPMkE4czI5NldRaE9FTGlZdVY0QzZad2dEZmU3bHRRWjNONC10UkNmUFIwVUljZnEtU1hfN0VTblIzZkJ4eGpsUdIBmgFBVV95cUxNcHNNWlFIaEZBZ0hCdVNhWHV3SWx2RFl5dV90N2w2dUNfaEhxWHF5ckl3RVBYQ05vLTlsRnVQbXUyRXNTdHpmUVRQMHBlVERsdFRvQWRMaDZpdzNKTFJEZ1hqN3FDSHRaY0lXUlFfYk85bVJTMnVEUHl1RVJPQnVCTmpWb0RZWll5VVp4Y3dvUWczLXkwQ2owbGxn?oc=5",
+    "pub": "Sat, 02 Jan 2027 02:27"
+   },
+   {
+    "title": "“미국·이스라엘, 이란 공습 재개”…테헤란 등 곳곳서 폭발음 - KBS 뉴스",
+    "desc": "“미국·이스라엘, 이란 공습 재개”…테헤란 등 곳곳서 폭발음 KBS 뉴스",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95Z24zU1NJWjZwQi03bjk2NWdYSmRRWjFFTnZZV2hzaG9oOVlWVDc3T0EtWGR3Qy1heTZseHM1S2hyRmIzLVo3NFA2UUZwbWN0cHJrdV9mOFF3TVNoTHBEOTVkNHdidw?oc=5",
+    "pub": "Fri, 01 Jan 2027 22:51"
+   },
+   {
+    "title": "美·이스라엘, 새해 첫날 이란 공습 재개…이란도 미사일 반격 - 전자신문",
+    "desc": "美·이스라엘, 새해 첫날 이란 공습 재개…이란도 미사일 반격 전자신문",
+    "src": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuQVlTWHlvSzJvdnJwbUJ2eVQ4N0hzUU1yYlpxNFluYzNMd25qNUtFRlNqR180a3FHSWN3TUlrdGVsZGdncUNlMjBlcU5lZw?oc=5",
+    "pub": "Sat, 02 Jan 2027 01:46"
+   },
+   {
+    "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑ - 문화일보",
+    "desc": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑ 문화일보",
+    "src": "문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYW9ZWjJrUWVmRzBsMkxpaWJfZWNnVDQ5V2Itc3piN1NWZjVaWkNjQWx0LTU0Y3VhWURpQ2REaktGcWlWX0phQnVMZnZTS0VT?oc=5",
+    "pub": "Sat, 02 Jan 2027 02:35"
+   },
+   {
+    "title": "미군, 이란 공습에 초대형 비핵폭탄 투하…'모든 폭탄의 어머니' 동원 - 전남일보|진일보",
+    "desc": "미군, 이란 공습에 초대형 비핵폭탄 투하…'모든 폭탄의 어머니' 동원 전남일보|진일보",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VFN0QURaQjRFdUVHOHN4THNpUXVFSjZ5VVhmUWtzQ1NZa1dJUENWZXZzM1JyVHYxWG9fNEYyS3FDbXR4U1JMTVFDQ3ZTeUtMeFQtV0x2ZjE4SHRTX0VrT08wb0tqem8wckdwVHFURQ?oc=5",
+    "pub": "Sat, 02 Jan 2027 01:52"
+   },
+   {
+    "title": "“재앙적 전쟁” “트럼프 지지”···이란 공습에 미국 정치권 엇갈린 반응 [미, 이란 공습 재개] - 경향신문",
+    "desc": "“재앙적 전쟁” “트럼프 지지”···이란 공습에 미국 정치권 엇갈린 반응 [미, 이란 공습 재개] 경향신문",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OYjVSbVV3bHI1RmlZN3NuUW5NZnlLSUY1ZlphRGxLZC1abDlvUUVNdVNfUlpvU3Yyemc5TVZLcDF3dTNyOGRaNWRRWFppSlNRYjJFSmNoNWs3d9IBX0FVX3lxTE80ai03RmJ2V2tteDBfOTF2UlFHbkU2QUxuSC1NMHZBYXhTUjVJTFlycUFoa2JwMW40djlaWWxyTEdWUVY2UTRTeWYzM3d4X3BRNWViWnlsSG5mOEdWc21R?oc=5",
+    "pub": "Sat, 02 Jan 2027 01:15"
+   },
+   {
+    "title": "[그래픽] 미국-이스라엘 이란 공습 재개 - 연합뉴스",
+    "desc": "[그래픽] 미국-이스라엘 이란 공습 재개 연합뉴스",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xcjlaemNRazZQX3hDOTRJUTFrSUlTeHJja3FZUndvMmxsVEhqQkJrdV9vMW9NTEdTMV91aWpRRm45UVpfbEZLQVhZSU51dFljeDZIcWtLWlRrc0XSAWBBVV95cUxQMk9BaUdlX3JIdUViSFRPUmV3WU5FelNUQjdlT1d2emc1eUg2Zm5idmE4TTBPdUtldXpfdUVxcTZ2YmMwdWlsNnN0Wl92alNqOEZmMTB2ZzFWTlI5VnlTaXg?oc=5",
+    "pub": "Sat, 02 Jan 2027 00:49"
+   },
+   {
+    "title": "비트코인 4% 급락…이란 공습 재개에 유가도 '폭풍전야' - 뉴스핌",
+    "desc": "비트코인 4% 급락…이란 공습 재개에 유가도 '폭풍전야' 뉴스핌",
+    "src": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05Y1dhb1R6QWJJT1Q1UTJGRFVmRkcxSDFVQ0J6VTNQelBFSlNlYTdmSll1aV9EVV9mZUZZRmtzMVNMVTZ1dzN6VG9kRWhjc1hZazNNcjVoNTJsTllt?oc=5",
+    "pub": "Sat, 02 Jan 2027 01:15"
+   }
+  ],
+  "en": [
+   {
+    "title": "U.S. Democrats condemn Iran strikes, vow to use control of Congress to end war - Haaretz",
+    "desc": "U.S. Democrats condemn Iran strikes, vow to use control of Congress to end war Haaretz",
+    "src": "Haaretz",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdmtsWTNra1A5YTRTVXhrdU96bGxLOGtPODlVOXg5N1lEU2ZZRmxKRGh6b213YjNtTnpLWjkyNTc5TlpHdG9hQjRSVHdpWU9RSENFZUVtMm9OZS03WFVMbHl1X2owY203V2dqMjExNlR0ZjlJeHBVbWxhSmRjNnRhX3ZWZUh4SjdxczdBRVdhQ3dnaDdOa2cxaTQ2elRYQ2ZTUDZRcTZJdzJQZ0tvcUpBUzMyZndVc2FBOG1GVjhTbTVJQ0swMGdRbFdfQV9jN3hMTnVueHl3dHRSb1pmSVlKMkpqV0lXUTJwTHF0bjN1akxody1ORUF4NUtzTTBWN2dQTm5iZ2JCaw?oc=5",
+    "pub": "Sat, 02 Jan 2027 01:55"
+   },
+   {
+    "title": "US, Israel launch Iran airstrikes in major escalation of conflict - Nikkei Asia",
+    "desc": "US, Israel launch Iran airstrikes in major escalation of conflict Nikkei Asia",
+    "src": "Nikkei Asia",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTRkUEpnU2RneDZiQ0V6SVN3NDVWc0ZxejRpWHVMdl85ckctNDNOeDJDWTAzUWl1OEV3eF84QVM2RV9kWTNTNXpFUEJHME9fUUVnVHdyeFNmb0NOZ0NWSG9aZ2NRX0czdkV6S0c4dDFYRWpESUx1US1YTGIxMzNkWEdLT1UwaFU3ZjN0WXV4QnJqaUpMTG9XcWoxQXpfQ3g0M1JhSkRwUG55MEZMVl9aOUg2dGFvZHNpcklzMXlB?oc=5",
+    "pub": "Sat, 02 Jan 2027 00:02"
+   },
+   {
+    "title": "President weighing new Iran airstrikes - Northwest Arkansas Democrat-Gazette",
+    "desc": "President weighing new Iran airstrikes Northwest Arkansas Democrat-Gazette",
+    "src": "Northwest Arkansas Democrat-Gazette",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzN0Y0xablZfRjNDQVRfdDEzNmFnNkxvQVNSNk91OTZnNTFpTlEyNHBWX3FmZHFWNW1CUHpUNEV1ZlNTZGxBUUNKLU1kdko2OUJ5dzJ5Nkx2OVQyYjNsUTdubjNrbzZsTmZmMzNtbmsyV2dmQlJydGRfQUZYVzU0T3ptY1lDVjBHeFE?oc=5",
+    "pub": "Fri, 01 Jan 2027 09:12"
+   },
+   {
+    "title": "Trump Says Iran Airstrikes Are Achieving Very Successful Results - 조선일보",
+    "desc": "Trump Says Iran Airstrikes Are Achieving Very Successful Results 조선일보",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHVIVHpPam93SXFEZXFqQnpPWmNKNjdHZWgtaVJpdWM5enVPQnFndUVUdTVkMy0ybUVMYU95cHRZaF9YSVBDWXQxdWlfMFpTRTMwajJ4bmJQVnRXQU1UQnJPVEdMMmxsS21ndkFvMEZrTlI1R3hhekRYQVBkYlhxb1lYUEI?oc=5",
+    "pub": "Sat, 02 Jan 2027 01:36"
+   },
+   {
+    "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+    "desc": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist Reuters",
+    "src": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:08"
+   },
+   {
+    "title": "New year’s resolutions for miners navigating geopolitical risk in 2027 - Mining.com",
+    "desc": "New year’s resolutions for miners navigating geopolitical risk in 2027 Mining.com",
+    "src": "Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN2NkenFvclNHNkdYY3ljb3JjWmpMWm42MWtxaUpxeE5XV2k2ejIxSndmaGdUejJYRktlQjVhMlZCdWkwZ1JjcU13TWFlRkFtR2FEdGNyckxFeWxoSjd6TkVLZDNZejRDSUp3QUduYW1XemFkZWszR2Vsc1ZhamtHNnd5VFN6c2FwTlpUT2tielNSYUFWaWFjcg?oc=5",
+    "pub": "Thu, 31 Dec 2026 14:12"
+   },
+   {
+    "title": "Nasdaq, S&P 500 Futures Mixed As Oil Surge, Trump Tariffs Cloud Market Outlook: Why INTC, TSLA, SPCX, ORCL, SLS Are In Focus - Stocktwits",
+    "desc": "Nasdaq, S&P 500 Futures Mixed As Oil Surge, Trump Tariffs Cloud Market Outlook: Why INTC, TSLA, SPCX, ORCL, SLS Are In Focus Stocktwits",
+    "src": "Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdVAzN3MtUDg4Z0JxMzNBUFBrNTg0LWZ4MXVSbFZfS0VIYnlUUGlxUUhkNm1wWm94RnJpdVBLYU94UGNVOWE2NVh6aVpuN1hTOS16UHJSci1FVjhUdzJrYzgtTWZ4QzczRjRwRkMzUnNOcWNQUmRibm5GcnFJMHpJcThMT0VXRFlDeHJOY1BHdm51dXk0bmNjVzRtSHJ2NzhmMHMtcFJKejhlN191czBYcnhnUmE2elR0VERWMnVXUDUtRkZhc3F0VDFJTHI4T0UxQVNFZ3dpUTdNX0QwUU9qTW5Ya2IycTM4S0pnREgxU25WanhpWVhIWlBrTHVXMkxVUTlzeg?oc=5",
+    "pub": "Fri, 01 Jan 2027 12:54"
+   },
+   {
+    "title": "Trump orders Iran airstrikes as Supreme Leader 'targeted' in explosions - Irish Mirror",
+    "desc": "Trump orders Iran airstrikes as Supreme Leader 'targeted' in explosions Irish Mirror",
+    "src": "Irish Mirror",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlphWnE4LWFZR01jQ1NBTXNnNE9DaDhwN0hKdVdUOVhxWFR2RVZyZk5lN2xpci1nbi1aR0hmMjVOcEVnWUkwNDkzT056TENqQkpfNjBTWmc3WGNJMHMteDFYQnNBeDhmaUFzdFFVSHd2SFZ6LU9NSVRBM2ZQdW1hM1hvbTN2Qk9wOW5lbWh2YjVYZ9IBlwFBVV95cUxOd2hhUThQZ1VGZS1oVE5kdXQzWDZuMjhUSHA3cU9vd0cwQXNoYURNOTE4anQ3TGVtcHQ4Zm5jMERKNUlXTkV6VnYwWjFfQTFVRHJGc0hMSHQxSzluMGtrNjlMT2UxZ19aS3hrTGtGa0JEdnE0SzQ1Q3pSbjVScXJOVzBxWk5UX0dYVXpRUU5oZHdzQ0dsaEdj?oc=5",
+    "pub": "Sat, 02 Jan 2027 01:33"
+   },
+   {
+    "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally - The American Bazaar",
+    "desc": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally The American Bazaar",
+    "src": "The American Bazaar",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0pYUk4ya1hhRkdYblczd3c5WHdlbTdCVlhtcTdGUVlLRU5aaVZKcXloaWZSWlB4ajM4VXRQM2RwNWRtSzdZRTE1MzkwSmFQSEFpZVlJQXJTX0M0dUtHOWtXZ1Nkdk85MzV2YlhoZjZ2LTB0OGJUenN3OHVVR1dnRHE5U19tRlRK?oc=5",
+    "pub": "Thu, 31 Dec 2026 19:28"
+   },
+   {
+    "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks - Investing.com",
+    "desc": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks Investing.com",
+    "src": "Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcjdKX3kyaWF1MEthaVNyOXhLN0w4QmhUNHcyWjh0azU4cVFOalVtYnFXUW01djl3TWp0bWlXWW0wSENMd3BVdVFJck9KVHFqQVF0c19pVDhVeE1PZm5rQXQxTFVRMGtXRzBrSFgzbVE3VFUyTUc2T3lMeDVLVVZzRjdsNV9MbjZySEYwT3F3d1poTjRLeXVkN3NwRU9CYlJ3NUhtT1NIUm5BY2dhU1BCS1hZdGhYblJCalN4dzVtRjYtNFVSckFrNFpFYTAxckQyTTVn?oc=5",
+    "pub": "Thu, 31 Dec 2026 18:58"
+   },
+   {
+    "title": "Traders expect three Fed rate hikes by June as oil surge adds to inflation risks - PrimeXBT",
+    "desc": "Traders expect three Fed rate hikes by June as oil surge adds to inflation risks PrimeXBT",
+    "src": "PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2hNbHZGcEhQRzhPU0NZd2huTWY3cDlmdENKWGFCdlhweGh1SzlSMUZEaTlRb2ZjMW1tdW4xX0FnaVE4dTZfZnRYNlE0UmR6WHE1RkhZWjItYWEydTNrRHAwWm56UkVkTmJHc2prR2Z1TDdXeHUyXzBYTWFab3czS3hna0dwZUlPRmpjTUxLMWZBM3Q2Z1VyTTdTREMweVlUOXVJS3RUV0ZQdw?oc=5",
+    "pub": "Thu, 31 Dec 2026 19:03"
+   },
+   {
+    "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+    "desc": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns The Economic Times",
+    "src": "The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cno?oc=5",
+    "pub": "Fri, 01 Jan 2027 06:05"
+   },
+   {
+    "title": "Oil Surge on Iran Report Sends Stocks Lower - Briefs Finance",
+    "desc": "Oil Surge on Iran Report Sends Stocks Lower Briefs Finance",
+    "src": "Briefs Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVZILU9uaEI4Njk2cjNKRDFLTU83MDd4ZGQyVjZWYVZIZS02TnlxVGhvZWJoLTZpZXZOMFVhdlptYnBtenZVZW85Y21oZTdDX3lYV2J0UG1xeGFHSlJQMzZPaDBxakFaelp0Ymo4QUhnQ2dIdndXazVEUUdfZjRWRzFmU3BZaE9hRlRPSUMzcVF0QQ?oc=5",
+    "pub": "Fri, 01 Jan 2027 00:00"
+   },
+   {
+    "title": "Royal Caribbean stock drops on Cuba tensions and oil surge - StreetInsider",
+    "desc": "Royal Caribbean stock drops on Cuba tensions and oil surge StreetInsider",
+    "src": "StreetInsider",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM29fRE1IYk8xZ2lEMmJHX3lCV3Bfb0FZQWRFN2F3d213Y3RWUDVveVhtQjdZZThsdExtXy1EMjZab29TQTZhUFdVOUJ6VXpHVWRBckZ4bGdJX08wb1ZDdkNFTlFsRXQtbWVLYUYwMS1tSG9HY3BFT2tTdTlwQlpvOFpXVUljaHVsQjNNWW1UbVNtT3RDSFUtZmlHbXRqMExQbERpTlVaRG9GbVZSNFBnbkV3?oc=5",
+    "pub": "Thu, 31 Dec 2026 19:45"
+   },
+   {
+    "title": "US stocks end 2026 lower as oil surge and AI worries weigh on Wall Street - The Economic Times",
+    "desc": "US stocks end 2026 lower as oil surge and AI worries weigh on Wall Street The Economic Times",
+    "src": "The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPazJtRHFFUmM1c1FNY2V0QnBaS3VMNDZINUxqWWZkaUtxZ25tLWtiTDc4UENGZWI5LTJWVnR3MERVZGFDM0NiZGEwR2stcjBvWm8xVFpqWGZWa2JRQXVTUGdmUExYbGlBN3FDRndZNkkzMzZ0cDZlUi1nbGwxZUhEMlVCODNrcUFVRU05WGlXNzVZWEc0OGZ1T1NoN29YdzJKT0JsS0JzdmdxYkVyQmJ3SGRZc2pjLVgzTFZGbkFkTkZKYjVTUXFQRkZjOTlkMEYyNjVzTmwtZFFZYnl3d1FHLWVyU3lVb3ZGd2VjbHhsRW5PNjN0R1HSAfsBQVVfeXFMTzI3Z3c1UHRwOVFCWnBHalZQMkI1N2MydGxpNTlRaGQ3M2VXSVFpUndFeDcxQVlPSkRqb1Z0WU9BTlEyUlhINVNsR2RUakF3ZHpuUFRUWFVxdGN4dy1STDdZbEl4VU1TRHlzNzdwS0sycUt5bGU1ZFFYN25MVXFNR2F3RkI1WTltN0Z3WkwwQjkxNWN4N192QVV1OUxQSTZEQ3VVU19HWFRCdkpVbVB6T29ENWFyR1V0eEhfdFl5MUV4ZHUzcTFHYWExUE8tN043ZGtGeFRSZFNrYXZfbHFlYWRCdFVZRlZuVWJXTjNjdWlGaEZOTU9yNERjb0k?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:16"
+   }
+  ],
+  "telegram": [
+   "[하나 주식전략 01-02 12:48] 1/4일 하나증권 전략 이재만\n[Issue Breaker] 미국·이스라엘의 이란 공습과 금융시장 영향\n▶자료: https://bit.ly/4g7DPEZ\n* 미국과 이스라엘의 이란 공습 재개로 지정학적 위험이 확대된 가운데 향후 금융시장의 방향성을 결정할 핵심 변수는 국제유가의 상승 폭과 지속 기간.\n* 국제유가 상승 초기에는 인플레이션 우려와 통화정책 완화 기대 약화로 주식시장 PER 하락이 예상되지만, 고유가가 장기화될 경우 기업 EPS 하향 조정으로 이어질 가능성.\n* 국내 증시는 교역조건 악…",
+   "[하나 주식전략 01-02 11:56] [미국·이스라엘의 이란 공습과 금융시장 영향]\n2027년 1월 2일\n하나증권 리서치센터 글로벌투자분석실장 이재만\n■ 핵심 변수: 국제유가 상승 폭과 지속 기간\n미국과 이스라엘의 이란 공습으로 글로벌 금융시장의 위험자산 선호 심리가 위축될 가능성이 높다. 이번 사태는 단순한 지정학적 위험 확대가 아닌 원유 공급 충격으로 이어질 수 있다는 점에서 주목할 필요가 있다. 호르무즈 해협의 운항 차질과 주변 산유국의 에너지 생산시설 피해 여부가 중요하다.\n■ 채권시장: 안전자산 선호와 인플레이션 압력의 충돌…"
+  ]
+ },
+ "usage": {
+  "in": 3589,
+  "out": 1516,
+  "model": "gemini-3.5-flash-lite"
+ }
+}
